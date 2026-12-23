@@ -1,4 +1,25 @@
-# Mapa smaków Włoch
+# Flavours of Italy
+
+**Une carte interactive de l'Italie à table : plats, vins et saisons, dans un univers Dolce Vita.**
+
+Région par région, on découvre 202 plats, 387 vins et boissons, et ce qu'il faut goûter à chaque saison. Le site est en anglais et fonctionne sur ordinateur et téléphone.
+
+- **Food :** la carte des plats, avec leur origine et leurs sources
+- **Drinks :** 357 vins et 30 autres boissons, 135 cépages
+- **Seasons :** les produits de saison et les fêtes gastronomiques
+- **Et aussi :** un passeport à tamponner, un planificateur de voyage gourmand et des explications interactives
+
+**L'univers :** l'Italie de la Dolce Vita, épurée et nostalgique. Capri en noir et blanc, un citron de Sicile pour logo, des pastels passés et des dessins au trait fin.
+
+**[Lire la présentation complète](PRESENTATION.md)**
+
+*Direction artistique : Lilia. Projet d'origine : [Sy-mik/food-italy](https://github.com/Sy-mik/food-italy). Sources et crédits en bas de page.*
+
+---
+
+*Documentation technique d'origine, en polonais :*
+
+## Mapa smaków Włoch
 
 Interaktywna mapa kulinarna Włoch. Widok całego kraju pokazuje regiony i ich stolice. Po przybliżeniu (albo kliknięciu regionu) region staje się mapą z papieru, na której każde miejsce ma ikony swoich dań; panel obok wymienia miejsca i pozostałe dania regionu.
 

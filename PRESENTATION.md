@@ -134,5 +134,5 @@ Pour revenir au style d'origine, il suffit de retirer `data-style="dolcevita"` d
 
 - [ ] Obtenir l'accord de Sy-mik : le projet n'a pas de fichier de licence (seulement la mention « ISC » dans `package.json`).
 - [ ] Remplacer l'adresse `sy-mik.github.io` dans les trois pages HTML et dans `scripts/build-pages.ts`.
-- [ ] Relier le dépôt GitHub de Lilia et y sauvegarder le travail.
+- [x] Relier le dépôt GitHub de Lilia et y sauvegarder le travail.
 - [ ] Finir les éléments restés dans l'ancien style.
