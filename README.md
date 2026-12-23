@@ -1,23 +1,23 @@
 # Flavours of Italy
 
-**Une carte interactive de l'Italie à table : plats, vins et saisons, dans un univers Dolce Vita.**
+**An interactive map of Italy at the table: dishes, wines and seasons, in a Dolce Vita setting.**
 
-Région par région, on découvre 202 plats, 387 vins et boissons, et ce qu'il faut goûter à chaque saison. Le site est en anglais et fonctionne sur ordinateur et téléphone.
+Region by region, discover 202 dishes, 387 wines and other drinks, and what to taste in each season. The site is in English and works on desktop and mobile.
 
-- **Food :** la carte des plats, avec leur origine et leurs sources
-- **Drinks :** 357 vins et 30 autres boissons, 135 cépages
-- **Seasons :** les produits de saison et les fêtes gastronomiques
-- **Et aussi :** un passeport à tamponner, un planificateur de voyage gourmand et des explications interactives
+- **Food:** the map of dishes, with their origins and sources
+- **Drinks:** 357 wines and 30 other drinks, 135 grape varieties
+- **Seasons:** seasonal produce and food festivals
+- **And more:** a passport to stamp, a food trip planner and interactive explainers
 
-**L'univers :** l'Italie de la Dolce Vita, épurée et nostalgique. Capri en noir et blanc, un citron de Sicile pour logo, des pastels passés et des dessins au trait fin.
+**The look:** the Italy of the Dolce Vita, pared-down and nostalgic. Capri in black and white, a Sicilian lemon as the logo, faded pastels and fine line drawings.
 
-**[Lire la présentation complète](PRESENTATION.md)**
+**[Read the full presentation (in French)](PRESENTATION.md)**
 
-*Direction artistique : Lilia. Projet d'origine : [Sy-mik/food-italy](https://github.com/Sy-mik/food-italy). Sources et crédits en bas de page.*
+*Art direction: Lilia. Original project: [Sy-mik/food-italy](https://github.com/Sy-mik/food-italy). Sources and credits at the bottom of the page.*
 
 ---
 
-*Documentation technique d'origine, en polonais :*
+*Original technical documentation, in Polish:*
 
 ## Mapa smaków Włoch
 
