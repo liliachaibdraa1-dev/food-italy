@@ -11,53 +11,53 @@ Region by region, discover 202 dishes, 387 wines and other drinks, and what to t
 
 **The look:** the Italy of the Dolce Vita, pared-down and nostalgic. Capri in black and white, a Sicilian lemon as the logo, faded pastels and fine line drawings.
 
-**[Read the full presentation (in French)](PRESENTATION.md)**
+**[Read the full presentation](PRESENTATION.md)**
 
 *Art direction: Lilia. Original project: [Sy-mik/food-italy](https://github.com/Sy-mik/food-italy). Sources and credits at the bottom of the page.*
 
 ---
 
-*Original technical documentation, in Polish:*
+*The working notes in `docs/` are mostly in Polish, the language of the original project.*
 
-## Mapa smaków Włoch
+## Technical documentation
 
-Interaktywna mapa kulinarna Włoch. Widok całego kraju pokazuje regiony i ich stolice. Po przybliżeniu (albo kliknięciu regionu) region staje się mapą z papieru, na której każde miejsce ma ikony swoich dań; panel obok wymienia miejsca i pozostałe dania regionu.
+An interactive food map of Italy. The country view shows the regions and their capitals. When you zoom in (or click a region), the region becomes a paper map on which each place carries the icons of its dishes; the panel beside it lists the places and the region's other dishes.
 
-Stack: Vite + TypeScript + D3 (`d3-geo`, `d3-zoom`). Bez backendu, a cała baza wiedzy to pliki JSON w repozytorium.
+Stack: Vite + TypeScript + D3 (`d3-geo`, `d3-zoom`). No backend: the whole knowledge base is JSON files in the repository.
 
 ```bash
 npm install
 npm run dev      # http://localhost:5173
-npm run check    # walidacja danych (dodaj --links, by sprawdzić linki źródeł)
-npm run build    # check + typy + build do dist/
-npm run geo      # ponowne wygenerowanie granic (pobiera dane ISTAT)
+npm run check    # data validation (add --links to check the source links)
+npm run build    # check + types + build into dist/
+npm run geo      # regenerate the borders (downloads ISTAT data)
 ```
 
-## Struktura
+## Structure
 
 ```
-data/regions/NN-nazwa.json   ← baza wiedzy: jeden plik na region (NN = kod ISTAT)
-data/places/NN-nazwa.json    ← „Where to eat it”: lokale polecane dla dań (src/places.ts)
-src/monetize.ts              ← linki partnerskie GetYourGuide i adres darowizn (puste = wyłączone)
-src/planner/                 ← planer wyjazdu #plan (docs/PLAN-PLANER.md), ładowany przy wejściu
-src/icons/*.svg              ← ikony dań (viewBox 0 0 64 64)
-src/icon-palette.ts          ← paleta i limity ikon (npm run check:icons)
-src/tokens.css               ← tokeny stylu (docs/STYL.md)
-scripts/build-pages.ts       ← strony dań i regionów dla Google (docs/STRONY.md), po vite build
-dev/icons.html               ← arkusz kontaktowy ikon (tylko w trybie dev)
-src/schema.ts                ← schemat danych (zod)
-src/categories.ts            ← kategorie dań
-src/main.ts                  ← mapa, zoom, układ ikon
-src/panel.ts                 ← panel boczny
-src/explainers/              ← objaśnienia „How it's made” (makieta 3D, three.js)
-public/data/*.topo.json      ← uproszczone granice regionów i prowincji
-scripts/                     ← generowanie granic i walidacja danych
+data/regions/NN-name.json    ← knowledge base: one file per region (NN = ISTAT code)
+data/places/NN-name.json     ← "Where to eat it": places recommended for dishes (src/places.ts)
+src/monetize.ts              ← GetYourGuide affiliate links and donation address (empty = off)
+src/planner/                 ← trip planner #plan (docs/PLAN-PLANER.md), loaded on entry
+src/icons/*.svg              ← dish icons (viewBox 0 0 64 64)
+src/icon-palette.ts          ← icon palette and limits (npm run check:icons)
+src/tokens.css               ← style tokens (docs/STYL.md)
+scripts/build-pages.ts       ← dish and region pages for Google (docs/STRONY.md), after vite build
+dev/icons.html               ← icon contact sheet (dev mode only)
+src/schema.ts                ← data schema (zod)
+src/categories.ts            ← dish categories
+src/main.ts                  ← map, zoom, icon layout
+src/panel.ts                 ← side panel
+src/explainers/              ← "How it's made" explainers (3D model, three.js)
+public/data/*.topo.json      ← simplified region and province borders
+scripts/                     ← border generation and data validation
 ```
 
-## Jak dodać danie
+## How to add a dish
 
-1. Otwórz plik regionu w `data/regions/`, np. `07-liguria.json`.
-2. Dopisz obiekt do tablicy `dishes`:
+1. Open the region file in `data/regions/`, e.g. `07-liguria.json`.
+2. Add an object to the `dishes` array:
 
 ```json
 {
@@ -75,84 +75,84 @@ scripts/                     ← generowanie granic i walidacja danych
 }
 ```
 
-| Pole | Znaczenie |
+| Field | Meaning |
 |---|---|
-| `id` | unikalny, kebab-case |
+| `id` | unique, kebab-case |
 | `category` | `antipasto`, `primo`, `secondo`, `pizza`, `street`, `dolce`, `formaggio`, `salume`, `pane`, `prodotto` |
-| `provinces` | sigle prowincji (`GE`, `NA`…). Bez tego pola danie dotyczy całego regionu |
-| `coords` | `[lon, lat]` dokładnego miejsca, ma pierwszeństwo przed prowincją |
-| `featured` | `true` podbija danie w wyszukiwarce i na arkuszu ikon (od a6275db nie na mapie całych Włoch) |
-| `icon` | nazwa pliku z `src/icons` bez `.svg`. Domyślnie używana jest ikona kategorii |
+| `provinces` | province codes (`GE`, `NA`…). Without this field the dish applies to the whole region |
+| `coords` | `[lon, lat]` of the exact place, takes precedence over the province |
+| `featured` | `true` ranks the dish higher in search and on the icon sheet (since a6275db, not on the map of all Italy) |
+| `icon` | file name from `src/icons` without `.svg`. The category icon is used by default |
 | `tags` | `DOP`, `IGP`, `STG`, `PAT`, `Slow Food` |
-| `guide` | opcjonalny przewodnik po angielsku: `ingredients` (małą literą), `history`, `order`, `good`; pole bez wiarygodnego źródła zostaje puste, źródła idą do `sources` |
-| `sources` | co najmniej jedno źródło |
+| `guide` | optional guide in English: `ingredients` (lower case), `history`, `order`, `good`; a field without a reliable source stays empty, sources go in `sources` |
+| `sources` | at least one source |
 
-3. Uruchom `npm run check`. Skrypt sprawdza schemat, unikalność `id`, istnienie ikon oraz to, czy podane prowincje leżą w danym regionie.
+3. Run `npm run check`. The script checks the schema, that each `id` is unique, that the icons exist, and that the given provinces belong to the region.
 
-### Nowa ikona
+### New icon
 
-Dodaj plik `src/icons/<nazwa>.svg` z `viewBox="0 0 64 64"`, w stylu pozostałych ikon: kontur `#2a1c12` o grubości 2.5 i kolory tylko z palety w `src/icon-palette.ts` (zasady w `docs/STYL.md`). Ikona zostanie wczytana automatycznie i możesz jej użyć w polu `icon`. Sprawdź ją poleceniem `npm run check:icons` i obejrzyj na arkuszu kontaktowym: `npm run dev`, potem http://localhost:5173/dev/icons.html.
+Add a file `src/icons/<name>.svg` with `viewBox="0 0 64 64"`, in the style of the other icons: a `#2a1c12` outline 2.5 thick and only colours from the palette in `src/icon-palette.ts` (rules in `docs/STYL.md`). The icon is loaded automatically and you can use it in the `icon` field. Check it with `npm run check:icons` and look at it on the contact sheet: `npm run dev`, then http://localhost:5173/dev/icons.html.
 
-## Objaśnienia „How it's made”
+## "How it's made" explainers
 
-Danie może mieć pełnoekranowe objaśnienie, jak powstaje: klikalną makietę 3D (three.js) z panelem kroków i animacją każdego kroku. W karcie dania pojawia się wtedy przycisk **How it's made**. Pierwsze objaśnienie to Parmigiano Reggiano.
+A dish can have a full-screen explainer showing how it is made: a clickable 3D model (three.js) with a panel of steps and an animation for each step. The dish card then shows a **How it's made** button. The first explainer is Parmigiano Reggiano.
 
-- Kod objaśnienia leży w osobnym katalogu, np. `src/explainers/parmigiano/`: `steps.ts` (teksty kroków), `model3d.ts` (makieta), `scene2d.svg`, `scene2d.ts` i `scene2d.css` (animacje kroków w panelu), `index.ts` (układ i sterowanie).
-- Danie wskazuje objaśnienie polem `"explainer": "<id>"`. Dozwolone `id` są w `src/explainers/ids.ts`, więc `npm run check` odrzuci literówkę.
-- Nowe objaśnienie: dodaj katalog, wpisz `id` do `ids.ts` i loader do `LOADERS` w `src/explainers/index.ts`.
-- three.js ładuje się dopiero po kliknięciu przycisku (osobny plik ~640 kB, ~165 kB gzip), więc mapa startuje tak samo szybko jak wcześniej.
-- Escape albo przycisk „Back to the map” zamyka objaśnienie i wraca do karty dania. Strzałki przełączają kroki.
+- An explainer's code lives in its own folder, e.g. `src/explainers/parmigiano/`: `steps.ts` (step texts), `model3d.ts` (model), `scene2d.svg`, `scene2d.ts` and `scene2d.css` (step animations in the panel), `index.ts` (layout and controls).
+- A dish points to its explainer with the field `"explainer": "<id>"`. The allowed `id` values are in `src/explainers/ids.ts`, so `npm run check` rejects a typo.
+- New explainer: add a folder, add the `id` to `ids.ts` and a loader to `LOADERS` in `src/explainers/index.ts`.
+- three.js only loads after the button is clicked (a separate file of ~640 kB, ~165 kB gzip), so the map starts as fast as before.
+- Escape or the "Back to the map" button closes the explainer and returns to the dish card. The arrow keys switch steps.
 
-## Miejsca „Where to eat it”
+## "Where to eat it" places
 
-Lokale są osobną kolekcją w `data/places/NN-nazwa.json` (jeden plik na region, `{ "region": "15", "places": [...] }`), bo jeden lokal serwuje wiele dań. Karta dania pokazuje sekcję „Where to eat it”, gdy danie ma choć jeden otwarty lokal. Pola (schemat `PlaceSchema` w `src/schema.ts`):
+Places to eat are a separate collection in `data/places/NN-name.json` (one file per region, `{ "region": "15", "places": [...] }`), because one place serves many dishes. The dish card shows the "Where to eat it" section when the dish has at least one open place. Fields (`PlaceSchema` in `src/schema.ts`):
 
-- `id`, `name`, `type` (pizzeria, trattoria, pasticceria…), `comune`, `province` (sigla), opcjonalnie `address`, `website`, `coords` (`[lon, lat]`, na przyszłe pinezki).
-- `dishes`: `[{ "dish": "<id dania>", "note": "krótko, po angielsku, własnymi słowami" }]`.
-- `recommendedBy`: np. `Michelin Guide`, `Gambero Rosso`. Wpisuj tylko, gdy jedno ze źródeł wpisu pokazuje to polecenie.
-- `sources`: strona, która potwierdza, że lokal istnieje i działa (przewodnik, lista stowarzyszenia, recenzja). Same Wikipedie nie wystarczą. Opisów z przewodników nie kopiujemy.
-- `verifiedAt` (RRRR-MM-DD) i `status` (`open` / `closed`). `npm run check` ostrzega o wpisach starszych niż rok, odrzuca nieznane dania i prowincje spoza regionu.
+- `id`, `name`, `type` (pizzeria, trattoria, pasticceria…), `comune`, `province` (code), optionally `address`, `website`, `coords` (`[lon, lat]`, for future pins).
+- `dishes`: `[{ "dish": "<dish id>", "note": "short, in English, in your own words" }]`.
+- `recommendedBy`: e.g. `Michelin Guide`, `Gambero Rosso`. Only fill this in when one of the entry's sources shows the recommendation.
+- `sources`: a page confirming that the place exists and is open (guide, association list, review). Wikipedia alone is not enough. We do not copy descriptions from guides.
+- `verifiedAt` (YYYY-MM-DD) and `status` (`open` / `closed`). `npm run check` warns about entries older than a year, and rejects unknown dishes and provinces outside the region.
 
-Link „Open in Maps” to wyszukiwanie w Mapach Google po nazwie i adresie, więc niczego z Google nie przechowujemy.
+The "Open in Maps" link is a Google Maps search by name and address, so we store nothing from Google.
 
-## Linki partnerskie i darowizny
+## Affiliate links and donations
 
-Dwa ustawienia w `src/monetize.ts` (obiekt `MONETIZE`), oba domyślnie puste. Pusty wpis oznacza, że odpowiedniego elementu nie ma na stronie, a strona wygląda jak bez tej funkcji.
+Two settings in `src/monetize.ts` (the `MONETIZE` object), both empty by default. An empty entry means the matching element is not on the page, and the page looks as it does without the feature.
 
-- `gygPartnerId`: identyfikator partnera GetYourGuide (`partner_id` z panelu partnera). Po wpisaniu pod listą „Where to eat it” w karcie dania (i pod „Where to eat” w karcie miejsca warstwy Places) pojawia się jeden link „Food tours in <miasto> on GetYourGuide”. Miasto to gmina lokali z listy, a gdy lokale są w kilku gminach, region. Nazwy są po angielsku (Rome, Naples, Genoa; mapa `CITY_EN` w `src/strings.ts`), tak samo w podpisach lokali; miasta bez angielskiej nazwy zostają po włosku. Przy linku stoi oznaczenie „Affiliate link · we may earn a commission”, a w stopce panelu startowego krótkie wyjaśnienie.
-- `donateUrl`: pełny adres strony darowizn (`https://…`). Po wpisaniu w panelu startowym, nad stopką, pojawia się przycisk „Support the map” z dopiskiem, że to dobrowolne wsparcie. Adres, który nie zaczyna się od `https://`, jest pomijany i przycisku nie ma.
+- `gygPartnerId`: the GetYourGuide partner identifier (`partner_id` from the partner dashboard). Once filled in, a single link "Food tours in <city> on GetYourGuide" appears below the "Where to eat it" list on the dish card (and below "Where to eat" on the card of a place in the Places layer). The city is the municipality of the listed places, or the region when they are spread over several municipalities. Names are in English (Rome, Naples, Genoa; the `CITY_EN` map in `src/strings.ts`), as in the place captions; cities without an English name stay in Italian. The link carries the label "Affiliate link · we may earn a commission", and the footer of the start panel has a short explanation.
+- `donateUrl`: the full address of the donation page (`https://…`). Once filled in, a "Support the map" button appears in the start panel, above the footer, with a note that support is voluntary. An address that does not start with `https://` is ignored and there is no button.
 
-Wpisz wartość między apostrofy, uruchom `npm run build` i opublikuj stronę jak zwykle. Żeby wszystko wyłączyć, wyczyść oba pola. Strona nie ładuje skryptów partnera ani analityki, to zwykłe linki. Próg „zostawić albo usunąć” i skąd brać liczby: `docs/PLAN-ZARABIANIE.md`.
+Type the value between the quotes, run `npm run build` and publish the site as usual. To turn everything off, clear both fields. The site loads no partner scripts or analytics, these are plain links. The threshold for keeping or removing them, and where to get the figures: `docs/PLAN-ZARABIANIE.md`.
 
-## Planer wyjazdu (`#plan`)
+## Trip planner (`#plan`)
 
-Widok na cały ekran pod adresem `#plan`: turysta wybiera regiony z lokalami (dziś pięć, każdy plik w `data/places/` to region) i liczbę dni w każdym, a dostaje plan dzień po dniu: dania do spróbowania, lokale z „Where to eat it” z adresem i datą sprawdzenia („Checked December 2026” z `verifiedAt`), małą mapę trasy i wydruk („Print / Save as PDF”). Plan jest w adresie, np. `#plan/liguria:2,emilia-romagna:3`, więc można nim podzielić się linkiem. Wejście: „Plan a food trip” w panelu startowym i w karcie regionu z lokalami.
+A full-screen view at `#plan`: the tourist chooses regions with places to eat (five today, each file in `data/places/` is a region) and the number of days in each, and gets a day-by-day plan: dishes to try, places from "Where to eat it" with their address and check date ("Checked December 2026" from `verifiedAt`), a small route map and a printout ("Print / Save as PDF"). The plan is in the address, e.g. `#plan/liguria:2,emilia-romagna:3`, so it can be shared as a link. Entry points: "Plan a food trip" in the start panel and on the card of a region with places to eat.
 
-- Kod w `src/planner/`, ładowany dopiero przy wejściu na `#plan`; paczka startowa rośnie tylko o link w panelu i obsługę adresu (ok. 0,4 kB gzip).
-- Linki GetYourGuide (jeden na miasto) pojawiają się tylko przy wpisanym `gygPartnerId` w `src/monetize.ts`, z tym samym oznaczeniem co pod „Where to eat it”.
-- Reguła podziału lokali na dni, skąd miasto na mapie (lokale nie mają współrzędnych) i próg: `docs/PLAN-PLANER.md`.
+- The code is in `src/planner/`, loaded only on entering `#plan`; the start bundle only grows by the link in the panel and the address handling (about 0.4 kB gzip).
+- GetYourGuide links (one per city) appear only when `gygPartnerId` is filled in in `src/monetize.ts`, with the same label as below "Where to eat it".
+- The rule for dividing places into days, where the city on the map comes from (the places have no coordinates) and the threshold: `docs/PLAN-PLANER.md`.
 
-## Warstwa Places: miejsca z kanału
+## Places layer: places from the channel
 
-Okolice i miejsca z postów kanału „Italia raccontata”, np. plaże przy Mondello. Na mapie to warstwa **Places** w przełączniku warstw. W kodzie i danych nazywają się `areas` (okolice) i `spots` (miejsca), bo słowo `places` zajmują już lokale „Where to eat it”.
+Areas and places from the posts of the "Italia raccontata" channel, e.g. the beaches near Mondello. On the map this is the **Places** layer in the layer switcher. In the code and data they are called `areas` and `spots`, because the word `places` is already taken by the "Where to eat it" places.
 
-Stan na 13 grudnia 2026: jest jedna okolica, Zatoka Mondello (`mondello-capo-gallo` w `data/areas/19-sicilia.json`), z ośmioma miejscami, od plaży Mondello po sanktuarium Santa Rosalia i Castello Utveggio. Wskazuje dużą planszę `mondello-monti` (`src/explainers/areas/boards/`, opis w `docs/PLAN-MODEL-OSM.md`). Okolica ma stan `draft` i nie ma jeszcze posta, więc na mapie i w wyszukiwarce widać ją tylko z flagą `?demo=areas`.
+As of 13 December 2026 there is one area, the Gulf of Mondello (`mondello-capo-gallo` in `data/areas/19-sicilia.json`), with eight spots, from Mondello beach to the sanctuary of Santa Rosalia and Castello Utveggio. It points to the large board `mondello-monti` (`src/explainers/areas/boards/`, described in `docs/PLAN-MODEL-OSM.md`). The area has the status `draft` and has no post yet, so it is visible on the map and in search only with the `?demo=areas` flag.
 
-- Dane: `data/areas/NN-nazwa.json`, jeden plik na region, teksty w `en` i `pl`.
-- Miejsce trafia na mapę tylko wtedy, gdy ma opublikowany albo zaplanowany post. Okolica w stanie `draft` jest widoczna tylko z flagą demo, a stan `live` wymaga linku do posta.
-- Na stronie są tylko fakty trwałe ze źródłem. Ceny i godziny podaje sam post.
-- Plan i decyzje: `docs/PLAN-MIEJSCA.md`.
+- Data: `data/areas/NN-name.json`, one file per region, texts in `en` and `pl`.
+- A spot appears on the map only if it has a published or scheduled post. An area with the status `draft` is visible only with the demo flag, and the status `live` requires a link to the post.
+- The site only carries lasting facts with a source. Prices and opening hours are given in the post itself.
+- Plan and decisions: `docs/PLAN-MIEJSCA.md`.
 
-## Kierunek rozwoju
+## Where it can go next
 
-Dane są zagnieżdżone według kodów ISTAT: region → prowincja → gmina. Kolejny poziom (gminy albo obszary historyczne, np. Langhe czy Cilento) można dodać jako nową warstwę widoczną przy większym zoomie, bez przebudowy istniejących danych.
+The data is nested by ISTAT codes: region → province → municipality. The next level (municipalities or historical areas, e.g. Langhe or Cilento) can be added as a new layer visible at higher zoom, without restructuring the existing data.
 
-## Licencje danych
+## Data licences
 
-Granice administracyjne: © ISTAT, CC-BY, via [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy).
+Administrative borders: © ISTAT, CC-BY, via [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy).
 
-Nazwy miast i szczyty: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL (`scripts/flat-map/osm-places.json`).
+City names and peaks: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL (`scripts/flat-map/osm-places.json`).
 
-Współrzędne lokali planera (`coords` w `data/places/`): © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL, przez Nominatim.
+Coordinates of the planner's places to eat (`coords` in `data/places/`): © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL, via Nominatim.
 
-Zdjęcie w nagłówku motywu „Dolce Vita” (`src/img/capri-faraglioni.jpg`): [„Havsklippor”, Faraglioni, Capri](https://www.flickr.com/photos/59292810@N07/8111983290), fot. królowa Wiktoria Szwedzka, Tekniska museet, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); przyciemnione i przycięte w CSS. Podpis na stronie jest wymagany przez licencję.
+Photo in the header of the "Dolce Vita" theme (`src/img/capri-faraglioni.jpg`): ["Havsklippor", Faraglioni, Capri](https://www.flickr.com/photos/59292810@N07/8111983290), photo by Queen Victoria of Sweden, Tekniska museet, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); darkened and cropped in CSS. The licence requires the credit on the site.

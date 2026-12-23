@@ -1,105 +1,105 @@
 # Flavours of Italy
 
-**Une carte interactive de l'Italie à table : 202 plats, 387 vins et boissons, et les saisons, dans un univers Dolce Vita.**
+**An interactive map of Italy at the table: 202 dishes, 387 wines and other drinks, and the seasons, in a Dolce Vita setting.**
 
-*Présentation du projet, à jour au 23 décembre 2026.*
+*Project presentation, up to date as of 23 December 2026.*
 
-## Le projet en bref
+## The project in brief
 
-Flavours of Italy est un site qui fait découvrir la cuisine italienne par sa géographie. On part d'une carte du pays, on choisit une région, et on découvre ses plats, les lieux d'où ils viennent, ce qu'on boit avec et le moment de l'année où les goûter.
+Flavours of Italy is a website that explores Italian food through its geography. You start from a map of the country, choose a region, and discover its dishes, the places they come from, what to drink with them and the time of year to taste them.
 
-- **Pour qui :** les voyageurs, les gourmands et les amoureux de l'Italie.
-- **Langue du site :** anglais, avec les noms italiens des plats.
-- **Supports :** ordinateur et téléphone, dans le navigateur, sans application à installer.
-- **Compte :** aucun. La progression du visiteur est gardée dans son navigateur.
+- **Who it is for:** travellers, food lovers and anyone in love with Italy.
+- **Site language:** English, with the Italian names of the dishes.
+- **Devices:** desktop and mobile, in the browser, with no app to install.
+- **Account:** none. Visitors' progress is kept in their own browser.
 
-## Les trois pages
+## The three pages
 
-### Food : la carte des plats
+### Food: the map of dishes
 
-- Les 20 régions d'Italie, avec leurs capitales et leurs blasons.
-- En ouvrant une région, la carte devient une carte en papier découpé, avec ses lieux et ses plats.
-- Chaque fiche présente le plat, son origine et ses sources. Beaucoup ajoutent un profil de goût.
-- Vues Map et List, recherche, filtres par catégorie, plats du mois.
+- The 20 regions of Italy, with their capitals and coats of arms.
+- When you open a region, the map turns into a paper-cut map with its places and dishes.
+- Each card presents the dish, its origin and its sources. Many also include a taste profile.
+- Map and List views, search, category filters, dishes of the month.
 
-### Drinks : les vins et boissons
+### Drinks: wines and other drinks
 
-- 357 vins et 30 autres boissons : grappa, liqueurs, vermouth, apéritifs, amari.
-- 135 cépages répertoriés.
-- Un carnet de cave (Cellar book), des routes, et des explications : appellations, bulles, vins volcaniques, grappa, année de la vigne.
+- 357 wines and 30 other drinks: grappa, liqueurs, vermouth, aperitifs, amari.
+- 135 grape varieties listed.
+- A Cellar book, wine routes, and explainers: appellations, bubbles, volcanic wines, grappa, the vineyard year.
 
-### Seasons : les saisons
+### Seasons
 
-- Ce qui est de saison, mois par mois, et un calendrier de l'année entière.
-- Les fêtes et les *sagre*, les fêtes gastronomiques de village.
-- Des idées de plats à cuisiner et de vins à boire ce mois-ci.
+- What is in season, month by month, and a calendar of the whole year.
+- Festivals and *sagre*, the village food festivals.
+- Ideas for dishes to cook and wines to drink this month.
 
-## Les autres expériences
+## The other experiences
 
-| Nom sur le site | Ce que c'est |
+| Name on the site | What it is |
 | --- | --- |
-| Food passport | Un passeport à tamponner avec les plats goûtés |
-| Plan a food trip | Un voyage gourmand jour par jour, imprimable et partageable par lien |
-| Seasons and sagre | Les produits de saison et les fêtes |
-| Roman pastas | Ce qui compose gricia, carbonara, cacio e pepe et amatriciana |
-| Dish families | Quel plat descend de quel autre |
-| Pasta shapes | Vingt formes de pâtes, leur origine et leur sauce |
-| Aging timeline | Fromages, jambons et balsamique au fil des mois et des années |
-| Taste borders | Beurre ou huile, riz ou pâtes, arancina ou arancino |
-| Food capitals | Les cartes en papier des régions |
-| Strange pizzas | Les pizzas qui étonnent les touristes |
-| How it's made | La fabrication du Parmigiano Reggiano en 3D |
+| Food passport | A passport to stamp with the dishes you have tasted |
+| Plan a food trip | A day-by-day food trip, printable and shareable by link |
+| Seasons and sagre | Seasonal produce and festivals |
+| Roman pastas | What goes into gricia, carbonara, cacio e pepe and amatriciana |
+| Dish families | Which dish descends from which |
+| Pasta shapes | Twenty pasta shapes, their origin and their sauce |
+| Aging timeline | Cheeses, hams and balsamic vinegar over the months and years |
+| Taste borders | Butter or oil, rice or pasta, arancina or arancino |
+| Food capitals | The paper maps of the regions |
+| Strange pizzas | The pizzas that surprise tourists |
+| How it's made | How Parmigiano Reggiano is made, in 3D |
 
-## Le contenu en chiffres
+## The content in numbers
 
-| Contenu | Nombre |
+| Content | Number |
 | --- | --- |
-| Régions | 20 |
-| Plats et produits | 202 |
-| Vins | 357 |
-| Autres boissons | 30 |
-| Cépages | 135 |
-| Adresses où manger | 66, dans 5 régions |
-| Produits de saison | 29 |
+| Regions | 20 |
+| Dishes and products | 202 |
+| Wines | 357 |
+| Other drinks | 30 |
+| Grape varieties | 135 |
+| Places to eat | 66, in 5 regions |
+| Seasonal products | 29 |
 
-**Les 202 plats par catégorie :** 49 primi, 32 desserts, 28 secondi, 23 charcuteries, 19 fromages, 17 produits régionaux, 13 plats de rue, 9 antipasti, 9 pains, 3 pizzas.
+**The 202 dishes by category:** 49 primi, 32 desserts, 28 secondi, 23 cured meats, 19 cheeses, 17 regional products, 13 street foods, 9 antipasti, 9 breads, 3 pizzas.
 
-**Les régions avec des adresses :** Ligurie, Émilie-Romagne, Latium, Campanie et Sicile.
+**Regions with places to eat:** Liguria, Emilia-Romagna, Lazio, Campania and Sicily.
 
-Chaque plat a au moins une source. Un contrôle automatique vérifie les données avant chaque publication.
+Every dish has at least one source. An automatic check validates the data before each publication.
 
-## L'identité visuelle
+## The visual identity
 
-**L'idée :** l'Italie de la Dolce Vita, classe, raffinée et nostalgique, avec l'épure d'une grande maison de mode.
+**The idea:** the Italy of the Dolce Vita, classy, refined and nostalgic, with the restraint of a great fashion house.
 
-- **Logo :** un citron blanc à trois feuilles. Le citron évoque la Sicile, et les trois feuilles ses trois pointes, comme sur son emblème, la Trinacria.
-- **Nom :** FLAVOURS OF ITALY en capitales nettes et espacées.
-- **Bandeau :** les Faraglioni de Capri, en noir et blanc.
-- **Dessins :** les 202 plats sont redessinés dans un seul style, trait noir fin, blanc du papier et pastel légèrement décalé, comme une vieille affiche.
-- **Règle de couleur :** le noir et le blanc pour la structure, la couleur surtout pour la carte et les plats.
+- **Logo:** a white lemon with three leaves. The lemon evokes Sicily, and the three leaves its three points, as on its emblem, the Trinacria.
+- **Name:** FLAVOURS OF ITALY in crisp, widely spaced capitals.
+- **Banner:** the Faraglioni of Capri, in black and white.
+- **Drawings:** all 202 dishes are redrawn in a single style, with a fine black line, paper white and slightly offset pastel, like an old poster.
+- **Colour rule:** black and white for the structure, colour mainly for the map and the dishes.
 
-| Couleur | Code | Où |
+| Colour | Code | Where |
 | --- | --- | --- |
-| Noir | `#111111` | Textes, boutons |
-| Blanc | `#ffffff` | Fonds, cartes |
-| Ivoire | `#f6f3ee` | Fonds secondaires |
-| Rose terracotta | `#e8c3b3` | Carte |
-| Ocre clair | `#eedaa2` | Carte |
-| Crème | `#f6eedc` | Carte |
-| Vert sauge | `#c6d0ae` | Carte |
-| Bleu-gris | `#bdd0d0` | Mer |
+| Black | `#111111` | Text, buttons |
+| White | `#ffffff` | Backgrounds, cards |
+| Ivory | `#f6f3ee` | Secondary backgrounds |
+| Terracotta pink | `#e8c3b3` | Map |
+| Light ochre | `#eedaa2` | Map |
+| Cream | `#f6eedc` | Map |
+| Sage green | `#c6d0ae` | Map |
+| Blue-grey | `#bdd0d0` | Sea |
 
-**Polices :** Jost pour le nom et le menu, Bodoni Moda pour les titres.
+**Fonts:** Jost for the name and the menu, Bodoni Moda for the headings.
 
-**Encore dans l'ancien style :** icônes de vins, intérieur du passeport, schémas du menu Explore, petites scènes en pixels, et les pages de plats faites pour Google.
+**Still in the old style:** wine icons, the inside of the passport, the diagrams in the Explore menu, the small pixel scenes, and the dish pages made for Google.
 
-## La technique
+## The technology
 
-- **Outils :** Vite, TypeScript, D3 pour les cartes, three.js pour la 3D.
-- **Pas de serveur ni de base de données :** tout le contenu est dans des fichiers JSON.
-- **Pour Google :** des pages simples sont créées automatiquement pour les plats et les régions (401 adresses au total).
+- **Tools:** Vite, TypeScript, D3 for the maps, three.js for 3D.
+- **No server and no database:** all the content is in JSON files.
+- **For Google:** simple pages are generated automatically for the dishes and regions (401 addresses in total).
 
-Pour ouvrir le site sur son ordinateur :
+To open the site on your own computer:
 
 ```bash
 npm install
@@ -109,30 +109,30 @@ npm install
 npm run dev
 ```
 
-Le site s'ouvre ensuite à l'adresse http://localhost:5173. `npm run build` vérifie les données et prépare la version à publier.
+The site then opens at http://localhost:5173. `npm run build` checks the data and prepares the version to publish.
 
-| Où | Quoi |
+| Where | What |
 | --- | --- |
-| `data/` | Plats, vins, adresses, saisons |
-| `src/theme-dolcevita.css` | Couleurs, polices et mise en page du style Dolce Vita |
-| `src/dolce-dishes.ts` | Dessins des plats |
-| `src/img/` | Logo et photo du bandeau |
-| `src/main.ts`, `src/wine/`, `src/seasons/` | Les trois pages |
-| `docs/` | Notes de travail d'origine, en polonais |
+| `data/` | Dishes, wines, places to eat, seasons |
+| `src/theme-dolcevita.css` | Colours, fonts and layout of the Dolce Vita style |
+| `src/dolce-dishes.ts` | Dish drawings |
+| `src/img/` | Logo and banner photo |
+| `src/main.ts`, `src/wine/`, `src/seasons/` | The three pages |
+| `docs/` | Original working notes, mostly in Polish |
 
-Pour revenir au style d'origine, il suffit de retirer `data-style="dolcevita"` des trois pages HTML.
+To go back to the original style, remove `data-style="dolcevita"` from the three HTML pages.
 
-## Origine et crédits
+## Origin and credits
 
-- **Projet d'origine :** [Sy-mik/food-italy](https://github.com/Sy-mik/food-italy), commencé le 2 décembre 2026. Le code, les données et les cartes viennent de ce projet.
-- **Direction artistique Dolce Vita :** Lilia (liliachaibdraa1-dev), décembre 2026, réalisée avec Claude.
-- **Photo du bandeau :** [« Havsklippor », Faraglioni, Capri](https://www.flickr.com/photos/59292810@N07/8111983290), par la reine Victoria de Suède, Tekniska museet, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Image assombrie et recadrée. Le crédit doit rester visible sur le site.
-- **Frontières :** © ISTAT, CC BY, via [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy).
-- **Villes, sommets et coordonnées des adresses :** © contributeurs [OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL.
+- **Original project:** [Sy-mik/food-italy](https://github.com/Sy-mik/food-italy), started on 2 December 2026. The code, data and maps come from that project.
+- **Dolce Vita art direction:** Lilia (liliachaibdraa1-dev), December 2026, made with Claude.
+- **Banner photo:** ["Havsklippor", Faraglioni, Capri](https://www.flickr.com/photos/59292810@N07/8111983290), by Queen Victoria of Sweden, Tekniska museet, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Image darkened and cropped. The credit must stay visible on the site.
+- **Borders:** © ISTAT, CC BY, via [openpolis/geojson-italy](https://github.com/openpolis/geojson-italy).
+- **Cities, peaks and coordinates of the places to eat:** © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL.
 
-## À régler avant une publication
+## To settle before publishing
 
-- [ ] Obtenir l'accord de Sy-mik : le projet n'a pas de fichier de licence (seulement la mention « ISC » dans `package.json`).
-- [ ] Remplacer l'adresse `sy-mik.github.io` dans les trois pages HTML et dans `scripts/build-pages.ts`.
-- [x] Relier le dépôt GitHub de Lilia et y sauvegarder le travail.
-- [ ] Finir les éléments restés dans l'ancien style.
+- [ ] Get Sy-mik's agreement: the project has no licence file (only the mention "ISC" in `package.json`).
+- [ ] Replace the address `sy-mik.github.io` in the three HTML pages and in `scripts/build-pages.ts`.
+- [x] Connect Lilia's GitHub repository and save the work there.
+- [ ] Finish the elements still in the old style.
