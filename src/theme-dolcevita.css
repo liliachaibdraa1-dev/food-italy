@@ -1,0 +1,223 @@
+/* Motyw „Dolce Vita” (2026-12-23, propozycja): drugi zestaw wartości z furtki w docs/STYL.md.
+   Włącza go data-style="dolcevita" na <html> w index.html, drinks/index.html i seasons/index.html; bez atrybutu wraca Vintage ricettario.
+   Czerń i biel, zdjęcie Capri w nagłówku, geometryczne wersaliki; kolor (spłowiałe pastele Riwiery) tylko na mapie i kafelkach.
+   Kolory win i napojów, ikony, ilustracje, paszport i plansze zostają bez zmian; kategorie mają te same odcienie, tylko rozjaśnione. */
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..500;1,6..96,400..500&family=Jost:wght@500&display=swap');
+
+:root[data-style='dolcevita'] {
+  --ink: #111111;
+  --ink-muted: #5f5b55;
+  --paper: #f6f3ee;
+  --paper-light: #ffffff;
+  --accent: #111111;
+  --hair: #dcd8d0;
+  --gold: #111111;
+  --peach: #f1dcd2;
+  --lemon: #f5ebcd;
+  --sage: #dfe5d3;
+  --sky: #d9e4e5;
+
+  --sea: #bdd0d0;
+  --sea-wave: #ffffff4d;
+  --sea-shadow: #8ba3a3;
+  --land-1: #e8c3b3;
+  --land-2: #eedaa2;
+  --land-3: #f6eedc;
+  --land-4: #c6d0ae;
+  --land-selected: #fffaf0;
+  --map-dim: #e6dcc6;
+  --map-focus-dim: #d3c6ab;
+  --map-abroad: #c3bca6;
+  --border-width: 0.7px;
+
+  /* kategorie: te same odcienie, spłowiałe; pełny ton zostaje dość ciemny na biały tekst */
+  --cat-antipasto: #6b7846; --cat-primo: #cda252; --cat-secondo: #7d4236; --cat-pizza: #a85440; --cat-street: #cf8f68;
+  --cat-dolce: #96566d; --cat-formaggio: #4c7482; --cat-salume: #8d4a5c; --cat-pane: #80603c; --cat-prodotto: #4f6f5d;
+
+  --radius: 0px;
+  --line: 1px solid var(--hair);
+  --line-strong: 1px solid var(--hair);
+  --shadow-press: none;
+  --shadow-frame: none;
+  --marker-stroke: 1.1px;
+}
+
+/* ---------- twarde cienie i podskakiwanie przycisków znikają ---------- */
+:root[data-style='dolcevita'] :is(
+  .domain-switch, .search input, .filters-toggle, .view-toggle, .controls button, .ql, .mark-btn, .support-btn, .how-btn, .deeper-tile,
+  .taste-chip, .layer-thread-chip, .thread, .tl-row, .lv-now, .cuisine, .cuisine-chip, .plan-btn, .sp-step, .sp-card, .sp-chip,
+  .sp-filter select, .route-row, .cb-slot, button.grape-chip
+):is(*, :hover, :active, [aria-pressed]) { box-shadow: none; transform: none; }
+:root[data-style='dolcevita'] :is(.now-disc, .sp-disc, .map-layer .layer-pin) { filter: none; }
+/* rozwijane okna: jedyny cień, miękki, bo leżą nad treścią */
+:root[data-style='dolcevita'] :is(.search-results, .filters-panel, .ql-pop) { box-shadow: 0 12px 32px rgb(70 48 24 / 0.14); }
+
+/* ---------- nagłówek ---------- */
+/* bandeau: Faraglioni, Capri (CC BY 2.0, README.md, „Licencje danych”) na całą szerokość, na nim znak (cytryna z trzema liśćmi, jak trzy przylądki Sycylii) i nazwa
+   geometrycznymi wersalikami; pod spodem biały pasek z nawigacją */
+:root[data-style='dolcevita'] .topbar { background: #fff; border-bottom: 1px solid #111; padding: 0 24px 10px; gap: 10px 28px; flex-wrap: wrap; }
+:root[data-style='dolcevita'] .brand {
+  --banner-h: clamp(128px, 23vh, 216px);
+  flex: 0 0 calc(100% + 48px); margin: 0 -24px; height: var(--banner-h); position: relative; overflow: hidden;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(var(--banner-h) * 0.07); color: #fff;
+  background: linear-gradient(rgb(0 0 0 / 0.5), rgb(0 0 0 / 0.42)), #111 url('./img/capri-faraglioni.jpg') 50% 45% / 104% auto no-repeat; /* 104%: brzeg kliszy poza kadrem */
+}
+:root[data-style='dolcevita'] .brand::before { content: ''; width: calc(var(--banner-h) * 0.27); aspect-ratio: 1; background: url('./img/logo-limone.svg') center / contain no-repeat; }
+:root[data-style='dolcevita'] .brand p { display: none; }
+:root[data-style='dolcevita'] .brand h1 {
+  font: 500 clamp(26px, 3.3vw, 46px)/1 'Jost', 'Futura', sans-serif; letter-spacing: 0.3em; margin-right: -0.3em;
+  text-transform: uppercase; white-space: nowrap; overflow: visible; color: #fff;
+}
+.photo-credit { display: none; }
+:root[data-style='dolcevita'] .photo-credit { display: block; position: absolute; right: 12px; bottom: 7px; font: 10px/1.4 var(--font-ui); color: rgb(255 255 255 / 0.85); text-decoration: none; }
+:root[data-style='dolcevita'] .photo-credit:hover { text-decoration: underline; }
+:root[data-style='dolcevita'] .domain-switch { border: none; background: none; overflow: visible; }
+:root[data-style='dolcevita'] .domain-switch a { border: none; font-weight: 400; color: var(--ink-muted); }
+:root[data-style='dolcevita'] .domain-switch a:hover { background: none; color: var(--ink); }
+:root[data-style='dolcevita'] .domain-switch a[aria-current='page'] { background: none; color: var(--accent); box-shadow: inset 0 -2px 0 var(--gold); }
+:root[data-style='dolcevita'] .search input { background-color: var(--paper); border-color: transparent; }
+:root[data-style='dolcevita'] .search input:hover { border-color: var(--hair); }
+:root[data-style='dolcevita'] .search-results mark { background: var(--lemon); }
+:root[data-style='dolcevita'] .search-results li[aria-selected='true'] mark { background: var(--accent); }
+:root[data-style='dolcevita'] .ql { border-color: transparent; background: none; }
+:root[data-style='dolcevita'] .ql:hover { border-color: var(--hair); }
+:root[data-style='dolcevita'] .ql-menu[open] > :is(.ql-drop, .ql-scene) { background: var(--ink); color: var(--paper-light); }
+:root[data-style='dolcevita'] .ql.pp-link { background: var(--ink); color: #fff; border-color: var(--ink); }
+:root[data-style='dolcevita'] .ql.pp-link b { color: var(--paper-light); }
+
+/* ---------- mapa ---------- */
+/* regiony jak na starej mapie turystycznej: pastel (--land-1…4 z atrybutu fill) nad rzeźbą, poza warstwami i fokusem */
+:root[data-style='dolcevita'] #map.relief:not(.layer-passport, .layer-thread, .region-focus, .focus) .region[fill='var(--land-1)']:not(:hover, .selected) { fill: color-mix(in srgb, var(--land-1) 62%, transparent); }
+:root[data-style='dolcevita'] #map.relief:not(.layer-passport, .layer-thread, .region-focus, .focus) .region[fill='var(--land-2)']:not(:hover, .selected) { fill: color-mix(in srgb, var(--land-2) 62%, transparent); }
+:root[data-style='dolcevita'] #map.relief:not(.layer-passport, .layer-thread, .region-focus, .focus) .region[fill='var(--land-3)']:not(:hover, .selected) { fill: color-mix(in srgb, var(--land-3) 62%, transparent); }
+:root[data-style='dolcevita'] #map.relief:not(.layer-passport, .layer-thread, .region-focus, .focus) .region[fill='var(--land-4)']:not(:hover, .selected) { fill: color-mix(in srgb, var(--land-4) 62%, transparent); }
+/* arkusze wysokości (src/map/relief.ts): kość słoniowa i szałwiowe wzgórza */
+:root[data-style='dolcevita'] .relief-base path:nth-child(1) { fill: #f7eed9; }
+:root[data-style='dolcevita'] .relief-base path:nth-child(2) { fill: #f0e6c8; }
+:root[data-style='dolcevita'] .relief-base path:nth-child(3) { fill: #e3dfbf; }
+:root[data-style='dolcevita'] .relief-base path:nth-child(4) { fill: #cfd3ae; }
+:root[data-style='dolcevita'] .relief-base path:nth-child(5) { fill: #b7c19c; }
+:root[data-style='dolcevita'] .relief-base path:nth-child(6) { fill: #9fae8b; }
+:root[data-style='dolcevita'] .reg-borders { stroke-opacity: 0.55; }
+:root[data-style='dolcevita'] .region-label { font-weight: 500; fill: #5b4a35; stroke: #fff6e6; }
+:root[data-style='dolcevita'] .capital.built .capital-name { font-weight: 600; font-size: 12px; fill: var(--ink); }
+:root[data-style='dolcevita'] .region-outline { stroke-width: 1.8px; }
+:root[data-style='dolcevita'] :is(.view-toggle button, .filters-toggle, .controls button) { font-weight: 400; }
+:root[data-style='dolcevita'] .level-badge { border-color: transparent; }
+/* mapa regionu: te same tony (spód na płótnie bierze je z src/theme.ts); kremowe passe-partout ze złotą linią zamiast ceramicznej ramy */
+:root[data-style='dolcevita'] :is(.cp-stagewrap.fm-sea, .cp-full .cp-stagewrap.fm-sea) { background: var(--sea); }
+:root[data-style='dolcevita'] .fm .sea { fill: var(--sea); }
+:root[data-style='dolcevita'] .fm .shallow { stroke: #e3ecea; }
+:root[data-style='dolcevita'] .fm .area.seaname { fill: #41717d; }
+:root[data-style='dolcevita'] .fm .p0 { fill: #f7eed9; }
+:root[data-style='dolcevita'] .fm .p1 { fill: #f0e6c8; }
+:root[data-style='dolcevita'] .fm .p2 { fill: #e3dfbf; }
+:root[data-style='dolcevita'] .fm .p3 { fill: #cfd3ae; }
+:root[data-style='dolcevita'] .fm .p4 { fill: #b7c19c; }
+:root[data-style='dolcevita'] .fm-frame { border: 12px solid var(--paper-light); border-image: none; --fw: 12px; }
+:root[data-style='dolcevita'] .fm-frame::before { display: none; }
+:root[data-style='dolcevita'] .fm-frame::after { box-shadow: inset 0 0 0 1px var(--gold); }
+:root[data-style='dolcevita'] .region-plant { width: 104px; }
+:root[data-style='dolcevita'] .region-plant summary { filter: saturate(0.6) brightness(1.06); }
+/* morze jest za jasne na znak plaży */
+:root[data-style='dolcevita'] :is(.layer-spot, .spot-row, .spot-kicker).kind-beach { --spot: #3f7488; }
+
+/* winiety miejsc: kolory c-* z flat.css, spłowiałe (nasycenie × 0,62, jaśniej o 20%) */
+:root[data-style='dolcevita'] :is(.fm, .fm-card) {
+  & .c-stone { fill: #ece5d6; } & .c-stone2 { fill: #cdc0ac; } & .c-stone3 { fill: #b0a38f; } & .c-roof { fill: #bc8e7a; }
+  & .c-green { fill: #98a264; } & .c-green2 { fill: #798650; } & .c-water { fill: #8aaab4; } & .c-wood { fill: #a87d51; }
+  & .c-fire { fill: #cb9770; } & .c-flame { fill: #dcc38a; } & .c-white { fill: #f8f5ed; } & .c-red { fill: #bd6255; }
+  & .c-rock { fill: #b58372; } & .c-granite { fill: #e0dad2; } & .c-granite2 { fill: #c2bbb2; } & .c-cork { fill: #b87a5f; }
+  & .c-dark { fill: #5e4838; } & .c-straw { fill: #cdbb8e; } & .c-bread { fill: #e0ceac; } & .c-cheese { fill: #e0d4b2; }
+  & .c-pork { fill: #c09982; } & .c-sheep { fill: #f5f2eb; } & .c-fish { fill: #c9cecd; } & .c-pine { fill: #647758; }
+  & .c-cow { fill: #eeeae1; } & .c-sand { fill: #f1ecdf; } & .c-cliff { fill: #b9a28b; } & .c-cliff2 { fill: #a58769; }
+  & .c-brick { fill: #b37f6e; } & .c-brick2 { fill: #a76552; } & .c-root { fill: #a37b56; } & .c-onion { fill: #a65477; }
+  & .c-onion2 { fill: #b7869d; } & .c-leaf { fill: #8ba966; } & .c-chili { fill: #c35f58; } & .c-nduja { fill: #b65a4b; }
+  & .c-pasta { fill: #e1d3b0; } & .c-berg { fill: #c6c47e; } & .c-copper { fill: #bb9678; } & .c-copper2 { fill: #ae7b55; }
+  & .c-choc { fill: #765240; } & .c-cream { fill: #eee6d6; } & .c-glass { fill: #e3edef; } & .c-sicily { fill: #ddd9d0; }
+  & .c-concrete { fill: #c2bfb8; } & .c-concrete2 { fill: #a29f98; } & .c-cypress { fill: #627453; } & .c-olive { fill: #9da684; }
+  & .c-vine { fill: #8ba463; } & .c-grape { fill: #7f536f; } & .c-lemon { fill: #d9cb83; } & .c-orange { fill: #d0a173; }
+  & .c-brown { fill: #a27b5d; } & .c-grey { fill: #b7b4ae; } & .c-pig { fill: #e1c7be; } & .c-buffalo { fill: #645c59; }
+  & .c-lime { fill: #f7f5f0; } & .c-trullo { fill: #aeaba6; } & .c-salame { fill: #ad635a; } & .c-ham { fill: #c6a198; }
+  & .c-fat { fill: #f3ece7; } & .c-snow { fill: #f9f9f7; } & .c-rockg { fill: #a3a19c; } & .c-wheat { fill: #d6c69a; }
+  & .c-pumpkin { fill: #cb9e72; } & .c-tomato { fill: #c2786d; } & .c-marble { fill: #f3f2ef; } & .c-mozz { fill: #fbfaf7; }
+  & .c-redearth { fill: #b37e6e; } & .c-honey { fill: #dbc7a5; } & .c-blue { fill: #8da4b9; } & .c-yellow { fill: #d5bd86; }
+  & .c-pink { fill: #dcb8b5; } & .c-teal { fill: #94ada4; } & .c-glassg { fill: #e7eeea; } & .c-rice { fill: #a4b98c; }
+  & .c-mud { fill: #97816c; } & .c-ochre { fill: #c7ab83; } & .c-purple { fill: #95759b; } & .c-mustard { fill: #beab77; }
+  & .c-sky { fill: #c1d5d9; } & .c-lava { fill: #6f6965; }
+}
+:root[data-style='dolcevita'] .capital-shield { filter: saturate(0.6); }
+
+/* ---------- panel i karty ---------- */
+:root[data-style='dolcevita'] :is(.panel h2, .sp-title, .plan-bar h1, .lv-section h2) { font-style: normal; color: var(--accent); }
+/* dania na start: pastelowe kafelki */
+:root[data-style='dolcevita'] .starter-grid { gap: 10px; }
+:root[data-style='dolcevita'] .starter-grid .starter { padding: 10px 4px; border-radius: 0; background: var(--peach); }
+:root[data-style='dolcevita'] .starter-grid > :nth-child(4n+2):is(.starter, :has(.starter)), :root[data-style='dolcevita'] .starter-grid > :nth-child(4n+2) .starter { background: var(--lemon); }
+:root[data-style='dolcevita'] .starter-grid > :nth-child(4n+3):is(.starter, :has(.starter)), :root[data-style='dolcevita'] .starter-grid > :nth-child(4n+3) .starter { background: var(--sage); }
+:root[data-style='dolcevita'] .starter-grid > :nth-child(4n):is(.starter, :has(.starter)), :root[data-style='dolcevita'] .starter-grid > :nth-child(4n) .starter { background: var(--sky); }
+/* kategorie: ten sam odcień, spłowiały; tekst atramentem */
+:root[data-style='dolcevita'] :is(.cat, .chip[aria-pressed='true']) { background: color-mix(in srgb, var(--c) 26%, var(--paper-light)); color: var(--ink); }
+:root[data-style='dolcevita'] .panel { padding-inline: 32px; }
+:root[data-style='dolcevita'] .panel a:not([class]) { color: var(--accent); }
+:root[data-style='dolcevita'] :is(.panel h2, .lv-section h2, .sp-title, .plan-bar h1) { font-weight: 400; }
+:root[data-style='dolcevita'] .panel h2:not(.fm-cut, .dish-name) { font-size: 36px; }
+:root[data-style='dolcevita'] :is(
+  .panel h3, .dish-text strong, .sr-text strong, .pg-head, .now-text b, .thread h4, .tl-text b, .how-btn strong, .eat-name, .drawer-title,
+  .cuisine .cuisine-h, .progress-box b, .want-list summary, .lv-count b, .sp-card h3, .sp-text b, .sp-cook a, .sp-else summary, .sp-step,
+  .sp-dname, .plan-leg-name
+) { font-weight: 500; }
+:root[data-style='dolcevita'] .panel h3 { margin-top: 32px; font-size: 21px; }
+/* tytuł regionu bez wycinanych liter */
+:root[data-style='dolcevita'] .panel h2.fm-cut { font-weight: 400; font-size: 40px; line-height: 1.15; color: var(--accent); }
+:root[data-style='dolcevita'] .panel .fm-w i { margin: 0; padding: 0; background: none; box-shadow: none; transform: none; }
+:root[data-style='dolcevita'] :is(.cat, .tag, .chip, .nut-badge, .sp-badge, .cuisine) { border-color: transparent; }
+:root[data-style='dolcevita'] :is(.tag, .nut-badge:not(.hi)) { border-color: var(--hair); }
+:root[data-style='dolcevita'] .how-play { border: none; }
+:root[data-style='dolcevita'] :is(.dish-icon, .dish-icon > span, .mark-dot, .spot-dot) { border-width: 1px; }
+:root[data-style='dolcevita'] .cuisine { padding-inline: 0; }
+:root[data-style='dolcevita'] .cuisine .cuisine-chip.is-link { border: 1px solid var(--hair); }
+:root[data-style='dolcevita'] .pg + .pg { border-top: 1px solid var(--hair); }
+:root[data-style='dolcevita'] .tl-row:hover { background: var(--paper); }
+:root[data-style='dolcevita'] .now-badge.on { background: var(--accent); }
+:root[data-style='dolcevita'] .dish-row.is-selected { box-shadow: inset 0 0 0 1px var(--ink); }
+:root[data-style='dolcevita'] :is(.list-view, .lv-head, .lv-section h2) { background: var(--paper-light); }
+:root[data-style='dolcevita'] .dish-row:hover { background: var(--paper); }
+:root[data-style='dolcevita'] .list-more > summary { border: 1px solid var(--hair); font-weight: 600; }
+/* przyciski: obrys trochę ciemniejszy niż linie podziału, żeby było widać, że są do kliknięcia */
+:root[data-style='dolcevita'] :is(.mark-btn, .how-btn, .deeper-tile, .support-btn, .taste-chip, .plan-btn, .sp-step, .sp-chip, .sp-filter select, .lv-select select) { border-color: #cdb68a; }
+:root[data-style='dolcevita'] :is(.mark-btn, .how-btn, .deeper-tile, .support-btn, .taste-chip, .plan-btn, .sp-step, .sp-chip):hover { border-color: var(--ink); }
+
+/* ---------- czerń i biel wokół pastelowej mapy ---------- */
+:root[data-style='dolcevita'] .domain-switch a { font: 500 14px 'Jost', 'Futura', sans-serif; letter-spacing: 0.14em; text-transform: uppercase; }
+:root[data-style='dolcevita'] .domain-switch a[aria-current='page'] { color: #111; box-shadow: inset 0 -1.5px 0 #111; }
+
+/* rysunki dań (src/dolce-dishes.ts) są płaskie jak druk: bez cienia pod figurką */
+:root[data-style='dolcevita'] :is(.dish-icon.has-illo, .fm-card-dish .dish-icon.has-illo) { filter: none; }
+
+/* ---------- fokus klawiatury: czerń jak akcent ---------- */
+:root[data-style='dolcevita'] :is(button, a, input, select, summary):focus-visible { outline-color: var(--accent); }
+
+@media (max-width: 800px) {
+  :root[data-style='dolcevita'] .panel { padding-inline: 20px; }
+  :root[data-style='dolcevita'] .panel h2:not(.fm-cut, .dish-name) { font-size: 30px; }
+  :root[data-style='dolcevita'] .sheet { border-top: none; box-shadow: 0 -6px 24px rgb(70 48 24 / 0.12); }
+  :root[data-style='dolcevita'] .topbar, :root[data-style='dolcevita'] .seasons-page .topbar { padding: 0 12px 6px; gap: 6px 12px; }
+  :root[data-style='dolcevita'] .brand { --banner-h: 116px; flex-basis: calc(100% + 24px); margin: 0 -12px; }
+  :root[data-style='dolcevita'] .brand h1 { font-size: clamp(17px, 5.6vw, 30px); letter-spacing: 0.2em; margin-right: -0.2em; }
+  :root[data-style='dolcevita'] .photo-credit { font-size: 9px; right: 8px; bottom: 4px; }
+  :root[data-style='dolcevita'] .domain-switch a { font-size: 13px; letter-spacing: 0.08em; }
+  :root[data-style='dolcevita'] .tabbar { background: var(--paper-light); }
+  :root[data-style='dolcevita'] .search input { background-color: transparent; }
+  :root[data-style='dolcevita'] .search:focus-within input { background-color: var(--paper-light); border-color: var(--hair); }
+}
+@media (max-width: 800px), (max-height: 500px) {
+  /* rozwinięta wyszukiwarka zajmuje pasek nawigacji, nie zdjęcie */
+  :root[data-style='dolcevita'] .search:focus-within { inset: auto 12px 6px; }
+}
+/* niski ekran: z bandeau zostaje sama nazwa */
+@media (max-height: 500px) {
+  :root[data-style='dolcevita'] .brand { --banner-h: 52px; }
+  :root[data-style='dolcevita'] .brand::before { display: none; }
+  :root[data-style='dolcevita'] .brand h1 { font-size: 20px; }
+}

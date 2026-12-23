@@ -133,3 +133,5 @@ Granice administracyjne: © ISTAT, CC-BY, via [openpolis/geojson-italy](https://
 Nazwy miast i szczyty: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL (`scripts/flat-map/osm-places.json`).
 
 Współrzędne lokali planera (`coords` w `data/places/`): © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL, przez Nominatim.
+
+Zdjęcie w nagłówku motywu „Dolce Vita” (`src/img/capri-faraglioni.jpg`): [„Havsklippor”, Faraglioni, Capri](https://www.flickr.com/photos/59292810@N07/8111983290), fot. królowa Wiktoria Szwedzka, Tekniska museet, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/); przyciemnione i przycięte w CSS. Podpis na stronie jest wymagany przez licencję.

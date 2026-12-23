@@ -11,6 +11,7 @@
 import GEO from '../data/sicilia.flat.json';
 import { compass, scaleBar, boat as mapBoat } from './art';
 import { VIG } from './sicilia-vig';
+import { soften } from '../../../../theme';
 import type { FlatRegion } from './region';
 
 export const LEDE = 'All of Sicily as a paper map, north at the top: the island is cut from stacked sheets of paper, pale on the coast and darker up the Peloritani, the Nebrodi and the Madonie to Etna, with the Aeolian Islands in the north-east and the tip of Calabria left as one pale sheet. The pictures of the places are drawn much larger than they really are, and the five places inside Palermo are stamps in the sea east of the city. Pick a place to open its big card.';
@@ -24,7 +25,7 @@ export const REGION: FlatRegion = {
   city: 'palermo', code: '19', name: 'Sicilia',
   geo: GEO,
   bands: ['150', '400', '800', '1300', '2200'],
-  vig: VIG,
+  vig: Object.fromEntries(Object.entries(VIG).map(([k, v]) => [k, soften(v)])),
   vigW: 34, ui: 1.4,
   spots: {
     catania: { vig: 'catania', off: [66, 26], name: 'Catania' },

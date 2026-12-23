@@ -46,6 +46,7 @@
 // (osobny przycisk: karta dania) i miejsca w stolicy (szlak pieczątek albo lupa miasta; układ i rysunek z flat/marks.ts).
 import type { GeoProjection } from 'd3-geo';
 import '../explainers/capitals/regions/flat/flat.css';
+import { DOLCE } from '../theme';
 import { sticker } from '../explainers/capitals/regions/flat/art';
 import { esc, insetSvg, label, layoutOf, metrics, stampSvg, trailStamp } from '../explainers/capitals/regions/flat/marks';
 import type { TagInfo } from '../explainers/capitals/engine';
@@ -61,7 +62,7 @@ import { createRaster } from './raster';
 /** krycie spodu: 0 przy FADE_K0 (próg prowincji mapy kraju), 1 przy FADE_K1 (region mniej więcej wypełnia ekran), liniowo po log k */
 export const FADE_K0 = 2.2, FADE_K1 = 4;
 const NS = 'http://www.w3.org/2000/svg';
-const COLOR = { shallow: '#6aa6b6', sheets: ['#f0e1b6', '#dcd59c', '#bcbf7f', '#9ca566', '#7f8e52', '#66753f'], shadow: '#1d1208' };
+const COLOR = { shallow: DOLCE ? '#e3ecea' : '#6aa6b6', sheets: DOLCE ? ['#f7eed9', '#f0e6c8', '#e3dfbf', '#cfd3ae', '#b7c19c', '#9fae8b'] : ['#f0e1b6', '#dcd59c', '#bcbf7f', '#9ca566', '#7f8e52', '#66753f'], shadow: '#1d1208' };
 /** cień arkusza (filtr fm-paper w regions/flat/index.ts): przesunięcie w km; bez rozmycia, więc słabszy */
 const SHADOW = { dx: 0.35, dy: 0.55, opacity: 0.32 };
 /** płycizna: obwódka wybrzeża szeroka na 7 km (index.ts, path.shallow) */

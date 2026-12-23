@@ -3,6 +3,7 @@
 // moduł importuje dania. Ta strona nie importuje src/data.ts (dania wczytuje dopiero karta z parami, src/wine/panel.ts).
 import '../tokens.css';
 import '../style.css';
+import '../theme-dolcevita.css';
 import './wine.css';
 import { geoPath } from 'd3-geo';
 import { select } from 'd3-selection';

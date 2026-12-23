@@ -1,3 +1,5 @@
+import { DOLCE } from './theme';
+import { dolceIcon } from './dolce-dishes';
 import type { Dish, RegionFile } from './schema';
 import type { Category } from './categories';
 
@@ -41,6 +43,6 @@ export const ICONS = new Map<string, string>();
 for (const [path, raw] of Object.entries(iconFiles)) {
   const name = path.split('/').pop()!.replace('.svg', '');
   const inner = raw.replace(/^[\s\S]*?<svg[^>]*>/, '').replace(/<\/svg>\s*$/, '');
-  ICONS.set(name, inner);
+  ICONS.set(name, (DOLCE ? dolceIcon(name) : undefined) ?? inner);
 }
 export const iconFor = (d: Dish) => (d.icon && ICONS.has(d.icon) ? d.icon : d.category);

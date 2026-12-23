@@ -3,6 +3,7 @@
 // w stronie), #product/<id>[/<id dania>] karta produktu (dojście z „Cook this month”), #dish/<id> przenosi na mapę dań. Bez adresu: bieżący miesiąc (do testów ?today=2027-08-01).
 import '../tokens.css';
 import '../style.css';
+import '../theme-dolcevita.css';
 import '../explainers/explainer.css';
 import './seasons-page.css';
 import { dishes, regionsMeta } from '../data';

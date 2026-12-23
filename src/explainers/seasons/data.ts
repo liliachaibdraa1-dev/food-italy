@@ -8,6 +8,7 @@
 // - Daty sagr zmieniają się co roku: przed każdym sezonem sprawdź je na nowo. Nie scrapujemy TasteAtlas ani Google.
 // - `dishes`/`dish`: id dań z bazy (data/regions); npm run check sprawdza, że istnieją.
 
+import { DOLCE } from '../../theme';
 import produceFile from '../../../data/seasons/produce.json';
 import type { Produce, KindKey } from '../../seasons/schema';
 export type { Produce, KindKey };
@@ -17,11 +18,11 @@ export interface Sagra { id: string; name: string; it: string; town: string; reg
 export interface Feast { id: string; name: string; when: string; months: number[]; at: LonLat; text: string; dishes: string[] }
 
 export const KINDS: Record<KindKey, { label: string; hex: string }> = {
-  veg:     { label: 'Vegetables',                hex: '#5b7a1e' },
-  fruit:   { label: 'Fruit and nuts',          hex: '#b3437a' },
-  forest:  { label: 'Truffles, mushrooms, chestnuts', hex: '#8f5d28' },
-  sea:     { label: 'From the sea',              hex: '#2f7ca3' },
-  harvest: { label: 'Harvests (wine, oil, saffron)', hex: '#d99a14' },
+  veg:     { label: 'Vegetables',                hex: DOLCE ? '#6b7846' : '#5b7a1e' },
+  fruit:   { label: 'Fruit and nuts',          hex: DOLCE ? '#96566d' : '#b3437a' },
+  forest:  { label: 'Truffles, mushrooms, chestnuts', hex: DOLCE ? '#80603c' : '#8f5d28' },
+  sea:     { label: 'From the sea',              hex: DOLCE ? '#4c7482' : '#2f7ca3' },
+  harvest: { label: 'Harvests (wine, oil, saffron)', hex: DOLCE ? '#cda252' : '#d99a14' },
 };
 
 // ---------- produkty: typowy sezon (data/seasons/produce.json, schemat w src/seasons/schema.ts) ----------

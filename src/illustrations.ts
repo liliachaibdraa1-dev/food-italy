@@ -1,3 +1,5 @@
+import { DOLCE } from './theme';
+import { dolceDish } from './dolce-dishes';
 /** Ilustracje dań (styl A „Flat print”, wycięte z tła jak papierowe figurki; zasady i prompt: docs/STYL.md).
  *  Źródłowy obraz trafia do art/illustrations/<id-dania>.webp, a scripts/trace-illustrations.py robi z niego
  *  src/illustrations/<id-dania>.svg z białym brzegiem. Vite sam wykrywa nowe pliki. */
@@ -8,4 +10,4 @@ const byId = new Map(Object.entries(files).map(([path, url]) => [path.split('/')
 const coverFiles = import.meta.glob<string>('./illustrations/cover/*.svg', { eager: true, query: '?url&no-inline', import: 'default' });
 
 /** Rysunek dania na mapie, listach i w kartach; w stylu okładek, a gdy danie go nie ma, zwykła ilustracja. */
-export const illustrationFor = (dishId: string) => coverFiles[`./illustrations/cover/${dishId}.svg`] ?? byId.get(dishId);
+export const illustrationFor = (dishId: string) => (DOLCE ? dolceDish(dishId) : undefined) ?? coverFiles[`./illustrations/cover/${dishId}.svg`] ?? byId.get(dishId);

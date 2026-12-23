@@ -1,13 +1,17 @@
 // Papier dioramy (docs/NAKLEJKI.md, zasady 1–5): faktury, morze z warstw i arkusze wysokości rysowane na płótnie 2D.
 // Wspólne dla mapy na Canvas (canvas.ts, ?render=canvas) i dla spodu mapy SVG (base.ts rysuje nim obraz spodu).
 import type { FlatRegion } from './region';
+import { DOLCE } from '../../../../theme';
 
 /** Światło: złota godzina, słońce od zachodu (NAKLEJKI.md, zasada 4). Dzień i wieczór z próby na razie bez przełącznika. */
-export const LIGHT = { dx: 2.3, dy: 1.0, blur: 3.0, col: 'rgba(80,36,8,.42)', grade: '#ffcf8f', gradeA: 0.24 };
+export const LIGHT = { dx: 2.3, dy: 1.0, blur: 3.0, col: 'rgba(80,36,8,.42)', grade: '#ffcf8f', gradeA: DOLCE ? 0.14 : 0.24 };
 /** arkusze od najniższego (NAKLEJKI.md, zasada 5) */
-const LAND = ['#efe2bd', '#d3d39a', '#aac27f', '#86a565', '#66854f'];
+const LAND = DOLCE ? ['#f6ecd6', '#e9e4c2', '#d3d9b2', '#b5c498', '#96ab82'] : ['#efe2bd', '#d3d39a', '#aac27f', '#86a565', '#66854f'];
 /** głębokie morze: to samo co --sea w tokens.css, żeby plansza miała morze mapy kraju */
-const SEA_DEEP = '#2f6f86', SHALLOW = '#7fb3b8';
+const [SEA_DEEP, SHALLOW] = DOLCE ? ['#bdd0d0', '#e3ecea'] : ['#2f6f86', '#7fb3b8'];
+/** dwie warstwy morza wzdłuż wybrzeża (km, kolor) i jeziora */
+const SEA_STEPS = DOLCE ? [[26, '#c6d7d6'], [12, '#d2dfde']] as const : [[26, '#3a7a8b'], [12, '#4f92a1']] as const;
+const LAKE = DOLCE ? '#a3bebf' : '#4b9ab5';
 /** kafel głębokiego morza: 36 km */
 export const SEA_TILE_KM = 36, SEA_TILE_PX = 1024;
 
@@ -48,7 +52,7 @@ export function textures(): Tex {
   sx.globalAlpha = 0.22; sx.globalCompositeOperation = 'overlay'; sx.fillStyle = sx.createPattern(fibres, 'repeat')!; sx.fillRect(0, 0, SEA_TILE_PX, SEA_TILE_PX);
   sx.globalCompositeOperation = 'source-over'; sx.globalAlpha = 1;
   // łuk 26 × 12 z mapy kraju: 3 na szerokość i 6 rzędów na kafel, na planszy podobnej wielkości co na mapie kraju
-  sx.scale(SEA_TILE_PX / 78, SEA_TILE_PX / 72); sx.strokeStyle = 'rgba(255,255,255,.16)'; sx.lineWidth = 1.2;
+  sx.scale(SEA_TILE_PX / 78, SEA_TILE_PX / 72); sx.strokeStyle = DOLCE ? 'rgba(255,255,255,.3)' : 'rgba(255,255,255,.16)'; sx.lineWidth = 1.2;
   for (let y = 0; y < 72; y += 12) for (let x = 0; x < 78; x += 26) sx.stroke(new Path2D(`M${x} ${y + 8}q6.5-6 13 0t13 0`));
   return (TEX = { noise, fibres, fibresW, sea });
 }
@@ -64,7 +68,7 @@ export function paintSea(c: CanvasRenderingContext2D, k: number, coast: Path2D, 
   const tex = textures();
   c.save(); c.lineJoin = 'round';
   // dwie warstwy papieru wzdłuż wybrzeża (do 26 i 12 km), z cieniem i postrzępionym brzegiem; fale widać tylko dalej
-  for (const [d, col] of wide ? [[26, '#3a7a8b'], [12, '#4f92a1']] as const : []) {
+  for (const [d, col] of wide ? SEA_STEPS : []) {
     c.save(); c.shadowColor = LIGHT.col; c.shadowBlur = LIGHT.blur * 0.8 * k; c.shadowOffsetX = LIGHT.dx * 0.6 * k; c.shadowOffsetY = LIGHT.dy * 0.6 * k;
     c.fillStyle = c.strokeStyle = col; c.lineWidth = 2 * d; c.stroke(coast); c.fill(coast); c.restore();
     c.save(); const fp = c.createPattern(tex.fibresW, 'repeat')!; fp.setTransform(new DOMMatrix().scale(1.2 / k)); c.strokeStyle = fp; c.globalAlpha = 0.35; c.lineWidth = 2 * d + 0.9; c.stroke(coast); c.restore();
@@ -135,7 +139,7 @@ function paintLakes(c: CanvasRenderingContext2D, R: FlatRegion) {
   water.rect(x, y, w, h); water.addPath(coast);
   const [bx, by, bw, bh] = R.lakes === true ? R.geo.viewBox : R.lakes;
   c.save(); c.beginPath(); c.rect(bx, by, bw, bh); c.clip(); c.clip(water, 'evenodd');
-  c.fillStyle = '#4b9ab5'; c.fillRect(x, y, w, h);
+  c.fillStyle = LAKE; c.fillRect(x, y, w, h);
   c.lineJoin = 'round'; c.strokeStyle = 'rgba(190,228,230,.5)'; c.lineWidth = 1.3; c.stroke(coast);
   c.translate(0.45, 0.2); c.strokeStyle = 'rgba(30,45,50,.45)'; c.lineWidth = 0.9; c.stroke(coast);
   c.restore();
