@@ -12,7 +12,7 @@ import { CATEGORIES, type Category } from './categories';
 import { dishes, dishesByRegion, regionsMeta, ICONS, iconFor, catVars, type DishEntry } from './data';
 import { regionName } from './strings';
 import { REGION_CAPITALS } from './region-capitals';
-import { comuneOf, placeGroupsHtml, placeRowsHtml, refreshMarks, refreshMarkDots, renderPanel, shortcutsHtml, wireLinks, type PanelState, type PlaceGroupRow } from './panel';
+import { chaptersHtml, placeRowsHtml, refreshMarks, refreshMarkDots, renderPanel, shortcutsHtml, wireLinks, type PanelState, type PlaceGroupRow } from './panel';
 import { createSheet, isPhone, type SheetState } from './bottom-sheet';
 import { initSearch } from './search';
 import { renderList, type GroupBy } from './listview';
@@ -600,24 +600,12 @@ function fillPlaces(code: string) {
   const show = (rows: PlaceGroupRow[]) => {
     if (!sec.isConnected || focusCode !== code || !rows.length) return;
     const groups = onPaper && DISH_CARD;
-    sec.innerHTML = groups ? placeGroupsHtml(rows, code) : placeRowsHtml(rows, onPaper ? 'Places on the map' : 'Places on the board');
+    // trzy rozdziały z miastami z mapy (stolica: wszystkie jej miejsca razem, bez id: otwiera planszę) zastępują te bez miast
+    sec.innerHTML = groups ? chaptersHtml(code, rows.flatMap((r) => (r.map ? [{ town: r.map.name, id: r.map.in ? '' : r.id, dishes: r.dishes }] : []))) : placeRowsHtml(rows, onPaper ? 'Places on the map' : 'Places on the board');
     sec.hidden = false;
-    // „Dishes” tylko z daniami, których nie ma przy żadnym miejscu (B-225); ukryte, nie usunięte: wracają po wyjściu z fokusu
-    const shown = new Set(rows.flatMap((r) => r.dishes)), rest = panelEl.querySelector<HTMLElement>('[data-region-dishes]')!;
-    const lis = [...rest.querySelectorAll<HTMLElement>('li')];
-    for (const li of lis) li.hidden = shown.has(li.querySelector<HTMLElement>('[data-id]')!.dataset.id!);
-    rest.querySelectorAll<HTMLElement>('[data-kind]').forEach((k) => (k.hidden = [...k.querySelectorAll('li')].every((li) => li.hidden)));
-    rest.hidden = lis.length > 0 && lis.every((li) => li.hidden);
-    // lokale miast, które mają już swoją część „Where to taste”; zostają te spoza mapy
-    if (groups) {
-      const towns = new Set(rows.map((r) => r.map && comuneOf(r.map.name))), eat = [...panelEl.querySelectorAll<HTMLElement>('[data-taste-town]')];
-      for (const t of eat) t.hidden = towns.has(t.dataset.tasteTown);
-      const all = panelEl.querySelector<HTMLElement>('[data-taste]');
-      if (all) { all.querySelector('h3')!.textContent = 'More places to taste'; all.hidden = eat.every((t) => t.hidden); }
-    }
+    panelEl.querySelector<HTMLElement>('[data-region-dishes]')!.hidden = groups;
+    sec.querySelectorAll<HTMLButtonElement>('.ch-tile').forEach((b) => (b.onclick = () => openDish(dishes.find((x) => x.id === b.dataset.id)!)));
     sec.querySelectorAll<HTMLButtonElement>('[data-place]').forEach((b) => (b.onclick = () => {
-      const d = dishes.find((x) => x.id === b.dataset.id);
-      if (d) return openDish(d);
       // nagłówek stolicy: jej plansza, jak ikona na mapie
       if (!b.dataset.place) return showExplainer('capitals', b, city);
       const key = `${city}/${b.dataset.place!}`;
@@ -910,7 +898,8 @@ function dropFocus() {
   if (fcOpen()) fcMod!.closePlace();
   fcTok = '';
   panelEl.querySelector('[data-places]')?.remove();
-  panelEl.querySelectorAll<HTMLElement>('[data-region-dishes], [data-region-dishes] li, [data-kind], [data-taste], [data-taste-town]').forEach((el) => (el.hidden = false));
+  const all = panelEl.querySelector<HTMLElement>('[data-region-dishes]');
+  if (all) all.hidden = false;
   focusSync();
 }
 /** Wyjście z fokusu bez „wstecz” (morze, Esc, oddalenie, inny region w panelu, sąsiad bez spodu z papieru): sąsiedzi

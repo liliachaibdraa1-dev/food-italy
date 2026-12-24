@@ -237,7 +237,7 @@
 :root[data-style='dolcevita'] :is(.panel h2, .lv-section h2, .sp-title, .plan-bar h1) { font-weight: 400; }
 :root[data-style='dolcevita'] .panel h2:not(.fm-cut, .dish-name) { font-size: 36px; }
 :root[data-style='dolcevita'] :is(
-  .panel h3, .dish-text strong, .sr-text strong, .pg-head, .now-text b, .thread h4, .tl-text b, .how-btn strong, .eat-name, .drawer-title,
+  .panel h3, .dish-text strong, .sr-text strong, .now-text b, .thread h4, .tl-text b, .how-btn strong, .eat-name, .drawer-title,
   .cuisine .cuisine-h, .progress-box b, .want-list summary, .lv-count b, .sp-card h3, .sp-text b, .sp-cook a, .sp-else summary, .sp-step,
   .sp-dname, .plan-leg-name
 ) { font-weight: 500; }
@@ -251,7 +251,6 @@
 :root[data-style='dolcevita'] :is(.dish-icon, .dish-icon > span, .mark-dot, .spot-dot) { border-width: 1px; }
 :root[data-style='dolcevita'] .cuisine { padding-inline: 0; }
 :root[data-style='dolcevita'] .cuisine .cuisine-chip.is-link { border: 1px solid var(--hair); }
-:root[data-style='dolcevita'] .pg + .pg { border-top: 1px solid var(--hair); }
 :root[data-style='dolcevita'] .tl-row:hover { background: var(--paper); }
 :root[data-style='dolcevita'] .now-badge.on { background: var(--accent); }
 :root[data-style='dolcevita'] .dish-row.is-selected { box-shadow: inset 0 0 0 1px var(--ink); }
@@ -378,24 +377,30 @@
 :root[data-style='dolcevita'] .city-dress :is(.fm-card-text h2, h2.fm-cut, .cp-side-name h2) { color: var(--accent); }
 :root[data-style='dolcevita'] .city-dress :is(.fm-card-text h2, h2.fm-cut, .cp-side-name)::after { content: ''; display: block; flex-basis: 100%; width: 144px; height: 12px; margin-top: 8px; background: var(--frieze) 0 0 / 24px 12px repeat-x; }
 
-/* trzy części miasta (panel.ts): surowce, dania, gdzie spróbować */
-.tri { margin: 10px 0 0; }
-.tri h5, .tri-h { margin: 0 0 4px; font: 600 12px/1.4 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
-.pg .tri { padding-left: 14px; border-left: 1px solid var(--gold, #b4893c); }
-.pg .tri .dish-list { padding-left: 8px; }
-.pg .tri .mark-dot { left: 0; }
+/* trzy rozdziały regionu i miasta (panel.ts): składniki, dania, restauracje */
+.chapter { margin: 26px 0 0; }
+.chapters .chapter:first-of-type { margin-top: 18px; }
+:root[data-style='dolcevita'] .ch-h { display: flex; align-items: baseline; gap: 12px; margin: 0 0 14px; padding: 0 0 8px; border-bottom: 1px solid var(--gold); font: 400 25px/1.2 var(--font-display); color: var(--ink); }
+.ch-n { min-width: 24px; font: italic 400 25px/1 var(--font-display); color: var(--accent); }
+.ch-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(94px, 1fr)); gap: 16px 10px; }
+.ch-grid .ch-tile { display: flex; flex-direction: column; justify-content: flex-start; align-items: center; gap: 8px; width: 100%; height: 100%; margin: 0; padding: 4px 2px; text-align: center; }
+.ch-tile .dish-text { flex: none; width: 100%; }
+.ch-tile .dish-text strong { font-size: 16px; font-weight: 400; hyphens: auto; overflow-wrap: anywhere; }
+.ch-tile .dish-text small { margin-top: 3px; font-size: 12.5px; line-height: 1.3; }
+.ch-tile .mark-dot { left: calc(50% + 14px); }
+.ch-none { margin: -4px 0 12px; font-size: 14px; }
+.ch-towns { display: flex; flex-wrap: wrap; gap: 6px; margin: 14px 0 0; }
+.ch-town { min-height: 34px; padding: 4px 11px; border: 1px solid var(--gold); background: none; color: var(--ink); font: 500 13.5px var(--font-ui); cursor: pointer; }
+.ch-town:hover { background: var(--paper); }
+.ch-town[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: var(--paper-light); }
+.ch-open { margin: 10px 0 0; }
+.ch-card { min-height: 34px; padding: 0; border: 0; background: none; color: var(--accent); font: 600 14px var(--font-ui); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.chapters [hidden] { display: none !important; }
 .taste .eat-name { font-size: 17px; }
 .taste-for { margin: 4px 0 0; font: 500 14px/1.4 var(--font-ui); color: var(--accent); }
-.taste-more summary, .town summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; gap: 8px; font: 600 14px var(--font-ui); }
-.town { border-top: 1px solid var(--hair, #d9c9a8); }
-.town summary { justify-content: space-between; }
-.town summary b { font: 400 21px var(--font-display); }
-.town summary small { font: 400 13px var(--font-ui); color: var(--ink-muted); text-align: right; }
-.town[open] { padding-bottom: 14px; }
-.taste-town { margin: 14px 0 6px; font: 400 20px var(--font-display); }
-.cb-taste { margin-top: 20px; }
-/* wąska karta: etykiety DOP/PAT pod nazwą, nie obok, żeby długa nazwa miała całą szerokość */
-.cps-card .town .dish-row { flex-wrap: wrap; }
-.cps-card .town .dish-row .dish-text { flex: 1 1 calc(100% - 72px); }
-.cps-card .town .dish-row .dish-text ~ * { margin-left: 0; }
-.town summary small { flex: 0 1 60%; }
+.taste-more summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font: 600 14px var(--font-ui); color: var(--accent); }
+.ch-eat + .ch-eat { margin-top: 18px; }
+.taste-town { margin: 0 0 8px; font: italic 400 20px/1.2 var(--font-display); }
+.cb .cb-toc { margin-top: 4px; }
+.fm-card-text > .ch-h { margin-top: 26px; }
+@media (max-width: 800px) { .ch-town, .ch-card { min-height: 44px; } }

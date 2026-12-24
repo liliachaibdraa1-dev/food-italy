@@ -17,7 +17,7 @@ import { BOARDLESS, CAPITAL_IDS, CAPITAL_OF, type CapitalId } from './members';
 import { CITIES } from './cities';
 import { CAPITAL_OF_REGION } from './members';
 import { regionName } from '../../strings';
-import { dishRowsHtml, placeRowsHtml, townsHtml } from '../../panel';
+import { dishRowsHtml, chaptersHtml, placeRowsHtml } from '../../panel';
 import { shieldSvg } from './shields';
 import { regionFlag } from '../../region-flag';
 import { demo } from '../../demo-flags';
@@ -300,7 +300,7 @@ export const mount: MountExplainer = (root, close, ctx) => {
     const secret = `<section class="cp-place cp-secret" hidden><p class="cp-k">FOUND IT</p><h3 class="cp-secret-h"></h3><div class="cp-place-body"></div></section>`;
     const restHtml = (head: string) => rest.length ? `<section class="cp-rest" data-tag="0"><h3 class="cp-side-h">${head} · ${rest.length}</h3>
         <p class="cp-hint">Not on the board yet.</p>${dishRowsHtml(rest)}</section>` : '';
-    if (paper) return `${placeRowsHtml(rows)}${secret}${townsHtml(code!, groups.map(({ t }) => ({ town: whereOf(id, t.id) ? t.name.split(' · ')[0] : city.name, dishes: t.dishes ?? [] })))}${cuisineHtml(code, { city: true })}${restHtml(`More dishes of ${esc(regionName(code!))}`)}`;
+    if (paper) return `${chaptersHtml(code!, groups.map(({ t }) => ({ town: whereOf(id, t.id) ? t.name.split(' · ')[0] : city.name, dishes: t.dishes ?? [] })))}${placeRowsHtml(rows)}${secret}${cuisineHtml(code, { city: true })}`;
     return `<h3 class="cp-side-h">On the board</h3>${secret}${html}
       ${restHtml(code ? `More dishes of ${esc(regionName(code))}` : 'More dishes')}`;
   }

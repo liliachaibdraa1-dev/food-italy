@@ -18,7 +18,6 @@ import { isVisited, markVisited } from './visited';
 import { threadListHtml, threadsHtml } from './threads';
 import { pixelStageHtml, mountPixelStage } from './pixel';
 import { nowHtml } from './now-ui';
-import { vigArt } from './miniature';
 import { DOLCE } from './theme';
 import { SCENE_IDS, SCENE_SHOWCASE } from './pixel/ids';
 import { cityName, regionName, regionSlug } from './strings';
@@ -319,16 +318,27 @@ export function placeRowsHtml(rows: { id: string; name: string; about?: string; 
   }).join('')}</ul>`;
 }
 
-/* ---------- trzy części każdego miasta: surowce, tradycyjne dania, gdzie spróbować ---------- */
+/* ---------- trzy rozdziały regionu i miasta: składniki, dania, restauracje ---------- */
 /** Surowce: sery, wędliny i produkty ziemi i morza; reszta kategorii (też pieczywo) to dania. */
 const RAW = new Set<Category>(['formaggio', 'salume', 'prodotto']);
-export const isRaw = (d: Pick<DishEntry, 'category'>) => RAW.has(d.category);
-const part = (title: string, body: string) => (body ? `<section class="tri"><h5>${title}</h5>${body}</section>` : '');
-/** Dwie pierwsze części z gotowych wierszy. */
-const rawAndCooked = (ds: { raw: boolean; html: string }[], wrap = (h: string) => `<ul class="dish-list">${h}</ul>`) =>
-  ([['Ingredients', true], ['Traditional dishes', false]] as const).map(([t, raw]) => { const h = ds.filter((d) => d.raw === raw && d.html).map((d) => d.html).join(''); return part(t, h && wrap(h)); }).join('');
+const isRaw = (d: Pick<DishEntry, 'category'>) => RAW.has(d.category);
+/** Nagłówek rozdziału z rzymską cyfrą. */
+const chapterHtml = (n: number, title: string, body: string, attrs = '') => `<section class="chapter"${attrs}><h3 class="ch-h"><span class="ch-n" aria-hidden="true">${['I', 'II', 'III'][n - 1]}</span>${title}</h3>${body}</section>`;
+/** Równy rząd rysunków z nazwą; `sub`: miejscowość pod nazwą. */
+const tile = (d: DishEntry, sub = '', attrs = '') => `<li${attrs}><button class="dish-row ch-tile" data-id="${esc(d.id)}">${stamp(d, 56)}${markDot(d)}<span class="dish-text"><strong lang="it">${esc(d.name.it)}</strong>${sub && `<small>${esc(sub)}</small>`}</span></button></li>`;
+const tilesHtml = (tiles: string[]) => `<ul class="ch-grid">${tiles.join('')}</ul>`;
+/** Rozdziały jednego miasta (karta miejsca, książka stolicy): zawsze trzy; czego miasto nie ma, to z całego regionu, z dopiskiem. */
+export function townChapters(code: string, town: string, ds: DishEntry[], body: (ds: DishEntry[]) => string = (l) => tilesHtml(l.map((d) => tile(d))), top = 3) {
+  const note = `<p class="ch-none muted">From all of ${esc(regionName(code))}.</p>`;
+  const food = (raw: boolean) => {
+    const own = ds.filter((d) => isRaw(d) === raw);
+    return own.length ? body(own) : note + tilesHtml(dishesByRegion(code).filter((d) => isRaw(d) === raw).sort((a, b) => +!!b.canon - +!!a.canon).slice(0, 6).map((d) => tile(d, where(d))));
+  };
+  const own = eatIn(code, town), same = own.length ? own : eatFor(code, town, ds.map((d) => d.id)), eat = same.length ? same : placesIn(code);
+  return chapterHtml(1, 'Signature ingredients', food(true)) + chapterHtml(2, 'Traditional dishes', food(false)) + chapterHtml(3, 'Restaurants', (own.length ? '' : note) + eatPlacesHtml(eat, top));
+}
 /** Lokale z data/places: pierwsze `top`, reszta pod przyciskiem; przy każdym to, po co tam iść. */
-export function eatPlacesHtml(list: Place[], top = 3) {
+function eatPlacesHtml(list: Place[], top = 3) {
   const item = (p: Place) => `<li class="taste"><p class="eat-name">${esc(p.name)}</p><p class="eat-meta">${esc(p.type[0].toUpperCase() + p.type.slice(1))} · ${p.address ? `${esc(p.address)}, ` : ''}${esc(cityName(p.comune))}</p>
     <p class="taste-for">For ${p.dishes.map((x) => esc(dishes.find((d) => d.id === x.dish)?.name.it ?? '')).filter(Boolean).join(', ')}</p>${p.dishes.find((x) => x.note) ? `<p class="eat-note">${esc(p.dishes.find((x) => x.note)!.note!)}</p>` : ''}
     <p class="eat-links"><a href="${esc(mapsHref(p))}" target="_blank" rel="noopener">Open in Maps ↗</a>${p.sources.map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(siteOf(u))} ↗</a>`).join('')}</p></li>`;
@@ -338,59 +348,67 @@ export function eatPlacesHtml(list: Place[], top = 3) {
 }
 /** Miejsca mapy, których lokale stoją w gminie o innej nazwie. */
 const TOWN_OF: Record<string, string> = { 'San Daniele': 'San Daniele del Friuli', Langhe: 'Alba', Barbagia: 'Oliena' };
-export const comuneOf = (town: string) => TOWN_OF[town] ?? town;
+const comuneOf = (town: string) => TOWN_OF[town] ?? town;
 const placesIn = (code: string) => placeRegions.find((r) => r.code === code)?.places ?? [];
 /** Otwarte lokale regionu w miejscowości `town`. */
-export const eatIn = (code: string, town: string) => placesIn(code).filter((p) => p.comune === comuneOf(town));
-/** Trzecia część miasta: jego lokale, a gdy ich nie ma, lokale regionu z jego daniami. */
-function townTaste(code: string, town: string, ids: string[]) {
+const eatIn = (code: string, town: string) => placesIn(code).filter((p) => p.comune === comuneOf(town));
+/** Lokale miasta, a gdy ich nie ma, lokale regionu z jego daniami. */
+function eatFor(code: string, town: string, ids: string[]) {
   const own = eatIn(code, town);
-  if (own.length) return part('Where to taste', eatPlacesHtml(own));
-  return part('Where to taste, elsewhere in the region', eatPlacesHtml(placesIn(code).filter((p) => p.dishes.some((d) => ids.includes(d.dish))), 2));
+  return own.length ? own : placesIn(code).filter((p) => p.dishes.some((d) => ids.includes(d.dish)));
 }
-/** Lokale regionu według miejscowości (panel regionu); main.ts chowa te, które stoją już przy swoim mieście. */
-function tasteByTownHtml(code: string) {
-  const list = placeRegions.find((r) => r.code === code)?.places ?? [], towns = [...new Set(list.map((p) => p.comune))];
-  return towns.length ? `<section data-taste><h3>Where to taste</h3>${towns.map((t) => `<div data-taste-town="${esc(t)}"><h4 class="taste-town">${esc(cityName(t))}</h4>${eatPlacesHtml(eatIn(code, t))}</div>`).join('')}
-    <p class="eat-foot muted">Picked by hand from the guides linked on each entry. Places change, so check before you go.</p></section>` : '';
-}
-/** Region miasto po mieście (telefon i plansza): każde miasto rozwija się na trzy części; na końcu dania i lokale bez miejsca na mapie. */
-export function townsHtml(code: string, rows: { town: string; dishes: string[] }[]) {
-  const by = new Map<string, Set<string>>();
-  for (const r of rows) { const set = by.get(r.town) ?? new Set<string>(); r.dishes.forEach((d) => set.add(d)); by.set(r.town, set); }
-  const local = placesIn(code);
-  const known = new Set([...by.keys()].map(comuneOf));
-  for (const p of local) if (!known.has(p.comune) && !by.has(p.comune)) by.set(p.comune, new Set(p.dishes.map((d) => d.dish)));
-  const seen = new Set([...by.values()].flatMap((s) => [...s])), rest = dishes.filter((d) => d.region === code && !seen.has(d.id));
-  const block = (name: string, ds: DishEntry[], eat: Place[], taste: string) => {
-    const raw = ds.filter(isRaw).length, n = (k: number, one: string, many: string) => (k ? `${k} ${k === 1 ? one : many}` : '');
-    const sum = [n(raw, 'ingredient', 'ingredients'), n(ds.length - raw, 'dish', 'dishes'), n(eat.length, 'address', 'addresses')].filter(Boolean).join(' · ');
-    return sum ? `<details class="town"><summary><b>${esc(name)}</b><small>${sum}</small></summary>${rawAndCooked(ds.map((d) => ({ raw: isRaw(d), html: dishRowsHtml([d]) })), (h) => h)}${taste}</details>` : '';
+/** Region w trzech rozdziałach jeden po drugim: wszystkie składniki, wszystkie dania, wszystkie restauracje; przyciski miast
+ *  u góry zostawiają w każdym rozdziale tylko jedno miasto. `rows`: miejsca mapy (`id`: karta miejsca); `items`: dania regionu. */
+export function chaptersHtml(code: string, rows: { town: string; id?: string; dishes: string[] }[], items: DishEntry[] = dishesByRegion(code)) {
+  const towns = new Map<string, { id?: string; dishes: Set<string> }>();
+  for (const r of rows) {
+    const t = towns.get(r.town) ?? { id: r.id, dishes: new Set<string>() };
+    r.dishes.forEach((d) => t.dishes.add(d)); towns.set(r.town, t);
+  }
+  const townsOf = (id: string) => [...towns].filter(([, t]) => t.dishes.has(id)).map(([n]) => n);
+  // dania z listy miejsc spoza regionu też wchodzą; najpierw kanon, czyli to, z czego region słynie
+  const all = [...items, ...[...new Set(rows.flatMap((r) => r.dishes))].map((id) => dishes.find((d) => d.id === id)).filter((d): d is DishEntry => !!d && d.region !== code)];
+  const sorted = [...all].sort((a, b) => +!!b.canon - +!!a.canon);
+  const attr = (list: string[]) => ` data-towns="${esc(`|${list.join('|')}|`)}"`;
+  const none = `<p class="ch-none muted" hidden>None of its own on the map yet. From all of ${esc(regionName(code))}:</p>`;
+  const grid = (raw: boolean) => {
+    const tiles = sorted.filter((d) => isRaw(d) === raw).map((d) => { const t = townsOf(d.id); return tile(d, t.length ? t.map(cityName).join(', ') : where(d), attr(t)); });
+    return none + tilesHtml(tiles);
   };
-  return `<section class="towns"><h3>Town by town</h3>${[...by].map(([t, ids]) => block(cityName(t), [...ids].map((id) => dishes.find((d) => d.id === id)).filter((d): d is DishEntry => !!d), eatIn(code, t), townTaste(code, t, [...ids]))).join('')}${block('Across the region', rest, [], '')}</section>`;
+  // restauracje: miasto po mieście; miasto bez własnych dostaje lokale regionu z jego daniami, widoczne tylko po jego wybraniu
+  const local = placesIn(code), comuni = [...new Set(local.map((p) => p.comune))];
+  const eat = comuni.map((c) => {
+    const names = [...towns.keys()].filter((t) => comuneOf(t) === c);
+    return `<div class="ch-eat"${attr(names)}><h4 class="taste-town">${esc(cityName(c))}</h4>${eatPlacesHtml(local.filter((p) => p.comune === c))}</div>`;
+  }).join('') + [...towns].filter(([t]) => !eatIn(code, t).length).map(([t, x]) => {
+    const l = eatPlacesHtml(eatFor(code, t, [...x.dishes]));
+    return l && `<div class="ch-eat"${attr([t])} data-only hidden><h4 class="taste-town">Elsewhere in the region, for the same specialities</h4>${l}</div>`;
+  }).join('');
+  const name = regionName(code), btn = (t: string, label: string, on = false) => `<button type="button" class="ch-town" data-ch-town="${esc(t)}" aria-pressed="${on}">${esc(label)}</button>`;
+  return `<div class="chapters">${towns.size > 1 ? `<div class="ch-towns" role="group" aria-label="Show one town">${btn('', `All of ${name}`, true)}${[...towns.keys()].map((t) => btn(t, cityName(t))).join('')}</div>
+    ${[...towns].map(([t, x]) => (x.id === undefined ? '' : `<p class="ch-open"${attr([t])} data-only hidden><button type="button" class="ch-card" data-place="${esc(x.id)}">Open the page of ${esc(cityName(t))} →</button></p>`)).join('')}` : ''}
+    ${chapterHtml(1, 'Signature ingredients', grid(true))}
+    ${chapterHtml(2, 'Traditional dishes', grid(false))}
+    ${chapterHtml(3, 'Restaurants', `${none}${eat}<p class="eat-foot muted">Picked by hand from the guides linked on each entry. Places change, so check before you go.</p>`)}</div>`;
 }
+/** Wybór miasta działa wszędzie, gdzie stoją rozdziały (panel, plansza, telefon). */
+if (typeof document !== 'undefined') document.addEventListener('click', (e) => {
+  const b = (e.target as Element | null)?.closest?.<HTMLButtonElement>('[data-ch-town]'), box = b?.closest<HTMLElement>('.chapters');
+  if (!b || !box) return;
+  const t = b.dataset.chTown!;
+  box.querySelectorAll('[data-ch-town]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  box.querySelectorAll<HTMLElement>('[data-towns]').forEach((x) => (x.hidden = t ? !x.dataset.towns!.includes(`|${t}|`) : x.dataset.only !== undefined));
+  box.querySelectorAll<HTMLElement>('.chapter').forEach((c) => {
+    const own = [...c.querySelectorAll<HTMLElement>('[data-towns]')], none = own.every((x) => x.hidden);
+    // miasto bez własnych: rozdział nie znika, stoi w nim cały region
+    if (none) for (const x of own) x.hidden = x.dataset.only !== undefined;
+    c.querySelector<HTMLElement>('.ch-none')!.hidden = !none;
+  });
+});
 
 /** Winieta bez ruchu: rożen stoi w położeniu startowym. */
 export const stillVig = (vig: string) => vig.replace(/data-spit="(\S+) (\S+) (\S+)[^"]*"/g, 'transform="translate($1 $2) rotate($3)"');
 export interface PlaceGroupRow { id: string; name: string; about?: string; dishes: string[]; glyph?: string; map?: { in: boolean; name: string; vig: string } }
-/** Miejsca regionu w panelu fokusu na komputerze (B-257): winieta i nazwa z mapy jako nagłówek (kartka miejsca), pod nią dania
- *  (kartka z rozłożonym daniem). Stolica pierwsza: jej nagłówek otwiera planszę, a pod nim stoją dania wszystkich jej miejsc. */
-export function placeGroupsHtml(rows: PlaceGroupRow[], code: string) {
-  const dish = (r: PlaceGroupRow, id: string, sub?: string) => {
-    const d = dishes.find((x) => x.id === id);
-    return d ? `<li><button class="dish-row" data-place="${esc(r.id)}" data-id="${esc(id)}">${stamp(d, 34)}${markDot(d)}<span class="dish-text"><strong>${esc(d.name.it)}</strong>${sub ?? alt(d) ? `<small>${esc((sub ?? alt(d))!)}</small>` : ''}</span></button></li>` : '';
-  };
-  const group = (m: { name: string; vig: string }, id: string, items: string, about = '') => `<li class="pg"><h4><button class="pg-head" data-place="${esc(id)}">
-    <svg class="fm pg-vig" viewBox="-4 -4 108 88" aria-hidden="true"><g class="vig still">${vigArt(m.vig)}</g></svg><span><b>${esc(m.name)}</b>${about && `<small>${esc(about)}</small>`}</span></button></h4>${items}</li>`;
-  const kind = (id: string) => { const d = dishes.find((x) => x.id === id); return !!d && isRaw(d); };
-  const inCity = rows.filter((r) => r.map?.in), rest = rows.filter((r) => r.map && !r.map.in);
-  const seen = new Set<string>(), once = inCity.flatMap((r) => r.dishes.filter((id) => !seen.has(id) && seen.add(id)).map((id) => ({ raw: kind(id), html: dish(r, id, r.name) })));
-  // miejsce w stolicy bez dania (np. okienko na wino): wiersz z samą nazwą
-  const bare = inCity.filter((r) => !r.dishes.length).map((r) => `<li><button class="dish-row" data-place="${esc(r.id)}">${noDish(r.glyph)}<span class="dish-text"><strong>${esc(r.name)}</strong></span></button></li>`).join('');
-  const city = inCity[0]?.map!.name;
-  return `<h3>Town by town</h3><ul class="place-groups">${city ? group(inCity[0].map!, '', rawAndCooked(once) + (bare && part('Also in town', `<ul class="dish-list">${bare}</ul>`)) + townTaste(code, city, [...seen])) : ''}${rest.map((r) => group(r.map!, r.id, rawAndCooked(r.dishes.map((id) => ({ raw: kind(id), html: dish(r, id) }))) + townTaste(code, r.map!.name, r.dishes), r.dishes.length ? '' : r.about)).join('')}</ul>`;
-}
-
 /** Wiersze dań (pieczątka, znacznik postępu, nazwy, kategoria i miejsce). Też w widoku listy (src/listview.ts). */
 export function dishRowsHtml(items: DishEntry[]) {
   return `<ul class="dish-list">${items
@@ -488,8 +506,7 @@ export function renderPanel(el: HTMLElement, p: PanelState, ctx: Ctx) {
       ${progressHtml(dishesByRegion(p.code), 'dishes', p.code)}
       <p class="share-row">${shareHtml(`region/${regionSlug(p.code)}/`, `Food of ${regionName(p.code)}`)}</p>
       ${ctx.placesSlot ? `<section class="place-sec" data-places hidden></section>` : ''}
-      <section data-region-dishes><h3>${ctx.placesSlot ? 'Across the region' : 'Ingredients and dishes'}</h3>${items.length ? ([['Ingredients', true], ['Traditional dishes', false]] as const).map(([t, raw]) => { const l = items.filter((d) => isRaw(d) === raw); return l.length ? `<div data-kind><h4 class="tri-h">${t}</h4>${list(l)}</div>` : ''; }).join('') : list(items)}</section>
-      ${tasteByTownHtml(p.code)}
+      <section data-region-dishes>${items.length ? chaptersHtml(p.code, [], items) : list(items)}</section>
       ${planEntryHtml(p.code)}
       ${cuisineHtml(p.code)}
       ${capitalOfRegion ? `<button class="how-btn how-family" data-explainer="capitals" data-dish="${capitalOfRegion}"><span class="how-play" aria-hidden="true">${EXPLAINER_META.capitals.glyph}</span><span><strong>${esc(EXPLAINER_META.capitals.label)}: ${esc(CAPITAL_NAMES[capitalOfRegion])}</strong><small>${esc(EXPLAINER_META.capitals.sub)}</small></span></button>` : ''}`;

@@ -17,7 +17,7 @@ import { fold, popUp } from '../explainers/capitals/regions/flat/card';
 import type { FlatRegion } from '../explainers/capitals/regions/flat/region';
 import { unfilter } from '../explainers/capitals/regions/flat/unfilter';
 import { still } from '../motion-off';
-import { dishRowsHtml, eatIn, eatPlacesHtml, refreshMarkDots, refreshMarks, renderPanel, stillVig } from '../panel';
+import { dishRowsHtml, townChapters, refreshMarkDots, refreshMarks, renderPanel, stillVig } from '../panel';
 import { onProgressChange } from '../progress';
 import { REGION_CAPITALS } from '../region-capitals';
 import { regionFlag } from '../region-flag';
@@ -60,8 +60,10 @@ export function openCityBook(R: FlatRegion, tags: (TagInfo | null)[], shown?: (o
   const cards = (ds: DishEntry[]) => ds.map((d) => `<div class="fm-card-dish">${dishRowsHtml([d])}${aboutHtml(d)}</div>`).join('');
   const total = new Set(places.flatMap((p) => p.ds)).size;
   const cityHead = `<p class="fm-card-k">${regionFlag(R.code)}Capital of ${esc(R.name)} · ${count(n, 'place', 'places')} · ${count(total, 'dish', 'dishes')}</p><h2 class="fm-cut" aria-label="${esc(city)}">${cutTitle(city)}</h2>`;
-  const contents = () => `<div class="cb-toc">${places.map((p, i) => `<section class="cb-line" data-line="${i}"><button type="button" class="cb-thumb" data-page="${i}" tabindex="-1" aria-hidden="true">${thumb(i)}</button>
-    <div><h3><button type="button" class="cb-name" data-page="${i}">${esc(p.name)} <span aria-hidden="true">→</span></button></h3>${p.ds.length ? dishRowsHtml(p.ds) : `<small>${esc(p.about)}</small>`}</div></section>`).join('')}</div>${((l) => l && `<section class="cb-taste"><h3>Where to taste in ${esc(city)}</h3>${l}</section>`)(eatPlacesHtml(eatIn(R.code, city), 4))}`;
+  // trzy rozdziały miasta, pod nimi jego miejsca (strony książki)
+  const own = [...new Set(places.flatMap((p) => p.ds))];
+  const contents = () => `${townChapters(R.code, city, own, undefined, 4)}<h3 class="ch-h">Places in ${esc(city)}</h3><div class="cb-toc">${places.map((p, i) => `<section class="cb-line" data-line="${i}"><button type="button" class="cb-thumb" data-page="${i}" tabindex="-1" aria-hidden="true">${thumb(i)}</button>
+    <div><h3><button type="button" class="cb-name" data-page="${i}">${esc(p.name)} <span aria-hidden="true">→</span></button></h3><small>${esc(p.ds.length ? p.ds.map((d) => d.name.it).join(' · ') : p.about)}</small></div></section>`).join('')}</div>`;
   const story = ({ t, name, ds }: Place) => `<button type="button" class="cb-up" data-page="-1">↑ All places in ${esc(city)}</button><h2 class="fm-cut" aria-label="${esc(name)}">${cutTitle(name)}</h2>
     ${isPhone() ? cards(ds) : ''}<p>${esc(t.text)}</p>${(t.more ?? []).map(([k, v]) => `<div class="fm-scrap"><b>${esc(k)}</b> ${esc(v)}</div>`).join('')}
     ${t.src?.length ? `<p class="fm-card-src">Sources: ${t.src.map(([l, h]) => `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(l)}</a>`).join(', ')}</p>` : ''}`;
