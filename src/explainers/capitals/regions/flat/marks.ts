@@ -23,7 +23,7 @@ export function metrics(R: FlatRegion) {
 
 /** lupa miasta i pieczątka bez dania: kolory planu */
 const C = DOLCE
-  ? { paper: '#fffdf8', plan: '#faf5ea', grid: '#ece5d6', street: '#ddd3c0', water: '#c9dadb', bank: '#8ba3a3', ring: '#1a1a1a', ringW: 0.3, tilt: 0 }
+  ? { paper: '#fffdf8', plan: '#faf5ea', grid: '#ece5d6', street: '#ddd3c0', water: '#b6cad1', bank: '#7391a0', ring: '#1a1a1a', ringW: 0.3, tilt: 0 }
   : { paper: '#fbf4e4', plan: '#efe2c2', grid: '#d9c79f', street: '#fbf4e4', water: '#86b9c9', bank: '#4f8fa6', ring: '#76604a', ringW: 0.7, tilt: -2 };
 
 const shortName = (t: TagInfo) => t.name.split(' · ')[0];

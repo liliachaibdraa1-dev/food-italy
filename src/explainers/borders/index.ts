@@ -11,7 +11,10 @@ import type { MountExplainer } from '../index';
 import { dishes } from '../../data';
 import { LENSES, S, TAGTXT, type Lens, type Tag } from './data';
 import { spriteHref, spriteImg } from './sprites';
+import { DOLCE, soften } from '../../theme';
 import { BORDER_OF } from './members';
+
+if (DOLCE) for (const c of LENSES.flatMap((L) => Object.values(L.cats))) c.color = soften(c.color);
 
 const MAP_W = 520, MAP_H = 600;
 type ProvProps = { prov_acr: string; prov_name: string; reg_istat_code: string; reg_name: string };
@@ -133,7 +136,7 @@ export const mount: MountExplainer = (root, close, ctx) => {
     defs += `<filter id="tb-soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="${z ? 4 : 7}"/><feComponentTransfer><feFuncA type="linear" slope="2.2"/></feComponentTransfer></filter>`;
     defs += `<filter id="tb-soft2" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="${z ? 1.6 : 2.4}"/></filter>`;
     defs += `<clipPath id="tb-land">${REG.map((r) => `<path d="${r.d}"/>`).join('')}</clipPath>`;
-    defs += `<filter id="tb-pinshadow"><feDropShadow dx="1.2" dy="1.2" stdDeviation="0" flood-color="#2a1c12"/></filter>`;
+    defs += `<filter id="tb-pinshadow"><feDropShadow dx="1.2" dy="1.2" stdDeviation="0" flood-color="#2a1c12" flood-opacity="${DOLCE ? 0 : 1}"/></filter>`;
 
     let s = `<defs>${defs}</defs><rect x="-300" y="-300" width="1120" height="1200" class="tb-sea"/><rect x="-300" y="-300" width="1120" height="1200" fill="url(#tb-waves)"/>`;
     s += `<g transform="translate(3,4)" class="tb-landshadow">${REG.map((r) => `<path d="${r.d}"/>`).join('')}</g>`;
@@ -152,12 +155,12 @@ export const mount: MountExplainer = (root, close, ctx) => {
         const [x, y] = proj!(pin.at)!, sz = z ? 9 : 13;
         s += `<g class="tb-pin${selected?.pin === i ? ' tb-sel' : ''}" data-i="${i}" transform="translate(${f1(x)},${f1(y)})" role="button" tabindex="0" aria-label="${esc(pin.name)}"><g class="tb-pinhead" filter="url(#tb-pinshadow)">
           <circle r="${sz * 0.72}" class="tb-pinbg"/>
-          <image href="${spriteHref(L.cats[pin.cat].sprite)}" x="${-sz / 2}" y="${-sz / 2}" width="${sz}" height="${sz}" style="image-rendering:pixelated"/>
+          <image href="${spriteHref(L.cats[pin.cat].sprite)}" x="${-sz / 2}" y="${-sz / 2}" width="${sz}" height="${sz}" class="tb-px"/>
           <circle r="${sz * 0.22}" cx="${sz * 0.55}" cy="${-sz * 0.55}" class="tb-dot tb-${pin.tag}"/></g><title>${esc(pin.name)}</title></g>`;
       });
       s += `</g>`;
     }
-    s += `<image class="tb-scoot" href="${spriteHref('vespa')}" width="${z ? 12 : 20}" height="${z ? 10.5 : 17.5}" style="image-rendering:pixelated"/>`;
+    s += `<image class="tb-scoot" href="${spriteHref('vespa')}" width="${z ? 12 : 20}" height="${z ? 10.5 : 17.5}"/>`;
     svg.innerHTML = s;
     placeScooter();
     applyFocus();

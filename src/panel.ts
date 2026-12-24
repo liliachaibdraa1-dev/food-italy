@@ -17,6 +17,7 @@ import { isVisited, markVisited } from './visited';
 import { threadListHtml, threadsHtml } from './threads';
 import { pixelStageHtml, mountPixelStage } from './pixel';
 import { nowHtml } from './now-ui';
+import { DOLCE } from './theme';
 import { SCENE_IDS, SCENE_SHOWCASE } from './pixel/ids';
 import { cityName, regionName, regionSlug } from './strings';
 import { shareHtml, wireShare } from './share';
@@ -359,7 +360,7 @@ export function shortcutsHtml() {
     <div class="ql-pop xm-pop">
       ${nowHtml('explore')}
       ${xs.length ? `<p class="xm-head">Boards and diagrams</p>${xs.map((m) => `<a class="ql-item xm-item" href="${esc(m.href)}" title="${esc(m.sub)}"><span class="xm-glyph" aria-hidden="true">${m.glyph}</span><span class="xm-text">${esc(m.title)}<small>${esc(m.sub)}</small></span></a>`).join('')}` : ''}
-      ${menus.length ? `<details class="xm-scenes"><summary>Dishes by 8-bit scene <small>${n}</small></summary>
+      ${menus.length && !DOLCE ? `<details class="xm-scenes"><summary>Dishes by 8-bit scene <small>${n}</small></summary>
         <div class="xm-scene-grid">${menus.map((m) => `<div class="ql-group"><p class="ql-head">${esc(sceneName(m.id))}</p>${m.list.map((d, i) => item(d, i === 0)).join('')}</div>`).join('')}</div></details>` : ''}
     </div></details>${passportLink()}`;
 }

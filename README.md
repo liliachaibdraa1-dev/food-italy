@@ -9,7 +9,7 @@ Region by region, discover 202 dishes, 387 wines and other drinks, and what to t
 - **Seasons:** seasonal produce and food festivals
 - **And more:** a passport to stamp, a food trip planner and interactive explainers
 
-**The look:** the Italy of the Dolce Vita, pared-down and nostalgic. Capri in black and white, a Sicilian lemon as the logo, faded pastels and fine line drawings.
+**The look:** the Italy of the Dolce Vita, pared-down and nostalgic. Capri in black and white, a Sicilian lemon as the logo, hand-drawn scenes in gilded frames inspired by Renaissance paintings, marble statues and ancient temples, and the colours of a Roman fresco: marble ivory, Pompeian red, olive, fresco blue and old gold.
 
 **[Read the full presentation](PRESENTATION.md)**
 

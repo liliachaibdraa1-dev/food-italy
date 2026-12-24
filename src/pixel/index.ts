@@ -2,13 +2,17 @@ import './pixel.css';
 import { ICONS, iconFor } from '../data';
 import type { Dish } from '../schema';
 import { H, PIXEL_FONT, W, backdropFor } from './engine';
+import { DOLCE } from '../theme';
+import { artHtml } from '../art';
+import { vedutaHtml } from '../veduta';
 import { SCENES, reveal, type Act, type Scene, type SceneEnv } from './scenes';
 
 const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 const sceneFor = (d: Dish): Scene => (d.scene ? SCENES[d.scene] : reveal);
 
-/** Znacznik sceny do wstawienia w kartę dania. Każde danie ma scenę: własną (pole "scene") albo zapasową REVEAL. */
+/** Znacznik sceny do wstawienia w kartę dania. Motyw „Dolce Vita” ma zamiast niej obraz regionu (src/art.ts). Każde danie ma scenę: własną (pole "scene") albo zapasową REVEAL. */
 export function pixelStageHtml(d: Dish): string {
+  if (DOLCE) return artHtml(d) ?? vedutaHtml(d);
   const sc = sceneFor(d);
   return `<figure class="pixel-stage" data-pixel-dish="${esc(d.id)}">
     <canvas width="${W}" height="${H}" role="img" aria-label="${esc(sc.alt)}. Click to play: ${esc(sc.act.hint.toLowerCase())}." title="${esc(sc.act.hint)}"></canvas>

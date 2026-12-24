@@ -9,11 +9,15 @@ import { createBoard, engine, type Board } from '../capitals/engine';
 import { boardLayout, createBoardView } from '../capitals/board-view';
 import { areaById, KIND_LABEL, type AreaEntry } from '../../areas';
 import { BOARDS, areaCity } from './boards';
+import { DOLCE } from '../../theme';
+import { VIEWS, mountView } from './veduta';
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 
 export const mount: MountExplainer = (root, close, ctx) => {
   const [areaId, spotId] = (ctx.dishId ?? '').split('/');
+  // motyw „Dolce Vita”: rysowany widok zamiast planszy z voxeli, jeśli okolica go ma
+  if (DOLCE && VIEWS[areaId]) return mountView(root, close, areaId, spotId);
   // ?board=<id>: inna plansza tej samej okolicy (pilot z danych OSM obok wersji 1)
   const alt = BOARDS[new URLSearchParams(location.search).get('board') ?? ''];
   const area = areaById(areaId), def = area && alt?.area === area.id ? alt : area?.board ? BOARDS[area.board] : undefined;

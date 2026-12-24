@@ -1,8 +1,8 @@
 // Rysunki dań motywu „Dolce Vita”: cienka kreska tuszem, biel papieru i jeden spłowiały pastel odbity z przesunięciem,
 // jak w starym druku. Motyw rysujemy raz, a danie dobiera do niego kolory (DISHES na dole). Pole 64 × 64.
 const T = {
-  rosa: '#e6bfb0', cotto: '#d49a84', burro: '#eed79a', ocra: '#dcb878', salvia: '#bcc8a5', cielo: '#b5ccd0',
-  sabbia: '#e4d3b4', malva: '#c8abb8', cacao: '#b3937f', panna: '#f5ead3',
+  rosa: '#e0b3a0', cotto: '#bb6a50', burro: '#e6c77f', ocra: '#c99f50', salvia: '#a3ad80', cielo: '#93b1bf',
+  sabbia: '#dcc6a0', malva: '#b08394', cacao: '#94694f', panna: '#f1e4ca',
 };
 type Tint = keyof typeof T;
 const INK = '#1a1a1a';
@@ -23,7 +23,6 @@ const leaf = (x: number, y: number, r = 0, k = 1, t: Tint = 'salvia') => at(x, y
 const PLATE = W(el(32, 44, 28, 11)) + L(el(32, 43, 21, 7.2));
 const bowl = (soup: Tint, inside = '') => W('M7 31C7 46 17 55 32 55S57 46 57 31Z') + W('M24 55H40L41 58H23Z') + S(el(32, 31, 25, 7.5), soup, 0, 0) + L(el(32, 31, 21.500, 5.500)) + inside;
 const STEAM = L('M26 18q-3-4 0-7t0-7M34 18q-3-4 0-7t0-7');
-const slab = (t: Tint) => S('M10 30L36 22L56 29V43L30 53L10 44Z', t) + L('M10 30L30 38L56 29M30 38V53');
 
 type Motif = (a: Tint, b: Tint) => string;
 const M: Record<string, Motif> = {

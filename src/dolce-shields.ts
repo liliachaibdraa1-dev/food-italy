@@ -3,7 +3,7 @@
 // Pole 48 × 56, owal 21 × 25 wokół (24, 28).
 import type { CapitalId } from './explainers/capitals/members';
 
-const INK = '#1a1a1a', PAPER = '#fffdf8', RED = '#d9a18d', GOLD = '#efd595', BLUE = '#b3cbd0', GREEN = '#bcc8a5';
+const INK = '#1a1a1a', PAPER = '#fffdf8', RED = '#d9a18d', GOLD = '#efd595', BLUE = '#b3cbd0', GREEN = '#a3ad80';
 
 const field = (c: string) => `<path d="M0 0H48V56H0Z" fill="${c}"/>`;
 /** figura: kolor i kontur tuszem; ścieżka otwarta zostaje bez kreski na brakującym boku */

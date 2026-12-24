@@ -4,7 +4,12 @@
 import './pizzas.css';
 import type { MountExplainer } from '../index';
 import { BADGE, PIZZAS, SRC, TAGNAMES, type Pizza, type Tag } from './data';
-import { CHEF, TOURIST, drawPizza, sprite } from './draw';
+import { CHEF, TOURIST, drawPizza, sprite as pixels } from './draw';
+import { DOLCE } from '../../theme';
+import { avatar } from '../../passport/dolce';
+/** Postacie sceny; w motywie „Dolce Vita” kamee (passport/dolce.ts) zamiast pikseli, malowane raz: animacja pyta o nie co 260 ms. */
+const CAMEOS = DOLCE ? { chef: avatar('chef').outerHTML, tourist: avatar('cap', true).outerHTML } : undefined;
+const sprite = (rows: Parameters<typeof pixels>[0]) => (CAMEOS ? (rows === CHEF.a || rows === CHEF.b ? CAMEOS.chef : CAMEOS.tourist) : pixels(rows));
 
 const LAYOUT = `
 <div class="sp">

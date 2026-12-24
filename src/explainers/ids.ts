@@ -23,6 +23,6 @@ export const EXPLAINER_META: Record<ExplainerId, { label: string; sub: string; g
   // „Food capital” też nie jest w polu explainer: przycisk pokazuje się dla dań i regionów z capitals/members.ts.
   capitals: { label: 'Food capital', sub: 'A paper map of the region, and where its food comes from', glyph: '▦', loading: 'Building the city…', slide: true },
   // plansza okolicy warstwy Places (docs/PLAN-MIEJSCA.md): przycisk w karcie okolicy i miejsca, nie w karcie dania ani w menu
-  areas: { label: 'Area board', sub: 'The area in isometric pixels, with every place on it', glyph: '▦', loading: 'Building the area…' },
+  areas: { label: 'Area board', sub: 'An illustrated view of the area, with every place on it', glyph: '▦', loading: 'Building the area…' },
   seasons: { label: 'In season', sub: 'When it is at its best, and the festivals for it', glyph: '◷', loading: 'Loading the calendar…' },
 };

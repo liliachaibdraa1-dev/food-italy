@@ -127,6 +127,6 @@ export function sceneVignette(vig: string, label: string, u: string) {
   return `<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${label}: the picture from the map, enlarged">
     <defs><filter id="fm-sv-${u}" x="-20%" y="-20%" width="140%" height="140%"><feMorphology in="SourceAlpha" operator="dilate" radius="3" result="d"/><feFlood flood-color="#fbf4e4"/><feComposite in2="d" operator="in" result="edge"/>
       <feDropShadow in="edge" dx="1" dy="1.6" stdDeviation="1.2" flood-color="#1d1208" flood-opacity=".45" result="sh"/><feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-    <rect width="320" height="200" fill="${DOLCE ? '#dfe8e6' : '#e9dcc0'}"/><path fill="${DOLCE ? '#e3dfbf' : '#dcd59c'}" d="M0 150c60-8 120-6 180-4s100-6 140-2v56H0z"/>
+    <rect width="320" height="200" fill="${DOLCE ? '#dde5e5' : '#e9dcc0'}"/><path fill="${DOLCE ? '#e3dfbf' : '#dcd59c'}" d="M0 150c60-8 120-6 180-4s100-6 140-2v56H0z"/>
     ${sticker(vig, tr, `fm-sv-${u}`)}</svg>`;
 }

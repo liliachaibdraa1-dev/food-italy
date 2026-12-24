@@ -7,23 +7,23 @@
 :root[data-style='dolcevita'] {
   --ink: #111111;
   --ink-muted: #5f5b55;
-  --paper: #f6f3ee;
+  --paper: #f4efe6;
   --paper-light: #ffffff;
-  --accent: #111111;
+  --accent: #7d2a20;
   --hair: #dcd8d0;
-  --gold: #111111;
-  --peach: #f1dcd2;
-  --lemon: #f5ebcd;
-  --sage: #dfe5d3;
-  --sky: #d9e4e5;
+  --gold: #b08d4a;
+  --peach: #ecd3c4;
+  --lemon: #f1e2ba;
+  --sage: #d9dcc0;
+  --sky: #cddbe1;
 
-  --sea: #bdd0d0;
+  --sea: #a9c0c9;
   --sea-wave: #ffffff4d;
-  --sea-shadow: #8ba3a3;
-  --land-1: #e8c3b3;
-  --land-2: #eedaa2;
-  --land-3: #f6eedc;
-  --land-4: #c6d0ae;
+  --sea-shadow: #7391a0;
+  --land-1: #d59c80;
+  --land-2: #e2c47a;
+  --land-3: #f3ead8;
+  --land-4: #b2b888;
   --land-selected: #fffaf0;
   --map-dim: #e6dcc6;
   --map-focus-dim: #ece5d6;
@@ -95,9 +95,9 @@
 :root[data-style='dolcevita'] .relief-base path:nth-child(1) { fill: #f7eed9; }
 :root[data-style='dolcevita'] .relief-base path:nth-child(2) { fill: #f0e6c8; }
 :root[data-style='dolcevita'] .relief-base path:nth-child(3) { fill: #e3dfbf; }
-:root[data-style='dolcevita'] .relief-base path:nth-child(4) { fill: #cfd3ae; }
-:root[data-style='dolcevita'] .relief-base path:nth-child(5) { fill: #b7c19c; }
-:root[data-style='dolcevita'] .relief-base path:nth-child(6) { fill: #9fae8b; }
+:root[data-style='dolcevita'] .relief-base path:nth-child(4) { fill: #ccc99a; }
+:root[data-style='dolcevita'] .relief-base path:nth-child(5) { fill: #b0b57f; }
+:root[data-style='dolcevita'] .relief-base path:nth-child(6) { fill: #959e69; }
 :root[data-style='dolcevita'] .reg-borders { stroke-opacity: 0.55; }
 :root[data-style='dolcevita'] .region-label { font-weight: 500; fill: #5b4a35; stroke: #fff6e6; }
 :root[data-style='dolcevita'] .capital.built .capital-name { font-weight: 600; font-size: 12px; fill: var(--ink); }
@@ -107,13 +107,13 @@
 /* mapa regionu: te same tony (spód na płótnie bierze je z src/theme.ts); kremowe passe-partout ze złotą linią zamiast ceramicznej ramy */
 :root[data-style='dolcevita'] :is(.cp-stagewrap.fm-sea, .cp-full .cp-stagewrap.fm-sea) { background: var(--sea); }
 :root[data-style='dolcevita'] .fm .sea { fill: var(--sea); }
-:root[data-style='dolcevita'] .fm .shallow { stroke: #e3ecea; }
+:root[data-style='dolcevita'] .fm .shallow { stroke: #dbe5e6; }
 :root[data-style='dolcevita'] .fm .area.seaname { fill: #41717d; }
 :root[data-style='dolcevita'] .fm .p0 { fill: #f7eed9; }
 :root[data-style='dolcevita'] .fm .p1 { fill: #f0e6c8; }
 :root[data-style='dolcevita'] .fm .p2 { fill: #e3dfbf; }
-:root[data-style='dolcevita'] .fm .p3 { fill: #cfd3ae; }
-:root[data-style='dolcevita'] .fm .p4 { fill: #b7c19c; }
+:root[data-style='dolcevita'] .fm .p3 { fill: #ccc99a; }
+:root[data-style='dolcevita'] .fm .p4 { fill: #b0b57f; }
 :root[data-style='dolcevita'] .fm-frame { border: 12px solid var(--paper-light); border-image: none; --fw: 12px; }
 :root[data-style='dolcevita'] .fm-frame::before { display: none; }
 :root[data-style='dolcevita'] .fm-frame::after { box-shadow: inset 0 0 0 1px var(--gold); }
@@ -126,23 +126,23 @@
 
 /* winiety miejsc: kolory c-* i d-* z flat.css w gamie rysunków dań (pastel() w src/theme.ts), kontur cienkim tuszem */
 :root[data-style='dolcevita'] :is(.fm, .fm-card) {
-  & :is(.c-stone, .c-granite, .d-wall, .d-granite, .d-pasta, .d-smoke, .c-cow, .c-sand, .c-cream, .c-sicily) { fill: #f5ead3; }
-  & :is(.c-stone2, .c-granite2, .d-skin, .d-stone, .d-granite2, .d-roe2) { fill: #e4d3b4; }
-  & :is(.c-stone3, .c-roof, .c-fire, .c-pork, .d-boat, .d-meat, .d-fire2, .d-bread2, .d-roe, .d-pumpkin, .c-cliff, .c-copper, .c-orange, .c-pumpkin, .c-ochre) { fill: #dcb878; }
-  & :is(.c-green, .c-green2, .d-leaf, .d-leaf2, .d-prato, .c-pine, .c-leaf, .c-cypress, .c-vine) { fill: #9fae86; }
-  & :is(.c-water, .d-water, .d-water2, .c-glass, .c-blue, .c-sky) { fill: #b5ccd0; }
-  & :is(.c-wood, .d-dark, .d-wood, .d-pumpkin2, .c-cliff2, .c-root, .c-copper2, .c-choc, .c-brown, .c-mud) { fill: #b3937f; }
-  & :is(.c-flame, .c-straw, .c-bread, .c-cheese, .d-reed, .d-ground, .d-wall2, .d-reed3, .d-fire3, .d-bread, .d-rind, .c-pasta, .c-berg, .c-lemon, .c-wheat, .c-honey, .c-yellow, .c-mustard) { fill: #eed79a; }
+  & :is(.c-stone, .c-granite, .d-wall, .d-granite, .d-pasta, .d-smoke, .c-cow, .c-sand, .c-cream, .c-sicily) { fill: #f1e4ca; }
+  & :is(.c-stone2, .c-granite2, .d-skin, .d-stone, .d-granite2, .d-roe2) { fill: #dcc6a0; }
+  & :is(.c-stone3, .c-roof, .c-fire, .c-pork, .d-boat, .d-meat, .d-fire2, .d-bread2, .d-roe, .d-pumpkin, .c-cliff, .c-copper, .c-orange, .c-pumpkin, .c-ochre) { fill: #c99f50; }
+  & :is(.c-green, .c-green2, .d-leaf, .d-leaf2, .d-prato, .c-pine, .c-leaf, .c-cypress, .c-vine) { fill: #7f8c5c; }
+  & :is(.c-water, .d-water, .d-water2, .c-glass, .c-blue, .c-sky) { fill: #93b1bf; }
+  & :is(.c-wood, .d-dark, .d-wood, .d-pumpkin2, .c-cliff2, .c-root, .c-copper2, .c-choc, .c-brown, .c-mud) { fill: #94694f; }
+  & :is(.c-flame, .c-straw, .c-bread, .c-cheese, .d-reed, .d-ground, .d-wall2, .d-reed3, .d-fire3, .d-bread, .d-rind, .c-pasta, .c-berg, .c-lemon, .c-wheat, .c-honey, .c-yellow, .c-mustard) { fill: #e6c77f; }
   & :is(.c-white, .c-sheep, .d-wool, .d-marble, .c-lime, .c-fat, .c-snow, .c-marble, .c-mozz) { fill: #fffdf8; }
-  & :is(.c-red, .c-rock, .c-cork, .d-shirt, .d-roof, .d-fire, .d-cork, .d-rock, .d-rock2, .c-brick, .c-brick2, .c-chili, .c-nduja, .c-salame, .c-ham, .c-tomato, .c-redearth) { fill: #d49a84; }
+  & :is(.c-red, .c-rock, .c-cork, .d-shirt, .d-roof, .d-fire, .d-cork, .d-rock, .d-rock2, .c-brick, .c-brick2, .c-chili, .c-nduja, .c-salame, .c-ham, .c-tomato, .c-redearth) { fill: #bb6a50; }
   & :is(.c-dark) { fill: #1a1a1a; }
   & :is(.c-fish, .d-stone2, .d-fish, .d-tin, .c-concrete, .c-grey, .c-trullo) { fill: #dcd7cc; }
-  & :is(.d-reed2, .d-ground2, .d-cabbage, .d-copper, .d-copper2, .c-olive, .c-teal, .c-glassg, .c-rice) { fill: #bcc8a5; }
-  & :is(.d-marble2, .d-pink, .d-pink2, .d-pig, .d-pig2, .d-rosa, .d-lardo, .c-pig, .c-pink) { fill: #e6bfb0; }
-  & :is(.d-cobalt, .d-mould) { fill: #8fadb3; }
-  & :is(.d-shirt2) { fill: #a9705f; }
-  & :is(.d-plum, .c-onion, .c-grape, .c-purple) { fill: #a5849a; }
-  & :is(.c-onion2) { fill: #c8abb8; }
+  & :is(.d-reed2, .d-ground2, .d-cabbage, .d-copper, .d-copper2, .c-olive, .c-teal, .c-glassg, .c-rice) { fill: #a3ad80; }
+  & :is(.d-marble2, .d-pink, .d-pink2, .d-pig, .d-pig2, .d-rosa, .d-lardo, .c-pig, .c-pink) { fill: #e0b3a0; }
+  & :is(.d-cobalt, .d-mould) { fill: #6a8fa3; }
+  & :is(.d-shirt2) { fill: #8e3b2c; }
+  & :is(.d-plum, .c-onion, .c-grape, .c-purple) { fill: #7d5368; }
+  & :is(.c-onion2) { fill: #b08394; }
   & :is(.c-concrete2, .c-buffalo, .c-rockg, .c-lava) { fill: #a39d92; }
 }
 :root[data-style='dolcevita'] :is(.fm, .fm-card) .vig:not(.scene) :is(path, circle, ellipse, rect, polygon):not(.l, .lw, [stroke], [fill='none'], [fill^='url'], g[stroke] > *) { stroke: #1a1a1a; stroke-width: 0.9; stroke-linejoin: round; }
@@ -159,7 +159,7 @@
 :root[data-style='dolcevita'] .fm-card-sheet { transform: none; }
 :root[data-style='dolcevita'] .fm-card-sheet::before, :root[data-style='dolcevita'] .fm-card-sheet::after, :root[data-style='dolcevita'] .fm-card-shadow { display: none; }
 :root[data-style='dolcevita'] .fm-card-box { clip-path: none; background: #fff; }
-:root[data-style='dolcevita'] .fm-card-scene { box-shadow: 0 0 0 1px #111; background: #dfe8e6; }
+:root[data-style='dolcevita'] .fm-card-scene { box-shadow: 0 0 0 1px #111; background: #dde5e5; }
 :root[data-style='dolcevita'] .fm-card-scene::after { border: 0; }
 :root[data-style='dolcevita'] .fm-card-in { padding: 24px 6px 28px 24px; }
 :root[data-style='dolcevita'] .fm-card-facts { gap: 8px; padding: 14px 0 12px; }
@@ -309,3 +309,54 @@
 
 /* Plakaty miejsc (webp): te same spłowiałe pastele co rysowane sceny */
 :root[data-style='dolcevita'] .fm-card-scene image { filter: saturate(.5) contrast(.82) brightness(1.16) sepia(.08); }
+
+/* granice smaku i dziwne pizze: papier, tusz, cienkie linie (rysunki: borders/sprites.ts, passport/dolce.ts) */
+:root[data-style='dolcevita'] .tb { --tb-ink: #1a1a1a; --tb-muted: #5f5b55; --tb-paper: #fbf8f2; --tb-light: #fff; --tb-accent: #1a1a1a; --tb-rule: #dcd8d0; --tb-src: #4f6f5d; --tb-gen: #80603c; --tb-simp: #6b655b; --tb-unchk: #8f4a3a; }
+:root[data-style='dolcevita'] :is(.tb-tab, .tb-chip, .tb-card, .tb-trip, .tb-play, .tb-ro, .tb-map, .tb-sw, .tb-lg) { border-width: 1px; border-radius: 0; box-shadow: none; }
+:root[data-style='dolcevita'] .tb-tab:hover { transform: none; box-shadow: none; background: var(--lemon); }
+:root[data-style='dolcevita'] .tb-tab[aria-selected='true'] { transform: none; box-shadow: none; background: #1a1a1a; }
+:root[data-style='dolcevita'] .tb-tab[aria-selected='true'] .tb-sprites { border-radius: 0; padding: 2px 4px; }
+:root[data-style='dolcevita'] .tb-px { image-rendering: auto; }
+:root[data-style='dolcevita'] :is(.tb-panel, .tb-trip, .tb-card) :is(h2, h3), :root[data-style='dolcevita'] .tb-evi summary, :root[data-style='dolcevita'] .tb-where { font-weight: 400; }
+:root[data-style='dolcevita'] .tb-evi { border-top-width: 1px; }
+:root[data-style='dolcevita'] .tb-map { background: var(--sea); }
+:root[data-style='dolcevita'] .tb-sea { fill: var(--sea); }
+:root[data-style='dolcevita'] .tb-landshadow { fill: var(--sea-shadow); }
+:root[data-style='dolcevita'] .tb-pinbg { fill: #fffdf8; stroke: #1a1a1a; stroke-width: 0.8; }
+:root[data-style='dolcevita'] .sp { --sp-ink: #1a1a1a; --sp-muted: #5f5b55; --sp-paper: #fbf8f2; --sp-light: #fff; --sp-accent: #8f4a3a; --sp-pizza: #1a1a1a; --sp-green: #7f8c5c; --sp-ok: #4f6f5d; --sp-gen: #80603c; --sp-pixel: var(--font-ui); }
+:root[data-style='dolcevita'] :is(.sp-menu, .sp-btn, .sp-meter, .sp-stage, .sp-where) { border-width: 1px; border-radius: 0; box-shadow: none; }
+:root[data-style='dolcevita'] .sp-btn:is(:hover, :active) { box-shadow: none; background: #1a1a1a; color: #fff; }
+:root[data-style='dolcevita'] .sp :is(h1, h2, h3, .sp-nm) { font-weight: 400; }
+:root[data-style='dolcevita'] .sp-item { border-radius: 0; }
+:root[data-style='dolcevita'] .sp-item:hover { background: var(--lemon); }
+:root[data-style='dolcevita'] .sp-item[aria-current='true'] { background: #1a1a1a; }
+:root[data-style='dolcevita'] :is(.sp-shock i, .sp-bar i) { border-width: 1px; border-radius: 50%; }
+:root[data-style='dolcevita'] :is(.sp-chips button, .sp-tag) { border-width: 1px; border-radius: 0; }
+:root[data-style='dolcevita'] .sp-pizza { filter: saturate(.62) brightness(1.1); }
+:root[data-style='dolcevita'] .sp-meter b { font: 600 11px/1.3 var(--font-ui); }
+:root[data-style='dolcevita'] .sp-tower { display: none; }
+:root[data-style='dolcevita'] .sp-actor svg { shape-rendering: auto; }
+:root[data-style='dolcevita'] .sp-tourist { left: 4%; }
+:root[data-style='dolcevita'] .sp-chef { right: 4%; }
+:root[data-style='dolcevita'] .sp-bubble { bottom: auto; top: 14px; max-width: 26%; font: italic 400 15px/1.25 var(--font-display, serif); border-width: 1px; padding: 7px 10px; z-index: 1; }
+:root[data-style='dolcevita'] .sp-bubble::after { border-width: 0 1px 1px 0; bottom: -6px; }
+:root[data-style='dolcevita'] .sp-t::after { left: 10px; }
+:root[data-style='dolcevita'] .sp-c::after { right: 10px; }
+:root[data-style='dolcevita'] .xp-overlay .xp-x.xp-x.xp-x { background: #fff; color: #1a1a1a; border: 1px solid #1a1a1a; border-radius: 0; box-shadow: none; }
+:root[data-style='dolcevita'] .xp-overlay .xp-x.xp-x.xp-x:hover { background: #1a1a1a; color: #fff; }
+:root[data-style='dolcevita'] .sp-sun { display: none; }
+:root[data-style='dolcevita'] .sp-badge { flex: none; }
+:root[data-style='dolcevita'] .sp-stage { height: 230px; background: #7d2a20; image-rendering: auto; }
+:root[data-style='dolcevita'] .sp-floor { height: 14px; background: #f4efe6; border-top: 1px solid #1a1a1a; box-shadow: none; }
+:root[data-style='dolcevita'] .sp-actor { width: 116px; height: auto; bottom: 14px; }
+:root[data-style='dolcevita'] .sp-actor .statue small { color: #f4efe6; background: #7d2a20; padding: 4px 0 6px; font-size: 9px; }
+:root[data-style='dolcevita'] .sp-actor .statue small b { color: #f4efe6; font-size: 13px; }
+:root[data-style='dolcevita'] .sp-actor .statue { display: block; }
+:root[data-style='dolcevita'] .sp-t { left: calc(4% + 132px); }
+:root[data-style='dolcevita'] .sp-c { right: calc(4% + 132px); top: 92px; }
+@media (max-width: 640px) {
+  :root[data-style='dolcevita'] .sp-actor { width: 84px; }
+  :root[data-style='dolcevita'] .sp-bubble { font-size: 13px; max-width: 34%; }
+  :root[data-style='dolcevita'] .sp-t { left: calc(4% + 92px); }
+  :root[data-style='dolcevita'] .sp-c { right: calc(4% + 92px); top: 104px; }
+}

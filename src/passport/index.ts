@@ -11,9 +11,15 @@ import { dishes, dishesByRegion, regionsMeta, type DishEntry } from '../data';
 import { regionName } from '../strings';
 import { markOf, onProgressChange, toggleMark, triedAt, type Mark } from '../progress';
 import { BADGES, MACRO, RANKS, canon, completeRegions, rankFor, regionCodes, stampedRegions, triedCount, triedIn, unlocked } from './rules';
-import { avatar, badgeSprite, dishStamp, goldSeal, inkFor, regionStamp, stampDate, tiltFor } from './pixelart';
+import * as pixelart from './pixelart';
+import * as dolceart from './dolce';
+import { DOLCE } from '../theme';
 import { PIXEL_FONT } from '../pixel/engine';
 import { TRAILS, doneTrails, trailDishes, trailDone, trailTried, type Trail } from './trails';
+
+const { inkFor, stampDate, tiltFor } = pixelart;
+/** Motyw „Dolce Vita” ma pieczątki, medale i portret kreską (dolce.ts) zamiast pikseli. */
+const { avatar, badgeSprite, dishStamp, goldSeal, regionStamp } = DOLCE ? dolceart : pixelart;
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 const reduceMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -41,7 +47,7 @@ const LAYOUT = `<div class="pp">
           <canvas class="pp-emblem" width="80" height="90" aria-hidden="true"></canvas>
           <strong>Passaporto<br>del Gusto</strong>
           <span class="pp-cover-en">FOOD PASSPORT</span>
-          <span class="pp-cover-open">▶ OPEN</span>
+          <span class="pp-cover-open">${DOLCE ? 'Open' : '▶ OPEN'}</span>
         </span>
       </button>
     </div></div>
@@ -82,9 +88,31 @@ function loadGrid() {
 const hex = (c: string) => [parseInt(c.slice(1, 3), 16), parseInt(c.slice(3, 5), 16), parseInt(c.slice(5, 7), 16)];
 const BAYER = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5];
 
+const mapProj = (fc: RegionFC) => geoConicConformal().parallels([38, 46]).rotate([-12.5, 0]).fitExtent([[1, 1], [MW - 1, MH - 1]], fc);
+/** Ta sama mapa kreską tuszem (motyw „Dolce Vita”): ten sam układ co siatka, więc wskazywanie regionów działa bez zmian. */
+function drawMapInk(cv: HTMLCanvasElement, hover: string | null, mode: 'map' | 'emblem') {
+  const K = 8, fc = grid.fc!, g = cv.getContext('2d')!;
+  cv.width = MW * K; cv.height = MH * K;
+  g.scale(K, K); g.lineJoin = 'round';
+  const path = geoPath(mapProj(fc), g), gold = '#d9bd84';
+  const wants = new Set(dishes.filter((d) => markOf(d.id) === 'want').map((d) => d.region));
+  for (const f of fc.features) {
+    const code = f.properties.reg_istat_code, f0 = triedIn(code).length / Math.max(1, canon(dishesByRegion(code)).length);
+    g.beginPath(); path(f);
+    if (mode === 'map') {
+      g.fillStyle = f0 >= 1 ? '#c99f50' : f0 > 0 ? dolceart.TINT[code] ?? '#e0b3a0' : wants.has(code) ? '#f0e8d8' : '#fffdf8';
+      g.fill();
+      if (hover === code) { g.fillStyle = '#11111122'; g.fill(); }
+    }
+    g.strokeStyle = mode === 'emblem' ? gold : '#1a1a1a'; g.lineWidth = mode === 'emblem' ? 0.55 : hover === code ? 0.6 : 0.28;
+    g.stroke();
+  }
+}
+
 /** Rysuje mapę: region z pieczątką w kolorze swojego tuszu (gęstszy przy większym postępie), z listą „want” w kreskę. */
 function drawMap(cv: HTMLCanvasElement, hover: string | null, mode: 'map' | 'emblem' = 'map') {
   if (!grid.ready) return;
+  if (DOLCE) { drawMapInk(cv, hover, mode); return; }
   cv.width = MW; cv.height = MH;
   const g = cv.getContext('2d')!;
   const img = g.createImageData(MW, MH);
@@ -132,7 +160,7 @@ function holderHtml() {
   const mrz2 = `${String(n).padStart(3, '0')}<${String(total).padStart(3, '0')}<${String(stamps).padStart(2, '0')}<${regions}<<${String(badges).padStart(2, '0')}<${BADGES.length}<<GUSTO<<<<<<<<<<<<<<<<<<<<`.slice(0, 44);
   return `${head('Repubblica del Gusto', 'Passaporto · Passport')}
     <div class="pp-holder">
-      <figure class="pp-photo" title="Your 8-bit self. The hat grows with your rank."><span data-avatar="${rank.hat}"></span></figure>
+      <figure class="pp-photo" title="${DOLCE ? 'Your portrait: a cameo that changes with your rank.' : 'Your 8-bit self. The hat grows with your rank.'}"><span data-avatar="${rank.hat}"></span></figure>
       <dl class="pp-fields">
         <dt>Holder · Titolare</dt><dd>Food traveller</dd>
         <dt>Rank · Grado</dt><dd><b>${esc(rank.it)}</b> <small>${esc(rank.en)}</small></dd>
@@ -203,7 +231,7 @@ function trailHtml(t: Trail, focus?: string) {
   const all = trailDishes(t), n = trailTried(t);
   const k = TRAILS.indexOf(t);
   let i = 0;
-  const slots = t.stops.flatMap((s, si) => s.dishes.map((id) => slotHtml(dishes.find((d) => d.id === id)!, i++, k * 13 + 5, focus, String(si + 1), s.town.toUpperCase().slice(0, 10))));
+  const slots = t.stops.flatMap((s, si) => s.dishes.map((id) => slotHtml(dishes.find((d) => d.id === id)!, i++, k * 13 + 5, focus, String(si + 1), DOLCE ? s.town : s.town.toUpperCase().slice(0, 10))));
   return `${head('Itinerari · Trails', `${String(k + 1).padStart(2, '0')} / ${TRAILS.length}`)}
     <h2 class="pp-h2">${esc(t.it)} <small>${esc(t.en)} · ${esc(t.time.toLowerCase())}</small></h2>
     <div class="pp-trail-map" data-trail-map="${t.id}"><canvas width="${TW}" height="${TH}" role="img" aria-label="Route: ${esc(t.stops.map((s) => s.town).join(', '))}"></canvas>
@@ -228,6 +256,7 @@ function drawTrail(cv: HTMLCanvasElement, t: Trail) {
   x0 -= padX; x1 += padX; y0 -= padY; y1 += padY;
   const box = { type: 'MultiPoint' as const, coordinates: [[x0, y0], [x1, y1], [x0, y1], [x1, y0]] };
   const proj = geoConicConformal().parallels([38, 46]).rotate([-12.5, 0]).fitExtent([[4, 4], [TW - 4, TH - 4]], box);
+  if (DOLCE) { drawTrailInk(cv, t, fc, proj); labelTrail(cv, t, t.stops.map((s) => proj(s.at)! as [number, number])); return; }
   const off = document.createElement('canvas');
   off.width = TW; off.height = TH;
   const g = off.getContext('2d', { willReadFrequently: true })!;
@@ -277,6 +306,27 @@ function drawTrail(cv: HTMLCanvasElement, t: Trail) {
     c.fillStyle = '#2a1c12'; c.fillRect(x - 2, y - 2, 5, 5);
     c.fillStyle = done ? '#e8b64a' : '#fbf4e4'; c.fillRect(x - 1, y - 1, 3, 3);
   });
+  labelTrail(cv, t, pts);
+}
+
+/** Mapka szlaku kreską tuszem (motyw „Dolce Vita”). */
+function drawTrailInk(cv: HTMLCanvasElement, t: Trail, fc: RegionFC, proj: ReturnType<typeof geoConicConformal>) {
+  const K = 8, g = cv.getContext('2d')!;
+  cv.width = TW * K; cv.height = TH * K;
+  g.scale(K, K); g.lineJoin = g.lineCap = 'round';
+  g.fillStyle = '#dbe5e4'; g.fillRect(0, 0, TW, TH);
+  const path = geoPath(proj, g);
+  for (const f of fc.features) { g.beginPath(); path(f); g.fillStyle = '#fbf6ec'; g.fill(); g.strokeStyle = '#1a1a1a'; g.lineWidth = 0.22; g.stroke(); }
+  const pts = t.stops.map((s) => proj(s.at)! as [number, number]);
+  g.beginPath(); pts.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y)));
+  g.setLineDash([0.2, 1.5]); g.strokeStyle = '#a5503c'; g.lineWidth = 0.7; g.stroke(); g.setLineDash([]);
+  t.stops.forEach((s, i) => {
+    const done = s.dishes.length > 0 && s.dishes.every((id) => markOf(id) === 'tried');
+    g.beginPath(); g.arc(pts[i][0], pts[i][1], 1.5, 0, 7); g.fillStyle = done ? '#c99f50' : '#ffffff'; g.fill(); g.strokeStyle = '#1a1a1a'; g.lineWidth = 0.35; g.stroke();
+  });
+}
+
+function labelTrail(cv: HTMLCanvasElement, t: Trail, pts: [number, number][]) {
   // podpisy przystanków jako HTML (ostry tekst); bliskie przystanki dzielą jeden podpis
   const wrap = cv.parentElement!;
   wrap.querySelectorAll('.pp-trail-label').forEach((n) => n.remove());
@@ -545,7 +595,7 @@ export const mount: MountExplainer = (root, close, ctx) => {
   // okładka: złote godło z tej samej mapy 8-bit
   const emblem = $<HTMLCanvasElement>('.pp-emblem');
   void loadGrid().then(() => drawMap(emblem, null, 'emblem'));
-  void document.fonts?.load(PIXEL_FONT).catch(() => undefined).then(() => render());
+  if (!DOLCE) void document.fonts?.load(PIXEL_FONT).catch(() => undefined).then(() => render());
   render();
   (opened ? $<HTMLButtonElement>('.pp-close') : $<HTMLButtonElement>('.pp-cover')).focus();
 

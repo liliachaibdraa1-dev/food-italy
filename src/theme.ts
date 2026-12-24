@@ -17,12 +17,12 @@ export function pastel(hex: string) {
   if (l > 0.9 || (s < 0.14 && l > 0.8)) return '#fffdf8';
   if (s < 0.14) return l > 0.55 ? '#dcd7cc' : '#a39d92';
   const h = 60 * (hi === r ? ((g - b) / d + 6) % 6 : hi === g ? (b - r) / d + 2 : (r - g) / d + 4);
-  if (h < 18 || h > 335) return l > 0.62 ? '#e6bfb0' : l > 0.3 ? '#d49a84' : '#a9705f';
-  if (h < 38) return l > 0.78 ? '#f5ead3' : l > 0.6 ? '#e4d3b4' : l > 0.42 ? '#dcb878' : '#b3937f';
-  if (h < 62) return l > 0.78 ? '#f5ead3' : l > 0.45 ? '#eed79a' : '#b9b98c';
-  if (h < 165) return l > 0.45 ? '#bcc8a5' : '#9fae86';
-  if (h < 265) return l > 0.45 ? '#b5ccd0' : '#8fadb3';
-  return l > 0.45 ? '#c8abb8' : '#a5849a';
+  if (h < 18 || h > 335) return l > 0.62 ? '#e0b3a0' : l > 0.3 ? '#bb6a50' : '#8e3b2c';
+  if (h < 38) return l > 0.78 ? '#f1e4ca' : l > 0.6 ? '#dcc6a0' : l > 0.42 ? '#c99f50' : '#94694f';
+  if (h < 62) return l > 0.78 ? '#f1e4ca' : l > 0.45 ? '#e6c77f' : '#a5a26a';
+  if (h < 165) return l > 0.45 ? '#a3ad80' : '#7f8c5c';
+  if (h < 265) return l > 0.45 ? '#93b1bf' : '#6a8fa3';
+  return l > 0.45 ? '#b08394' : '#7d5368';
 }
 /** Winieta miejsca w gamie motywu; kreskę tuszem dokłada theme-dolcevita.css. */
 export const vignette = (svg: string) => (!DOLCE ? svg : svg.replace(/#[0-9a-f]{6}\b/gi, (h) => pastel(h)));

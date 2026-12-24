@@ -6,12 +6,12 @@ import { DOLCE } from '../../../../theme';
 /** Światło: złota godzina, słońce od zachodu (NAKLEJKI.md, zasada 4). Dzień i wieczór z próby na razie bez przełącznika. */
 export const LIGHT = { dx: 2.3, dy: 1.0, blur: 3.0, col: DOLCE ? 'rgba(70,60,45,.16)' : 'rgba(80,36,8,.42)', grade: '#ffcf8f', gradeA: 0.24 };
 /** arkusze od najniższego (NAKLEJKI.md, zasada 5) */
-const LAND = DOLCE ? ['#f7eed9', '#f0e6c8', '#e3dfbf', '#cfd3ae', '#b7c19c'] : ['#efe2bd', '#d3d39a', '#aac27f', '#86a565', '#66854f'];
+const LAND = DOLCE ? ['#f7eed9', '#f0e6c8', '#e3dfbf', '#ccc99a', '#b0b57f'] : ['#efe2bd', '#d3d39a', '#aac27f', '#86a565', '#66854f'];
 /** głębokie morze: to samo co --sea w tokens.css, żeby plansza miała morze mapy kraju */
-const [SEA_DEEP, SHALLOW] = DOLCE ? ['#bdd0d0', '#e3ecea'] : ['#2f6f86', '#7fb3b8'];
+const [SEA_DEEP, SHALLOW] = DOLCE ? ['#a9c0c9', '#dbe5e6'] : ['#2f6f86', '#7fb3b8'];
 /** dwie warstwy morza wzdłuż wybrzeża (km, kolor) i jeziora */
-const SEA_STEPS = DOLCE ? [[26, '#c6d7d6'], [12, '#d2dfde']] as const : [[26, '#3a7a8b'], [12, '#4f92a1']] as const;
-const LAKE = DOLCE ? '#a3bebf' : '#4b9ab5';
+const SEA_STEPS = DOLCE ? [[26, '#b6cad1'], [12, '#c5d5da']] as const : [[26, '#3a7a8b'], [12, '#4f92a1']] as const;
+const LAKE = DOLCE ? '#8cadba' : '#4b9ab5';
 /** kafel głębokiego morza: 36 km */
 export const SEA_TILE_KM = 36, SEA_TILE_PX = 1024;
 
@@ -203,7 +203,7 @@ export async function dioCutout(R: FlatRegion, c: HTMLCanvasElement, box: number
   x.setTransform(k, 0, 0, k, -box[0] * k, -box[1] * k);
   // region z maską: mapa kraju przycina go 6,5 km od brzegu, więc szerokie warstwy morza miałyby ostry koniec
   // woda w granicy regionu (laguna, która w ISTAT jest lądem): kryjące tło, inaczej prześwituje ląd mapy kraju
-  if (R.mask && R.geo.region) { x.fillStyle = DOLCE ? '#c6d7d6' : '#4f92a1'; x.fill(new Path2D(R.geo.region)); }
+  if (R.mask && R.geo.region) { x.fillStyle = DOLCE ? '#b6cad1' : '#4f92a1'; x.fill(new Path2D(R.geo.region)); }
   paintSea(x, k, own, !R.mask);
   if (R.geo.region) { x.save(); x.globalCompositeOperation = 'destination-out'; x.fill(nb); x.restore(); }
   for (const [i, p] of sheets.entries()) { await new Promise<void>((r) => setTimeout(r, 0)); paintSheet(x, k, p, i); }

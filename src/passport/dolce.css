@@ -1,0 +1,93 @@
+/* Paszport w motywie „Dolce Vita”: skóra, złoty filet, kremowy papier, kreska tuszem; bez pikselowych liter. */
+:root[data-style='dolcevita'] .pp { --pixel: var(--font-ui, 'Libre Franklin', sans-serif); --pp-paper: #fffdf8; --pp-paper-2: #fbf6ec; --pp-ink: #1a1a1a; --pp-muted: #6b655b; --pp-red: #8f4a3a; --pp-cover: #6a2b31; --pp-gold: #d9bd84; background: #ddd6c8; }
+:root[data-style='dolcevita'] .pp-overlay { background: #ddd6c8; }
+:root[data-style='dolcevita'] .pp-top { color: #1a1a1a; background: none; }
+:root[data-style='dolcevita'] .pp-top .pp-title :is(p, h1), :root[data-style='dolcevita'] .pp .pp-hint { color: #1a1a1a; }
+:root[data-style='dolcevita'] .pp button:focus-visible, :root[data-style='dolcevita'] .pp a:focus-visible { outline-color: #1a1a1a; }
+:root[data-style='dolcevita'] .pp-nav { border: 1px solid #1a1a1a; background: #fff; color: #1a1a1a !important; box-shadow: none; }
+:root[data-style='dolcevita'] .pp-nav:hover:not(:disabled) { background: #1a1a1a; color: #fff !important; }
+:root[data-style='dolcevita'] .pp-pages { filter: drop-shadow(0 14px 22px #5a4a3a40); }
+:root[data-style='dolcevita'] .pp-cover { background: radial-gradient(ellipse at 30% 25%, #7c383e, var(--pp-cover) 65%, #56222a); box-shadow: inset 10px 0 14px -8px #0006, 0 18px 28px #5a4a3a55; }
+:root[data-style='dolcevita'] .pp-cover-frame { border-width: 1px; outline-color: #d9bd8499; gap: 16px; }
+:root[data-style='dolcevita'] .pp-cover-top { font: 500 11px/1 'Jost', sans-serif; letter-spacing: 0.28em; }
+:root[data-style='dolcevita'] .pp-emblem { width: 175px; height: 200px; image-rendering: auto; filter: none; }
+:root[data-style='dolcevita'] .pp-cover strong { font-weight: 400; letter-spacing: 0.08em; text-shadow: none; }
+:root[data-style='dolcevita'] .pp-cover-en { font: italic 400 17px/1 var(--font-display, serif); letter-spacing: 0.04em; text-transform: lowercase; }
+:root[data-style='dolcevita'] .pp-cover-en::first-letter { text-transform: uppercase; }
+:root[data-style='dolcevita'] .pp-cover-open { font: 500 12px/1 'Jost', sans-serif; letter-spacing: 0.24em; text-transform: uppercase; padding: 11px 18px; border: 1px solid #f6ead2; animation: none; }
+:root[data-style='dolcevita'] .pp-page { background: linear-gradient(var(--pp-paper), var(--pp-paper-2)); }
+:root[data-style='dolcevita'] .pp-folio { font-size: 10px; }
+:root[data-style='dolcevita'] .pp-pg-head { font: 500 10px/1 'Jost', sans-serif; letter-spacing: 0.14em; border-bottom: 1px solid #1a1a1a; }
+:root[data-style='dolcevita'] .pp-h2 { font-weight: 400; }
+:root[data-style='dolcevita'] .pp-h2 small { font-weight: 400; text-transform: none; letter-spacing: 0; }
+:root[data-style='dolcevita'] .pp svg { display: block; width: 100%; height: auto; }
+:root[data-style='dolcevita'] .pp-photo span { display: block; }
+:root[data-style='dolcevita'] .pp-fields dt { font: 9.5px/1.3 var(--font-ui, sans-serif); margin-top: 3px; text-transform: none; }
+:root[data-style='dolcevita'] .pp-stats li { border-width: 1px; background: none; }
+:root[data-style='dolcevita'] .pp-stats b { font: 400 20px/1 var(--font-display, serif); color: #1a1a1a; }
+:root[data-style='dolcevita'] .pp-map canvas { image-rendering: auto; width: 168px; height: 192px; }
+:root[data-style='dolcevita'] .pp-close { background: #fff; border: 1px solid #1a1a1a; border-radius: 0; box-shadow: none; }
+:root[data-style='dolcevita'] .pp-legend i { border-color: #1a1a1a; }
+:root[data-style='dolcevita'] .lg-none { background: #fffdf8; }
+:root[data-style='dolcevita'] .lg-some { background: linear-gradient(90deg, #e0b3a0 50%, #a3ad80 50%); }
+:root[data-style='dolcevita'] .lg-full { background: #c99f50; }
+:root[data-style='dolcevita'] .pp-mrz { border-top: 1px solid #1a1a1a; color: #6b655b; }
+:root[data-style='dolcevita'] .pp-badge { border-width: 1px; border-radius: 0; }
+:root[data-style='dolcevita'] .pp-badge[aria-pressed='true'] { background: #fff; box-shadow: none; }
+:root[data-style='dolcevita'] .pp-badge [data-sprite] { width: 44px; }
+:root[data-style='dolcevita'] .pp-badge:not(.on) svg { opacity: 0.6; }
+:root[data-style='dolcevita'] .pp-badge small { font-size: 9px; }
+:root[data-style='dolcevita'] .pp-badge-detail { border: 1px solid #1a1a1a; background: #fff; box-shadow: none; }
+:root[data-style='dolcevita'] .pp-badge-detail .big { flex: 0 0 58px; }
+:root[data-style='dolcevita'] .pp-badge-detail { padding: 8px 12px; margin-bottom: 18px; }
+:root[data-style='dolcevita'] .pp-badge-detail p { margin-bottom: 4px; }
+:root[data-style='dolcevita'] .pp-badge-detail h3 { font-weight: 400; }
+:root[data-style='dolcevita'] .pp-meter i, :root[data-style='dolcevita'] .pp-pips i { background: #fff; border-color: #1a1a1a; }
+:root[data-style='dolcevita'] .pp-meter i { height: 6px; }
+:root[data-style='dolcevita'] .pp-pips i { width: 8px; height: 8px; border-radius: 50%; }
+:root[data-style='dolcevita'] .pp-meter i.on, :root[data-style='dolcevita'] .pp-pips i.tried { background: #1a1a1a; border-color: #1a1a1a; }
+:root[data-style='dolcevita'] .pp-pips i.want { background: #e6c77f; }
+:root[data-style='dolcevita'] .pp-visa { border: 1px solid #c9c1b1; }
+:root[data-style='dolcevita'] .pp-visa::before { font: 500 9px/1 'Jost', sans-serif; letter-spacing: 0.14em; color: #6b655b; }
+:root[data-style='dolcevita'] .pp-stamp { width: 214px; margin-top: 14px; }
+:root[data-style='dolcevita'] .pp-seal { width: 66px; filter: none; }
+:root[data-style='dolcevita'] .pp-trail-seal { width: 44px; }
+:root[data-style='dolcevita'] .pp-slot:hover { background: #f5ead380; }
+:root[data-style='dolcevita'] .pp-slot.focus { background: #f1e2ba; box-shadow: 0 0 0 1px #1a1a1a; }
+:root[data-style='dolcevita'] .pp-slot.none .pp-slot-mark { border: 1px solid #c9c1b1; }
+:root[data-style='dolcevita'] .pp-slot.none .pp-slot-mark i { font: italic 400 16px var(--font-display, serif); color: #6b655b; }
+:root[data-style='dolcevita'] .pp-slot.want .pp-slot-mark { border: 1px solid #1a1a1a; color: #1a1a1a; background: #f1e2ba; }
+:root[data-style='dolcevita'] .pp-slot-date { font-size: 8.5px; line-height: 1.15; text-align: center; }
+:root[data-style='dolcevita'] .pp-tab { font: 500 9px/1 'Jost', sans-serif !important; letter-spacing: 0.06em; background: #efe8da; color: #1a1a1a !important; border-radius: 0; box-shadow: inset 5px 0 6px -5px #0004; }
+:root[data-style='dolcevita'] .pp-tab:hover { background: #f1e2ba; }
+:root[data-style='dolcevita'] .pp-tab.stamped { background: #e0b3a0; }
+:root[data-style='dolcevita'] .pp-tab.stamped::after { border-radius: 50%; background: #1a1a1a; }
+:root[data-style='dolcevita'] .pp-tab.full { background: #c99f50; }
+:root[data-style='dolcevita'] .pp-tab[aria-current='page'] { background: var(--pp-paper); }
+:root[data-style='dolcevita'] .pp > .pp-tabs .pp-tab { border-radius: 0; font-size: 11px !important; }
+:root[data-style='dolcevita'] .pp-pop { background: #fff; border: 1px solid #1a1a1a; box-shadow: 0 10px 24px #5a4a3a40; }
+:root[data-style='dolcevita'] .pp-pop-region { font-size: 10px; }
+:root[data-style='dolcevita'] .pp-pop h3 { font-weight: 400; }
+:root[data-style='dolcevita'] .pp-pop-btns button { border-width: 1px; }
+:root[data-style='dolcevita'] .pp-pop-btns [data-mark='tried'][aria-pressed='true'] { background: #1a1a1a; border-color: #1a1a1a; }
+:root[data-style='dolcevita'] .pp-trail-row { border: 1px solid #c9c1b1; background: none; }
+:root[data-style='dolcevita'] .pp-trail-row:hover { background: #fff; box-shadow: none; }
+:root[data-style='dolcevita'] .pp-trail-row.done { border-color: #1a1a1a; background: #f1e2ba; }
+:root[data-style='dolcevita'] .pp-trail-time, :root[data-style='dolcevita'] .pp-trail-count { font: 9.5px/1.1 var(--font-ui, sans-serif); color: #6b655b; }
+:root[data-style='dolcevita'] .pp-trail-name b { font-weight: 400; font-size: 1rem; }
+:root[data-style='dolcevita'] .pp-trail-map { border-width: 1px; box-shadow: none; }
+:root[data-style='dolcevita'] .pp-trail-map canvas { image-rendering: auto; }
+:root[data-style='dolcevita'] .pp-trail-label { font: 500 9px/1 var(--font-ui, sans-serif); background: #fff; border-width: 1px; padding: 2px 3px; }
+:root[data-style='dolcevita'] .pp-trail-stops b { font: 600 10px var(--font-ui, sans-serif); color: #1a1a1a; }
+
+:root[data-style='dolcevita'] .pp-photo { width: 84px; height: auto; border: 0; box-shadow: none; background: none; margin: 0; }
+:root[data-style='dolcevita'] .statue .cameo { display: block; box-sizing: border-box; width: 100%; aspect-ratio: 5 / 6; border: 4px solid #b08d4a; outline: 1px solid #6f5423; outline-offset: -1px; }
+:root[data-style='dolcevita'] .statue small { display: block; padding-top: 4px; text-align: center; font: 7.5px/1.3 var(--font-ui, sans-serif); color: #5f5b55; }
+:root[data-style='dolcevita'] .statue small b { display: block; font: italic 400 11px/1.2 var(--font-display, serif); color: #7d2a20; }
+
+/* szlaki mieszczą się na stronie: licznik obok czasu, mniejsza mapka i krążki */
+:root[data-style='dolcevita'] .pp-trail-row { position: relative; }
+:root[data-style='dolcevita'] .pp-trail-count { position: absolute; top: 5px; right: 8px; margin: 0; }
+:root[data-style='dolcevita'] .pp-trail-row .pp-pips { margin-top: auto; }
+:root[data-style='dolcevita'] .pp-trail-map { width: 78%; margin-inline: auto; }
+:root[data-style='dolcevita'] .pp-trail-dishes .pp-slot-mark { width: 42px; height: 42px; }

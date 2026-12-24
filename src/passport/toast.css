@@ -23,3 +23,10 @@
 .ql.pp-link b { font: 600 12px/1 var(--font-ui); color: #f6ead2; }
 .progress-box .pp-link { margin-top: 8px; align-self: flex-start; }
 .mark-row .pp-link { padding: 3px 8px; font-size: 12px; }
+
+/* motyw „Dolce Vita” */
+:root[data-style='dolcevita'] .pp-toast { background: #fff; color: #1a1a1a; border: 1px solid #1a1a1a; box-shadow: 0 10px 28px #0002; }
+:root[data-style='dolcevita'] .pp-toast b { font: 400 1.05rem/1.1 var(--font-display, serif); color: #1a1a1a; }
+:root[data-style='dolcevita'] .pp-toast small, :root[data-style='dolcevita'] .pp-toast-x { color: #5f5b55; }
+:root[data-style='dolcevita'] .pp-toast-ink { border: 1px solid #1a1a1a; color: #1a1a1a; background: #f1e2ba; }
+:root[data-style='dolcevita'] .pp-toast-open, :root[data-style='dolcevita'] .pp-toast-open:hover { background: #1a1a1a; color: #fff; }
