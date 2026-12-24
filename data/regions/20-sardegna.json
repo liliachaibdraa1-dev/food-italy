@@ -34,6 +34,11 @@
         "en": "Pasta parcels filled with potato, pecorino and mint, sealed with a decorative wheat-ear braid.",
         "pl": "Pierogi z nadzieniem z ziemniaków, sera pecorino i mięty, zamykane ozdobnym „kłosem”."
       },
+      "guide": {
+        "special": "They are from Ogliastra, in the east of the island. They are closed by hand like an ear of wheat, and no machine does it as well.",
+        "history": "They were made for special days. The name \"Culurgionis d'Ogliastra\" has had PGI protection since 2015.",
+        "good": "The closing is regular and tight, so nothing leaks out. The filling is soft and smells of mint and pecorino."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Culurgiones"
       ]
@@ -62,6 +67,11 @@
       "description": {
         "en": "Suckling pig roasted slowly on a spit beside a fire of myrtle wood.",
         "pl": "Prosię pieczone powoli na rożnie przy ogniu z drewna z mirtem."
+      },
+      "guide": {
+        "special": "It is cooked slowly for hours over the scented wood of the Sardinian scrub, then laid on myrtle branches.",
+        "history": "Some say it came with Spanish rule. Shepherds ate it only at Easter, since a pig was too precious. An older method cooks it in a pit under the ground, a carraxiu.",
+        "good": "The piglet is of 6 or 7 kg at most. The skin is thin and crisp like glass, and the meat is white and melting."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Porceddu"
@@ -94,6 +104,11 @@
         "en": "A very thin, crisp shepherds' flatbread from Barbagia that keeps for months.",
         "pl": "Bardzo cienki, chrupiący, długo trwały chleb pasterski z Barbagii."
       },
+      "guide": {
+        "special": "It is so thin that it is also called \"music paper\". It is baked, split into two sheets and baked again.",
+        "history": "Shepherds carried it because it keeps for months. Rich families ate it made of durum wheat and poorer ones of barley.",
+        "good": "It is dry, crisp and lightly golden, with bubbles. With oil and salt it becomes pane guttiau."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Pane_carasau"
       ]
@@ -119,6 +134,11 @@
       "description": {
         "en": "A fried pastry filled with cheese and lemon zest, drizzled with hot honey.",
         "pl": "Smażony pieróg z serem i skórką cytryny, polany gorącym miodem."
+      },
+      "guide": {
+        "special": "Fresh, slightly sour sheep's cheese melts inside the dough, and bitter honey is poured over it.",
+        "history": "It was once a main dish and not a dessert. Some thought the name was Spanish, but it is also linked to an old word for barley.",
+        "good": "It is served very hot, so that the cheese pulls in strings. The dough is thin with small bubbles."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Seada"
@@ -150,6 +170,11 @@
       "description": {
         "en": "Small ridged semolina pasta flavoured with saffron, served with a sausage and tomato sauce and pecorino."
       },
+      "guide": {
+        "special": "They are small and ridged, with a little saffron. The classic sauce is campidanese, with sausage and tomato.",
+        "history": "They were the dish of feasts and weddings. The ridges were made by pressing the dough against a straw basket.",
+        "good": "They are firm and hold the sauce in their ridges. The best are made only of semolina and water."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Malloreddus"
       ]
@@ -179,8 +204,14 @@
       "description": {
         "en": "Small toasted beads of semolina pasta cooked like a risotto with clams, tomato and parsley."
       },
+      "guide": {
+        "special": "The semolina is rolled by hand into small balls and toasted in the oven, which gives a taste of nuts.",
+        "history": "It is recorded in the 14th century, in the rules of the millers of Tempio Pausania, who could make it only from Monday to Friday, to leave the water for the fields.",
+        "good": "The grains are of different sizes and colours, from pale to brown. The dish is moist, like a loose risotto."
+      },
       "sources": [
-        "https://it.wikipedia.org/wiki/Fregola"
+        "https://it.wikipedia.org/wiki/Fregola",
+        "https://it.wikipedia.org/wiki/Fregula"
       ]
     },
     {
@@ -209,6 +240,11 @@
       },
       "description": {
         "en": "A raw sheep’s milk cheese from the villages of Barbagia, named after the flower carved into old wooden moulds. Its flavour turns sharp as it ages."
+      },
+      "guide": {
+        "special": "It is made with raw milk from Sardinian sheep, often by the shepherds themselves, and lightly smoked near the fire.",
+        "history": "It is very old, and is linked to the Nuragic people. Until the end of the 19th century it was the main cheese of the island. It has been a PDO since 1996 and is a Slow Food Presidium.",
+        "good": "The shape is like two cones joined together, with a dark crust. Young it is mild, and with age it is sharp and good for grating."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Fiore_Sardo"
@@ -244,6 +280,11 @@
       "description": {
         "en": "Salted and dried grey mullet roe from the Cabras lagoon, grated over pasta or sliced thin with olive oil."
       },
+      "guide": {
+        "special": "It is made from the eggs of the grey mullet of the Cabras lagoon, only salted, pressed and dried. It is finer than tuna bottarga.",
+        "history": "The master salter took care of the eggs at the end of the fishing. They were once close to waste, and are now a luxury.",
+        "good": "It is amber, firm and still a little soft. Buy it whole, not in powder, and grate it at the last moment without cooking it."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Bottarga"
       ]
@@ -273,6 +314,10 @@
       "description": {
         "en": "Despite the name, not a soup but a bake of stale bread soaked in mutton broth and layered with cow’s milk cheese, sometimes with aged pecorino."
       },
+      "guide": {
+        "special": "It is from Gallura, in the north of Sardinia, and is also called suppa cuata, \"hidden soup\".",
+        "good": "It is golden on top, soft and moist inside. The layers of bread have soaked up all the broth, with a light smell of mint or spices."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Zuppa_gallurese"
       ]
@@ -301,8 +346,41 @@
       "description": {
         "en": "Small star-shaped pastries filled with ricotta or fresh cheese and scented with saffron and orange, made for Easter."
       },
+      "guide": {
+        "special": "They look like small suns. Saffron and orange give the colour and the scent.",
+        "history": "They are made for Easter, when the ricotta is best. In the centre and north there is a similar cake with cheese, the casadina.",
+        "good": "The filling is puffed and soft, not very sweet, and the shell is thin and crisp."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Pardulas"
+      ]
+    },
+    {
+      "id": "pecorino-sardo",
+      "scene": "age",
+      "name": {
+        "it": "Pecorino sardo",
+        "en": "Sardinian pecorino"
+      },
+      "category": "formaggio",
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "A sheep's milk cheese of Sardinia, sold young and sweet (dolce) or aged and stronger (maturo)."
+      },
+      "guide": {
+        "ingredients": [
+          "sheep's milk",
+          "rennet",
+          "salt"
+        ],
+        "special": "It is made only with milk from flocks raised in Sardinia, on pastures full of wild plants.",
+        "history": "Sheep farming here goes back to the Nuragic people, who left small bronze figures of shepherds. The first precise notes on the cheese date from the end of the 18th century.",
+        "good": "The dolce is ready in one or two months, white, soft and mild. The maturo ages for more than two months, and is firmer and slightly sharp."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Pecorino_sardo"
       ]
     }
   ]

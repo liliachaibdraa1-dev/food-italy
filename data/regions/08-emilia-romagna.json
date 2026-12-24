@@ -40,6 +40,11 @@
         "en": "Hard cow's milk cheese aged for at least 12 months. The production area covers Parma, Reggio Emilia, Modena, part of Bologna and part of Mantua in Lombardy.",
         "pl": "Twardy ser z krowiego mleka dojrzewający co najmniej 12 miesięcy. Strefa produkcji obejmuje prowincje Parma, Reggio Emilia, Modena, część Bolonii (oraz część Mantui w Lombardii)."
       },
+      "guide": {
+        "special": "It is made only with raw milk, rennet and salt, with no additives, in a small area between Parma and Bologna and around Mantua.",
+        "history": "It was born in the 12th century near the Benedictine and Cistercian abbeys of Parma and Reggio, which had cattle and the first dairies. By the 13th or 14th century it was already much like today's.",
+        "good": "The dotted name on the rind is the proof. It ages at least 12 months; at 24 or more it is grainy, with small white crystals."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Parmigiano_Reggiano"
       ]
@@ -74,6 +79,11 @@
         "en": "Cured ham salted only with sea salt and aged in the hills around Parma.",
         "pl": "Szynka surowa solona wyłącznie solą morską i dojrzewająca na wzgórzach wokół Parmy."
       },
+      "guide": {
+        "special": "It is made only south of the Via Emilia, in the hills between the Enza and Stirone rivers, up to 900 m. Dry air and sea salt do the work.",
+        "history": "By the end of the Middle Ages Parma had its own guild of pork curers, the Arte dei Lardaroli. It has had PDO protection since 1996.",
+        "good": "Look for the five-pointed ducal crown branded on the skin. The meat is pink, soft and sweet, with white fat. Do not remove it: it carries the flavour."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Prosciutto_di_Parma"
       ]
@@ -105,6 +115,11 @@
         "en": "Small meat-filled pasta traditionally served in broth (in brodo). Their home is Bologna and Modena.",
         "pl": "Małe pierożki z nadzieniem mięsnym, tradycyjnie podawane w rosole (in brodo). Ich ojczyzną są Bolonia i Modena."
       },
+      "guide": {
+        "special": "They are the great Christmas dish of Bologna and Modena, always served in meat broth.",
+        "history": "Texts from French abbeys mention small \"turtellos\" as early as the 12th century. In 1708 the monks of San Michele in Bosco, in Bologna, had tortellini soup at Christmas. A legend says they copy the navel of Venus.",
+        "good": "They are very small, closed by hand, with thin egg pasta. A clear capon or beef broth is the test of a good kitchen."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Tortellini"
       ]
@@ -135,6 +150,11 @@
       "description": {
         "en": "Ribbons of fresh egg pasta with a slow-cooked meat sauce, the real \"bolognese\".",
         "pl": "Wstążki świeżego makaronu jajecznego z długo duszonym sosem mięsnym — prawdziwa „bolognese”."
+      },
+      "guide": {
+        "special": "In Bologna ragù goes with tagliatelle, never with spaghetti: the wide, rough egg pasta holds the meat.",
+        "history": "Artusi's recipe of 1891 did not yet use tomato. In October 1982 the Italian Academy of Cuisine registered the recipe at the Bologna Chamber of Commerce.",
+        "good": "The sauce is thick and brown rather than red, and cooks for a long time. The pasta is fresh and slightly rough."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Ragù_bolognese"
@@ -170,6 +190,11 @@
         "en": "A dense vinegar made from cooked grape must, aged for years in a series of barrels of different woods.",
         "pl": "Gęsty ocet z gotowanego moszczu winogronowego, dojrzewający latami w szeregu beczek z różnych gatunków drewna."
       },
+      "guide": {
+        "special": "It is not a wine vinegar with added colour: it is cooked grape must and nothing else, aged in a set of small barrels in Modena and Reggio Emilia.",
+        "history": "The Romans already boiled grape must into sweet syrups such as saba. The later history is poorly documented. PDO protection came in 2000.",
+        "good": "It ages at least 12 years. Look for the word \"tradizionale\" and PDO, in its small numbered bottle. Ordinary \"balsamic vinegar of Modena\" is another product. Use a few drops, uncooked."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Aceto_Balsamico_Tradizionale"
       ]
@@ -204,6 +229,11 @@
         "en": "A thin flatbread cooked on a griddle (testo) and folded around a filling, for example squacquerone cheese and rocket.",
         "pl": "Cienki placek pieczony na płycie (testo), składany z nadzieniem — np. squacquerone i rukolą."
       },
+      "guide": {
+        "special": "The poet Giovanni Pascoli called it \"the national food of the people of Romagna\". It is sold hot at roadside kiosks.",
+        "history": "The Romans already ate thin unleavened breads cooked on stone or clay. Here it was baked on clay plates made by the craftsmen of Montetiffi.",
+        "good": "It should have brown spots, never black, and be cooked in front of you. The PGI label also covers packed industrial piadina, and many kiosk owners do not agree with it."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Piadina_romagnola"
       ]
@@ -235,6 +265,11 @@
       "description": {
         "en": "A large, finely ground cooked pork sausage studded with cubes of fat, sometimes with pistachios."
       },
+      "guide": {
+        "special": "Bologna is so linked to it that in many countries it is simply called \"bologna\". It is pure pork, cooked slowly in dry air.",
+        "history": "The origin of the name is debated: perhaps from myrtle, used to flavour a Roman sausage. Edicts of 1661 and 1720 already protected the recipe in Bologna.",
+        "good": "The slice is pink, smooth and scented, with white cubes of throat fat. It should be cut very thin. Look for the PGI mark."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Mortadella_Bologna",
         "https://www.mortadellabologna.com"
@@ -263,6 +298,11 @@
       },
       "description": {
         "en": "Layers of green spinach egg pasta, ragù and béchamel with Parmigiano, baked until golden."
+      },
+      "guide": {
+        "special": "Bologna's version has green spinach pasta, ragù and béchamel. There is no mozzarella or ricotta, as in the south.",
+        "history": "The Romans had a dish of layers called lagana. The word \"lasagne\" is first found in Bologna, in 1282, in verses copied by notaries.",
+        "good": "There are many thin layers and not much sauce between them. The edges are crisp, and it is left to rest before cutting."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Lasagne_al_forno"
@@ -300,6 +340,11 @@
       "description": {
         "en": "The heart of the pork thigh, cured in a pig's bladder and aged in the damp, foggy lowlands along the Po."
       },
+      "guide": {
+        "special": "It is made from the best part of the ham, without the bone, and it needs the fog and damp cellars of the plain along the Po.",
+        "history": "It is mentioned for the first time in 1735 and has had PDO protection since 1996. Italians call it the \"king of cured meats\".",
+        "good": "It is pear-shaped and tied with string that hangs loose after ageing. The slice is red, soft and scented. Production is limited, so it is expensive."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Culatello_di_Zibello"
       ]
@@ -332,8 +377,44 @@
       "description": {
         "en": "Large filled pasta with a sweet pumpkin and Parmigiano filling, served with butter and sage or meat sauce."
       },
+      "guide": {
+        "special": "They are the speciality of Ferrara, made with the long violina pumpkin, and have PGI protection.",
+        "history": "The recipe appears in 1584 in the book of Giovan Battista Rossetti, steward at the court of the Este family. The name recalls the peasants' straw hat.",
+        "good": "The filling is only pumpkin, cheese and nutmeg, without the amaretti used in Mantua. Each piece is about 7 cm wide."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Cappellacci_di_zucca"
+      ]
+    },
+    {
+      "id": "coppa-piacentina",
+      "scene": "slice",
+      "name": {
+        "it": "Coppa piacentina",
+        "en": "Piacenza cured pork neck"
+      },
+      "category": "salume",
+      "provinces": [
+        "PC"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "Pork neck cured with salt and light spices, tied and aged for at least six months in the hills of Piacenza."
+      },
+      "guide": {
+        "ingredients": [
+          "pork neck",
+          "salt",
+          "pepper",
+          "spices"
+        ],
+        "special": "Its character is sweetness: little salt and few spices, so that the scent of the aged meat comes first.",
+        "good": "It ages at least six months. That is much longer than the coppa of Parma, which needs only 60 days. The slice is red with pinkish-white veins of fat."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Coppa_piacentina"
       ]
     }
   ]

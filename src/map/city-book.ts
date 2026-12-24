@@ -3,6 +3,8 @@
 // Dane i sceny te same co w dużej karcie miejsca (regions/flat/card.ts); danie rozkłada się na książce jak na karcie (B-255).
 // Historia: każda strona i każde danie to wpis z tym samym adresem i znacznikiem fmBook, więc „wstecz” cofa strony, a na
 // końcu zamyka książkę. Bez zmiany adresu nie ma hashchange, a swoje popstate książka zatrzymuje, więc router nic nie robi.
+import { aboutHtml } from '../dish-about';
+import { DOLCE, soften, vignette } from '../theme';
 import '../explainers/capitals/regions/flat/flat.css';
 import './city-book.css';
 import { isPhone } from '../bottom-sheet';
@@ -48,12 +50,12 @@ export function openCityBook(R: FlatRegion, tags: (TagInfo | null)[], shown?: (o
   /* ---------- strony ---------- */
   // rysunek miasta: winieta z mapy na arkuszach pop-upu (tło jak w sceneVignette, art.ts)
   const cityScene = () => `<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${esc(city)}"><g class="vig scene">
-    <g data-layer="0"><rect width="320" height="200" fill="#e9dcc0"/></g><g data-layer="1"><path fill="#dcd59c" d="M0 150c60-8 120-6 180-4s100-6 140-2v56H0z"/></g>
-    <g data-layer="3"><g transform="translate(70 14) scale(1.8)">${stillVig(R.vig[R.cityVig])}</g></g></g></svg>`;
-  const scene = (i: number) => { const own = i >= 0 && R.scenes?.[places[i].t.id]; return own ? stillVig(own(`cb${++uid}`)) : cityScene(); };
+    <g data-layer="0"><rect width="320" height="200" fill="${DOLCE ? '#dfe8e6' : '#e9dcc0'}"/></g><g data-layer="1"><path fill="${DOLCE ? '#e3dfbf' : '#dcd59c'}" d="M0 150c60-8 120-6 180-4s100-6 140-2v56H0z"/></g>
+    <g data-layer="3"><g class="vig" transform="translate(70 14) scale(1.8)">${stillVig(vignette(R.vig[R.cityVig]))}</g></g></g></svg>`;
+  const scene = (i: number) => { const own = i >= 0 && R.scenes?.[places[i].t.id]; return own ? stillVig(soften(own(`cb${++uid}`))) : cityScene(); };
   // miniatura bez cieni z filtrów: przy tej wielkości ich nie widać, a liczenie sześciu scen zatrzymywało otwarcie
   const thumb = (i: number) => scene(i).replace(/ filter="url\([^"]*"/g, '');
-  const cards = (ds: DishEntry[]) => ds.map((d) => `<div class="fm-card-dish">${dishRowsHtml([d])}</div>`).join('');
+  const cards = (ds: DishEntry[]) => ds.map((d) => `<div class="fm-card-dish">${dishRowsHtml([d])}${aboutHtml(d)}</div>`).join('');
   const total = new Set(places.flatMap((p) => p.ds)).size;
   const cityHead = `<p class="fm-card-k">${regionFlag(R.code)}Capital of ${esc(R.name)} · ${count(n, 'place', 'places')} · ${count(total, 'dish', 'dishes')}</p><h2 class="fm-cut" aria-label="${esc(city)}">${cutTitle(city)}</h2>`;
   const contents = () => `<div class="cb-toc">${places.map((p, i) => `<section class="cb-line" data-line="${i}"><button type="button" class="cb-thumb" data-page="${i}" tabindex="-1" aria-hidden="true">${thumb(i)}</button>

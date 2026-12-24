@@ -563,7 +563,7 @@ export const BARI: City = {
       ['Horace', 'In his Satires, in 37 BC, the poet wrote of the best bread in the world, which the careful traveller takes along for the rest of the journey.'],
       ['The label', 'A PDO since July 2003.']],
       src: [['Wikipedia (it): Pane di Altamura', WIKI + 'Pane_di_Altamura']] },
-    { id: 'itria', name: 'Valle d’Itria · bombette', text: 'South-east of Bari: white trulli with grey cone roofs, dry-stone walls and olive trees on red earth. A butcher with a wood oven in the wall roasts bombette on upright spits, and people eat at tables outside.', dishes: ['bombette'], more: [
+    { id: 'itria', name: 'Valle d’Itria · bombette', text: 'South-east of Bari: white trulli with grey cone roofs, dry-stone walls and olive trees on red earth. A butcher with a wood oven in the wall roasts bombette on upright spits, and people eat at tables outside.', dishes: ['bombette', 'canestrato-pugliese'], more: [
       ['What they are', 'Thin slices of pork capocollo rolled around pieces of canestrato cheese, salt and pepper into parcels 3 to 5 cm across.'],
       ['The fornello', 'The wood oven is called a “fornello”. The spit stands upright beside the fire, so the fat that drips does not burn. A butcher who cooks this way is a “macelleria con fornello”.'],
       ['Since the 1980s', 'The dish took this name in the early 1980s in Cisternino and the other towns of the Valle d’Itria. In 2022 Puglia listed it as a traditional product with Cisternino as its place of origin.'],

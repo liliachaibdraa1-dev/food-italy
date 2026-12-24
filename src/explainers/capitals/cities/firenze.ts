@@ -776,7 +776,7 @@ export const FIRENZE: City = {
       ['The roll', 'The top half of the bun is dipped in the cooking broth: that is “bagnato”. A parsley green sauce and chili oil go on top.'],
       ['Where', 'Trippai and lampredottai sell it from carts and kiosks all over town.']],
       src: [['Atlas Obscura', 'https://atlasobscura.com/foods/lampredotto-sandwich-made-with-cows-fourth-stomach'], ['MICHELIN Guide', 'https://guide.michelin.com/en/article/travel/florence-street-food-guide-4-must-try-local-bites'], ['Juls’ Kitchen', 'https://en.julskitchen.com/tuscany/lampredotto-the-florentine-street-food']] },
-    { id: 'trattoria', name: 'Trattoria', text: 'A trattoria with the grill lit and wine in the cellar. The steak is the fiorentina: a cut of Chianina beef, on the bone.', dishes: ['bistecca-fiorentina', 'ribollita', 'pappa-al-pomodoro'], more: [
+    { id: 'trattoria', name: 'Trattoria', text: 'A trattoria with the grill lit and wine in the cellar. The steak is the fiorentina: a cut of Chianina beef, on the bone.', dishes: ['bistecca-fiorentina', 'ribollita', 'pappa-al-pomodoro', 'finocchiona'], more: [
       ['Also here', 'Ribollita and pappa al pomodoro, two dishes built on stale Tuscan bread.']],
       src: [['Visit Tuscany: Chianina', 'https://www.visittuscany.com/en/flavors/chianina/'], ['Visit Tuscany: Tuscan bread', 'https://www.visittuscany.com/en/flavors/tuscan-bread-dop/']] },
     { id: 'buchetta', name: 'Buchetta del vino', text: 'A wine window: a small opening in a palace wall, sized for a flask in its straw basket. Families with vineyards sold their own wine through it, straight to the street.', more: [
@@ -784,7 +784,7 @@ export const FIRENZE: City = {
       ['How many', 'Counts for Florence run from more than 150 to about 170. There is no official list.'],
       ['Today', 'An association, Buchette del Vino, has looked after them since 2015. Some are in use again, for wine, coffee or gelato.']],
       src: [['Smithsonian Magazine', 'https://www.smithsonianmag.com/smart-news/wine-windows-florence-medieval-disease-180975517/'], ['Buchette del Vino', 'https://buchettedelvino.org/home%2520eng/who-%2526-what.html'], ['Visit Tuscany', 'https://www.visittuscany.com/en/ideas/the-wine-windows-of-florence/']] },
-    { id: 'forno', name: 'Forno · bakery', text: 'A bakery with Tuscan bread in the baskets: bread made without salt.', dishes: ['ribollita', 'pappa-al-pomodoro'], more: [
+    { id: 'forno', name: 'Forno · bakery', text: 'A bakery with Tuscan bread in the baskets: bread made without salt.', dishes: ['ribollita', 'pappa-al-pomodoro', 'cantucci'], more: [
       ['The bread', 'Pane Toscano has been a PDO since March 2016. It is raised with sourdough, and the wheat and flour come from Tuscany.'],
       ['In the pot', 'It goes hard quickly, and the stale bread is the base of ribollita, pappa al pomodoro and panzanella.'],
       ['Why no salt', 'The stories differ: Pisa cutting off or taxing the salt trade, or a salt tax in medieval Florence.']],

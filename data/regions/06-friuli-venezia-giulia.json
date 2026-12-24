@@ -27,6 +27,11 @@
         "en": "A cake of Montasio cheese fried with potatoes and onion, crisp outside and soft inside.",
         "pl": "Placek z sera Montasio smażonego z ziemniakami i cebulą — chrupiący z zewnątrz, miękki w środku."
       },
+      "guide": {
+        "special": "It is the most typical dish of Friuli and shows what a mountain region does with its cheese.",
+        "history": "A 15th-century cookbook by Maestro Martino, cook to the Patriarch of Aquileia, already describes cheese cooked in a pan in this way.",
+        "good": "The soft kind, with potatoes and onion, has a golden crust and a melting inside. It is made with Montasio or dairy cheese aged from 6 to 12 months."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Frico"
       ]
@@ -64,6 +69,11 @@
         "en": "A sweet, long-aged cured ham from the town of San Daniele del Friuli.",
         "pl": "Słodkawa, długo dojrzewająca szynka surowa z miasteczka San Daniele del Friuli."
       },
+      "guide": {
+        "special": "At San Daniele the cool air from the Alps meets the milder air from the Adriatic. The only ingredients are Italian pork, sea salt and this climate.",
+        "history": "It has been protected by an Italian law since 1970 and by a European PDO since 1996.",
+        "good": "By tradition the leg stays under salt for as many days as it weighs in kilos, then ages at least 13 months in all. The taste is sweet and delicate. The trotter is left on."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Prosciutto_di_San_Daniele"
       ]
@@ -92,6 +102,11 @@
       "description": {
         "en": "A thick soup of beans, sauerkraut and potatoes, typical of Trieste.",
         "pl": "Gęsta zupa z fasoli, kiszonej kapusty i ziemniaków, typowa dla Triestu."
+      },
+      "guide": {
+        "special": "Trieste makes it with sauerkraut, beans and potatoes: a port city's soup with the taste of Central Europe.",
+        "history": "The origin of the name is uncertain; it may come from the late Latin jutta, a thin soup. The dish is also at home across the border, on the Slovenian Karst and in Istria.",
+        "good": "It should be thick and slightly sour, and it is even better the next day."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Jota_(gastronomia)"
@@ -124,6 +139,11 @@
       "description": {
         "en": "A cow's milk mountain cheese first made by monks in the 13th century, eaten fresh or aged, and the main ingredient of frico."
       },
+      "guide": {
+        "special": "It is the cheese of the Friulian mountains and plain, and the base of frico.",
+        "history": "It is named after the Montasio massif in the Julian Alps. Today the consortium at Codroipo watches over its PDO rules.",
+        "good": "It must age at least 60 days. Fresh, it is mild with small even holes. With age it becomes yellow, crumbly and aromatic. Choose the older one for grating."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Montasio",
         "https://www.formaggiomontasio.net"
@@ -154,6 +174,11 @@
       "description": {
         "en": "Half-moon pasta from Carnia with a sweet-savoury filling that can include potato, raisins, herbs, cinnamon and chocolate, dressed with smoked ricotta and butter."
       },
+      "guide": {
+        "special": "They come from Carnia, in the Friulian Alps, and mix sweet and salty in one mouthful. Every village, almost every family, has its own filling.",
+        "history": "They were made for great feasts such as weddings. In the 1970s the local cook Gianni Cosetti brought them back to restaurant tables.",
+        "good": "The filling should be balanced, with neither sugar nor herbs on top. Smoked ricotta and melted butter are the right dressing."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Cjarsons"
       ]
@@ -181,6 +206,11 @@
       },
       "description": {
         "en": "A spiral cake of sweet dough rolled around walnuts, raisins and pine nuts, from the Natisone valleys."
+      },
+      "guide": {
+        "special": "It is the feast-day cake of the Natisone valleys, on the border with Slovenia, for Christmas, Easter and weddings. A similar Slovenian cake is called potica.",
+        "history": "A consortium has protected the name since 1990 and sets the area and the ingredients.",
+        "good": "Cut it to check: there should be a tight spiral with a lot of filling, moist with grappa. Many people pour a little more over the slice."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Gubana"
@@ -219,6 +249,11 @@
       "description": {
         "en": "A lightly beechwood-smoked cured ham from a high mountain village of German-speaking origin."
       },
+      "guide": {
+        "special": "It is made by only two producers in one mountain village, and it is lightly smoked, unlike San Daniele.",
+        "history": "Smoking came with the German-speaking people who settled the valley in the Middle Ages. The ham has PGI protection.",
+        "good": "It ages at least 10 months. The lean part is pink-red and the fat is pure white. The smoke is gentle."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Prosciutto_di_Sauris"
       ]
@@ -248,6 +283,11 @@
       "description": {
         "en": "Turnips fermented in grape pomace (brovada), grated and cooked, served with muset, a spiced pork sausage similar to cotechino."
       },
+      "guide": {
+        "special": "The turnips ferment for about a month in grape pomace left from winemaking. This is a Friulian way of keeping vegetables through the winter.",
+        "history": "The local name used to be rava garba, \"sour turnip\". Brovada has had PDO protection since 2011.",
+        "good": "Brovada is white, pink or purple and tastes sharp and sour. It cuts the richness of the muset sausage."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Brovada"
       ]
@@ -275,6 +315,11 @@
       },
       "description": {
         "en": "A spiral of puff pastry filled with walnuts, pine nuts, raisins, spices and rum, typical of Trieste at Easter."
+      },
+      "guide": {
+        "special": "It carries the taste of the Habsburg port: nuts, dried fruit, spices, chocolate and rum rolled in puff pastry.",
+        "history": "It is said to have been made for the first time in 1832 for the visit of Emperor Francis I and his wife. At Easter its ring shape recalls the crown of thorns.",
+        "good": "The pastry is thin and the filling dense and dark, rich in nuts, with a clear taste of rum and spices."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Presnitz"
@@ -305,6 +350,11 @@
       },
       "description": {
         "en": "Smoked meatballs of game or mutton rolled in cornmeal, once a way to keep meat through winter in the Val Tramontina."
+      },
+      "guide": {
+        "special": "It was invented in valleys where people had no pig casings: the minced meat was simply shaped into a ball, rolled in cornmeal and smoked.",
+        "history": "Mountain people made it to keep the meat of sheep, goats, chamois or roe deer. It could be prepared anywhere, even in huts far from a village. It now has PGI status.",
+        "good": "It is dark outside and red inside, with a clear taste of smoke. Eat it raw in thin slices, or cooked in vinegar or with polenta."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Pitina"

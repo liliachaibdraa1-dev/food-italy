@@ -15,6 +15,7 @@ import { unfilter } from '../explainers/capitals/regions/flat/unfilter';
 import { isPhone } from '../bottom-sheet';
 import { still as calm } from '../motion-off';
 import { dishes } from '../data';
+import { DOLCE } from '../theme';
 
 /** kategorie dań dla filtra: styl z main.ts (applyCats) przygasza elementy, których `data-cats` nie zawiera wybranej kategorii */
 const cats = (pucks: Puck[]) => `data-cats="${pucks.map((q) => dishes.find((d) => d.id === q.dish)?.category ?? '').join(' ')}"`;
@@ -353,7 +354,7 @@ export function createPlaceIcons(o: {
   function put(it: (typeof items)[number], x: number, y: number) {
     it.ox = x; it.oy = y;
     // karteczka lekko przekrzywiona wokół swojego środka, krążki idą za nią
-    const left = x - it.w / 2, mid = y - LH / 2, tilt = (it.p.name.length % 3) - 1.2, slope = Math.tan((tilt * Math.PI) / 180);
+    const left = x - it.w / 2, mid = y - LH / 2, tilt = DOLCE ? 0 : (it.p.name.length % 3) - 1.2, slope = Math.tan((tilt * Math.PI) / 180);
     it.icon.setAttribute('transform', `translate(${x.toFixed(1)} ${(y - LH).toFixed(1)}) scale(${scaleOf(it)})`);
     it.stem.setAttribute('d', `M0 0L${x.toFixed(1)} ${(y - 4).toFixed(1)}`);
     it.label.setAttribute('transform', `translate(${left.toFixed(1)} ${mid.toFixed(1)}) rotate(${tilt.toFixed(1)} ${(it.w / 2).toFixed(1)} 0)`);

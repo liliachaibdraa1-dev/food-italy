@@ -33,6 +33,11 @@
         "en": "A spicy, spreadable pork salume made with plenty of Calabrian chilli.",
         "pl": "Pikantna, smarowna kiełbasa wieprzowa z dużą ilością kalabryjskiej papryczki chili."
       },
+      "guide": {
+        "special": "It is the sausage you spread. It comes from Spilinga, near Tropea, and about a third of it is Calabrian chilli.",
+        "history": "It was a poor dish made with the parts of the pig that were left. The name may come from the French andouille or from Latin. Spilinga has held a feast for it every 8 August since 1975.",
+        "good": "It is bright red, soft and oily, with a light smell of smoke. It melts on hot bread or in a sauce."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/'Nduja"
       ]
@@ -69,6 +74,11 @@
         "en": "A sweet, mild red onion from the coast around Tropea, good enough to eat raw.",
         "pl": "Słodka, łagodna czerwona cebula z wybrzeża wokół Tropei, jadana nawet na surowo."
       },
+      "guide": {
+        "special": "The mild winters and the cool sandy soil by the sea make it sweet, with almost no sharpness.",
+        "history": "It is said that the Phoenicians brought it more than two thousand years ago. It has been sold widely for over a century, and now has PGI protection.",
+        "good": "It is red outside and white inside, round or long, and crunchy. Eat it raw in a salad, or as a jam with cheese."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Cipolla_rossa_di_Tropea_Calabria"
       ]
@@ -97,6 +107,11 @@
       "description": {
         "en": "Hand-rolled pasta twisted around a thin rod, from around Vibo Valentia, often served with 'nduja sauce.",
         "pl": "Ręcznie zwijany makaron (na drucie) z okolic Vibo Valentia, często z sosem z 'nduji."
+      },
+      "guide": {
+        "special": "Each piece is rolled around a thin stick, which leaves a groove for the sauce.",
+        "history": "The stick was the stem of a wild grass, the disa. The pasta is linked to Vibo Valentia and Monte Poro.",
+        "good": "They are long, curved and a little uneven. The classic sauces are goat or pork, with pecorino of Monte Poro or 'nduja."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Fileja"
@@ -132,6 +147,11 @@
       "description": {
         "en": "A stretched-curd cow's milk cheese shaped like a gourd and tied in pairs, made across southern Italy and named after the Sila plateau."
       },
+      "guide": {
+        "special": "It is the stretched cheese of the southern mountains, hung in pairs over a pole. It is a PDO shared by several southern regions.",
+        "history": "The name probably comes from the way it hangs, \"on horseback\" over a beam. It was once made with milk from Podolica cows.",
+        "good": "The crust is thin and straw yellow. Young it is sweet and melts well. Aged it becomes sharp."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Caciocavallo_silano"
       ]
@@ -159,6 +179,11 @@
       },
       "description": {
         "en": "A pressed pork salami flattened into a slightly oval shape, sweet or spicy with Calabrian chilli."
+      },
+      "guide": {
+        "special": "It is made from good cuts of pork, coarsely cut, with black pepper or Calabrian chilli, and has PDO protection.",
+        "history": "It is an old farm product. The oldest record of a soppressata in the Calabria and Lucania area is dated 1719.",
+        "good": "It is slightly flat, with pieces of lard in the red meat. In some areas the sausages are laid on linen under a weight for about a week."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Soppressata_di_Calabria"
@@ -191,6 +216,11 @@
       "description": {
         "en": "Liquorice root growing wild along the Ionian coast, boiled down into an intensely flavoured pure extract."
       },
+      "guide": {
+        "special": "The root grows wild on the Ionian coast, and Calabria is its best-known home. It has PDO protection.",
+        "history": "From the 18th century it was grown and gathered between Sibari, Crotone and Reggio, and large estates opened factories to make the extract.",
+        "good": "The pure extract is black, shiny and hard, with no sugar added: it is first bitter, then sweet. Check that liquorice is the only ingredient."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Liquirizia_di_Calabria"
       ]
@@ -218,6 +248,11 @@
       },
       "description": {
         "en": "A fragrant citrus fruit grown almost only on the coast of Reggio Calabria, used in Earl Grey tea, perfumes and local sweets."
+      },
+      "guide": {
+        "special": "It grows well almost only on a narrow strip of coast near Reggio, with mild winters and about 300 days of sun a year.",
+        "history": "In 1844 Nicola Barillà of Reggio invented a machine to press the oil from the peel, and the trade grew. The essential oil has PDO protection.",
+        "good": "It is round, and turns from green to yellow as it ripens. The scent is in the peel. The juice is sour and bitter, so it is used in small amounts."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Citrus_×_bergamia",
@@ -248,6 +283,11 @@
       },
       "description": {
         "en": "A spicy stew of veal tripe and offal with tomato and chilli, served inside a round pitta bread."
+      },
+      "guide": {
+        "special": "It is the dish of one city, Catanzaro. It is eaten in a ring of flat bread, the pitta, with the hands.",
+        "history": "From the 1800s to about 1970 it was the morning meal of builders and workers. A legend says a poor widow made it at Christmas from the scraps she was given to throw away.",
+        "good": "The pieces are small and very tender, the sauce thick, red and spicy, with oregano and bay. The bread should soak it up without breaking."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Morzello"
@@ -280,6 +320,11 @@
       },
       "description": {
         "en": "A rose-shaped pastry of thin strips of dough rolled around walnuts, raisins, honey and spices, made for weddings and Christmas."
+      },
+      "guide": {
+        "special": "It is the sweet of the Sila mountains and of San Giovanni in Fiore, shaped like a rose.",
+        "history": "A marriage contract of 1728 from San Giovanni in Fiore already mentions it: it was made for weddings. Today it is made mostly at Christmas.",
+        "good": "The dough is thin and crumbly, with oil and sweet wine. The filling is rich in walnuts and raisins, with honey but not too sweet."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Pitta_'mpigliata"
@@ -317,6 +362,11 @@
       },
       "description": {
         "en": "A ball of hazelnut and chocolate ice cream with a molten chocolate centre, dusted with cocoa, created in Pizzo in the 1950s."
+      },
+      "guide": {
+        "special": "A ball of ice cream shaped by hand, one by one, in the small seaside town of Pizzo.",
+        "history": "It was created in the 1950s by Giuseppe De Maria, \"Don Pippo\", at the Gelateria Dante. It was probably inspired by a chocolate truffle from Turin.",
+        "good": "The centre is liquid chocolate and flows when cut. The hazelnut ice cream is dense, and the cocoa bitter."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Tartufo_di_Pizzo"

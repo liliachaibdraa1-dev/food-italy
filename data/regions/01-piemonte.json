@@ -29,6 +29,11 @@
         "en": "Thin slices of poached veal served cold under a creamy sauce of tuna, capers and anchovies.",
         "pl": "Cienkie plastry gotowanej cielęciny podane na zimno z kremowym sosem z tuńczyka, kaparów i anchois."
       },
+      "guide": {
+        "special": "Piedmont is famous for its veal, and this is its great cold dish: meat and a sea-flavoured sauce made in a region with no coast, thanks to preserved tuna and anchovies.",
+        "history": "The first mentions date from the 18th century, and Lombardy, Veneto and Emilia claim it too. Tuna only appears in recipes in the second half of the 19th century. The version with mayonnaise spread from the 1950s.",
+        "good": "The veal is sliced thin and stays tender and moist. The sauce tastes of tuna, capers and anchovies without hiding the meat."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Vitello_tonnato"
       ]
@@ -60,6 +65,11 @@
       "description": {
         "en": "A hot dip of garlic, anchovies and olive oil kept warm over a flame, with raw and cooked vegetables for dipping. An autumn ritual.",
         "pl": "Gorący sos z czosnku, anchois i oliwy, podawany w naczyniu z podgrzewaczem; macza się w nim surowe i gotowane warzywa. Typowy dla jesieni."
+      },
+      "guide": {
+        "special": "A dish of southern Piedmont and of the grape harvest: everyone dips vegetables in the same warm sauce, in autumn and winter.",
+        "history": "One legend says it was made to reward the grape pickers for their work. The first detailed description of today's version was written by Roberto Sacchetti in 1875.",
+        "good": "The garlic is cooked slowly until it melts. Around Nizza Monferrato it is first left to rest in milk, which makes it milder."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Bagna_càuda"
@@ -94,6 +104,11 @@
         "en": "Tiny meat-filled pasta parcels sealed with a characteristic pinch (plin), typical of the Langhe and Monferrato.",
         "pl": "Małe pierożki z nadzieniem mięsnym, zamykane charakterystycznym „uszczypnięciem” (plin). Kojarzone z Langhe i Monferrato."
       },
+      "guide": {
+        "special": "The filling comes from roast meat, and the juices of the same roast are the classic dressing: nothing is wasted, and that is where the flavour comes from.",
+        "history": "Agnolotti began as a way to use up leftover roast, so the filling was never fixed. Popular tradition credits a cook from Monferrato called Angiolino, or Angelòt, but the origin of the name is uncertain.",
+        "good": "They are very small, with thin pasta and the visible pinch that gives them their name (plin). A light dressing of roast juices or butter is enough."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Agnolotti_piemontesi"
       ]
@@ -127,6 +142,11 @@
         "en": "The white truffle (Tuber magnatum) of the hills around Alba, sold at the famous autumn fair and shaved raw over tajarin or eggs.",
         "pl": "Biała trufla (Tuber magnatum) z okolic Alby, sprzedawana jesienią na słynnym targu; podawana na surowo, startą na tajarin lub jajka."
       },
+      "guide": {
+        "special": "It grows wild in the woods and cannot simply be farmed like a vegetable. The hills of Alba are its most famous home, although it is also found in Tuscany, Umbria, Marche, Molise and Friuli.",
+        "history": "Alba holds the oldest white truffle fair, promoted by Giacomo Morra, who made the truffle of these hills known abroad.",
+        "good": "The skin is smooth, ochre or olive yellow, and the scent is strong. It is shaved raw over mild food such as buttered noodles, risotto or a fried egg. Acid or strong flavours cover it."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Tuber_magnatum"
       ]
@@ -157,6 +177,11 @@
       "description": {
         "en": "Very thin egg noodles made with a high number of yolks, served with butter and sage, meat sauce or shaved white truffle."
       },
+      "guide": {
+        "special": "This is the noodle of the Langhe, and its richness comes from egg yolks. Its plain taste makes it the classic partner of the white truffle.",
+        "history": "Tajarin is the Piedmontese name for tagliolini. It is on the official list of traditional products of Piedmont, linked above all to the Langhe hills.",
+        "good": "The sheet of pasta is less than a millimetre thick and cut very fine. Good tajarin are deep yellow and cook in a very short time."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Tagliolini"
       ]
@@ -186,6 +211,10 @@
       "description": {
         "en": "Beef marinated and then slowly braised in Barolo wine with vegetables and spices, usually served with polenta or mashed potatoes."
       },
+      "guide": {
+        "special": "It brings together two local products: beef of the Piedmontese breed and Barolo, the great red wine of the Langhe, made from Nebbiolo grapes.",
+        "good": "Only Barolo gives the dish its name. Made with another full-bodied red it should be called beef braised in red wine. The meat should be soft enough to cut with a fork."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Brasato_al_barolo"
       ]
@@ -211,6 +240,10 @@
       },
       "description": {
         "en": "A feast of several cuts of beef, veal, tongue and cotechino boiled together and served with green sauce (bagnet verd) and other condiments."
+      },
+      "guide": {
+        "special": "Boiled meats are eaten all over the Po Valley, but the Piedmontese \"gran bollito\" is the best known, for its many cuts and the sauces served with them.",
+        "good": "The meat goes into water that is already boiling, so it keeps its flavour. For a good broth you do the opposite and start with cold water. It is traditionally a winter dish."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Bollito_misto"
@@ -248,6 +281,11 @@
       "description": {
         "en": "A crumbly, semi-hard blue-veined cheese from three mountain villages of the Valle Grana, one of Italy's oldest named cheeses."
       },
+      "guide": {
+        "special": "It can only be made in three mountain villages of the Valle Grana: Castelmagno, Pradleves and Monterosso Grana. It is a protected PDO cheese.",
+        "history": "In 1722 King Vittorio Amedeo II ordered wheels of Castelmagno to be supplied to the local lord, which shows it was already prized.",
+        "good": "The paste is crumbly, white when young and golden when aged, with only rare blue-green veins. The \"d'alpeggio\" version is made from June to September above 1,500 m and is a Slow Food Presidium."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Castelmagno_(formaggio)"
       ]
@@ -275,6 +313,11 @@
       },
       "description": {
         "en": "An upturned-boat-shaped chocolate made from cocoa and Piedmont hazelnuts, created in Turin in the 19th century."
+      },
+      "guide": {
+        "special": "Turin mixed cocoa with the hazelnuts of the Piedmont hills. The result, called gianduja, became the taste of the city.",
+        "history": "It is said that hazelnuts stretched the cocoa made scarce by Napoleon's blockade, though not everyone accepts this story. Caffarel presented the chocolate at the Turin carnival of 1865, handed out by the local mask Gianduja.",
+        "good": "The texture is soft, neither runny nor hard, and the hazelnut comes through clearly."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Gianduiotto"
@@ -305,8 +348,41 @@
       "description": {
         "en": "Long, crisp breadsticks, traditionally stretched by hand (stirati) or rolled (rubatà), said to have been invented in Turin in the 17th century."
       },
+      "guide": {
+        "special": "They were born in Turin and are almost all crust: the dough is so thin that there is no soft crumb inside.",
+        "history": "Tradition dates them to 1679, when the court baker Antonio Brunero made them for the future king Vittorio Amedeo II, a sickly child who could not digest the soft part of bread.",
+        "good": "There are two traditional shapes: the knobbly hand-rolled rubatà, 40 to 80 cm long, and the hand-stretched stirato. Small irregularities are a good sign."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Grissino"
+      ]
+    },
+    {
+      "id": "nocciola-del-piemonte",
+      "scene": "pick",
+      "name": {
+        "it": "Nocciola del Piemonte",
+        "en": "Piedmont hazelnut"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "CN"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "The round Tonda Gentile hazelnut of the Langhe hills, the base of gianduja chocolate and hazelnut cake."
+      },
+      "guide": {
+        "ingredients": [
+          "hazelnuts"
+        ],
+        "special": "It grows on the hills of the Langhe, Asti and Alessandria, and gives gianduja its taste. Many consider it the best hazelnut in the world.",
+        "good": "It is round, with a delicate taste. After roasting, the thin skin comes off easily, so it is never bitter."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Nocciola_del_Piemonte"
       ]
     }
   ]

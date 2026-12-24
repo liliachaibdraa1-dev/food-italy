@@ -33,6 +33,11 @@
         "en": "A sauce of basil, pine nuts, garlic, olive oil and cheese, traditionally pounded in a mortar and served with trofie or trenette.",
         "pl": "Sos z bazylii, orzeszków pinii, czosnku, oliwy i sera, tradycyjnie ucierany w moździerzu; podawany m.in. z trofie."
       },
+      "guide": {
+        "special": "The secret is the young Genoese basil, which is mild and has no taste of mint. It is protected by a PDO. The sauce is never cooked.",
+        "history": "In old country kitchens it was probably made only with pecorino, since Parmesan was rare on poor Ligurian tables.",
+        "good": "The colour is bright green and the taste is fresh. The cheeses are Parmigiano and Sardinian pecorino (Fiore Sardo). Pesto that is dark or heated has lost its scent."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Pesto_alla_genovese"
       ]
@@ -69,6 +74,11 @@
         "en": "Two paper-thin sheets of dough filled with fresh stracchino cheese and baked in a very hot oven.",
         "pl": "Bardzo cienkie ciasto przełożone świeżym serem stracchino, pieczone w wysokiej temperaturze."
       },
+      "guide": {
+        "special": "There is no yeast: two sheets of dough thin enough to see through, with melting fresh cheese between them.",
+        "history": "It is found in writings from the 19th century. The makers of Recco formed a consortium in 1994 and won PGI status in 2015. The town holds a focaccia festival every May.",
+        "good": "It should be very thin, blistered and golden on top, with liquid cheese inside. Eat it as soon as it leaves the oven."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Focaccia_con_il_formaggio"
       ]
@@ -96,8 +106,14 @@
         "en": "A thin chickpea-flour pancake made with water and olive oil, baked in a copper pan in a wood-fired oven.",
         "pl": "Cienki placek z mąki z ciecierzycy, wody i oliwy, pieczony w miedzianej blasze w piecu opalanym drewnem."
       },
+      "guide": {
+        "special": "Only chickpea flour, water, salt and oil, cooked in a wide pan in a very hot wood oven.",
+        "history": "A decree of the Republic of Genoa already regulated it in 1447, banning poor-quality oil. A popular story says it was born by accident on Genoese galleys, when chickpea flour, oil and sea water were mixed in a storm.",
+        "good": "It is thin, golden and crisp on top, and soft underneath. It is eaten hot, with pepper."
+      },
       "sources": [
-        "https://it.wikipedia.org/wiki/Farinata"
+        "https://it.wikipedia.org/wiki/Farinata",
+        "https://it.wikipedia.org/wiki/Farinata_di_ceci"
       ]
     },
     {
@@ -124,6 +140,11 @@
       },
       "description": {
         "en": "A soft, dimpled flatbread glistening with olive oil and brine, eaten in Genoa at any time, even dipped in cappuccino for breakfast."
+      },
+      "guide": {
+        "special": "In Genoa it is eaten at any time of day, even at breakfast. The small hollows made with the fingers hold the oil and salt.",
+        "history": "It was once made without yeast. Around the port it was cooked in the sciamadde, street friers with a wood oven named after the flame.",
+        "good": "It is about two centimetres high, soft inside and shiny with olive oil. The bottom should be crisp. Eat it the same day."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Focaccia_genovese"
@@ -154,6 +175,11 @@
       "description": {
         "en": "Triangular filled pasta stuffed with wild herbs (preboggion) and ricotta, served with a creamy walnut sauce."
       },
+      "guide": {
+        "special": "The filling is preboggion, a mix of wild herbs from the Ligurian hills, and the sauce is made of walnuts, not tomato.",
+        "history": "The name comes from pansa, \"belly\", because of their round shape. The Touring Club guide of 1931 already mentions them at Rapallo with walnut sauce.",
+        "good": "The herbs should be balanced, the bitter ones softened by the mild. The walnut sauce is creamy and pale."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Pansoti"
       ]
@@ -182,6 +208,11 @@
       },
       "description": {
         "en": "A pocket of veal breast stuffed with offal, eggs, peas, cheese and herbs, poached and served cold in slices."
+      },
+      "guide": {
+        "special": "It turns a cheap cut, veal breast, into a dish for special occasions. Each family has its own filling.",
+        "history": "It began as a poor dish made with leftovers, and became refined thanks to the patient work of the women of the house.",
+        "good": "The slice is firm and shows a mosaic of egg, peas and herbs. It is pricked with a needle while cooking so that it does not burst."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Cima_alla_genovese"
@@ -212,6 +243,11 @@
       "description": {
         "en": "A savoury Easter pie of many thin pastry layers filled with chard, curd cheese and whole eggs."
       },
+      "guide": {
+        "special": "It uses everything the Ligurian garden gives at Easter: greens, marjoram, spring onions and eggs.",
+        "history": "The writer Ortensio Lando mentions it in the 16th century. Legend says that cooks laid 33 sheets of dough, one for each year of Christ's life. A recipe from the 1800s asks for 27.",
+        "good": "The sheets are very thin and separate, and whole eggs appear in the slice. The curd cheese (prescinsêua) gives a light sourness."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Torta_pasqualina"
       ]
@@ -238,6 +274,11 @@
       },
       "description": {
         "en": "An elaborate layered salad of fish, shellfish and vegetables on ship's biscuit, dressed with green sauce and built into a dome."
+      },
+      "guide": {
+        "special": "A fishermen's dish that became a showpiece, built up in layers like a small monument. Magro means it has no meat, for fast days.",
+        "history": "It was first made with scraps of fish and vegetables, by fishermen on their boats or by servants after banquets. In the Baroque period it became rich and decorative.",
+        "good": "The vegetables stay distinct and colourful, and the green sauce is fresh. It is eaten on Good Friday and Christmas Eve."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Cappon_magro"
@@ -268,6 +309,11 @@
       "description": {
         "en": "A thick focaccia from the Riviera di Ponente, topped with tomato, anchovies or sardines, olives, garlic and oregano."
       },
+      "guide": {
+        "special": "It is the pizza of the western Riviera, close to the pissaladière of Nice. Sanremo has given it a protected municipal label.",
+        "history": "It goes back to a bread with onion and salted anchovies. Tomato was added after it arrived from America.",
+        "good": "The base is thick and soft. The anchovies and small Taggiasca olives should be felt, without too much tomato."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Pissalandrea"
       ]
@@ -296,8 +342,38 @@
       "description": {
         "en": "A Genoese Christmas cake with raisins, pine nuts, candied fruit and fennel seeds, either tall and leavened or low and crumbly."
       },
+      "guide": {
+        "special": "It is Genoa's Christmas cake, lower and denser than panettone, full of raisins, pine nuts and candied fruit.",
+        "history": "The tall kind, with a slow natural rise, is the older one. The low, crumbly kind appeared in the late 19th century with baking powder. By tradition the youngest person brings it to the table with a sprig of laurel.",
+        "good": "It should be heavy with fruit. The tall one is soft, and the low one is like shortbread."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Pandolce"
+      ]
+    },
+    {
+      "id": "oliva-taggiasca",
+      "scene": "pick",
+      "name": {
+        "it": "Oliva taggiasca",
+        "en": "Taggiasca olive"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "IM"
+      ],
+      "description": {
+        "en": "A small, sweet olive from the western Riviera, eaten at the table and pressed into a delicate oil."
+      },
+      "guide": {
+        "ingredients": [
+          "olives"
+        ],
+        "special": "It is named after the town of Taggia and grows on the steep terraces of the province of Imperia. Its mild oil suits fish and pesto.",
+        "good": "The olive is small, brown to purple, and tastes sweet and fruity. The oil is golden yellow, with hints of almond and pine nut and very low acidity."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Oliva_taggiasca"
       ]
     }
   ]

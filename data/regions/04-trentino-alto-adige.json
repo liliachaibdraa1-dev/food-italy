@@ -30,6 +30,11 @@
         "en": "Large dumplings of stale bread, often with speck, served in broth or with melted butter.",
         "pl": "Duże knedle z czerstwego chleba, często ze speckiem, podawane w rosole lub z masłem."
       },
+      "guide": {
+        "special": "They belong to the Alpine cooking that Trentino and South Tyrol share with Austria and Bavaria. Good dumplings turn old bread into a full meal.",
+        "history": "A fresco in the chapel of Hocheppan (Appiano) castle, from about 1180, shows a woman eating dumplings: it is the oldest known image of them.",
+        "good": "They are 4 to 6 cm wide, hold together in the broth and stay soft inside. The bread should still be felt."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Canederli"
       ]
@@ -63,6 +68,11 @@
         "en": "A lightly smoked, spiced and air-dried ham typical of South Tyrol.",
         "pl": "Lekko wędzona, dojrzewająca szynka z przyprawami, typowa dla Górnej Adygi."
       },
+      "guide": {
+        "special": "It joins two ways of keeping meat: air-drying, as in the Mediterranean, and smoking, as in northern Europe. South Tyrol lies exactly between the two.",
+        "history": "It has had PGI protection since 1997. The rules cover the way it is made here, but do not require the pork to be local or Italian.",
+        "good": "The consortium checks ageing, salt, smell and the balance of fat and lean. The smoke should be light, never strong."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Speck_Alto_Adige"
       ]
@@ -90,6 +100,11 @@
       "description": {
         "en": "Thin rolled pastry filled with apples, raisins, cinnamon and pine nuts or walnuts.",
         "pl": "Cienkie ciasto zawijane z jabłkami, rodzynkami, cynamonem i orzechami."
+      },
+      "guide": {
+        "special": "Here the filling is made with the apples of the Adige and Non valleys, among the largest apple areas in Italy.",
+        "history": "Its distant ancestors are thought to be layered eastern sweets such as baklava. The recipe passed from the Ottoman to the Austrian empire and came here when the region was Austrian.",
+        "good": "The pastry is thin and the apples keep their shape. Butter is the traditional fat. Some industrial makers replace it with cheaper palm oil, which changes the taste."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Strudel"
@@ -120,6 +135,11 @@
       "description": {
         "en": "A thin, crisp rye flatbread flavoured with fennel, cumin and fenugreek, shaken (geschüttelt) into shape before baking."
       },
+      "guide": {
+        "special": "It is the bread of isolated mountain farms, made to last for months. It is eaten with speck and cheese at the afternoon snack, the Marende.",
+        "history": "In the Middle Ages farms in these valleys had to store food to get through the winter, and bread that kept well was essential. It has had PGI status since 2020.",
+        "good": "It is thin, dry and breaks with a clean snap. You should taste the rye and the spices."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Schüttelbrot"
       ]
@@ -145,6 +165,11 @@
       },
       "description": {
         "en": "Small soft egg dumplings pushed through a grater into boiling water, often made green with spinach and served with cream and speck."
+      },
+      "guide": {
+        "special": "The spinach version, green and served with speck and cream, is the one you will meet in Trentino and South Tyrol.",
+        "history": "They come from southern Germany: in Swabian dialect the name means \"little sparrows\". From there they spread to Tyrol, Alsace, Switzerland and this region.",
+        "good": "They are irregular drops, soft but not sticky, made with flour, eggs and water or milk."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Spätzle"
@@ -174,6 +199,10 @@
       },
       "description": {
         "en": "Gnocchi of stale bread and spinach or chard, dressed with melted butter, sage and grated cheese."
+      },
+      "guide": {
+        "special": "A poor dish of old bread, spinach and eggs, typical above all of Trentino. The name means \"priest-stranglers\".",
+        "good": "They are soft but keep their shape, and are dressed simply with melted butter, sage and grated cheese. Do not confuse them with strozzapreti, a twisted pasta from central Italy."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Strangolapreti"
@@ -211,6 +240,11 @@
       "description": {
         "en": "A strong-smelling washed-rind cow's milk cheese from the Val di Fassa and Val di Fiemme, whose name means \"big stinker\"."
       },
+      "guide": {
+        "special": "Its strong smell comes from washing the rind with salt water while it ages. In Ladin, the local language, it is called spretz tzaorì, \"tasty pressed cheese\".",
+        "history": "After the First World War the herders of the Val di Fassa began washing their cheeses. A small piece gave flavour to a poor meal of polenta or potatoes. It became PDO in 2013.",
+        "good": "The rind is brick red and greasy to the touch, as it should be. The taste is strong, slightly sharp, with a hint of bitterness."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Puzzone_di_Moena"
       ]
@@ -239,6 +273,11 @@
       "description": {
         "en": "A thick, fluffy pancake torn into pieces in the pan, dusted with icing sugar and served with cranberry or plum jam."
       },
+      "guide": {
+        "special": "It came with Austrian rule and stayed in the mountain huts of the Dolomites, where it is often a meal in itself.",
+        "history": "The name joins Kaiser, emperor, and Schmarrn, a mess: \"the emperor's mess\". It is known all over the former Austro-Hungarian empire and in Bavaria.",
+        "good": "It is thick, soft and golden outside, torn into pieces in the pan, and served at once with fruit jam or apple sauce."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Kaiserschmarrn"
       ]
@@ -263,6 +302,11 @@
       },
       "description": {
         "en": "A dense Christmas cake packed with dried figs, raisins, nuts and candied fruit."
+      },
+      "guide": {
+        "special": "It is the Christmas cake of Trentino and South Tyrol, and every valley has its own mix of fruit and nuts.",
+        "history": "The name may come from the German selten, \"rarely\", because it was made only once a year. It was already known in the 18th century, and a manuscript in the library of Rovereto describes it.",
+        "good": "There should be more fruit and nuts than dough. It keeps for a long time and is best cut in thin slices."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Zelten"
@@ -292,8 +336,42 @@
       "description": {
         "en": "Beef rump cured for weeks with salt, garlic, juniper and bay, served raw and thinly sliced or seared, often with beans."
       },
+      "guide": {
+        "special": "It is a speciality of southern Trentino: lean beef cured in salt and herbs, but not dried.",
+        "history": "Cookbooks by Giulia Turco Lazzari of 1904 and 1908 already include it. It received European PGI status in September 2025.",
+        "good": "It is made from the leg of cattle aged 18 to 48 months. The slice is ruby red and tender. Try it raw, or seared for a moment with beans."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Carne_salada_del_Trentino"
+      ]
+    },
+    {
+      "id": "mela-val-di-non",
+      "scene": "pick",
+      "name": {
+        "it": "Mela Val di Non",
+        "en": "Val di Non apple"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "TN"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "Apples from the mountain valleys of the Noce river: Golden Delicious, Renetta Canada and Red Delicious."
+      },
+      "guide": {
+        "ingredients": [
+          "apples"
+        ],
+        "special": "They grow in the Val di Non and Val di Sole, in Trentino. They are the apples behind the region's strudel, and have PDO protection.",
+        "history": "Village names such as Malé and Malosco come from the Latin for apple orchard. In 1739 a noble family in Vienna wrote to ask for a basket of the valley's apples.",
+        "good": "They are firm, crisp and juicy, with a balance of sweet and sour. The Renetta, rough and slightly tart, is the best one for cooking."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Mela_Val_di_Non"
       ]
     }
   ]

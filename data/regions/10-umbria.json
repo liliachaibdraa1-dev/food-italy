@@ -33,6 +33,10 @@
         "en": "Simple flour-and-water pasta served with black truffle from around Norcia and Spoleto.",
         "pl": "Prosty makaron z mąki i wody, podawany z czarną truflą z okolic Norcii i Spoleto."
       },
+      "guide": {
+        "special": "A poor pasta without eggs meets the richest product of the Umbrian woods, the black truffle.",
+        "good": "The pasta is thicker than tagliolini and cut square, about 2 mm thick. The truffle is warmed gently in oil, never fried."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Strangozzi"
       ]
@@ -68,6 +72,10 @@
       "description": {
         "en": "Small, fragrant lentils grown on the Castelluccio plateau. They need no soaking.",
         "pl": "Drobna, aromatyczna soczewica uprawiana na płaskowyżu Castelluccio, nie wymaga moczenia."
+      },
+      "guide": {
+        "special": "They grow at about 1,400 m on the plain below Castelluccio di Norcia, in the Sibillini mountains, and have PGI protection.",
+        "good": "They are tiny, of mixed colours, with a thin skin. They need no soaking, cook quickly and stay whole."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Lenticchia_di_Castelluccio_di_Norcia"
@@ -106,6 +114,11 @@
         "en": "A boldly flavoured cured ham from the town famous for its butchery tradition (norcineria).",
         "pl": "Szynka surowa o wyrazistym smaku, z miasta słynącego z tradycji rzeźnickiej (norcineria)."
       },
+      "guide": {
+        "special": "Only five mountain communes around Norcia may make it, above 500 m, where the dry air is part of the recipe.",
+        "history": "Norcia was so famous for its pork that in Italian a pork butcher is still called a norcino. The ham has had PGI status since 1997.",
+        "good": "It ages at least 12 months. The slice is compact, pink to red, savoury and lightly spiced."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Prosciutto_di_Norcia"
       ]
@@ -134,6 +147,11 @@
       },
       "description": {
         "en": "A flat round bread cooked on a hot griddle (testo), split and filled with cured meats, cheese or sautéed greens."
+      },
+      "guide": {
+        "special": "This is the everyday bread of Perugia. It takes its name from the testo, the round plate it is cooked on.",
+        "history": "The Romans already used a clay plate called testum for flat breads. A version with corn flour came after maize arrived from America.",
+        "good": "It is about a finger thick, with brown spots, crisp outside and soft inside. Eat it hot, filled with ham, sausage or greens."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Torta_al_testo"
@@ -164,6 +182,10 @@
       "description": {
         "en": "Wood pigeon roasted on a spit and basted with a sauce of wine, olives, capers, sage and the bird's own giblets, a speciality of Spoleto."
       },
+      "guide": {
+        "special": "Hunting wood pigeons is an old Umbrian tradition. The \"ghiotta\" is the pan under the spit where the juices fall and become the sauce.",
+        "good": "The meat is dark and lean, so it must be basted often. The sauce is strong, with wine, olives, capers and sage."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Cucina_umbra"
       ]
@@ -191,6 +213,10 @@
       },
       "description": {
         "en": "Pasta with crumbled Norcia pork sausage, cream or ricotta and, in many versions, black truffle."
+      },
+      "guide": {
+        "special": "Its heart is the sausage of Norcia, the town that gave Italian pork butchers their name.",
+        "good": "A good one tastes of fresh pork sausage first. The cream or ricotta only binds the sauce, and the black truffle is a bonus."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Cucina_umbra"
@@ -221,6 +247,11 @@
       "description": {
         "en": "A whole boned pig seasoned with wild fennel, garlic and pepper, slow-roasted and sold in sandwiches at markets and fairs. Umbria and Lazio both claim it."
       },
+      "guide": {
+        "special": "In Umbria it is flavoured with wild fennel. In the Roman area rosemary is used instead.",
+        "history": "Umbrians say it was born in Norcia, known since Roman times for its pigs. Ariccia, in Lazio, says the same of itself.",
+        "good": "The skin is crisp like glass and the meat moist. Ask for a piece of crackling in your sandwich."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Porchetta"
       ]
@@ -250,6 +281,11 @@
       "description": {
         "en": "A ring cake with candied citron, raisins, pine nuts and aniseed, made for the feast of Perugia's patron saint in January."
       },
+      "guide": {
+        "special": "It is the cake of Perugia's patron saint, Costanzo, whose feast is on 29 January.",
+        "history": "It was once made only for that day. During the feast slices are still handed out to people in the streets of the city.",
+        "good": "It is closer to a bread than a cake: soft, not very sweet, with candied citron, pine nuts, raisins and aniseed."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Torcolo_di_San_Costanzo"
       ]
@@ -277,6 +313,11 @@
       },
       "description": {
         "en": "A rolled pastry filled with apples, nuts, raisins and cinnamon, often tinted red with Alchermes, from around Foligno and Assisi."
+      },
+      "guide": {
+        "special": "It is a rolled autumn cake of the Foligno and Assisi area, made from All Saints' Day until January.",
+        "history": "Some say Austrian soldiers brought it in the 18th century, as it looks like strudel. This story is now seen as unfounded, and the cake seems to be older.",
+        "good": "The dough is very thin and the filling rich in apples and nuts. The red colour comes from Alchermes liqueur."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Rocciata"
@@ -309,6 +350,11 @@
       },
       "description": {
         "en": "Tiny multicoloured beans grown around Lake Trasimeno since Etruscan times, served simply with olive oil."
+      },
+      "guide": {
+        "special": "A tiny bean that almost disappeared and is now grown by a few farmers around the lake. It is a Slow Food Presidium.",
+        "history": "It is said to have been grown here since Etruscan times.",
+        "good": "The seeds are very small and of many colours. They have a thin skin and a buttery, delicate taste, so olive oil is enough."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Castiglione_del_Lago",

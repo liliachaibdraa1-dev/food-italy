@@ -2,6 +2,7 @@
 // do Seasons. <details>, więc działa z klawiatury bez skryptu. Bez wpisu w PLANTS ramka zostaje pusta.
 // shortcut: teksty przepisane z data/seasons/produce.json; przy większej liczbie regionów brać je z danych.
 import './region-plant.css';
+import { soften } from './theme';
 
 const G = '#6d9a4b', G2 = '#4f7a3a', G3 = '#86b060', CREAM = '#f6efcf';
 /** człon opuncji: środek, promienie, obrót i kąty owoców na górnym brzegu */
@@ -79,6 +80,6 @@ const PLANTS: Record<string, { art: () => string; id: string; name: string; it: 
 };
 export function regionPlant(code: string | null | undefined) {
   const p = code ? PLANTS[code] : undefined;
-  return p ? `<details class="region-plant"><summary aria-label="${p.name}: about this plant" title="${p.name}">${p.art()}</summary>
+  return p ? `<details class="region-plant"><summary aria-label="${p.name}: about this plant" title="${p.name}">${soften(p.art())}</summary>
     <div class="region-plant-note"><b>${p.name}</b><i>${p.it}</i><p><strong>In season:</strong> ${p.season}.</p><p>${p.text}</p><a href="${import.meta.env.BASE_URL}seasons/#product/${p.id}">See it in Seasons →</a></div></details>` : '';
 }

@@ -33,6 +33,10 @@
         "en": "A thick T-bone steak grilled over charcoal and served rare, with salt and olive oil.",
         "pl": "Gruby stek T-bone grillowany na węglu drzewnym, podawany krwisty, z solą i oliwą."
       },
+      "guide": {
+        "special": "It was first cut from the Chianina, the big white cattle of Tuscany, and it includes both the fillet and the sirloin around the T-shaped bone.",
+        "good": "The meat is brought to room temperature before cooking, and cut thick. It is charred outside and red but warm inside. It is not served well done."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Bistecca_alla_fiorentina"
       ]
@@ -59,6 +63,11 @@
       "description": {
         "en": "A thick soup of stale bread, beans, Tuscan kale (cavolo nero) and vegetables. The name means \"boiled again\".",
         "pl": "Gęsta zupa z czerstwego chleba, fasoli, jarmużu toskańskiego (cavolo nero) i warzyw — „gotowana ponownie”."
+      },
+      "guide": {
+        "special": "It is made with unsalted Tuscan bread and black cabbage, and it is cooked twice: that is the meaning of the name.",
+        "history": "Farm women cooked a large pot on Friday, a day without meat, and boiled it again on the following days. The name appears in print in 1910.",
+        "good": "The spoon should almost stand up in it. It is best the day after, with raw Tuscan olive oil on top."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Ribollita"
@@ -88,6 +97,10 @@
       "description": {
         "en": "Thick hand-rolled spaghetti from around Siena, for example with aglione, a garlicky tomato sauce.",
         "pl": "Grube, ręcznie wałkowane spaghetti z okolic Sieny, np. z sosem aglione (czosnkowo-pomidorowym)."
+      },
+      "guide": {
+        "special": "They are made only with water, flour and salt, and rolled one by one by hand. They come from the south of Siena, the Val d'Orcia and the Val di Chiana.",
+        "good": "They are thick, uneven and chewy. If they are all the same, they were made by machine. In Montalcino they are called pinci."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Pici"
@@ -121,6 +134,11 @@
         "en": "A dense, spiced cake of candied fruit, nuts and honey, known since the Middle Ages.",
         "pl": "Gęsty, korzenny placek z bakaliami, orzechami i miodem, znany od średniowiecza."
       },
+      "guide": {
+        "special": "It is the Christmas sweet of Siena, and it tastes of the spices that came along the medieval trade routes.",
+        "history": "It grew from a simple bread of flour and water, sweetened with honey and fruit. The fruit stayed damp and turned slightly sour, hence the name \"strong bread\". It has had PGI status since 2013.",
+        "good": "It is flat, dense and chewy, with a lot of almonds and candied fruit. A thin slice is enough."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Panforte"
       ]
@@ -149,6 +167,11 @@
       },
       "description": {
         "en": "A thick soup of stale Tuscan bread, ripe tomatoes, garlic, basil and olive oil, eaten hot or warm."
+      },
+      "guide": {
+        "special": "It uses stale unsalted Tuscan bread, which thickens without becoming salty.",
+        "history": "It is an old farm dish. It became known outside Tuscany in 1907 through the children's book Il giornalino di Gian Burrasca, and again in 1965 through a song by Rita Pavone.",
+        "good": "It is thick, not a liquid soup, with ripe tomatoes and good olive oil. It is eaten warm or cold."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Pappa_al_pomodoro"
@@ -179,6 +202,11 @@
       "description": {
         "en": "A sandwich of slow-cooked cow's fourth stomach, dipped in its broth and topped with green sauce and chilli. Sold from Florentine street carts."
       },
+      "guide": {
+        "special": "It is the street food of Florence, sold from kiosks all over the city and hard to find elsewhere.",
+        "history": "It is an old workers' dish that uses the part of the cow left over by the rich.",
+        "good": "It mixes two textures: the frilly gala, with a strong taste, and the softer spannocchia. The top of the bun is dipped in the broth."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Lampredotto"
       ]
@@ -207,6 +235,11 @@
       },
       "description": {
         "en": "A thick, spicy tomato stew of many kinds of fish and shellfish, served over garlic-rubbed toast."
+      },
+      "guide": {
+        "special": "Livorno mixes in one pot whatever the boats bring back. It is served with red wine, which is unusual for fish.",
+        "history": "One legend sees in it a picture of the city, a port of many peoples. Another says a lighthouse keeper invented it because he was not allowed to use the lamp oil for frying.",
+        "good": "The traditional recipe asks for thirteen kinds of fish and seafood. The sauce is thick and spicy, over toast rubbed with garlic."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Cacciucco"
@@ -240,6 +273,11 @@
       "description": {
         "en": "Twice-baked almond biscuits, traditionally dipped in Vin Santo. Prato is their best-known home."
       },
+      "guide": {
+        "special": "They are baked twice, which makes them dry and hard: they are meant to be dipped in Vin Santo.",
+        "history": "A version without almonds was known in the 16th century, and the scientist Francesco Redi mentions them in the 17th. The Tuscan cantuccini have had PGI status since 2015.",
+        "good": "The biscuit is cut on the slant and full of whole almonds with their skin. It should be crunchy, not soft."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Cantuccio"
       ]
@@ -267,6 +305,10 @@
       },
       "description": {
         "en": "A sheep's milk cheese, soft and milky when young and firm and nutty when aged."
+      },
+      "guide": {
+        "special": "It is milder than the Roman or Sardinian pecorino, with a clean taste of sheep's milk.",
+        "good": "Fresh, it is soft and sweet. Aged, it is firm and stronger, and goes well with honey or fruit jam. Each wheel that meets the PDO rules is marked, in ink when soft and by heat when aged."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Pecorino_toscano"
@@ -305,8 +347,46 @@
       "description": {
         "en": "Pork back fat cured with salt, herbs and spices in marble basins in a quarry village above Carrara."
       },
+      "guide": {
+        "special": "It ages in basins cut from the marble of Carrara, in a quarry village.",
+        "history": "Its exact origin is hard to prove. Roman soldiers received a ration of lard, and here it was the food of the quarry workers. It was one of the first Slow Food Presidia in 2000 and won PGI status in 2004.",
+        "good": "It is white with a hint of pink, moist and soft, and smells of herbs and spices. Slice it very thin on warm bread. Only the area of Carrara may use the name."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Lardo_di_Colonnata"
+      ]
+    },
+    {
+      "id": "finocchiona",
+      "scene": "slice",
+      "name": {
+        "it": "Finocchiona",
+        "en": "Tuscan fennel salami"
+      },
+      "category": "salume",
+      "provinces": [
+        "FI"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "A large, soft pork salami flavoured with fennel seeds and red wine."
+      },
+      "guide": {
+        "ingredients": [
+          "pork",
+          "fennel seeds",
+          "red wine",
+          "garlic",
+          "pepper"
+        ],
+        "special": "Fennel takes the place of pepper, which was once expensive. The plant grows wild in the Tuscan countryside.",
+        "history": "It probably goes back to the late Middle Ages or the Renaissance, and Machiavelli is said to have loved it. Dictionaries mention it from 1875. PGI since 2015.",
+        "good": "It smells clearly of fennel. The slice is wide and soft, and may crumble. A fresher, softer kind is called sbriciolona, \"the crumbly one\"."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Finocchiona"
       ]
     }
   ]

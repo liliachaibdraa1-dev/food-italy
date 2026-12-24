@@ -549,7 +549,7 @@ export const CAGLIARI: City = {
   north: [1, 0],
   // Tylko miejsca związane z jedzeniem. Castello, wieże, katedra, amfiteatr, port, saliny i Sella del Diavolo są scenografią bez tagów.
   tags: [
-    { id: 'mercato', name: 'Mercato di San Benedetto · fregola con arselle', text: 'The San Benedetto market, one of the largest fish markets in Italy. On the stalls are fish and arselle, the clams that go into Cagliari’s frègula cun còciula; beside them fregola is rolled in a big terracotta bowl.', dishes: ['fregola-con-arselle'], more: [
+    { id: 'mercato', name: 'Mercato di San Benedetto · fregola con arselle', text: 'The San Benedetto market, one of the largest fish markets in Italy. On the stalls are fish and arselle, the clams that go into Cagliari’s frègula cun còciula; beside them fregola is rolled in a big terracotta bowl.', dishes: ['fregola-con-arselle', 'pecorino-sardo'], more: [
       ['Fregola', 'Semolina pasta made by rolling the semolina in a large terracotta basin, then toasted in the oven: irregular little balls 2 to 6 mm across.'],
       ['The clams', 'In Sardinia clams are called arselle. The ones for this dish are Venerupis decussata, not the common arsella, Donax trunculus.'],
       ['Oldest record', 'The 14th-century statute of the millers of Tempio Pausania: fregola was to be made from Monday to Friday, so that the water of Saturday and Sunday could go to the fields.'],

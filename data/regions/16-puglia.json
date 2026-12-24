@@ -33,6 +33,11 @@
         "en": "\"Little ear\" pasta with slightly bitter turnip greens, garlic, anchovies and chilli. A symbol of Bari.",
         "pl": "Makaron w kształcie „uszek” z gorzkawą natką rzepy, czosnkiem, anchois i chili — symbol Bari."
       },
+      "guide": {
+        "special": "Women in the old town of Bari still make them by hand in the street, one by one, with a knife and a thumb.",
+        "history": "They seem to come from the land of Bari in the Middle Ages. A deed of the 1500s kept in the archive of San Nicola may be the oldest record of them.",
+        "good": "They are rough outside and thinner in the middle. The greens cook in the same water as the pasta, and the anchovy is melted into the oil."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Orecchiette"
       ]
@@ -67,6 +72,11 @@
       "description": {
         "en": "A pouch of mozzarella filled with stracciatella, shreds of curd in cream.",
         "pl": "Sakiewka z mozzarelli wypełniona stracciatellą (strzępkami sera w śmietanie)."
+      },
+      "guide": {
+        "special": "It comes from the Murge hills around Andria: a bag of stretched curd that hides cream and shreds of mozzarella.",
+        "history": "A dairyman of Cerignola showed a cheese of this name in 1877, but with no cream. The cream was added around 1920 by the brothers Bianchino. Burrata di Andria has had PGI status since 2016.",
+        "good": "The bag is thin, white and shiny, and the cream flows out when it is cut. Eat it the same day, at room temperature."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Burrata"
@@ -103,6 +113,11 @@
         "en": "Durum wheat semolina bread with a thick, crunchy crust and a yellow crumb.",
         "pl": "Chleb z semoliny z pszenicy twardej o grubej, chrupiącej skórce i żółtym miąższu."
       },
+      "guide": {
+        "special": "It is made with durum wheat from the Murgia hills, sourdough, salt and water. In 2003 it received European PDO protection.",
+        "history": "Farmers and shepherds took it to the fields, because it keeps for days. One oven in the town is said to have been working since 1391.",
+        "good": "The crust is at least 3 mm thick and very crunchy. The crumb is straw yellow and soft. The loaf weighs at least half a kilo."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Pane_di_Altamura"
       ]
@@ -132,6 +147,11 @@
         "en": "An oval shortcrust pastry made with lard and filled with custard.",
         "pl": "Owalne ciastko z kruchego ciasta na smalcu, wypełnione kremem budyniowym."
       },
+      "guide": {
+        "special": "This is breakfast in the Salento: a small oval pie eaten warm with coffee.",
+        "history": "Legend says it was born in the Ascalone pastry shop in Galatina from leftover dough and cream. The word is older: it is found in a letter of 1538.",
+        "good": "The shell is crumbly and golden, and the custard thick. It must be eaten warm, on the same day."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Pasticciotto"
       ]
@@ -160,6 +180,10 @@
       "description": {
         "en": "A soft focaccia made with durum wheat and potato in the dough, topped with cherry tomatoes, olives and oregano."
       },
+      "guide": {
+        "special": "Potato in the dough keeps it soft, and durum wheat gives flavour. Bari eats it in the street at any hour.",
+        "good": "The bottom is crisp and fried in olive oil, and the inside is soft. The tomatoes are crushed by hand and slightly burnt at the edges."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Focaccia_barese"
       ]
@@ -184,6 +208,11 @@
       },
       "description": {
         "en": "Crunchy ring-shaped snacks made with olive oil and white wine, often flavoured with fennel seeds or chilli. Boiled, then baked."
+      },
+      "guide": {
+        "special": "They are boiled first and then baked. This is why they are so crunchy and keep for so long.",
+        "history": "They are very old: burnt remains from the time of the Messapians were found at Oria, near Brindisi, in a sanctuary.",
+        "good": "They are light and break cleanly. The list of ingredients is short: flour, white wine, olive oil and salt."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Tarallo"
@@ -213,6 +242,10 @@
       },
       "description": {
         "en": "A baked dish (tiella) of layered rice, potatoes, mussels in their shells, tomato, onion and pecorino."
+      },
+      "guide": {
+        "special": "Land and sea in a single pan, the tiella, which gives the dish its name in Bari.",
+        "good": "Everything goes in raw and cooks together, so the rice takes up the water of the mussels. The top is golden, and each layer can still be seen."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Tiella_barese"
@@ -245,6 +278,11 @@
       "description": {
         "en": "Small rolls of pork filled with cheese, salt and pepper, grilled on skewers at the butcher-grills (fornelli) of the Valle d'Itria."
       },
+      "guide": {
+        "special": "They come from the Valle d'Itria, where the butcher cooks the meat you choose in his own oven.",
+        "history": "They appeared under this name in the early 1980s at Cisternino and nearby towns. In 2022 Puglia listed them as a traditional product and named Cisternino as their home.",
+        "good": "They cook upright next to the fire, so the fat drips without burning. They are small, juicy, with melted cheese inside."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Bombette"
       ]
@@ -273,6 +311,11 @@
       "description": {
         "en": "Small half-moon turnovers filled with tomato and mozzarella, deep-fried until golden."
       },
+      "guide": {
+        "special": "They are Bari's fried street food, made with the same dough as pizza and with a little durum wheat for crispness.",
+        "history": "They come from poor home cooking: leftover bread dough, filled and fried.",
+        "good": "They are golden, puffed and dry. The filling is tomato and mozzarella, and it is very hot: bite one corner first."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Panzerotto"
       ]
@@ -299,8 +342,43 @@
       "description": {
         "en": "A smooth purée of dried broad beans served with boiled wild chicory and a generous pour of olive oil."
       },
+      "guide": {
+        "special": "Two of the poorest things of the Puglian countryside: dried beans and wild chicory. Together they balance sweet and bitter.",
+        "good": "The purée is smooth and thick and the chicory still has a bite. The dish depends on a good raw olive oil."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Fave_bianche_e_cicorie"
+      ]
+    },
+    {
+      "id": "canestrato-pugliese",
+      "scene": "age",
+      "name": {
+        "it": "Canestrato pugliese",
+        "en": "Apulian basket cheese"
+      },
+      "category": "formaggio",
+      "provinces": [
+        "FG"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "A firm sheep's milk cheese pressed in reed baskets, which leave their pattern on the crust."
+      },
+      "guide": {
+        "ingredients": [
+          "sheep's milk",
+          "rennet",
+          "salt"
+        ],
+        "special": "It is made from the milk of the Gentile di Puglia sheep, fed mostly on fresh grass, and is named after the reed baskets woven in Puglia.",
+        "history": "It is a cheese of the great sheep walks: it was made from December to May, when the flocks came down from Abruzzo to the plain of the Tavoliere. PDO since 1996.",
+        "good": "The basket pattern shows on the crust. After one or two months it is mild. After up to a year it is sharp and good for grating on pasta."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Canestrato_pugliese"
       ]
     }
   ]

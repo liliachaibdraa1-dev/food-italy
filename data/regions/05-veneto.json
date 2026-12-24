@@ -33,6 +33,11 @@
         "en": "Fried sardines marinated in sweet-and-sour onions with vinegar, raisins and pine nuts. A Venetian classic.",
         "pl": "Smażone sardynki marynowane w słodko-kwaśnej cebuli z octem, rodzynkami i orzeszkami pinii — wenecka klasyka."
       },
+      "guide": {
+        "special": "It tastes of Venice's trade: raisins and pine nuts with the plain sardines of the Adriatic. Saor simply means \"flavour\".",
+        "history": "Venetian fishermen used sour onions to keep fried fish good on board for a long time.",
+        "good": "It must rest for at least a day before eating, so that the onions, vinegar and fish come together."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Sarde_in_saor"
       ]
@@ -64,6 +69,11 @@
         "en": "Dried cod (stockfish) slowly stewed in milk and olive oil with onion and anchovies, served with polenta.",
         "pl": "Suszony dorsz (sztokfisz) duszony długo w mleku i oliwie z cebulą i anchois, podawany z polentą."
       },
+      "guide": {
+        "special": "In Vicenza \"baccalà\" means stockfish, cod dried in the air in Norway, not salted cod. The fish cooks slowly in milk and oil until it almost melts.",
+        "history": "Dried cod from the north became part of local cooking centuries ago. A brotherhood founded at Sandrigo in 1987 protects the traditional recipe, and the town keeps links with the Lofoten Islands.",
+        "good": "It is cooked very slowly and never stirred. The sauce is thick and the fish flakes softly. Polenta goes with it."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Baccalà_alla_vicentina"
       ]
@@ -94,6 +104,11 @@
         "en": "Coffee-soaked ladyfingers layered with mascarpone cream and dusted with cocoa. Treviso is most often named as its birthplace, though Friuli disputes it.",
         "pl": "Deser z biszkoptów nasączonych kawą i kremu z mascarpone, posypany kakao. Za miejsce narodzin najczęściej uznaje się Treviso (spór o pochodzenie trwa z Friuli)."
       },
+      "guide": {
+        "special": "It is a modern dessert, with no baking: coffee, mascarpone, eggs, biscuits and cocoa.",
+        "history": "Its birthplace is disputed. In Treviso the restaurant Le Beccherie had it on the menu in 1972. In Friuli a dessert called Tirime su existed after the war. Both regions now list it as a traditional product.",
+        "good": "The cream is light and firm, the biscuits are soaked but not wet, and the cocoa is dusted on just before serving."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Tiramisù"
       ]
@@ -122,6 +137,11 @@
       },
       "description": {
         "en": "A soupy rice dish of young spring peas cooked in a broth made with their pods, once served to the Doge on St Mark's Day."
+      },
+      "guide": {
+        "special": "It is neither a risotto nor a soup, but something in between, made when the first peas arrive in spring.",
+        "history": "It belongs to the old cooking of the Venetian Republic, which carried it inland as far as Vicenza. Some see an older Byzantine influence. The traditional recipe was registered in Venice in 2013.",
+        "good": "The registered recipe uses vialone nano rice and fresh peas, without pancetta. It should be loose enough to eat with a spoon."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Risi_e_bisi"
@@ -152,6 +172,11 @@
       "description": {
         "en": "Thick wholewheat noodles in a sauce of onions slowly stewed with salted anchovies or sardines."
       },
+      "guide": {
+        "special": "The pasta is pressed through a hand-turned press, the torchio, which leaves it rough. The simple sauce of onion and anchovy sticks to it well.",
+        "history": "Bigoli come from the Padua area and are eaten all over Veneto. At Castel d'Ario, near Mantua, a bigoli feast has been held every Ash Wednesday since 1848.",
+        "good": "The pasta is thick and rough to the touch. The onions are cooked so slowly that they melt, and the anchovies disappear into them."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Bigoli"
       ]
@@ -180,6 +205,10 @@
       "description": {
         "en": "Thin strips of calf's liver quickly cooked with a large amount of slowly softened onions, served with polenta."
       },
+      "guide": {
+        "special": "Venice pairs liver with sweet white onions, and this is what makes the dish mild. It is served with white or yellow polenta.",
+        "good": "The onions cook for a long time and the liver only for a few minutes, so that it stays tender. Overcooked liver becomes hard and bitter."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Fegato_alla_veneziana"
       ]
@@ -207,6 +236,11 @@
       },
       "description": {
         "en": "A tall, star-shaped, buttery Christmas cake from Verona, dusted with icing sugar."
+      },
+      "guide": {
+        "special": "It is Verona's answer to panettone: no fruit, only butter, eggs and vanilla, in the shape of a star.",
+        "history": "It grew out of older festive breads of Verona such as the nadalin. The pastry cook Domenico Melegatti applied for a patent on 14 October 1894.",
+        "good": "The crumb is golden, fine and melting, and smells of butter. Warm it slightly before dusting it with sugar."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Pandoro"
@@ -239,6 +273,11 @@
       "description": {
         "en": "A winter chicory with long, curled crimson-and-white leaves, forced in spring water. Bitter and crunchy, eaten raw, grilled or in risotto."
       },
+      "guide": {
+        "special": "After the first frosts the plants are lifted and kept for two to three weeks in running spring water. In the dark they grow new crisp, white and red leaves.",
+        "history": "It is protected by a PGI that covers parts of the provinces of Treviso, Padua and Venice.",
+        "good": "For the late kind (tardivo), harvest may begin only after two frosts. The leaves are narrow and curled, dark red with a white rib, crunchy and pleasantly bitter."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Radicchio_rosso_di_Treviso"
       ]
@@ -270,6 +309,11 @@
       "description": {
         "en": "Cow's milk cheese from the Asiago plateau, sold fresh and mild (pressato) or aged and sharp (d'allevo)."
       },
+      "guide": {
+        "special": "It takes its name from the plateau above Vicenza where it was first made. The same cheese is sold in two very different ages.",
+        "history": "At first only the aged kind, d'allevo, was made. The name has been protected since 1955, with PDO rules since 1978.",
+        "good": "The fresh kind is white, soft and milky. The aged one is mezzano after 3 to 5 months, then vecchio and stravecchio, and it becomes grainy and sharp."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Asiago_(formaggio)",
         "https://www.asiagocheese.it"
@@ -300,8 +344,44 @@
       "description": {
         "en": "Small lagoon crabs caught right after moulting, soaked in egg and fried whole. A short spring and autumn season."
       },
+      "guide": {
+        "special": "For a few hours, when it changes its shell, the lagoon crab is completely soft and can be eaten whole.",
+        "history": "Fishing for them is an old craft of the Venetian lagoon, where fishermen learnt to recognise the crabs about to moult.",
+        "good": "They must be alive and very soft. The season is short: April and May, then October and November. Out of season they are not fresh."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Moeche_e_masanete"
+      ]
+    },
+    {
+      "id": "sopressa-vicentina",
+      "scene": "slice",
+      "name": {
+        "it": "Sopressa vicentina",
+        "en": "Vicenza salami"
+      },
+      "category": "salume",
+      "provinces": [
+        "VI"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "A large, soft pork salami from the hills and mountains around Vicenza, often served with polenta."
+      },
+      "guide": {
+        "ingredients": [
+          "pork",
+          "salt",
+          "pepper"
+        ],
+        "special": "It is made only in the province of Vicenza, between the Little Dolomites, the Asiago plateau and the Berici hills.",
+        "history": "A painting by Jacopo Bassano of 1577 shows a person about to cut a sausage very much like it. The village of Valli del Pasubio holds a feast for it every year.",
+        "good": "The slice is wide, soft and slightly grainy, with the fat well mixed into the meat. Cut it thick and eat it with grilled polenta."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Sopressa_vicentina"
       ]
     }
   ]

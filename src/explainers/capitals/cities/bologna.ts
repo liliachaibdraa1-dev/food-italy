@@ -564,7 +564,7 @@ export const BOLOGNA: City = {
   sparkle: [51, 32, 13],
   // Tylko miejsca związane z jedzeniem. San Petronio, Palazzo d'Accursio, Neptun i wieże są scenografią: bez tagów, bez opisów.
   tags: [
-    { id: 'salumeria', name: 'Salumeria · Quadrilatero', text: 'A cured-meat shop in the Quadrilatero, the old market streets beside Piazza Maggiore. Mortadella hangs next to the hams, and fresh tortellini sit on the counter.', dishes: ['mortadella-bologna', 'tortellini'], more: [
+    { id: 'salumeria', name: 'Salumeria · Quadrilatero', text: 'A cured-meat shop in the Quadrilatero, the old market streets beside Piazza Maggiore. Mortadella hangs next to the hams, and fresh tortellini sit on the counter.', dishes: ['mortadella-bologna', 'tortellini', 'coppa-piacentina'], more: [
       ['Mortadella', 'Mortadella Bologna has been a PGI since 1998 (Regulation (EC) No 1549/98). Despite the name, the production area reaches well beyond Emilia-Romagna: six more regions and the province of Trento.'],
       ['Tortellini', 'On 7 December 1974 the Dotta Confraternita del Tortellino and the Accademia Italiana della Cucina deposited the filling recipe with a notary: pork loin, prosciutto, mortadella, Parmigiano Reggiano, egg and nutmeg. It is served in capon broth.']],
       src: [['Consorzio Mortadella Bologna', 'https://mortadellabologna.com/en/mortadella-bologna/'], ['Emilia-Romagna Tourism: PGI Mortadella Bologna', 'https://emiliaromagnaturismo.it/en/food-valley/pgi-mortadella-bologna'], ['Dotta Confraternita del Tortellino', 'https://www.confraternitadeltortellino.it/en/the-registered-recipe/']] },

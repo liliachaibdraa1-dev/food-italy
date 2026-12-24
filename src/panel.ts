@@ -1,5 +1,6 @@
 import { CATEGORIES, type Category } from './categories';
 import { dishes, dishesByRegion, regionsMeta, iconFor, catVars, type DishEntry } from './data';
+import { ABOUT } from './dish-about';
 import { EXPLAINER_META, isExplainerId, type ExplainerId } from './explainers/ids';
 import { diagrams } from './explainers/menu';
 import { FAMILY_OF } from './explainers/families/members';
@@ -199,7 +200,7 @@ function guideHtml(d: DishEntry) {
   if (!g) return '';
   const part = (title: string, text?: string) => (text ? `<h3>${title}</h3><p>${esc(text)}</p>` : '');
   return `<section class="guide">${g.ingredients ? `<p class="made-with"><b>Made with</b> ${g.ingredients.map(esc).join(', ')}</p>` : ''}
-    ${part('How to order it', g.order)}${part('How to spot a good one', g.good)}${part('History', g.history)}</section>`;
+    ${part(ABOUT.special, g.special)}${part(ABOUT.history, g.history)}${part(ABOUT.good, g.good)}${part('How to order it', g.order)}</section>`;
 }
 
 /* ---------- „Place and story”: miejsce z planszy regionu i ciekawostki o daniu (src/dish-places.ts) ---------- */

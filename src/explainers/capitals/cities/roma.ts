@@ -579,7 +579,7 @@ export const ROMA: City = {
   sparkle: [18, 110, 33],
   // Tylko miejsca związane z jedzeniem. Panteon, Koloseum, św. Piotr, piramida i wyspa są scenografią: bez tagów, bez opisów.
   tags: [
-    { id: 'trattoria', name: 'Trattoria · Trastevere', text: 'A trattoria with tables on a Trastevere square, under ivy and a string of lights. The menu starts with the Roman pastas, carbonara and amatriciana, and goes on to saltimbocca.', dishes: ['carbonara', 'amatriciana', 'saltimbocca'], more: [
+    { id: 'trattoria', name: 'Trattoria · Trastevere', text: 'A trattoria with tables on a Trastevere square, under ivy and a string of lights. The menu starts with the Roman pastas, carbonara and amatriciana, and goes on to saltimbocca.', dishes: ['carbonara', 'amatriciana', 'saltimbocca', 'pasta-alla-gricia'], more: [
       ['Amatriciana', 'The sauce is named after Amatrice, a mountain town in the north-east of Lazio. “Amatriciana tradizionale” has been a Traditional Speciality Guaranteed since 2020 (Implementing Regulation (EU) 2020/395).']],
       src: [['Regulation (EU) 2020/395', 'https://eur-lex.europa.eu/eli/reg_impl/2020/395/oj']] },
     { id: 'suppli', name: 'Rosticceria · supplì', text: 'A takeaway counter frying supplì: rice croquettes with tomato and a heart of mozzarella. Pull one apart and the cheese stretches into a string like a telephone cord, hence “supplì al telefono”.', dishes: ['suppli'],
@@ -598,7 +598,7 @@ export const ROMA: City = {
     { id: 'ariccia', name: 'Ariccia · porchetta', text: 'A hill town in the Castelli Romani, reached over a high bridge across a wooded valley. In the fraschetta a whole roast pig lies on the counter, sliced to order and eaten with bread and local wine.', dishes: ['porchetta-di-ariccia'], more: [
       ['The label', 'Porchetta di Ariccia has been a PGI since 2011 (Implementing Regulation (EU) No 567/2011). It may only be made within the town of Ariccia.']],
       src: [['Regulation (EU) 567/2011', 'https://eur-lex.europa.eu/eli/reg_impl/2011/567/oj/eng'], ['ARSIAL: Porchetta di Ariccia IGP', 'https://www.arsial.it/wp-content/uploads/2025/06/PorchettaAricciaIGP.pdf']] },
-    { id: 'campagna', name: 'Campagna Romana · sheep', text: 'Sheep graze under the broken arches of an ancient aqueduct. Their milk becomes pecorino romano, and the milk-fed lambs are abbacchio.', dishes: ['pecorino-romano', 'abbacchio'], more: [
+    { id: 'campagna', name: 'Campagna Romana · sheep', text: 'Sheep graze under the broken arches of an ancient aqueduct. Their milk becomes pecorino romano, and the milk-fed lambs are abbacchio.', dishes: ['pecorino-romano', 'abbacchio', 'ricotta-romana'], more: [
       ['The cheese', 'Pecorino Romano has been a PDO since 1996 (Regulation (EC) No 1107/96). Despite the name, the area covers all of Sardinia as well as Lazio and the province of Grosseto.'],
       ['The lamb', 'Abbacchio Romano has been a PGI since 2009 (Regulation (EC) No 507/2009): lambs born, raised and slaughtered in Lazio and fed on their mothers’ milk.']],
       src: [['Regulation (EC) 1030/2009 (Pecorino Romano)', 'https://eur-lex.europa.eu/eli/reg/2009/1030/oj/eng'], ['Regulation (EU) 1174/2012 (Abbacchio Romano)', 'https://www.legislation.gov.uk/eur/2012/1174']] },

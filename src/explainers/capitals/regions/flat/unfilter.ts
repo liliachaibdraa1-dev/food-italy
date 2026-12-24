@@ -8,6 +8,8 @@
 // Parametry czytane z samej definicji filtra, więc działa dla każdego regionu i dla scen dużej karty bez zmian w nich.
 // Filtr innego rodzaju (np. samo rozmycie) zostaje nietknięty.
 
+import { DOLCE } from '../../../../theme';
+
 const SHAPES = 'path, circle, ellipse, rect, polygon, polyline, line, text';
 const DROP = 'image, svg, clipPath, mask, defs, linearGradient, radialGradient, pattern, filter, title, desc';
 /** krycie cienia bez rozmycia względem flood-opacity filtra */
@@ -116,6 +118,13 @@ export function unfilter(root: Element) {
     // dx, dy filtra są w układzie grupy (z jej własną transformacją), a przesunięcie cienia leży na zewnątrz niej
     const t = (g as SVGGraphicsElement).transform?.baseVal, m = t?.numberOfItems ? t.consolidate()!.matrix : null;
     const dx = m ? m.a * s.dx + m.c * s.dy : s.dx, dy = m ? m.b * s.dx + m.d * s.dy : s.dy;
+    // motyw „Dolce Vita”: zamiast cienia cienki kontur tuszem wokół węższej białej obwódki
+    if (DOLCE && s.r > 0) {
+      const r = s.r >= 2 ? s.r * 0.55 : s.r;
+      g.before(silhouette(g, '#1a1a1a', r + (s.r >= 2 ? 1.3 : s.r * 0.35)), silhouette(g, '#fffdf8', r));
+      g.removeAttribute('filter');
+      continue;
+    }
     const shadow = offset(silhouette(g, s.color, s.r), dx, dy, s.op);
     g.before(shadow);
     if (s.r > 0) g.before(silhouette(g, s.edge, s.r));

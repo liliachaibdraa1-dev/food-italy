@@ -582,7 +582,7 @@ export const GENOVA: City = {
   sparkle: [99, 109, 46],
   // Tylko miejsca związane z jedzeniem. San Lorenzo, San Giorgio, port, Lanterna i De Ferrari są scenografią bez tagów.
   tags: [
-    { id: 'focacceria', name: 'Focacceria · Sottoripa', text: 'A focacceria under the Sottoripa arcade by the port. Genoese focaccia, fugassa in dialect, is thin, oily and golden, with dimples on top.', dishes: ['focaccia-genovese'], more: [
+    { id: 'focacceria', name: 'Focacceria · Sottoripa', text: 'A focacceria under the Sottoripa arcade by the port. Genoese focaccia, fugassa in dialect, is thin, oily and golden, with dimples on top.', dishes: ['focaccia-genovese', 'sardenaira', 'oliva-taggiasca'], more: [
       ['Breakfast', 'The most common Genoese breakfast: a slice of focaccia dipped in a cappuccino.']],
       src: [['Italy Segreta: the best bakeries for focaccia in Genova', 'https://italysegreta.com/the-8-best-bakeries-for-focaccia-in-genova/']] },
     { id: 'sciamadda', name: 'Sciamadda · farinata', text: 'A shop with a big wood-fired oven. Farinata bakes in wide copper pans, and slices of torta pasqualina wait on the counter.', dishes: ['farinata', 'torta-pasqualina'], more: [
@@ -590,7 +590,7 @@ export const GENOVA: City = {
       ['Antica Sciamadda', 'In via San Giorgio, a few steps from the port. Its flagship has always been farinata from the wood-fired oven.'],
       ['Torta pasqualina', 'A pie of chard and prescinseua, a fresh Genoese curd, with whole eggs set in the filling. Tradition says cooks stacked 33 sheets of pastry, in homage to Christ.']],
       src: [['Visit Genoa: farinata', 'https://www.visitgenoa.it/en/farinata-di-ceci'], ['Gambero Rosso International: the best farinata in Liguria', 'https://www.gamberorossointernational.com/news/where-to-eat-the-best-farinata-in-liguria/'], ['Visit Genoa: torta pasqualina', 'https://www.visitgenoa.it/en/torta-pasqualina']] },
-    { id: 'trattoria', name: 'Trattoria · caruggi', text: 'A trattoria in the caruggi, the narrow lanes of the old town, with tables in the alley. Pasta with pesto, pansoti with walnut sauce, and cappon magro at Christmas.', dishes: ['pesto-genovese', 'pansoti', 'cappon-magro'], more: [
+    { id: 'trattoria', name: 'Trattoria · caruggi', text: 'A trattoria in the caruggi, the narrow lanes of the old town, with tables in the alley. Pasta with pesto, pansoti with walnut sauce, and cappon magro at Christmas.', dishes: ['pesto-genovese', 'pansoti', 'cappon-magro', 'cima-alla-genovese'], more: [
       ['Pesto', 'Seven ingredients: Genoese basil, extra virgin olive oil, aged Parmesan or Grana Padano, Sardinian pecorino, pine nuts, garlic and coarse salt. It is crushed in a marble mortar with an olive-wood pestle.'],
       ['Pansoti', 'Pasta parcels filled with preboggion, a mix of wild herbs, with borage and chard. They are traditionally dressed with walnut sauce.'],
       ['Cappon magro', 'Layers of fish and vegetables with green sauce. It is eaten mainly at Christmas and New Year.']],

@@ -5,6 +5,7 @@ import { illustrationFor } from '../../../../illustrations';
 import { REGION_CAPITALS } from '../../../../region-capitals';
 import { PLOT_WHERE } from '../../plot-geo';
 import { tapeSvg } from './art';
+import { DOLCE } from '../../../../theme';
 import type { TagInfo } from '../../engine';
 import type { FlatLayout, FlatRegion, SpotLayout, StampLayout } from './region';
 
@@ -19,6 +20,11 @@ export function metrics(R: FlatRegion) {
   const VIG_W = R.vigW ?? 26;
   return { VX, VY, VW, VH, geo, VIG_W, VS: VIG_W / 100, VH2: VIG_W * 0.4 };
 }
+
+/** lupa miasta i pieczątka bez dania: kolory planu */
+const C = DOLCE
+  ? { paper: '#fffdf8', plan: '#faf5ea', grid: '#ece5d6', street: '#ddd3c0', water: '#c9dadb', bank: '#8ba3a3', ring: '#1a1a1a', ringW: 0.3, tilt: 0 }
+  : { paper: '#fbf4e4', plan: '#efe2c2', grid: '#d9c79f', street: '#fbf4e4', water: '#86b9c9', bank: '#4f8fa6', ring: '#76604a', ringW: 0.7, tilt: -2 };
 
 const shortName = (t: TagInfo) => t.name.split(' · ')[0];
 const byDish = (id: string) => dishes.find((d) => d.id === id);
@@ -36,7 +42,7 @@ export function stampSvg(id: string, x: number, y: number, r: number, filter = '
 }
 /** Pieczątka miejsca bez dania (osteria, okienko z winem, tratturo): pierścień i rysunek `glyph` (SVG 20 × 20). */
 export function glyphSvg(glyph: string, x: number, y: number, r: number, filter = 'fm-stickC') {
-  return `<g filter="url(#${filter})"><circle cx="${x}" cy="${y}" r="${r}" fill="#76604a"/><circle cx="${x}" cy="${y}" r="${r * 0.74}" fill="#fbf4e4"/>
+  return `<g filter="url(#${filter})"><circle cx="${x}" cy="${y}" r="${r}" fill="${C.ring}"/><circle cx="${x}" cy="${y}" r="${r * (DOLCE ? 0.92 : 0.74)}" fill="${C.paper}"/>
     <svg class="vig" x="${x - r * 0.6}" y="${y - r * 0.6}" width="${r * 1.2}" height="${r * 1.2}" viewBox="0 0 20 20">${glyph}</svg></g>`;
 }
 /** Podpis miejsca na papierowej karteczce; `n` pieczątek dań leży na samej karteczce, na prawo od tekstu. Tekst stoi
@@ -45,7 +51,7 @@ export function glyphSvg(glyph: string, x: number, y: number, r: number, filter 
 export function label(x: number, y: number, text: string, sub?: string, k = 1, n = 0, tape = false, filter = 'fm-stickC') {
   const tw = Math.max(text.length * (n ? 2.8 : 2.55) + 6, sub ? sub.length * 1.7 + 5 : 0) * k, sd = 9.4 * k, w = tw + (n ? n * sd + 0.4 * k : 0);
   const h0 = (sub ? 10.4 : 7.2) * k, h = n ? Math.max(h0, 10.6 * k) : h0, top = y - 5.2 * k, left = x - tw / 2, tx = x, dy = (h - h0) / 2; // dy: tekst na środku wyższej karteczki z pieczątkami
-  return { left, w, bottom: top + h, cy: top + h / 2, cx: (i: number) => left + tw + 4.7 * k + i * sd, svg: `<g transform="rotate(${(text.length % 3) - 1.2} ${x} ${y})" filter="url(#${filter})"><rect class="lbl-bg" x="${left}" y="${top}" width="${w}" height="${h}" rx="${k}"/><text class="lbl" x="${tx}" y="${y + dy}" text-anchor="middle">${esc(text)}</text>${sub ? `<text class="lbl2" x="${tx}" y="${y + dy + 3.9 * k}" text-anchor="middle">${esc(sub)}</text>` : ''}</g>${tape ? tapeSvg(left, top, w, k) : ''}` };
+  return { left, w, bottom: top + h, cy: top + h / 2, cx: (i: number) => left + tw + 4.7 * k + i * sd, svg: `<g transform="rotate(${DOLCE ? 0 : (text.length % 3) - 1.2} ${x} ${y})" filter="url(#${filter})"><rect class="lbl-bg" x="${left}" y="${top}" width="${w}" height="${h}" rx="${k}"/><text class="lbl" x="${tx}" y="${y + dy}" text-anchor="middle">${esc(text)}</text>${sub ? `<text class="lbl2" x="${tx}" y="${y + dy + 3.9 * k}" text-anchor="middle">${esc(sub)}</text>` : ''}</g>${tape ? tapeSvg(left, top, w, k) : ''}` };
 }
 /** PROTOTYP lupy: [lon, lat] → km mapy względem środka wycinka (skala r / span). */
 function insetPt(ins: NonNullable<FlatRegion['inset']>, [lon, lat]: number[]): [number, number] {
@@ -64,18 +70,18 @@ export function insetSvg(R: FlatRegion, cityPt: [number, number], k: number, fil
   const labels = ins.labels.map(([t, lon, lat]) => { const [x, y] = P([lon, lat]); return `<text class="ins-area" x="${x.toFixed(1)}" y="${y.toFixed(1)}" text-anchor="middle" style="font-size:${2.6 * k}px">${esc(t)}</text>`; }).join('');
   return `<g class="fm-inset"><path class="lead" d="M${cityPt[0].toFixed(1)} ${cityPt[1].toFixed(1)}L${ex.toFixed(1)} ${ey.toFixed(1)}"/>
     <circle cx="${cityPt[0].toFixed(1)}" cy="${cityPt[1].toFixed(1)}" r="${2.2 * k}" fill="none" stroke="#fbf4e4" stroke-width="${0.5 * k}"/>
-    <g filter="url(#${filter})"><circle cx="${ox}" cy="${oy}" r="${r + 1.6 * k}" fill="#fbf4e4"/><circle cx="${ox}" cy="${oy}" r="${r}" fill="#efe2c2"/></g>
+    <g filter="url(#${filter})"><circle cx="${ox}" cy="${oy}" r="${r + 1.6 * k}" fill="#fbf4e4"/><circle cx="${ox}" cy="${oy}" r="${r}" fill="${C.plan}"/></g>
     <clipPath id="${clip}"><circle cx="${ox}" cy="${oy}" r="${r}"/></clipPath>
     <g clip-path="url(#${clip})">
-      ${[...Array(9)].map((_, i) => `<path d="M${ox - r} ${oy - r + i * r / 4}h${2 * r}M${ox - r + i * r / 4} ${oy - r}v${2 * r}" stroke="#d9c79f" stroke-width="${0.25 * k}" fill="none"/>`).join('')}
-      ${(ins.streets ?? []).map((st) => `<path d="${line(st)}" stroke="#fbf4e4" stroke-width="${1.6 * k}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}
-      ${ins.sea ? `<path d="${line(ins.sea)}z" fill="#86b9c9" stroke="#4f8fa6" stroke-width="${0.9 * k}" stroke-linejoin="round"/>` : ''}
-      ${river ? `<path d="${river}" stroke="#4f8fa6" stroke-width="${3.2 * k}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="${river}" stroke="#86b9c9" stroke-width="${1.4 * k}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>` : ''}
+      ${[...Array(9)].map((_, i) => `<path d="M${ox - r} ${oy - r + i * r / 4}h${2 * r}M${ox - r + i * r / 4} ${oy - r}v${2 * r}" stroke="${C.grid}" stroke-width="${0.25 * k}" fill="none"/>`).join('')}
+      ${(ins.streets ?? []).map((st) => `<path d="${line(st)}" stroke="${C.street}" stroke-width="${1.6 * k}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}
+      ${ins.sea ? `<path d="${line(ins.sea)}z" fill="${C.water}" stroke="${C.bank}" stroke-width="${0.9 * k}" stroke-linejoin="round"/>` : ''}
+      ${river ? `<path d="${river}" stroke="${C.bank}" stroke-width="${3.2 * k}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="${river}" stroke="${C.water}" stroke-width="${(DOLCE ? 2.5 : 1.4) * k}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>` : ''}
       ${labels}
     </g>
-    <circle cx="${ox}" cy="${oy}" r="${r}" fill="none" stroke="#76604a" stroke-width="${0.7 * k}"/>
-    <g transform="rotate(-2 ${ox} ${oy - r})" filter="url(#${filter})"><rect class="lbl-bg" x="${ox - tw / 2}" y="${oy - r - 5.6 * k}" width="${tw}" height="${7.6 * k}" rx="${k}"/>
+    <circle cx="${ox}" cy="${oy}" r="${r}" fill="none" stroke="${C.ring}" stroke-width="${C.ringW * k}"/>
+    <g transform="rotate(${C.tilt} ${ox} ${oy - r})" filter="url(#${filter})"><rect class="lbl-bg" x="${ox - tw / 2}" y="${oy - r - 5.6 * k}" width="${tw}" height="${7.6 * k}" rx="${k}"/>
       <text class="lbl" x="${ox}" y="${oy - r - 0.2 * k}" text-anchor="middle">${esc(ins.title)}</text></g></g>`;
 }
 

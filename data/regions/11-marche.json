@@ -33,6 +33,11 @@
         "en": "Large green olives stuffed with meat, breaded and fried.",
         "pl": "Duże zielone oliwki nadziewane mięsem, panierowane i smażone."
       },
+      "guide": {
+        "special": "They are made with the Ascolana Tenera, a large, soft olive with a small stone that grows around Ascoli Piceno.",
+        "history": "It is said that cooks of the local noble families invented the filling to use up the large amounts of meat they received from farmers. The first notes on stuffed olives date from the 1600s. PDO since 2005.",
+        "good": "The olive is cut in a spiral and filled by hand. The crust is thin and dry. Industrial ones are often small and taste mostly of breadcrumbs."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Olive_ascolane"
       ]
@@ -62,6 +67,11 @@
       "description": {
         "en": "A rich baked lasagne with a ragù that includes giblets, and béchamel, typical of Macerata.",
         "pl": "Bogata lasagne z ragù z podrobami i beszamelem, typowa dla Macerata i okolic."
+      },
+      "guide": {
+        "special": "It is the feast-day lasagne of Marche, richer than that of Bologna, with chicken giblets in the sauce.",
+        "history": "One tradition says it was named after the Austrian general Windisch-Graetz at the siege of Ancona in 1799. The dates do not fit, so others place it at the siege of 1849.",
+        "good": "There are many thin layers, a ragù cut by knife and not too much tomato. The top is crisp."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Vincisgrassi"
@@ -94,6 +104,11 @@
         "en": "A soupy stew made with many kinds of Adriatic fish.",
         "pl": "Rybna zupa-gulasz z wielu gatunków ryb Adriatyku."
       },
+      "guide": {
+        "special": "Every port on the Adriatic has its own. In Marche the John Dory often takes the place of the gurnard used further north.",
+        "history": "It was the food of poor fishermen, made with fish too small or too ugly to sell.",
+        "good": "There are many kinds of fish, added one after the other so that none falls apart. It is served with bread to soak up the broth."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Brodetto"
       ]
@@ -123,6 +138,11 @@
       },
       "description": {
         "en": "A soft, spreadable pork salami flavoured with garlic and pepper, typical of the Macerata hills."
+      },
+      "guide": {
+        "special": "It is a salami you spread on bread, typical of the inland hills between Marche and Umbria.",
+        "history": "It is recorded in a price list of 1696 at Belforte del Chienti and in a shop list of 1727 at Camerino. It has had European PGI status since 2009.",
+        "good": "It is pink, very soft and fine, with a taste of garlic and pepper. It ages for at least 15 days."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Ciauscolo"
@@ -154,6 +174,11 @@
       },
       "description": {
         "en": "A soft cheese made mostly from sheep's milk with some cow's milk, said to have been a favourite of Michelangelo."
+      },
+      "guide": {
+        "special": "It mixes sheep's and cow's milk, which makes it milder than a pecorino.",
+        "history": "It is said that Michelangelo loved it. It has been protected as a designation of origin since 1982.",
+        "good": "It is small, from 800 to 1,200 g, and ages only 20 to 30 days. The paste is white, soft and sweet, with a slight sourness of milk."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Casciotta_d'Urbino"
@@ -191,6 +216,11 @@
       "description": {
         "en": "Extremely thin egg noodles cut by hand, usually served with a meat ragù."
       },
+      "guide": {
+        "special": "They are made in one small town, Campofilone, with nothing but flour and a lot of egg.",
+        "history": "They were made at home for feast days, and a woman's skill was judged by how fine she could cut them. Workshops came later. They now have PGI status.",
+        "good": "The rules ask for at least 33% egg. They are as thin as hair, cook in a minute or so and absorb the sauce like no other pasta."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Maccheroncini_di_Campofilone"
       ]
@@ -219,6 +249,11 @@
       },
       "description": {
         "en": "Stockfish slowly baked with potatoes, tomatoes, olives, anchovies and Verdicchio wine."
+      },
+      "guide": {
+        "special": "A dried fish from Norway became the pride of a port with plenty of fresh fish. Ancona cooks it slowly with potatoes and Verdicchio wine.",
+        "history": "The link with the Lofoten Islands is strong: Ancona and Vågan signed a friendship agreement in 2003. An academy founded at Portonovo in 1997 protects the recipe.",
+        "good": "The fish is soft but in large pieces, and the potatoes have taken up the flavour of the sauce. It rests before serving."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Stoccafisso_all'anconitana"
@@ -252,6 +287,11 @@
       "description": {
         "en": "Cheese sealed in cloth bags and aged for 80 to 100 days in pits dug into sandstone, where it becomes crumbly and pungent. The DOP is named after Sogliano al Rubicone in Romagna, but its zone also takes in the Marche provinces of Pesaro-Urbino, Ancona, Macerata and Ascoli Piceno."
       },
+      "guide": {
+        "special": "It ages without air in pits dug in the rock. It ferments a second time there and changes shape, smell and taste.",
+        "history": "Under the Malatesta family the pits of Sogliano were already used to store goods. From 1640 the families in charge of them kept the craft going. It has had PDO protection since 2009.",
+        "good": "The shape is irregular, with no real rind, and the paste is crumbly. The smell is strong, of earth and woods, and the end is slightly bitter. Try it with honey."
+      },
       "sources": [
         "https://www.masaf.gov.it/flex/cm/pages/ServeAttachment.php/L/IT/D/1%252F0%252F3%252FD.ad1b3415859559b1d09e/P/BLOB%3AID%3D3340/E/pdf?mode=download",
         "https://it.wikipedia.org/wiki/Formaggio_di_fossa_di_Sogliano"
@@ -276,6 +316,11 @@
       },
       "description": {
         "en": "A dark Christmas cake of dried figs, nuts, cocoa, coffee and spices, with origins in peasant cooking."
+      },
+      "guide": {
+        "special": "It is the Christmas cake of Marche, very dark and full of figs and nuts.",
+        "history": "It is linked to the panis picentinus of the Romans, a bread made with raisin juice that Pliny says was eaten soaked in milk and honey.",
+        "good": "It is moist and dense, with olive oil in the dough and little flour. It goes well with vino cotto."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Frustingo"
@@ -304,6 +349,11 @@
       },
       "description": {
         "en": "Dried figs minced with almonds, walnuts, aniseed and sapa, shaped like a small salami and wrapped in fig leaves."
+      },
+      "guide": {
+        "special": "It looks like a small salami but is made of dried figs. It was a way to keep the late-summer fruit for winter.",
+        "history": "Fig trees were once very common in these fields, then became rare. In 1999 Slow Food created a Presidium to save the product.",
+        "good": "The slice is golden brown with pieces of almond and walnut. It tastes clearly of fig. Eat it with an aged cheese and a sweet wine."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Lonzino_di_fico"

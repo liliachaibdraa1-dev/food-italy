@@ -26,8 +26,8 @@
   --land-4: #c6d0ae;
   --land-selected: #fffaf0;
   --map-dim: #e6dcc6;
-  --map-focus-dim: #d3c6ab;
-  --map-abroad: #c3bca6;
+  --map-focus-dim: #ece5d6;
+  --map-abroad: #dedacf;
   --border-width: 0.7px;
 
   /* kategorie: te same odcienie, spłowiałe; pełny ton zostaje dość ciemny na biały tekst */
@@ -118,35 +118,107 @@
 :root[data-style='dolcevita'] .fm-frame::before { display: none; }
 :root[data-style='dolcevita'] .fm-frame::after { box-shadow: inset 0 0 0 1px var(--gold); }
 :root[data-style='dolcevita'] .region-plant { width: 104px; }
-:root[data-style='dolcevita'] .region-plant summary { filter: saturate(0.6) brightness(1.06); }
+:root[data-style='dolcevita'] .region-plant svg { filter: none; }
+:root[data-style='dolcevita'] .region-plant-note { background: #fff; color: #111; box-shadow: 0 0 0 1px #111; transform: none; }
+:root[data-style='dolcevita'] .region-plant-note :is(b, a) { color: #111; }
 /* morze jest za jasne na znak plaży */
 :root[data-style='dolcevita'] :is(.layer-spot, .spot-row, .spot-kicker).kind-beach { --spot: #3f7488; }
 
-/* winiety miejsc: kolory c-* z flat.css, spłowiałe (nasycenie × 0,62, jaśniej o 20%) */
+/* winiety miejsc: kolory c-* i d-* z flat.css w gamie rysunków dań (pastel() w src/theme.ts), kontur cienkim tuszem */
 :root[data-style='dolcevita'] :is(.fm, .fm-card) {
-  & .c-stone { fill: #ece5d6; } & .c-stone2 { fill: #cdc0ac; } & .c-stone3 { fill: #b0a38f; } & .c-roof { fill: #bc8e7a; }
-  & .c-green { fill: #98a264; } & .c-green2 { fill: #798650; } & .c-water { fill: #8aaab4; } & .c-wood { fill: #a87d51; }
-  & .c-fire { fill: #cb9770; } & .c-flame { fill: #dcc38a; } & .c-white { fill: #f8f5ed; } & .c-red { fill: #bd6255; }
-  & .c-rock { fill: #b58372; } & .c-granite { fill: #e0dad2; } & .c-granite2 { fill: #c2bbb2; } & .c-cork { fill: #b87a5f; }
-  & .c-dark { fill: #5e4838; } & .c-straw { fill: #cdbb8e; } & .c-bread { fill: #e0ceac; } & .c-cheese { fill: #e0d4b2; }
-  & .c-pork { fill: #c09982; } & .c-sheep { fill: #f5f2eb; } & .c-fish { fill: #c9cecd; } & .c-pine { fill: #647758; }
-  & .c-cow { fill: #eeeae1; } & .c-sand { fill: #f1ecdf; } & .c-cliff { fill: #b9a28b; } & .c-cliff2 { fill: #a58769; }
-  & .c-brick { fill: #b37f6e; } & .c-brick2 { fill: #a76552; } & .c-root { fill: #a37b56; } & .c-onion { fill: #a65477; }
-  & .c-onion2 { fill: #b7869d; } & .c-leaf { fill: #8ba966; } & .c-chili { fill: #c35f58; } & .c-nduja { fill: #b65a4b; }
-  & .c-pasta { fill: #e1d3b0; } & .c-berg { fill: #c6c47e; } & .c-copper { fill: #bb9678; } & .c-copper2 { fill: #ae7b55; }
-  & .c-choc { fill: #765240; } & .c-cream { fill: #eee6d6; } & .c-glass { fill: #e3edef; } & .c-sicily { fill: #ddd9d0; }
-  & .c-concrete { fill: #c2bfb8; } & .c-concrete2 { fill: #a29f98; } & .c-cypress { fill: #627453; } & .c-olive { fill: #9da684; }
-  & .c-vine { fill: #8ba463; } & .c-grape { fill: #7f536f; } & .c-lemon { fill: #d9cb83; } & .c-orange { fill: #d0a173; }
-  & .c-brown { fill: #a27b5d; } & .c-grey { fill: #b7b4ae; } & .c-pig { fill: #e1c7be; } & .c-buffalo { fill: #645c59; }
-  & .c-lime { fill: #f7f5f0; } & .c-trullo { fill: #aeaba6; } & .c-salame { fill: #ad635a; } & .c-ham { fill: #c6a198; }
-  & .c-fat { fill: #f3ece7; } & .c-snow { fill: #f9f9f7; } & .c-rockg { fill: #a3a19c; } & .c-wheat { fill: #d6c69a; }
-  & .c-pumpkin { fill: #cb9e72; } & .c-tomato { fill: #c2786d; } & .c-marble { fill: #f3f2ef; } & .c-mozz { fill: #fbfaf7; }
-  & .c-redearth { fill: #b37e6e; } & .c-honey { fill: #dbc7a5; } & .c-blue { fill: #8da4b9; } & .c-yellow { fill: #d5bd86; }
-  & .c-pink { fill: #dcb8b5; } & .c-teal { fill: #94ada4; } & .c-glassg { fill: #e7eeea; } & .c-rice { fill: #a4b98c; }
-  & .c-mud { fill: #97816c; } & .c-ochre { fill: #c7ab83; } & .c-purple { fill: #95759b; } & .c-mustard { fill: #beab77; }
-  & .c-sky { fill: #c1d5d9; } & .c-lava { fill: #6f6965; }
+  & :is(.c-stone, .c-granite, .d-wall, .d-granite, .d-pasta, .d-smoke, .c-cow, .c-sand, .c-cream, .c-sicily) { fill: #f5ead3; }
+  & :is(.c-stone2, .c-granite2, .d-skin, .d-stone, .d-granite2, .d-roe2) { fill: #e4d3b4; }
+  & :is(.c-stone3, .c-roof, .c-fire, .c-pork, .d-boat, .d-meat, .d-fire2, .d-bread2, .d-roe, .d-pumpkin, .c-cliff, .c-copper, .c-orange, .c-pumpkin, .c-ochre) { fill: #dcb878; }
+  & :is(.c-green, .c-green2, .d-leaf, .d-leaf2, .d-prato, .c-pine, .c-leaf, .c-cypress, .c-vine) { fill: #9fae86; }
+  & :is(.c-water, .d-water, .d-water2, .c-glass, .c-blue, .c-sky) { fill: #b5ccd0; }
+  & :is(.c-wood, .d-dark, .d-wood, .d-pumpkin2, .c-cliff2, .c-root, .c-copper2, .c-choc, .c-brown, .c-mud) { fill: #b3937f; }
+  & :is(.c-flame, .c-straw, .c-bread, .c-cheese, .d-reed, .d-ground, .d-wall2, .d-reed3, .d-fire3, .d-bread, .d-rind, .c-pasta, .c-berg, .c-lemon, .c-wheat, .c-honey, .c-yellow, .c-mustard) { fill: #eed79a; }
+  & :is(.c-white, .c-sheep, .d-wool, .d-marble, .c-lime, .c-fat, .c-snow, .c-marble, .c-mozz) { fill: #fffdf8; }
+  & :is(.c-red, .c-rock, .c-cork, .d-shirt, .d-roof, .d-fire, .d-cork, .d-rock, .d-rock2, .c-brick, .c-brick2, .c-chili, .c-nduja, .c-salame, .c-ham, .c-tomato, .c-redearth) { fill: #d49a84; }
+  & :is(.c-dark) { fill: #1a1a1a; }
+  & :is(.c-fish, .d-stone2, .d-fish, .d-tin, .c-concrete, .c-grey, .c-trullo) { fill: #dcd7cc; }
+  & :is(.d-reed2, .d-ground2, .d-cabbage, .d-copper, .d-copper2, .c-olive, .c-teal, .c-glassg, .c-rice) { fill: #bcc8a5; }
+  & :is(.d-marble2, .d-pink, .d-pink2, .d-pig, .d-pig2, .d-rosa, .d-lardo, .c-pig, .c-pink) { fill: #e6bfb0; }
+  & :is(.d-cobalt, .d-mould) { fill: #8fadb3; }
+  & :is(.d-shirt2) { fill: #a9705f; }
+  & :is(.d-plum, .c-onion, .c-grape, .c-purple) { fill: #a5849a; }
+  & :is(.c-onion2) { fill: #c8abb8; }
+  & :is(.c-concrete2, .c-buffalo, .c-rockg, .c-lava) { fill: #a39d92; }
 }
-:root[data-style='dolcevita'] .capital-shield { filter: saturate(0.6); }
+:root[data-style='dolcevita'] :is(.fm, .fm-card) .vig:not(.scene) :is(path, circle, ellipse, rect, polygon):not(.l, .lw, [stroke], [fill='none'], [fill^='url'], g[stroke] > *) { stroke: #1a1a1a; stroke-width: 0.9; stroke-linejoin: round; }
+:root[data-style='dolcevita'] .fm-card-scene .vig :is(path, circle, ellipse, rect, polygon):not(.l, .lw, [stroke], [opacity], [fill='none'], [fill^='url'], g[stroke] > *) { stroke: #1a1a1a; stroke-width: 0.5; stroke-linejoin: round; }
+:root[data-style='dolcevita'] :is(.fm, .fm-card) .vig .l { stroke: #1a1a1a; stroke-width: 0.8; }
+:root[data-style='dolcevita'] .fm-card-scene .vig .l { stroke-width: 0.5; }
+:root[data-style='dolcevita'] .fm-card-scene :is(.fm-sil-w, .fm-sil-d) { display: none; }
+:root[data-style='dolcevita'] :is(.fm, .fm-card) .vig .a-smoke { stroke: none; }
+
+/* karta miejsca i książka miasta: prosta biała karta, cienka czarna kreska, bez taśmy, postrzępionych brzegów i cieni */
+:root[data-style='dolcevita'] .fm-card { background: rgba(17, 17, 17, 0.45); color: #111; }
+:root[data-style='dolcevita'] .fm-card a { color: #111; }
+:root[data-style='dolcevita'] .fm-card :focus-visible { outline-color: #111; }
+:root[data-style='dolcevita'] .fm-card-sheet { transform: none; }
+:root[data-style='dolcevita'] .fm-card-sheet::before, :root[data-style='dolcevita'] .fm-card-sheet::after, :root[data-style='dolcevita'] .fm-card-shadow { display: none; }
+:root[data-style='dolcevita'] .fm-card-box { clip-path: none; background: #fff; }
+:root[data-style='dolcevita'] .fm-card-scene { box-shadow: 0 0 0 1px #111; background: #dfe8e6; }
+:root[data-style='dolcevita'] .fm-card-scene::after { border: 0; }
+:root[data-style='dolcevita'] .fm-card-in { padding: 24px 6px 28px 24px; }
+:root[data-style='dolcevita'] .fm-card-facts { gap: 8px; padding: 14px 0 12px; }
+:root[data-style='dolcevita'] .fm-card-text h2 { font-weight: 400; color: #111; }
+:root[data-style='dolcevita'] .fm-card .fm-cut .fm-w i { background: none; box-shadow: none; transform: none; padding: 0; margin: 0; }
+:root[data-style='dolcevita'] :is(.fm-card-k, .fm-card-src, .fm-pp-n) { color: #6b675c; }
+:root[data-style='dolcevita'] .fm-tab { border-radius: 0; background: #fff; box-shadow: inset 0 0 0 1px #111; font-weight: 500 !important; }
+:root[data-style='dolcevita'] :is(.fm-tab:hover, .fm-tab.on, .fm-hs:hover, .fm-hs.on) { background: var(--lemon); }
+:root[data-style='dolcevita'] :is(.fm-tab, .fm-hs)[aria-expanded='true'] { background: #111; color: #fff; }
+:root[data-style='dolcevita'] .fm-hs { border: 1px solid #111; background: #fff; color: #111; box-shadow: none; font-weight: 500; }
+:root[data-style='dolcevita'] .fm-hs-tip { background: #fff; color: #111; box-shadow: 0 0 0 1px #111; transform: none; }
+:root[data-style='dolcevita'] .fm-pin { display: none; }
+:root[data-style='dolcevita'] .fm-hs-tn { color: #6b675c; }
+:root[data-style='dolcevita'] .fm-scrap { background: #f6f4ee; box-shadow: none; transform: none; }
+:root[data-style='dolcevita'] .fm-card-x { border: 1px solid #111; border-radius: 0; background: #fff; box-shadow: none; }
+:root[data-style='dolcevita'] .fm-card-x:hover { background: #111; color: #fff; }
+:root[data-style='dolcevita'] .fm-card-dish .dish-icon { border: 0; box-shadow: none; transform: none; }
+:root[data-style='dolcevita'] .fm-card-dish .tag { background: #fff; border-color: #111; transform: none; }
+:root[data-style='dolcevita'] .fm-pp-stamp { border: 1px solid #111; box-shadow: inset 0 0 0 4px #fff, inset 0 0 0 5px #111; color: #111; }
+:root[data-style='dolcevita'] .fm-card-nav { margin: 12px 0 0; }
+:root[data-style='dolcevita'] .fm-card-nav button { min-height: 44px; padding: 0 18px; border-radius: 0; background: #fff; box-shadow: none; font-weight: 500 !important; transform: none; }
+:root[data-style='dolcevita'] .fm-card-nav button:hover { background: var(--lemon); }
+:root[data-style='dolcevita'] .fm-card-dots i.on { background: #111; box-shadow: 0 0 0 2px #fff; }
+:root[data-style='dolcevita'] .fm-unfold > .panel { background: #fff; box-shadow: 0 0 0 1px #111; }
+:root[data-style='dolcevita'] .cb-half { background: #fff; }
+:root[data-style='dolcevita'] :is(.cb-l, .cb-r) { box-shadow: none; }
+:root[data-style='dolcevita'] :is(.cb-l, .cb-back)::after { background: linear-gradient(90deg, transparent, rgba(17, 17, 17, 0.07)); }
+:root[data-style='dolcevita'] .cb-cover { background: #111; color: #fff; border: 0; }
+:root[data-style='dolcevita'] .cb-cover > div { border: 0; }
+:root[data-style='dolcevita'] .cb-thumb { border: 1px solid #111; box-shadow: none; }
+:root[data-style='dolcevita'] .cb .cb-name { font-weight: 500; }
+:root[data-style='dolcevita'] :is(.cb-name:hover, .cb-name span, .cb .cb-up, .cb .cb-up:hover) { color: #111; }
+:root[data-style='dolcevita'] .cb-line .dish-row:hover { background: #f6f4ee; }
+:root[data-style='dolcevita'] .cb-nav > [data-step] { background: #fff; }
+@media (max-width: 860px) { :root[data-style='dolcevita'] .fm-card-in { padding: 0 0 28px; } :root[data-style='dolcevita'] .fm-card-facts { padding: 12px 14px 8px; } }
+
+/* podpisy miejsc: białe tabliczki z cienką kreską, stolica czarna; bez taśmy, cienia i przekrzywienia */
+:root[data-style='dolcevita'] .place-icons :is(.pi-shade, .pi-tape) { display: none; }
+:root[data-style='dolcevita'] .place-icons .pi-box { fill: #fff; stroke: #111; stroke-width: 1px; rx: 0; }
+:root[data-style='dolcevita'] .place-icons .on .pi-box { fill: var(--lemon); stroke: #111; }
+:root[data-style='dolcevita'] .place-icons .pi-label text { font-weight: 500; fill: #111; }
+:root[data-style='dolcevita'] .place-icons .pi-capital .pi-box { fill: #111; stroke: #111; }
+:root[data-style='dolcevita'] .place-icons .pi-capital .on .pi-box { fill: #3a3a3a; stroke: #111; }
+:root[data-style='dolcevita'] .place-icons .pi-capital .pi-label text { fill: #fff; }
+:root[data-style='dolcevita'] .place-icons .pi-stem { stroke: #111; stroke-width: 1px; }
+:root[data-style='dolcevita'] :is(.place-icons .pi-pin, .seamless-pin) { fill: #111; stroke: #fff; }
+:root[data-style='dolcevita'] .fm-town circle { fill: #111; }
+:root[data-style='dolcevita'] .fm-town circle + circle { display: none; }
+:root[data-style='dolcevita'] .fm .area { fill: #6b675c; stroke: #fffdf880; }
+:root[data-style='dolcevita'] .fm :is(.town, .lbl, .stl) { fill: #111; }
+:root[data-style='dolcevita'] .fm .stl { stroke: #fffdf8; }
+:root[data-style='dolcevita'] .fm .lbl { font-weight: 500; }
+:root[data-style='dolcevita'] .fm .lbl-bg { fill: #fffdf8; rx: 0; }
+:root[data-style='dolcevita'] .fm .fm-pl.on .lbl-bg { fill: var(--lemon); stroke: #111; }
+:root[data-style='dolcevita'] .fm .fm-pl.on .stl { fill: #111; text-decoration: underline; }
+:root[data-style='dolcevita'] .fm .lead { stroke: #111; stroke-width: 1px; }
+:root[data-style='dolcevita'] .fm .ins-area { fill: #8d877b; }
+:root[data-style='dolcevita'] :is(.capital-shield, .cp-shield, .cp-side-shield) { filter: none; }
+:root[data-style='dolcevita'] .capital-btn:focus-visible .capital-shield { filter: drop-shadow(0 0 2px #111111) drop-shadow(0 0 2px #111111); }
 
 /* ---------- panel i karty ---------- */
 :root[data-style='dolcevita'] :is(.panel h2, .sp-title, .plan-bar h1, .lv-section h2) { font-style: normal; color: var(--accent); }
@@ -185,7 +257,7 @@
 :root[data-style='dolcevita'] .dish-row:hover { background: var(--paper); }
 :root[data-style='dolcevita'] .list-more > summary { border: 1px solid var(--hair); font-weight: 600; }
 /* przyciski: obrys trochę ciemniejszy niż linie podziału, żeby było widać, że są do kliknięcia */
-:root[data-style='dolcevita'] :is(.mark-btn, .how-btn, .deeper-tile, .support-btn, .taste-chip, .plan-btn, .sp-step, .sp-chip, .sp-filter select, .lv-select select) { border-color: #cdb68a; }
+:root[data-style='dolcevita'] :is(.mark-btn, .how-btn, .deeper-tile, .support-btn, .taste-chip, .plan-btn, .sp-step, .sp-chip, .sp-filter select, .lv-select select) { border-color: #bdb8ae; }
 :root[data-style='dolcevita'] :is(.mark-btn, .how-btn, .deeper-tile, .support-btn, .taste-chip, .plan-btn, .sp-step, .sp-chip):hover { border-color: var(--ink); }
 
 /* ---------- czerń i biel wokół pastelowej mapy ---------- */
@@ -221,3 +293,19 @@
   :root[data-style='dolcevita'] .brand::before { display: none; }
   :root[data-style='dolcevita'] .brand h1 { font-size: 20px; }
 }
+:root[data-style='dolcevita'] .region-flag { box-shadow: 0 0 0 1px #111111; border-radius: 0; }
+:root[data-style='dolcevita'] .place-glyph > circle:first-of-type { fill: #111; }
+:root[data-style='dolcevita'] .place-glyph > circle:nth-of-type(2) { fill: #fff; }
+
+/* plansza na telefonie i pasek na dole: biel, cienka czarna kreska, bez twardych cieni */
+:root[data-style='dolcevita'] :is(.cp, .cp-side) { --cp-ink: #111; --cp-muted: #6b675c; --cp-paper: #fff; --cp-light: #fff; --cp-accent: #111; }
+:root[data-style='dolcevita'] .cp-close.xp-x { border: 1px solid #111; border-radius: 0; background: #fff; box-shadow: none; }
+:root[data-style='dolcevita'] .cp-mini { border: 1px solid #111; border-radius: 0; background: #fff; box-shadow: none; }
+:root[data-style='dolcevita'] .cp-mini-land { fill: #f0e6c8; }
+:root[data-style='dolcevita'] .cp-px { border: 1px solid #111; background: #fff; color: #111 !important; }
+:root[data-style='dolcevita'] .cp-px:is(:hover, [aria-pressed='true']) { background: #111; color: #fff !important; }
+:root[data-style='dolcevita'] .cps { border-top-width: 1px; }
+:root[data-style='dolcevita'] :is(.cps-line-up, .cps-card, .cp-pc-dish, .cp-info, .cp-card) { border-width: 1px; border-radius: 0; box-shadow: none; }
+
+/* Plakaty miejsc (webp): te same spłowiałe pastele co rysowane sceny */
+:root[data-style='dolcevita'] .fm-card-scene image { filter: saturate(.5) contrast(.82) brightness(1.16) sepia(.08); }

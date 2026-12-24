@@ -625,14 +625,14 @@ export const PALERMO: City = {
     { id: 'trapani', name: 'Trapani · salt pans and couscous', text: 'Shallow salt pans by the sea on the west coast, with windmills and heaps of salt under roof tiles. In Trapani couscous is served with fish broth.', dishes: ['cuscus-trapanese'], more: [
       ['The label', 'Sale Marino di Trapani has been a PGI since 2012 (Commission Implementing Regulation (EU) No 1175/2012).']],
       src: [['Regulation (EU) 1175/2012', 'https://www.legislation.gov.uk/eur/2012/1175/article/1']] },
-    { id: 'bronte', name: 'Bronte · pistachio', text: 'Pistachio trees on the black lava of Etna’s western slope, around the town of Bronte. The green nuts go into pastries, gelato and pesto.', more: [
+    { id: 'bronte', name: 'Bronte · pistachio', text: 'Pistachio trees on the black lava of Etna’s western slope, around the town of Bronte. The green nuts go into pastries, gelato and pesto.', dishes: ['pistacchio-di-bronte'], more: [
       ['The label', 'Pistacchio Verde di Bronte has been a PDO since 2010 (Commission Regulation (EU) No 21/2010).']],
       src: [['Regulation (EU) 21/2010', 'https://www.legislation.gov.uk/eur/2010/21']] },
     { id: 'marsala', name: 'Marsala · wine cellars', text: 'A baglio, a walled farm with a courtyard, among low vineyards on the west coast. In the cellar, Marsala ages in big wooden casks. It is a fortified wine: spirit is added to it.', more: [
       ['The English merchant', 'In 1773 the English merchant John Woodhouse stopped at Marsala and liked the local wine. He added a little brandy so it would keep at sea, and sent the first casks to Britain.'],
       ['The label', 'Marsala became a DOC in 1969.']],
       src: [['Italia.it: Cantine Florio (in French)', 'https://www.italia.it/fr/sicile/caves-florio']] },
-    { id: 'belice', name: 'Belice valley · olives', text: 'An olive grove inland from the south-west coast. The Nocellara del Belice olive is big, green and firm. It is eaten at the table and also pressed for oil.', more: [
+    { id: 'belice', name: 'Belice valley · olives', text: 'An olive grove inland from the south-west coast. The Nocellara del Belice olive is big, green and firm. It is eaten at the table and also pressed for oil.', dishes: ['nocellara-del-belice'], more: [
       ['The black bread', 'Castelvetrano also bakes a dark round loaf with sesame seeds on the crust. The colour comes from tumminia, an old local durum wheat.'],
       ['The temples', 'The ruins of the Greek city of Selinunte stand by the sea, within the municipality of Castelvetrano.']],
       src: [['Gazzetta del Gusto: pane nero di Castelvetrano (in Italian)', 'https://gazzettadelgusto.it/cibo/pane-nero-di-castelvetrano/'], ['Wikipedia: Selinunte', 'https://en.wikipedia.org/wiki/Selinunte']] },
@@ -640,16 +640,16 @@ export const PALERMO: City = {
       ['How old', 'The buildings go back to the 13th century and were enlarged in the 15th.'],
       ['The last catch', 'Tuna fishing here ended in 1984. Today the tonnara can be visited.']],
       src: [['Italia.it: Scopello', 'https://italia.it/en/sicily/trapani/scopello']] },
-    { id: 'eolie', name: 'Aeolian Islands · capers', text: 'Volcanic islands off the north-east coast. On Salina, caper bushes grow on dry-stone terraces. The flower buds are picked by hand and kept in sea salt. Stromboli smokes across the water.', more: [
+    { id: 'eolie', name: 'Aeolian Islands · capers', text: 'Volcanic islands off the north-east coast. On Salina, caper bushes grow on dry-stone terraces. The flower buds are picked by hand and kept in sea salt. Stromboli smokes across the water.', dishes: ['cappero-delle-isole-eolie'], more: [
       ['The label', 'Cappero delle Isole Eolie has been a PDO since 2020 (Commission Implementing Regulation (EU) 2020/624).']],
       src: [['Regulation (EU) 2020/624', 'https://www.legislation.gov.uk/eur/2020/624']] },
     { id: 'mondello', name: 'Mondello · beach stalls', text: 'Palermo’s beach, in a bay under Monte Pellegrino. Stalls on the seafront sell boiled octopus with lemon.' },
-    { id: 'modica', name: 'Modica · chocolate', text: 'A baroque town climbing its hillside in the south-east. Its chocolate is worked cold, and the sugar gives the bar a rough look and a grainy texture.', more: [
+    { id: 'modica', name: 'Modica · chocolate', text: 'A baroque town climbing its hillside in the south-east. Its chocolate is worked cold, and the sugar gives the bar a rough look and a grainy texture.', dishes: ['cioccolato-di-modica'], more: [
       ['Cold chocolate', 'The cocoa mass is worked at 40 °C with caster sugar and is not conched. The sugar gives the bar its rough look and grainy texture.'],
       ['Where it came from', 'Sicily’s tourism site calls the recipe Aztec in origin, brought to Modica by the Spaniards.'],
       ['The label', 'Cioccolato di Modica has been a PGI since 2018 (Commission Implementing Regulation (EU) 2018/1529).']],
       src: [['Visit Sicily: Modica chocolate', 'https://www.visitsicily.info/en/cioccolato-di-modica/'], ['Regulation (EU) 2018/1529', 'https://www.legislation.gov.uk/eur/2018/1529']] },
-    { id: 'ragusano', name: 'Ragusa · Ragusano cheese', text: 'Cows graze between dry-stone walls on the plateau around Ragusa. Their milk makes Ragusano, a stretched-curd cheese shaped into big blocks and hung in pairs over a beam to age.', more: [
+    { id: 'ragusano', name: 'Ragusa · Ragusano cheese', text: 'Cows graze between dry-stone walls on the plateau around Ragusa. Their milk makes Ragusano, a stretched-curd cheese shaped into big blocks and hung in pairs over a beam to age.', dishes: ['ragusano'], more: [
       ['The old bridge', 'The Ponte Vecchio crosses the Santa Domenica valley in the middle of Ragusa. It was built between 1837 and 1843, and today it is open only to people on foot.'],
       ['The donkey', 'The Ragusano donkey is a local breed with a dark bay coat and a pale muzzle. It was recognised in 1953.']],
       src: [['Wikipedia: Ponte Vecchio (in Italian)', 'https://it.wikipedia.org/wiki/Ponte_Vecchio_(Ragusa)'], ['Wikipedia: Ragusano donkey', 'https://en.wikipedia.org/wiki/Ragusano_donkey']] },

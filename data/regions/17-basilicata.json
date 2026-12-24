@@ -38,6 +38,11 @@
         "en": "Sweet peppers from Senise, sun-dried and briefly fried until crisp. The \"red gold\" of Basilicata.",
         "pl": "Suszone na słońcu słodkie papryki z Senise, krótko smażone na chrupko — „czerwone złoto” Basilicaty."
       },
+      "guide": {
+        "special": "The pepper of Senise has thin flesh and little water, so it dries in the sun without rotting, threaded on long strings called serte.",
+        "history": "The pepper reached Italy between the 16th and 17th centuries, and farmers in Senise selected their own kind. It has had PGI status since 1996.",
+        "good": "It is fried for only a few seconds and becomes crisp as it cools. It is dark red and sweet, never hot. If it is bitter, it was burnt."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Peperone_di_Senise"
       ]
@@ -71,6 +76,11 @@
         "en": "Durum wheat semolina bread with a distinctive horn (cornetto) shape and a long shelf life.",
         "pl": "Chleb z semoliny z charakterystycznym kształtem „cornetto”, o długiej trwałości."
       },
+      "guide": {
+        "special": "It is made with durum wheat, partly from old local kinds, and a starter made with fresh fruit. Its shape recalls the hills of the Murgia.",
+        "history": "Families made the dough at home, marked it with a wooden stamp and took it to the public oven of the Sassi. PGI status came in 2008.",
+        "good": "The crust is dark and at least 3 mm thick, and the crumb is yellow with large holes. It keeps for a week."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Pane_di_Matera"
       ]
@@ -96,6 +106,11 @@
       "description": {
         "en": "A pork sausage named after ancient Lucania, flavoured with wild fennel seeds and sometimes with sweet or hot chilli.",
         "pl": "Kiełbasa wieprzowa nazwana od starożytnej Lukanii, przyprawiana nasionami dzikiego kopru włoskiego, czasem też słodką albo ostrą papryczką."
+      },
+      "guide": {
+        "special": "It carries the ancient name of this region, Lucania. The one from Picerno has PGI protection.",
+        "history": "Roman writers such as Varro, Cicero and Martial already spoke of the lucanica, a sausage that soldiers learnt to know in Lucania. In northern Italy the name became luganega.",
+        "good": "It is U-shaped, and the slice is ruby red. You should smell wild fennel first."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Luganega",
@@ -123,6 +138,11 @@
       },
       "description": {
         "en": "Lagane, an old pasta shape like tagliatelle but shorter and thicker, cooked with chickpeas, garlic or leek and bay leaf. It is also called the brigands’ dish."
+      },
+      "guide": {
+        "special": "It is one of the oldest pasta dishes of the south: wide strips without egg, with chickpeas and olive oil.",
+        "history": "The Romans had a food called laganum, a thin sheet of dough. The poet Horace, born at Venosa in this region, wrote of going home to a dish of leeks, chickpeas and lagana.",
+        "good": "The pasta is thick and rough, and part of the chickpeas is crushed to make the sauce creamy."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Cucina_lucana"
@@ -152,6 +172,10 @@
       "description": {
         "en": "Pasta \"dragged\" with the fingers over a board, served with lamb or pork ragù or with mollica (fried breadcrumbs) and peperoni cruschi."
       },
+      "guide": {
+        "special": "The dough is dragged across the board with the fingers. One side stays smooth and the other becomes rough, and holds the sauce.",
+        "good": "They look like large, open orecchiette, chewy and uneven. Crisp crushed peppers and breadcrumbs should be added only at the end."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Strascinati"
       ]
@@ -180,6 +204,11 @@
       "description": {
         "en": "A Matera summer soup of mixed legumes and grains, once made with whatever each family could contribute."
       },
+      "guide": {
+        "special": "It is the soup of the Sassi of Matera. Neighbours cooked it together, each bringing a handful of beans or grain.",
+        "history": "It is very old, perhaps from Roman times, and celebrated the new harvest. Salt was the only seasoning. It has been on the official list of traditional products since 2022.",
+        "good": "Each bean and grain keeps its shape. The soup is thick, simple and full of taste, with a little raw oil."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Crapiata"
       ]
@@ -207,6 +236,11 @@
       },
       "description": {
         "en": "A caciocavallo made only from the milk of Podolica cows, a hardy breed of poor pastures, and only at certain times of the year. It can age for five or six years."
+      },
+      "guide": {
+        "special": "The Podolica cow lives outdoors on poor, dry hills full of wild herbs. It gives little milk, but very rich.",
+        "history": "The breed is said to have come from the Ukrainian plains at the time of the barbarian invasions.",
+        "good": "It improves with age, up to five or six years. It then smells of pasture and wild herbs, and the taste lasts for a long time."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Caciocavallo_podolico"
@@ -243,6 +277,10 @@
       },
       "description": {
         "en": "A cheese from Moliterno made with the milk of sheep and goats on open pastures. The name comes from the Latin mulcternum, a place where milk is drawn and curdled."
+      },
+      "guide": {
+        "special": "It is named after the basket that leaves its marks on the crust. It ages in the fondaci, cool stone cellars of Moliterno.",
+        "good": "The ribs of the basket are clear on the crust. Young it is mild, and with age it becomes sharp and grainy, right for grating."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Canestrato_di_Moliterno"
@@ -281,6 +319,11 @@
       "description": {
         "en": "A small red-orange aubergine that looks like a tomato, with a bitter, spicy flavour, often preserved in oil."
       },
+      "guide": {
+        "special": "A rare African aubergine that grows in only one valley in Italy, at the foot of the Pollino mountains.",
+        "history": "It was probably brought by soldiers coming back from the colonial wars at the end of the 19th century. It almost disappeared, then was saved with a Slow Food Presidium and a PDO.",
+        "good": "It is small, round and orange-red with green shades, like a tomato. The flesh does not turn brown when cut. The taste is fruity, with a bitter end."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Solanum_aethiopicum"
       ]
@@ -317,6 +360,11 @@
       },
       "description": {
         "en": "Many varieties of beans grown in the upper Agri valley, known for their thin skins and quick cooking."
+      },
+      "guide": {
+        "special": "The cool air and water of the upper Agri valley give beans that cook quickly and are easy to digest.",
+        "history": "They won praise at a fair in Naples in 1923. They have had PGI protection since 1996.",
+        "good": "There are many kinds, such as the white fasulo riso and the two-coloured munachedda, \"little nun\". The skin is so thin that you hardly feel it."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Fagiolo_di_Sarconi"

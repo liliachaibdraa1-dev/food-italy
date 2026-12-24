@@ -70,7 +70,7 @@ export const VALLE_D_AOSTA: RegionPlaces = {
       ['Who and when', 'The Boch pastry cooks of Aosta introduced them in 1930.'],
       ['From Normandy', 'They came after a trip to Normandy, whose cooking inspired the recipe.']],
       src: [['Wikipedia (it): Tegola dolce', WIKI + 'Tegola_dolce']] },
-    { id: 'trattoria', name: 'Trattoria · carbonade', text: 'Carbonade, a beef stew typical of the Aosta Valley: the meat and the onions, equal in weight, are stewed slowly under a robust red wine. It usually comes with polenta.', dishes: ['carbonade-valdostana'], more: [
+    { id: 'trattoria', name: 'Trattoria · carbonade', text: 'Carbonade, a beef stew typical of the Aosta Valley: the meat and the onions, equal in weight, are stewed slowly under a robust red wine. It usually comes with polenta.', dishes: ['carbonade-valdostana', 'fonduta-valdostana', 'polenta-concia'], more: [
       ['Salted', 'Originally it was made with meat preserved in brine.']],
       src: [['Wikipedia (it): Carbonada', WIKI + 'Carbonada']] },
     { id: 'arnad', name: 'Arnad · lard', text: 'In Arnad, in the lower Aosta Valley, pork back fat is cured in water boiled with salt and herbs such as pepper, rosemary, bay and sage.', dishes: ['lardo-di-arnad'], more: [
@@ -79,7 +79,7 @@ export const VALLE_D_AOSTA: RegionPlaces = {
       ['The festival', 'The Fêhta dou lar, the lard festival, is held on the last weekend of August.'],
       ['The label', 'A PDO since 1996 (Regulation (EC) No 1263/96).']],
       src: [['Wikipedia (it): Valle d’Aosta Lard d’Arnad', WIKI + 'Valle_d%27Aosta_Lard_d%27Arnad'], ['Wikipedia (it): Arnad', WIKI + 'Arnad']] },
-    { id: 'valpelline', name: 'Valpelline · fontina', text: 'In Valpelline, the fontina visitor centre and its ageing store are in the old copper mines of the hamlet of Frissonière. Fontina is made only in the Aosta Valley, from the raw whole milk of Valdostana cows.', dishes: ['fontina', 'seupa-valpellinentze'], more: [
+    { id: 'valpelline', name: 'Valpelline · fontina', text: 'In Valpelline, the fontina visitor centre and its ageing store are in the old copper mines of the hamlet of Frissonière. Fontina is made only in the Aosta Valley, from the raw whole milk of Valdostana cows.', dishes: ['fontina', 'seupa-valpellinentze', 'fromadzo'], more: [
       ['One milking', 'Each cheese is made from the milk of a single milking and aged for at least three months.'],
       ['In the huts', 'Traditionally the arpian, the shepherds of the summer pastures, make fontina in their mountain huts.'],
       ['The name', 'It may come from a summer pasture called Fontin; other versions link it to the village of Fontinaz.'],
@@ -123,9 +123,9 @@ export const TRENTINO_ALTO_ADIGE: RegionPlaces = {
   capital: 'trento',
   theme: 'Tyrolskie doliny pod Dolomitami: speck, canederli i Schüttelbrot',
   tags: [
-    { id: 'trattoria', name: 'Trattoria · strangolapreti', text: 'Strangolapreti, a poor dish of stale bread, spinach, eggs and grana, usually dressed with melted butter and sage. It is common above all in Trentino-Alto Adige and in Lombardy.', dishes: ['strangolapreti'],
+    { id: 'trattoria', name: 'Trattoria · strangolapreti', text: 'Strangolapreti, a poor dish of stale bread, spinach, eggs and grana, usually dressed with melted butter and sage. It is common above all in Trentino-Alto Adige and in Lombardy.', dishes: ['strangolapreti', 'spatzle'],
       src: [['Wikipedia (it): Strangolapreti', WIKI + 'Strangolapreti']] },
-    { id: 'pasticceria', name: 'Pasticceria · zelten', text: 'Zelten, a Christmas cake of the historic Tyrol region, rich in dried figs, almonds, pine nuts and sultanas.', dishes: ['zelten'], more: [
+    { id: 'pasticceria', name: 'Pasticceria · zelten', text: 'Zelten, a Christmas cake of the historic Tyrol region, rich in dried figs, almonds, pine nuts and sultanas.', dishes: ['zelten', 'mela-val-di-non', 'kaiserschmarrn'], more: [
       ['The name', 'It may come from the German selten, “rarely”.'],
       ['Old', 'The recipe was already known in the 1700s.']],
       src: [['Wikipedia (it): Zelten', WIKI + 'Zelten']] },
@@ -184,7 +184,7 @@ export const FRIULI_VENEZIA_GIULIA: RegionPlaces = {
   capital: 'trieste',
   theme: 'Kraina szynek: San Daniele na wzgórzu, wędzone Sauris w Karnii, montasio i frico',
   tags: [
-    { id: 'osteria', name: 'Osteria · jota', text: 'Jota in its best-known Trieste version: sour cabbage (capuzi garbi), beans and potatoes, flavoured with pork ribs or rind, cumin seeds and bay leaves.', dishes: ['jota'], more: [
+    { id: 'osteria', name: 'Osteria · jota', text: 'Jota in its best-known Trieste version: sour cabbage (capuzi garbi), beans and potatoes, flavoured with pork ribs or rind, cumin seeds and bay leaves.', dishes: ['jota', 'brovada-e-muset'], more: [
       ['Across the border', 'It is common under the same name in the Slovene Littoral, especially on the Karst, and in Istria.'],
       ['On paper', 'The first record of jota is a document from Cividale.']],
       src: [['Wikipedia (it): Jota (gastronomia)', WIKI + 'Jota_(gastronomia)']] },
@@ -259,7 +259,7 @@ export const MARCHE: RegionPlaces = {
   capital: 'ancona',
   theme: 'Ancona, oliwki z Ascoli, makaron z Campofilone',
   tags: [
-    { id: 'osteria', name: 'Osteria · stoccafisso', text: 'Stoccafisso all’anconitana, a typical dish of Ancona: stockfish cooked with potatoes, tomatoes, anchovies and Verdicchio white wine, on a rack so that it does not touch the bottom of the pot.', dishes: ['stoccafisso-anconetana'], more: [
+    { id: 'osteria', name: 'Osteria · stoccafisso', text: 'Stoccafisso all’anconitana, a typical dish of Ancona: stockfish cooked with potatoes, tomatoes, anchovies and Verdicchio white wine, on a rack so that it does not touch the bottom of the pot.', dishes: ['stoccafisso-anconetana', 'lonzino-di-fico'], more: [
       ['Slow', 'After about twenty minutes over a lively flame it cooks on the lowest heat for about three hours.'],
       ['From the north', 'Stockfish spread in Italy from Venice in the 1400s; today a Norwegian archipelago is the largest producer in the world.'],
       ['The academy', 'In 1997 the Accademia dello stoccafisso all’anconitana was founded at Portonovo to protect the tradition.']],
@@ -280,7 +280,7 @@ export const MARCHE: RegionPlaces = {
       ['Old', 'It was already known in the 15th century.'],
       ['The label', 'A PGI pasta: it may only be made in the commune of Campofilone.']],
       src: [['Wikipedia (it): Maccheroncini di Campofilone', WIKI + 'Maccheroncini_di_Campofilone'], ['Wikipedia (it): Campofilone', WIKI + 'Campofilone']] },
-    { id: 'urbino', name: 'Urbino · casciotta', text: 'Casciotta d’Urbino is made only in the province of Pesaro e Urbino, from 70 to 80% sheep’s milk and the rest cow’s milk, and matures for 20 to 30 days.', dishes: ['casciotta-urbino'], more: [
+    { id: 'urbino', name: 'Urbino · casciotta', text: 'Casciotta d’Urbino is made only in the province of Pesaro e Urbino, from 70 to 80% sheep’s milk and the rest cow’s milk, and matures for 20 to 30 days.', dishes: ['casciotta-urbino', 'formaggio-di-fossa'], more: [
       ['Fans', 'It was the favourite cheese of Michelangelo and of Pope Clement XIV.'],
       ['The label', 'A designation of origin since 1982 and a PDO since 1996.'],
       ['The town', 'Urbino reached its height under Duke Federico da Montefeltro.']],

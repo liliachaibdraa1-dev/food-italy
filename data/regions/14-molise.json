@@ -28,6 +28,11 @@
         "en": "Short pasta of durum wheat semolina and water, sometimes with potato, long with a hollow inside, served with ragù or with vegetables.",
         "pl": "Krótki makaron z semoliny z pszenicy durum i wody, czasem z ziemniakami, podłużny z wgłębieniem, podawany z ragù albo z warzywami."
       },
+      "guide": {
+        "special": "The pasta of Molise, made only with durum wheat and water. The hollow made by the fingers catches the sauce.",
+        "history": "It is on the official list of traditional products of Molise, where it is called cavatiell. At Montenero di Bisaccia it is served with a ventricina sauce.",
+        "good": "They are small, uneven and firm. Hand-made ones have a deep hollow and a rough outside."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Cavatelli"
       ]
@@ -60,6 +65,11 @@
         "en": "A pear-shaped stretched-curd cheese of cow’s milk. The cheeses dry in pairs for about twenty days, then age from three months to two years.",
         "pl": "Ser typu pasta filata z mleka krowiego w kształcie gruszki. Przez około dwadzieścia dni suszy się zawieszony parami, potem dojrzewa od trzech miesięcy do dwóch lat."
       },
+      "guide": {
+        "special": "Agnone is a mountain town of dairies and herders. The cheese is pulled by hand in hot water and hung in pairs.",
+        "history": "It was once made with the milk of local breeds. It is on the official list of traditional products and in Slow Food's Ark of Taste.",
+        "good": "The crust is thin, hard and hazelnut brown. Young, it is sweet and soft. Aged up to two years, it is sharp and scented."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Caciocavallo_di_Agnone"
       ]
@@ -91,6 +101,11 @@
       },
       "description": {
         "en": "Pork seasoned with garlic and chilli and baked until it turns bright red and very soft, a dish from San Martino in Pensilis."
+      },
+      "guide": {
+        "special": "It comes from one village of lower Molise, San Martino in Pensilis. Sweet and hot red pepper gives the colour and the heat.",
+        "history": "A book of 1806 describes it as a shepherds' dish, cooked in the ground. It then became the food of village fairs.",
+        "good": "It is bright red, very soft and spicy. It is often eaten in bread."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Pampanella_(gastronomia)"
@@ -126,6 +141,10 @@
       "description": {
         "en": "Boiled mutton, a dish of the shepherds who moved their flocks along the tratturi. Capracotta holds a feast for it on the first Sunday of August."
       },
+      "guide": {
+        "special": "It is the dish of the moving flocks: sheep's meat boiled slowly in big pots in the open air, at Capracotta, more than 1,400 m high.",
+        "good": "The meat is cooked for hours until it is tender, and the fat is skimmed off so that the broth stays clean."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Capracotta"
       ]
@@ -159,6 +178,11 @@
       },
       "description": {
         "en": "The Adriatic fishermen’s stew of mixed fish, made in Termoli with fresh peppers."
+      },
+      "guide": {
+        "special": "Termoli adds fresh green pepper to its fish stew. That is what sets it apart from the other brodetti of the Adriatic.",
+        "history": "It was the dish of fishermen, who kept for themselves the small fish that would not sell.",
+        "good": "The fish is very fresh and stays whole. The broth is light red and smells of pepper. Bread is a must."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Brodetto"
@@ -195,6 +219,11 @@
       "description": {
         "en": "A large cured pork sausage, from 800 g up to 5 kg, seasoned with pepper, chilli, wild fennel and coriander, from the mountains near Venafro."
       },
+      "guide": {
+        "special": "It is a noble salami in a region of poor cooking, made in very small quantities in a village near Venafro.",
+        "history": "It was seen as a prized product, not an everyday one. It is now a Slow Food Presidium.",
+        "good": "The casing is washed with wine, vinegar, corn flour, orange and lemon juice, so the thick slice has a light smell of citrus, with wild fennel."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Signora_di_Conca_Casale"
       ]
@@ -228,6 +257,11 @@
       "description": {
         "en": "Pork cut by knife into irregular cubes, seasoned with sweet or hot dried pepper and fennel. The name comes from the pig’s stomach once used as the casing."
       },
+      "guide": {
+        "special": "It is made on the border with Abruzzo, with large pieces of pork cut by knife and the red pepper grown nearby.",
+        "history": "The name comes from the pig's stomach that once held the meat.",
+        "good": "The slice shows large pieces of meat and a warm red colour. It is sweet or hot, depending on the pepper. It is also cooked in sauce for cavatelli."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Ventricina"
       ]
@@ -252,6 +286,10 @@
       "description": {
         "en": "An Easter pastry filled with cheese and eggs, sweet or savoury. In Molise it is called casciatello, with fillings from cheese and sausage to raisins."
       },
+      "guide": {
+        "special": "Easter baking in Molise and Abruzzo means eggs and cheese in a wrap of thin dough. It is salty near the coast and often sweet inland.",
+        "good": "The filling swells and bursts out through the cut on top, golden and soft. The cheese should be well aged."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Fiadone"
       ]
@@ -275,6 +313,11 @@
       },
       "description": {
         "en": "Lamb intestines wrapped around lamb offal and cooked over embers, from Molise, Basilicata and Puglia."
+      },
+      "guide": {
+        "special": "This is the shepherds' way of wasting nothing: the parts of the lamb that could not be sold are rolled together and grilled.",
+        "history": "The same dish is found under many names in Molise, Puglia and Basilicata. At Gildone, near Campobasso, a summer feast has been held for it since 2005.",
+        "good": "They are cooked slowly over wood embers, crisp outside and soft inside, and should have been washed with great care."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Torcinello"
@@ -304,6 +347,10 @@
       },
       "description": {
         "en": "Molise is one of the first regions for the white truffle (Tuber magnatum). Most is gathered around Frosolone, Spinete and San Pietro Avellana, which each hold a truffle festival."
+      },
+      "guide": {
+        "special": "Molise is small and little known, but its woods give a great deal of white truffle, the same species as that of Alba.",
+        "good": "The scent is strong and the flesh firm. It is shaved raw over warm, simple food. It is freshest from October to December."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Tuber_magnatum"

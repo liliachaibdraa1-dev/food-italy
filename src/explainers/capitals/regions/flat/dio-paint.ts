@@ -4,9 +4,9 @@ import type { FlatRegion } from './region';
 import { DOLCE } from '../../../../theme';
 
 /** Światło: złota godzina, słońce od zachodu (NAKLEJKI.md, zasada 4). Dzień i wieczór z próby na razie bez przełącznika. */
-export const LIGHT = { dx: 2.3, dy: 1.0, blur: 3.0, col: 'rgba(80,36,8,.42)', grade: '#ffcf8f', gradeA: DOLCE ? 0.14 : 0.24 };
+export const LIGHT = { dx: 2.3, dy: 1.0, blur: 3.0, col: DOLCE ? 'rgba(70,60,45,.16)' : 'rgba(80,36,8,.42)', grade: '#ffcf8f', gradeA: 0.24 };
 /** arkusze od najniższego (NAKLEJKI.md, zasada 5) */
-const LAND = DOLCE ? ['#f6ecd6', '#e9e4c2', '#d3d9b2', '#b5c498', '#96ab82'] : ['#efe2bd', '#d3d39a', '#aac27f', '#86a565', '#66854f'];
+const LAND = DOLCE ? ['#f7eed9', '#f0e6c8', '#e3dfbf', '#cfd3ae', '#b7c19c'] : ['#efe2bd', '#d3d39a', '#aac27f', '#86a565', '#66854f'];
 /** głębokie morze: to samo co --sea w tokens.css, żeby plansza miała morze mapy kraju */
 const [SEA_DEEP, SHALLOW] = DOLCE ? ['#bdd0d0', '#e3ecea'] : ['#2f6f86', '#7fb3b8'];
 /** dwie warstwy morza wzdłuż wybrzeża (km, kolor) i jeziora */
@@ -83,12 +83,12 @@ export function paintSheet(c: CanvasRenderingContext2D, k: number, path: Path2D,
   const tex = textures();
   const n = Math.hypot(LIGHT.dx, LIGHT.dy);
   // grubość arkusza po stronie cienia: trzy przesunięte kopie, ciemniejsze o 42%
-  c.fillStyle = shade(col, -0.42);
+  c.fillStyle = shade(col, DOLCE ? -0.14 : -0.42);
   for (let j = 3; j >= 1; j--) { c.save(); c.translate((LIGHT.dx / n) * 0.3 * j, (LIGHT.dy / n) * 0.3 * j); c.fill(path); c.restore(); }
   c.save(); c.shadowColor = LIGHT.col; c.shadowBlur = LIGHT.blur * k; c.shadowOffsetX = LIGHT.dx * k; c.shadowOffsetY = LIGHT.dy * k;
   c.fillStyle = col; c.fill(path); c.restore();
   c.fillStyle = col; c.fill(path);
-  c.save(); c.clip(path); grain(c, tex.noise, k, 0.16, 'multiply'); grain(c, tex.fibres, k, 0.18, 'overlay', 1.2); c.restore();
+  c.save(); c.clip(path); grain(c, tex.noise, k, DOLCE ? 0.05 : 0.16, 'multiply'); grain(c, tex.fibres, k, DOLCE ? 0.08 : 0.18, 'overlay', 1.2); c.restore();
   // złota godzina: jaśniejsza krawędź od strony słońca
   c.save(); c.clip(path); c.strokeStyle = 'rgba(255,226,170,.55)'; c.lineWidth = 0.9; c.translate(0.35, 0.18); c.stroke(path); c.restore();
   c.save(); const fp = c.createPattern(tex.fibresW, 'repeat')!; fp.setTransform(new DOMMatrix().scale(1.1 / k)); c.strokeStyle = fp; c.lineWidth = 0.7; c.lineJoin = 'round'; c.stroke(path); c.restore();
@@ -106,7 +106,7 @@ function maskPath({ mask, geo: { center: [lat, lon] } }: FlatRegion) {
   return p;
 }
 /** Ląd sąsiadów w kadrze (Kalabria na mapie Sycylii, wszystko wokół Lacjum): blady arkusz, kolor jak `.nb` w flat.css. */
-const NEIGHBOUR = '#e3dccb';
+const NEIGHBOUR = DOLCE ? '#ece5d6' : '#e3dccb';
 /** Wybrzeże regionu i ląd sąsiadów, po pierwszym punkcie każdego konturu: w granicy regionu z zapasem 4 km (wysepki, których ISTAT nie ma).
  *  Tylko regiony oddzielone od sąsiadów morzem; granica na lądzie to wspólny kontur, więc dzieli go maska (R.mask, maskPath). */
 function splitCoast(c: CanvasRenderingContext2D, R: FlatRegion) {
@@ -124,6 +124,7 @@ function splitCoast(c: CanvasRenderingContext2D, R: FlatRegion) {
 /** Złota godzina (zasada 4) na samym lądzie `land`: ton i światło od zachodu gasnące ku wschodowi. Morze zostaje czyste: żółte
  *  światło na błękicie dawało szarą zieleń, inną niż morze mapy kraju. */
 function landLight(c: CanvasRenderingContext2D, land: Path2D, R: FlatRegion) {
+  if (DOLCE) return; // równe, płaskie światło jak w druku
   const [x, y, w, h] = R.geo.viewBox, g = c.createLinearGradient(x, 0, x + w, 0);
   g.addColorStop(0, 'rgba(255,214,150,.22)'); g.addColorStop(1, 'rgba(255,214,150,0)');
   c.save(); c.clip(land);
@@ -202,7 +203,7 @@ export async function dioCutout(R: FlatRegion, c: HTMLCanvasElement, box: number
   x.setTransform(k, 0, 0, k, -box[0] * k, -box[1] * k);
   // region z maską: mapa kraju przycina go 6,5 km od brzegu, więc szerokie warstwy morza miałyby ostry koniec
   // woda w granicy regionu (laguna, która w ISTAT jest lądem): kryjące tło, inaczej prześwituje ląd mapy kraju
-  if (R.mask && R.geo.region) { x.fillStyle = '#4f92a1'; x.fill(new Path2D(R.geo.region)); }
+  if (R.mask && R.geo.region) { x.fillStyle = DOLCE ? '#c6d7d6' : '#4f92a1'; x.fill(new Path2D(R.geo.region)); }
   paintSea(x, k, own, !R.mask);
   if (R.geo.region) { x.save(); x.globalCompositeOperation = 'destination-out'; x.fill(nb); x.restore(); }
   for (const [i, p] of sheets.entries()) { await new Promise<void>((r) => setTimeout(r, 0)); paintSheet(x, k, p, i); }

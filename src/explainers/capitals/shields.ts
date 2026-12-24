@@ -3,6 +3,8 @@
 // Lekki plik: korzysta z niego plansza (karta z nazwą miasta) i mapa (znak stolicy). Nowe miasto: wpis w SHIELDS.
 // Rysunek ma pole 24×28; na mapie ma ok. 18×21 px, więc liczy się sylwetka, a nie szczegół.
 import type { CapitalId } from './members';
+import { DOLCE_ALT, dolceShield } from '../../dolce-shields';
+import { DOLCE } from '../../theme';
 
 const INK = '#2a1c12', RED = '#b8321f', WHITE = '#f4efe4', GOLD = '#e0a21a', BLUE = '#2f5aa8';
 const OUTLINE = 'M2 2H22V16C22 21.5 17 24.5 12 26.5C7 24.5 2 21.5 2 16Z';
@@ -83,9 +85,9 @@ const SHIELDS: Record<CapitalId, { alt: string; art: string }> = {
 };
 
 /** Herb w jednostkach tarczy (12×14), do wstawienia we własne SVG (mapa). */
-export const shieldArt = (id: CapitalId) => `<g transform="scale(.5)"><clipPath id="shield-${id}"><path d="${OUTLINE}"/></clipPath><g clip-path="url(#shield-${id})">${SHIELDS[id].art}</g><path d="${OUTLINE}" fill="none" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/></g>`;
+export const shieldArt = (id: CapitalId) => DOLCE ? dolceShield(id) : `<g transform="scale(.5)"><clipPath id="shield-${id}"><path d="${OUTLINE}"/></clipPath><g clip-path="url(#shield-${id})">${SHIELDS[id].art}</g><path d="${OUTLINE}" fill="none" stroke="${INK}" stroke-width="2" stroke-linejoin="round"/></g>`;
 
 /** Herb jako SVG o szerokości `px` (wysokość z proporcji 12:14). */
 export function shieldSvg(id: CapitalId, px = 36, cls = 'shield') {
-  return `<svg class="${cls}" viewBox="0 0 12 14" width="${px}" height="${(px * 14) / 12}" role="img" aria-label="${SHIELDS[id].alt}">${shieldArt(id)}</svg>`;
+  return `<svg class="${cls}" viewBox="0 0 12 14" width="${px}" height="${(px * 14) / 12}" role="img" aria-label="${(DOLCE && DOLCE_ALT[id]) || SHIELDS[id].alt}">${shieldArt(id)}</svg>`;
 }

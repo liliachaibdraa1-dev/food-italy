@@ -32,6 +32,11 @@
         "en": "Small skewers of mutton grilled over a narrow brazier (fornacella).",
         "pl": "Małe szaszłyki z baraniny grillowane na wąskim grillu (fornacella)."
       },
+      "guide": {
+        "special": "It is the dish of Abruzzo's shepherds, from the slopes of the Gran Sasso near Pescara. They are cooked on a long narrow grill called fornacella or canala, made to fit the sticks.",
+        "history": "They come from the life of the herding people, for whom sheep was the everyday meat. The skewers are on the official list of traditional products of Abruzzo.",
+        "good": "The meat is only sheep, ideally young or castrated, with small pieces of fat between the lean ones. Those cut by hand are uneven, and better. Eat them hot, by hand."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Arrosticini"
       ]
@@ -58,6 +63,11 @@
       "description": {
         "en": "Square-cut egg pasta cut on a \"guitar\" of steel strings, often served with a ragù of tiny meatballs.",
         "pl": "Kwadratowy w przekroju makaron jajeczny krojony na „gitarze” ze stalowych strun, często z ragù z małymi pulpecikami."
+      },
+      "guide": {
+        "special": "The sheet of dough is pressed through the steel strings of a wooden frame, the chitarra. The square edges and rough surface hold the sauce.",
+        "history": "It is a traditional pasta of Abruzzo. In Teramo it is served with pallottine, meatballs as small as a hazelnut. In Lazio a similar pasta is called tonnarelli.",
+        "good": "The section must be square, not round. The pasta is thick, elastic and firm."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Spaghetti_alla_chitarra"
@@ -92,6 +102,11 @@
         "en": "Almonds in a hard sugar shell, often arranged into flowers. A speciality of Sulmona.",
         "pl": "Migdały w twardej cukrowej skorupce, często układane w kwiaty — specjalność Sulmony."
       },
+      "guide": {
+        "special": "Sulmona has the oldest sugared almond factory, and its craftsmen wire the sweets into flowers.",
+        "history": "They have been made here since the 15th century, when nuns of the convent of Santa Chiara also worked at this craft. The Pelino family's factory has a museum of its old machines.",
+        "good": "The sugar shell is smooth and thin, and there is a whole almond inside. The best are made without starch."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Confetto_di_Sulmona"
       ]
@@ -120,6 +135,11 @@
       },
       "description": {
         "en": "Thin crêpes sprinkled with pecorino, rolled up and served in hot chicken broth, a speciality of Teramo."
+      },
+      "guide": {
+        "special": "Teramo makes a very thin pancake of flour, water and egg, and serves it in broth as a first course. 'Mbusse means \"wet\".",
+        "history": "They were born in the Teramo area and spread through Abruzzo. They look like French crêpes, but use water instead of milk and are always savoury.",
+        "good": "They are as thin as a veil. The broth must be light and very hot, poured on at the last moment."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Scrippelle"
@@ -150,6 +170,10 @@
       "description": {
         "en": "A baked timbale of layered crêpes (scrippelle) with tiny meatballs, cheese and tomato sauce."
       },
+      "guide": {
+        "special": "In Teramo the layers are not pasta but scrippelle, thin pancakes. That makes it lighter than a lasagne.",
+        "good": "There are many thin layers, with meatballs no bigger than a chickpea. It holds together when cut and is soft in the middle."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Timballo_alla_teramana"
       ]
@@ -175,6 +199,11 @@
       },
       "description": {
         "en": "Fried balls of cheese, egg and stale breadcrumbs simmered in tomato sauce, a dish made from leftovers so that nothing went to waste."
+      },
+      "guide": {
+        "special": "A meatball without meat: cheese, egg and bread, made with the sheep's cheese of the Abruzzo mountains.",
+        "history": "It was the simple meal of farmers coming back from the fields. It seems to come from the Chieti area, and it is also found in Molise.",
+        "good": "They are light and spongy, and soak up the tomato sauce. A pecorino of medium age gives the right taste."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Pallotte_cacio_e_ova"
@@ -212,6 +241,11 @@
       "description": {
         "en": "Saffron grown on the Navelli plateau since the 13th century, prized for its strong colour and aroma."
       },
+      "guide": {
+        "special": "It grows on the high plain of Navelli. The flowers are picked by hand at dawn, and the red threads are dried over embers.",
+        "history": "It is said that a Dominican friar of the Santucci family of Navelli brought it from Spain in the 13th century. It has had PDO protection since 2005.",
+        "good": "Buy it in whole threads: they are deep red and have a strong smell. A few are enough for a risotto."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Zafferano_dell'Aquila"
       ]
@@ -248,6 +282,11 @@
       "description": {
         "en": "A small, oval cured pork salami with a stick of lard running through the centre, nicknamed \"mule’s balls\"."
       },
+      "guide": {
+        "special": "It is a small salami from a mountain village, with a white stick of lard in the centre, and it is sold in pairs. It is nothing like the mortadella of Bologna.",
+        "history": "People say it is more than 500 years old. For a time the nearby town of Amatrice claimed it as its own. Today only a few families make it, and it is a Slow Food Presidium.",
+        "good": "The slice is pink with a white square in the middle. It is ready after at least three months."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Mortadella_di_Campotosto"
       ]
@@ -275,6 +314,11 @@
       },
       "description": {
         "en": "A dome-shaped almond cake covered in dark chocolate, created in Pescara in 1920 and praised by the poet D'Annunzio."
+      },
+      "guide": {
+        "special": "A cake that looks like a loaf of country bread. The yellow inside recalls corn flour, and the chocolate recalls the burnt crust.",
+        "history": "Luigi D'Amico, a pastry cook in Pescara, invented it in 1920, copying the pane rozzo, the rough bread of the farmers. The poet Gabriele D'Annunzio praised it.",
+        "good": "The inside is soft and tastes of almond. The dark chocolate is thin and cracks when cut."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Parrozzo"
@@ -304,6 +348,11 @@
       },
       "description": {
         "en": "A coarse, chunky pork salami seasoned with sweet and hot peppers and fennel, from the hills around Vasto."
+      },
+      "guide": {
+        "special": "The meat is cut by knife into large pieces, not minced, and coloured with local sweet pepper.",
+        "history": "It takes its name from the pig's stomach, once used as the casing. The Vasto version is a Slow Food Presidium and has won Italian salami championships.",
+        "good": "It ages at least 100 days. The slice is orange-red, with large pieces of lean meat and little fat."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Ventricina"

@@ -1,0 +1,4 @@
+/* Teksty o produkcie w karcie miejsca i w książce stolicy (dish-about.ts) */
+.dish-about { margin: 10px 0 18px; font-size: 14.5px; line-height: 1.5; }
+.dish-about dt { margin-top: 10px; font: italic 600 17px/1.25 var(--font-display, 'Bodoni Moda', Georgia, serif); }
+.dish-about dd { margin: 2px 0 0; }

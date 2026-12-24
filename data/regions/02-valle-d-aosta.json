@@ -31,6 +31,11 @@
         "en": "Semi-hard cheese made from the milk of Valdostana cows, partly aged in rock caves. The base of fonduta.",
         "pl": "Półtwardy ser z mleka krów rasy valdostana, dojrzewający m.in. w grotach. Baza fonduty valdostana."
       },
+      "guide": {
+        "special": "It is made only in the Aosta Valley, after each milking, from the milk of local cows. In summer the herders, called arpian, make it in the high pastures.",
+        "history": "Its origin is traced back to 1270, and a cheese like it appears in a 15th-century fresco at Issogne Castle. It has had European PDO protection since 1996.",
+        "good": "Look for the consortium's mark on the wheel: it is added only after checks and at least three months of ageing. The cheese melts very well, which is why it is used for fonduta."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Fontina"
       ]
@@ -58,6 +63,11 @@
       "description": {
         "en": "A creamy fondue of Fontina, milk, butter and egg yolks, served with toasted bread.",
         "pl": "Kremowa fondue z fontiny, mleka, masła i żółtek, podawana z grzankami."
+      },
+      "guide": {
+        "special": "The valley's own fondue is made with Fontina, with milk and egg yolks. The Swiss version uses other cheeses and wine.",
+        "history": "Fondue is shared by Switzerland, French Savoy, the Aosta Valley and Piedmont. Each area uses the cheese of its own mountains.",
+        "good": "It should be smooth and velvety, with no strings or lumps, and served hot with toasted bread."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Fonduta"
@@ -95,6 +105,11 @@
         "en": "Pork back fat cured in wooden tubs with salt, herbs and spices.",
         "pl": "Słonina dojrzewająca w drewnianych pojemnikach z solą, ziołami i przyprawami."
       },
+      "guide": {
+        "special": "It comes from a single village in the lower valley and has its own PDO, a rare thing for lard.",
+        "history": "It was traditionally cured in doils, chestnut-wood boxes jointed so tightly that no brine could escape. Today hygiene rules allow other containers.",
+        "good": "It is made from the fat of pigs of at least 160 kg. Curing can last up to a year. The slice is white with a touch of pink and melts on warm rye bread."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Valle_d'Aosta_Lard_d'Arnad"
       ]
@@ -120,6 +135,11 @@
       },
       "description": {
         "en": "Salt-cured beef stewed in red wine with onions and spices, traditionally served with polenta."
+      },
+      "guide": {
+        "special": "It shows how a mountain valley cooked salted meat: with a lot of onion and a strong red wine, and always with polenta.",
+        "history": "The beef was once kept in brine to last the winter. It was very salty, so it was cooked with plenty of onion to sweeten it.",
+        "good": "The traditional recipe uses the same weight of onions as of meat and cooks them slowly under the wine, until the sauce is thick and dark."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Carbonada"
@@ -154,6 +174,11 @@
       },
       "description": {
         "en": "A baked \"soup\" of layered rye bread, Savoy cabbage, Fontina and meat broth, finished with butter."
+      },
+      "guide": {
+        "special": "This is the dish of one side valley, the Valpelline. It is layered and baked so that the bread, cabbage and Fontina become one.",
+        "history": "It was a way to use up stale black bread, which was expensive and could not be wasted.",
+        "good": "The dish needs real Fontina, a good broth from Savoy cabbage and a little cinnamon in the melted butter. The top should be golden."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Seupa_à_la_vapelenentse"
@@ -192,6 +217,11 @@
       "description": {
         "en": "A mountain cured ham flavoured with herbs and aged at more than 1,600 m near the Great St Bernard Pass."
       },
+      "guide": {
+        "special": "It is made only at Saint-Rhémy-en-Bosses, at about 1,600 m, where the mountain air of the Great St Bernard dries it. Production is small.",
+        "history": "Inventories of the 14th century already mention pork legs, called tybias porci, in sales and exchanges here. It has had PDO protection since 1996.",
+        "good": "The scent is delicate and aromatic, with mountain herbs. The PDO mark protects it from imitations."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Valle_d'Aosta_Jambon_de_Bosses"
       ]
@@ -223,6 +253,11 @@
       "description": {
         "en": "A semi-skimmed cow's milk cheese, sometimes flavoured with mountain herbs, made in the valley since the 15th century."
       },
+      "guide": {
+        "special": "It is the lean cheese of the valley, made with partly skimmed milk, next to the richer Fontina. Fromadzo is simply the local word for cheese.",
+        "history": "In 1902 it was still described as a \"lean and ordinary cheese\". Today it has a European PDO.",
+        "good": "Cows must be fed mainly on local grass and hay. It is mild and almost sweet when young, and becomes savoury and slightly sharp as it ages."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Valle_d'Aosta_Fromadzo"
       ]
@@ -249,6 +284,11 @@
       },
       "description": {
         "en": "Air-dried leg meat, once of ibex or chamois, now mostly beef, cured with salt, garlic and mountain herbs and sliced thin."
+      },
+      "guide": {
+        "special": "This is the dried meat of the western Alps. The local herbs and the dry mountain air give it its flavour.",
+        "history": "It began as a way for farming families to keep meat through the long winter. Chamois and ibex were once used, and chamois is still prized.",
+        "good": "The meat is dark, lean and sliced very thin. Local honey or walnut oil brings out its taste."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Motsetta"
@@ -279,6 +319,11 @@
       "description": {
         "en": "Paper-thin, curved biscuits of almonds and hazelnuts, shaped like roof tiles and created in Aosta in the 1930s."
       },
+      "guide": {
+        "special": "They are the biscuit of Aosta, named after roof tiles because of their curved shape.",
+        "history": "The Boch family of pastry cooks introduced them in Aosta in 1930, after a trip to Normandy that inspired the recipe.",
+        "good": "They should be very thin and crisp, and taste clearly of almond and hazelnut."
+      },
       "sources": [
         "https://it.wikipedia.org/wiki/Tegola_dolce"
       ]
@@ -304,6 +349,11 @@
       },
       "description": {
         "en": "Polenta cooked slowly with generous amounts of Fontina or toma and butter until rich and stringy."
+      },
+      "guide": {
+        "special": "In the Aosta Valley it is made with Fontina. The same dish is found in Piedmont and Lombardy with their own mountain cheeses.",
+        "history": "People of the northern valleys once ate it every day: the cheese made polenta richer, to face the cold and hard work. A Piedmontese legend links it to the soldier Facino Cane.",
+        "good": "The polenta is cooked slowly, and the cheese and butter melt completely into it, so that it pulls in long strings."
       },
       "sources": [
         "https://it.wikipedia.org/wiki/Polenta_concia"

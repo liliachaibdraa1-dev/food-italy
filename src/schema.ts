@@ -48,6 +48,8 @@ export const DishSchema = z.object({
   guide: z.object({
     /** Główne składniki małą literą, najważniejsze pierwsze; szuka po nich wyszukiwarka. */
     ingredients: z.array(z.string().min(2)).min(1).max(8).optional(),
+    /** Co wyróżnia produkt w tym regionie: surowiec, miejsce, metoda, oznaczenie. */
+    special: z.string().min(40).max(320).optional(),
     /** 2–3 zdania historii; legendy i spory nazwane wprost. */
     history: z.string().min(40).max(420).optional(),
     /** Jak zamówić i z czym jeść. */

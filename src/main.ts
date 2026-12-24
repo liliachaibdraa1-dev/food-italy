@@ -26,6 +26,7 @@ import { CAPITAL_IDS, CAPITAL_OF, CAPITAL_OF_REGION, type CapitalId } from './ex
 import { SEASON_OF } from './explainers/seasons/members';
 import type { ExplainerContext } from './explainers';
 import { shieldArt } from './explainers/capitals/shields';
+import { DOLCE } from './theme';
 import { createMapLayers, isLayer, isThread, threadTitle, type Layer } from './map-layers';
 import { areaById, spotById, visibleAreas } from './areas';
 import { regionPlant } from './region-plant';
@@ -858,6 +859,7 @@ function rescaleFocusMarks() {
     ...focusTowns.map((t): Box => [t.x * k - 3, t.y * k - 3, t.x * k + 3, t.y * k + 3]),
     ...capitals.map((c): Box => {
       const r = c.built ? CAP_BUILT_R : CAP_R, x = c.x * k, y = c.y * k, w = r + 4 + capitalTextWidth(c);
+      if (c.side === 'b') return [x - w / 2, y - r, x + w / 2, y + r + 18];
       return c.side === 'r' ? [x - r, y - r, x + w, y + r] : [x - w, y - r, x + r, y + r];
     }),
   ];
@@ -980,7 +982,7 @@ function regionAnchor(code: string): [number, number] {
 interface Capital {
   code: string; name: string; x: number; y: number; built: boolean;
   /** nazwa miasta z prawej albo z lewej znaku */
-  side: 'r' | 'l';
+  side: 'r' | 'l' | 'b';
   /** danie flagowe regionu (pierwsze `featured` w danych, B-230) i przesunięcie jego pieczątki od znaku w px ekranu */
   dish?: { d: DishEntry; dx: number; dy: number };
   /** telefon, cały kraj, włączony filtr: sama pieczątka w miejscu stolicy, bez herbu i nazwy (nie mieszczą się obok siebie) */
@@ -1010,13 +1012,14 @@ function placeCapitals(k: number) {
   const dots = new Map<Capital, Box>(capitals.map((c) => { const r = rad(c); return [c, [c.x * k - r, c.y * k - r, c.x * k + r, c.y * k + r]]; }));
   const taken: Box[] = [];
   const others = (c: Capital) => [...dots].filter(([o]) => o !== c).map(([, b]) => b);
-  // nazwa miasta: z prawej, a gdy tam coś zasłania, z lewej
+  // nazwa miasta: z prawej, a gdy tam coś zasłania, z lewej, na końcu pod znakiem (np. Venezia obok Trieste)
   const placeName = (c: Capital) => {
     const sx = c.x * k, sy = c.y * k, w = capitalTextWidth(c), gap = rad(c) + 4;
     const right: Box = [sx + gap, sy - 7, sx + gap + w, sy + 7], left: Box = [sx - gap - w, sy - 7, sx - gap, sy + 7];
     const block = [...others(c), ...taken];
-    c.side = !hit(right, block) || hit(left, block) ? 'r' : 'l';
-    taken.push(c.side === 'r' ? right : left);
+    const below: Box = [sx - w / 2, sy + gap, sx + w / 2, sy + gap + 14];
+    c.side = !hit(right, block) ? 'r' : !hit(left, block) ? 'l' : c.built && !hit(below, block) ? 'b' : 'r';
+    taken.push(c.side === 'r' ? right : c.side === 'l' ? left : below);
   };
   // dania stoją na mapie kraju tylko z włączonym filtrem kategorii; bez niego same herby
   const filtered = state.activeCats.size < Object.keys(CATEGORIES).length;
@@ -1103,14 +1106,14 @@ function drawCapitals() {
     .attr('data-seamless', (c) => (SEAMLESS_CODES.includes(c.code) ? c.code : null));
   enter.select<SVGGElement>('g.capital-mark').each(function (c) {
     // herb miasta (capitals/shields.ts): tarcza 12×14 przeskalowana do ok. 18×21 px, środkiem w mieście
-    const sc = (CAP_BUILT_R * 1.8) / 12;
+    const sc = (CAP_BUILT_R * (DOLCE ? 2.2 : 1.8)) / 12;
     select(this).append('g').attr('class', 'capital-shield')
       .attr('transform', `translate(${-6 * sc},${-7 * sc}) scale(${sc})`).html(shieldArt(CAPITAL_OF_REGION[c.code]));
   });
   all.select('text.capital-name').text((c) => c.name)
-    .attr('x', (c) => (c.side === 'r' ? 1 : -1) * ((c.built ? CAP_BUILT_R : CAP_R) + 4))
-    .attr('y', 4)
-    .attr('text-anchor', (c) => (c.side === 'r' ? 'start' : 'end'));
+    .attr('x', (c) => (c.side === 'b' ? 0 : c.side === 'r' ? 1 : -1) * ((c.built ? CAP_BUILT_R : CAP_R) + 4))
+    .attr('y', (c) => (c.side === 'b' ? CAP_BUILT_R + 15 : 4))
+    .attr('text-anchor', (c) => (c.side === 'b' ? 'middle' : c.side === 'r' ? 'start' : 'end'));
   all.select<SVGGElement>('g.capital-btn')
     .on('click', function (e, c) { e.stopPropagation(); hideTip(); pickCapital(c, this as unknown as HTMLElement); })
     .on('keydown', function (e: KeyboardEvent, c) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pickCapital(c, this as unknown as HTMLElement); } })

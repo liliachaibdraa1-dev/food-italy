@@ -523,7 +523,7 @@ export const TORINO: City = {
       ['The dough', 'He started from the dough of the ghersa, a long Turin loaf, rolled it into thin strips and baked them dry.'],
       ['Two kinds', 'Stirati are stretched by hand. Rubatà are rolled.']],
       src: [['Wikipedia: Breadstick', 'https://en.wikipedia.org/wiki/Breadstick'], ['Meet Piemonte', 'https://meetpiemonte.com/en?p=10935']] },
-    { id: 'langhe', name: 'Langhe · vineyards and truffles', text: 'South-east of Turin, the hills of the Langhe: Nebbiolo vineyards for Barolo, hazelnut groves, and the oak woods where the white truffle is dug up in autumn.', dishes: ['tartufo-bianco-alba', 'tajarin', 'brasato-al-barolo'], more: [
+    { id: 'langhe', name: 'Langhe · vineyards and truffles', text: 'South-east of Turin, the hills of the Langhe: Nebbiolo vineyards for Barolo, hazelnut groves, and the oak woods where the white truffle is dug up in autumn.', dishes: ['tartufo-bianco-alba', 'tajarin', 'brasato-al-barolo', 'nocciola-del-piemonte'], more: [
       ['The truffle', 'Tuber magnatum, the white truffle of Alba. It grows above all in the Langhe, Roero and Monferrato. The Alba fair runs every autumn: in 2026, from 10 October to 6 December.'],
       ['The wine', 'Barolo is made from Nebbiolo. The vineyard landscape of Langhe-Roero and Monferrato has been a UNESCO World Heritage site since 2014. Barolo also goes into brasato al Barolo.'],
       ['The hazelnut', 'Nocciola Piemonte, a PGI, covers only the Tonda Gentile Trilobata grown in the south of the region. It is the hazelnut in the gianduiotto.']],
