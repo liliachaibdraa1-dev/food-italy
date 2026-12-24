@@ -2,6 +2,7 @@
 // z lewej, bez konturów i bez obwódki naklejki. Rysunek zostaje ten sam (klasy c-* i d-* z regions/flat), zmienia się tylko farba.
 // Obrazek SVG jako adres data:, więc gradienty i filtry liczą się raz, a nie przy każdym ruchu mapy. Pole 100 × 80, jak winieta.
 import { brush, INK, landscape, LANDSCAPE_DEFS, mix, pen } from './dolce-dishes';
+import { face } from './dolce-figures';
 import { DOLCE } from './theme';
 
 /** farba → klasy z flat.css, które nią malujemy */
@@ -53,19 +54,19 @@ const MATERIAL: Record<string, string> = {
   l: 'c-green c-green2 c-pine c-cypress c-olive c-vine c-leaf d-leaf d-leaf2 d-prato d-ground2', w: 'c-water d-water d-water2', t: 'c-wood d-wood', k: 'c-cliff c-cliff2 c-rock d-rock d-rock2 c-rockg c-lava c-redearth', s: 'c-wheat c-straw d-ground',
 };
 const MAT = new Map(Object.entries(MATERIAL).flatMap(([m, k]) => k.split(' ').map((c) => [c, m] as const)));
-/** zasięg ścieżki [lewo, prawo, dół] (punkty sterujące krzywych też się liczą, dokładność do tła wystarcza) */
+/** zasięg ścieżki [lewo, prawo, dół, góra] (punkty sterujące krzywych też się liczą, dokładność do tła wystarcza) */
 function extent(d: string): number[] {
-  let x = 0, y = 0, x0 = 1e9, x1 = -1e9, y1 = -1e9;
+  let x = 0, y = 0, x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9;
   for (const [, c, args] of d.matchAll(/([a-z])([^a-z]*)/gi)) {
     const n = (args.match(/-?(?:\d*\.\d+|\d+)/g) ?? []).map(Number), C = c.toUpperCase(), rel = c !== C, step = { H: 1, V: 1, M: 2, L: 2, T: 2, S: 4, Q: 4, C: 6 }[C];
     if (!step) continue; // łuki pomijane, Z nic nie zmienia
     for (let i = 0; i + step <= n.length; i += step) {
       if (C === 'H') x = n[i] + (rel ? x : 0); else if (C === 'V') y = n[i] + (rel ? y : 0);
       else { x = n[i + step - 2] + (rel ? x : 0); y = n[i + step - 1] + (rel ? y : 0); }
-      x0 = Math.min(x0, x); x1 = Math.max(x1, x); y1 = Math.max(y1, y);
+      x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y);
     }
   }
-  return [x0, x1, y1];
+  return [x0, x1, y1, y0];
 }
 /** Szeroki obraz (−14…114): ziemia, morze i pagórki, które dochodzą do brzegu pola 0…100, dochodzą do brzegu obrazu. */
 function toEdges(d: string): string {
@@ -160,11 +161,12 @@ const SHAPES = 'path,ellipse,circle,rect,polygon';
 function matter(hex: string, e: Element): string {
   const [r, g, b] = [0, 2, 4].map((i) => parseInt(hex.slice(i, i + 2), 16)), max = Math.max(r, g, b), d = max - Math.min(r, g, b);
   const path = e.getAttribute('d') ?? '', num = (k: string) => +(e.getAttribute(k) ?? 0);
-  const [x0, x1] = path ? extent(path) : [0, num('width') || 2 * (num('rx') || num('r'))], w = x1 - x0;
-  if (w < 14) return '';
-  if (g === max && d > 24) return 'l';
-  if (b === max && d > 24) return 'w';
-  if (r === max && w > 34 && !/[csqta]/i.test(path)) return r - g > 70 && g < 120 ? 'r' : r > 170 && d < 110 ? 'p' : '';
+  const [x0, x1, y1, y0] = path ? extent(path) : [0, num('width') || 2 * (num('rx') || num('r')), num('y') + num('height'), num('y')], w = x1 - x0, h = y1 - y0;
+  if (w < 14 || e.hasAttribute('opacity')) return ''; // przejrzyste kształty to światło i cień
+  if (g === max && d > 24) return h > 24 || /[csqta]/i.test(path) ? 'l' : ''; // markiza i szyld bez liści
+  if (b === max && d > 24 && g > r + 8) return y0 >= 98 || w > 280 ? 'w' : h > 30 && /[csqtal]/i.test(path) ? 'k' : ''; // góra albo kopuła w oddali to skała, nie woda
+  if (r === max && w > 34 && h < 60 && r < 200 && r - b > 60 && r - g < 75 && g < 135 && !/[csqta]/i.test(path)) return 't'; // lada, blat, półka
+  if (r === max && w > 34 && !/[csqta]/i.test(path)) return r - g > 70 && g < 120 ? (/l/i.test(path) ? 'r' : h > 24 ? 'a' : '') : r > 170 && d < 110 ? 'p' : '';
   return '';
 }
 /** Duża scena miejsca (320 × 200) piórkiem i akwarelą. Każda warstwa pop-upu to jeden gotowy obrazek, więc filtry liczą się raz,
@@ -180,6 +182,14 @@ export function paintScene(svg: string): string {
   layers.forEach((layer, n) => {
     const used = new Set<string>();
     for (const e of layer.querySelectorAll('[filter]')) e.removeAttribute('filter');
+    // dawniejsze postacie (głowa to kółko w kolorze c-pork): ludzka karnacja i twarz
+    for (const e of layer.querySelectorAll('circle.c-pork')) {
+      const r = +e.getAttribute('r')!, cy = +e.getAttribute('cy')!;
+      if (r < 3.6 || cy > -15 || +(e.getAttribute('cx') ?? 0)) continue;
+      for (const s of e.parentElement!.querySelectorAll('.c-pork')) { s.removeAttribute('class'); s.setAttribute('fill', '#dba57c'); }
+      const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+      g.innerHTML = face(cy, r); e.after(g);
+    }
     for (const e of layer.querySelectorAll(SHAPES)) {
       if (e.closest('defs,clipPath,mask')) continue;
       const hex = /^#([0-9a-f]{3}|[0-9a-f]{6})$/i.exec(e.getAttribute('fill') ?? e.closest('[fill]')?.getAttribute('fill') ?? '')?.[1].toLowerCase();
@@ -192,10 +202,14 @@ export function paintScene(svg: string): string {
       if (m) {
         const t = e.cloneNode(false) as Element;
         t.removeAttribute('class');
-        if (m === 'r') { t.setAttribute('fill', 'url(#tr)'); t.setAttribute('filter', 'url(#wb)'); } else { t.setAttribute('fill', '#000'); t.setAttribute('filter', `url(#f${m})`); }
+        if ('art'.includes(m)) { t.setAttribute('fill', `url(#t${m})`); t.setAttribute('filter', 'url(#wb)'); } else { t.setAttribute('fill', '#000'); t.setAttribute('filter', `url(#f${m})`); }
         t.setAttribute('stroke', 'none'); e.after(t);
       }
+      const see = +(e.getAttribute('opacity') ?? 1);
+      if (n && (see < 0.6 || e.matches('.a-smoke'))) { if (e.matches('circle,ellipse')) e.setAttribute('filter', 'url(#s)'); continue; } // poświata i cień: miękko, bez konturu
       if (!n) continue; // niebo: same rozlane plamy
+      const box = e.getAttribute('d') ? extent(e.getAttribute('d')!) : [0, 2 * +(e.getAttribute('r') ?? e.getAttribute('rx') ?? 9)];
+      if (box[1] - box[0] < 7) { if (!e.hasAttribute('stroke')) { e.setAttribute('stroke', INK); e.setAttribute('stroke-width', '.22'); } continue; } // drobiazgi bez kreskowania
       const hatch = e.cloneNode(false) as Element;
       hatch.removeAttribute('class'); hatch.setAttribute('fill', 'url(#uh)'); hatch.setAttribute('mask', 'url(#mh)'); hatch.setAttribute('opacity', '.42');
       e.after(hatch);
@@ -203,7 +217,7 @@ export function paintScene(svg: string): string {
     }
     const art = [...layer.childNodes].map((e) => xml.serializeToString(e)).join('');
     const inks = [...used].map((c) => lit(`x${c}`, mix(`#${c}`, '#c79a55', 0.1))).join('');
-    const img = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -20 360 240" width="1440" height="960"><style>${CSS}.o{filter:none}</style><defs>${DEFS.replace(textures(1), tex)}${SCENE_DEFS}${shared}${inks}</defs><g class="vig scene" filter="url(#ly)">${n ? art : `<g filter="url(#sky)">${art}</g><path d="M-20 -20H340V130H-20Z" filter="url(#lk2)" opacity=".75"/>`}</g></svg>`;
+    const img = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -20 360 240" width="1440" height="960"><style>${CSS}.o{filter:none}</style><defs>${DEFS.replace(textures(1), tex)}${SCENE_DEFS}${shared}${inks}</defs><g class="vig scene" filter="url(#ly)">${n ? art : `<g transform="translate(-24 -15) scale(1.15)" filter="url(#sky)">${art}</g><g filter="url(#sky)">${art}</g><path d="M-20 -20H340V130H-20Z" filter="url(#lk2)" opacity=".75"/>`}</g></svg>`;
     layer.innerHTML = `<image class="mini" x="-20" y="-20" width="360" height="240" href="data:image/svg+xml,${encodeURIComponent(img)}"/>`;
   });
   return box.innerHTML;

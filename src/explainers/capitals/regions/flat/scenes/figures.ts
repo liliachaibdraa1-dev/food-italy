@@ -2,6 +2,8 @@
 // Sardynii (gavoi.ts), czyli pięć pasów nieba, dwa–trzy grzbiety, miasteczko w oddali, zwierzęta i ludzie w kilku skalach.
 // Klocki z ../kit.ts są rysowane dla winiet 100 × 80 i powiększone wyglądają na kanciaste, więc na pierwszym planie stoją te.
 // Każda postać stoi stopami w (x, y), `s` skaluje, `f = -1` odbija, `O` to filtr cienia przedmiotu z fx().
+import { bottleArt, gobletArt, manArt } from '../../../../../dolce-figures';
+import { DOLCE } from '../../../../../theme';
 import { cloud } from './shell';
 
 const at = (x: number, y: number, s = 1, f = 1) => `transform="translate(${x} ${y}) scale(${s * f} ${s})"`;
@@ -56,7 +58,7 @@ const HATS: Record<string, string> = {
 };
 export interface Look { top: string; legs?: string; skirt?: boolean; hat: keyof typeof HATS & string; apron?: boolean; arms?: number[][]; f?: number }
 /** Człowiek, ok. 41 wysokości. `arms`: ramiona [łokieć x, y, dłoń x, y] od barku (barki w (±5, −29)). */
-export const man = (O: string, x: number, y: number, s: number, { top, legs = '#3a2c22', skirt, hat, apron, arms = [], f = 1 }: Look) => `<g ${O} ${at(x, y, s, f)}>${skirt ? `<path fill="${legs}" d="M-5.400-18h10.800l4 18h-18.800z"/>` : `<path fill="${legs}" d="M-5 0l1-18h8l1 18h-3l-2-13-2 13z"/>`}
+export const man = (O: string, x: number, y: number, s: number, { top, legs = '#3a2c22', skirt, hat, apron, arms = [], f = 1 }: Look) => DOLCE ? `<g ${O} ${at(x, y, s, f)}>${manArt({ top, legs, skirt, hat, apron, arms }, x + y)}</g>` : `<g ${O} ${at(x, y, s, f)}>${skirt ? `<path fill="${legs}" d="M-5.400-18h10.800l4 18h-18.800z"/>` : `<path fill="${legs}" d="M-5 0l1-18h8l1 18h-3l-2-13-2 13z"/>`}
   <path fill="${top}" d="M-6-16l.6-14.600c1-2.800 9.800-2.800 10.800 0l.6 14.600z"/>${apron ? '<path class="c-white o" d="M-3.800-27h7.600l1.400 20H-5.200z"/>' : ''}<path fill="${SKIN}" d="M-1.600-34h3.200v3h-3.200z"/><circle fill="${SKIN}" cy="-36" r="4.200"/>${HATS[hat]}
   ${arms.map(([ex, ey, hx, hy]) => `<path d="M${ex < 0 ? -4.4 : 4.4}-28.600Q${ex} ${ey} ${hx} ${hy}" stroke="${top}" stroke-width="3.200" stroke-linecap="round" fill="none"/><circle cx="${hx}" cy="${hy}" r="1.700" fill="${SKIN}"/>`).join('')}</g>`;
 
@@ -109,8 +111,8 @@ export const casa = (O: string, x: number, y: number, w: number, h: number, { fi
 /** Bochen chleba z nacięciami. */
 export const loaf = (x: number, y: number, r = 10) => `<path class="c-bread o" d="M${x - r} ${y}c0-${r * 1.150} ${r * 2}-${r * 1.150} ${r * 2} 0z"/><path d="M${x - r * 0.4} ${y - r * 0.6}l${r * 0.3} ${r * 0.3}M${x + r * 0.1} ${y - r * 0.66}l${r * 0.3} ${r * 0.3}" stroke="#c59a52" stroke-width=".9"/>`;
 /** Butelka wina i kieliszek: podstawa w (x, y). */
-export const bottle = (x: number, y: number, c = '#33402a', label = '#fbf4e4') => `<path fill="${c}" d="M${x - 4.500} ${y}v-14c0-3 2.500-4 2.500-7v-5h4v5c0 3 2.500 4 2.500 7v14z"/><path fill="${label}" d="M${x - 4.500} ${y - 12}h9v7h-9z"/>`;
-export const goblet = (x: number, y: number, c = '#8e2c3a') => `<path fill="#eef6f5" d="M${x - 4} ${y - 13}h8c0 6-1 8-3 8.500v3h2.500v1.500h-7v-1.500h2.500v-3c-2-.5-3-2.500-3-8.500z"/><path fill="${c}" d="M${x - 3.600} ${y - 10}h7.200c-.3 3.500-1.500 4.800-3.600 4.800s-3.300-1.300-3.600-4.800z"/>`;
+export const bottle = (x: number, y: number, c = '#33402a', label = '#fbf4e4') => DOLCE ? bottleArt(x, y, c, label) : `<path fill="${c}" d="M${x - 4.500} ${y}v-14c0-3 2.500-4 2.500-7v-5h4v5c0 3 2.500 4 2.500 7v14z"/><path fill="${label}" d="M${x - 4.500} ${y - 12}h9v7h-9z"/>`;
+export const goblet = (x: number, y: number, c = '#8e2c3a') => DOLCE ? gobletArt(x, y, c) : `<path fill="#eef6f5" d="M${x - 4} ${y - 13}h8c0 6-1 8-3 8.500v3h2.500v1.500h-7v-1.500h2.500v-3c-2-.5-3-2.500-3-8.500z"/><path fill="${c}" d="M${x - 3.600} ${y - 10}h7.200c-.3 3.500-1.500 4.800-3.600 4.800s-3.300-1.300-3.600-4.800z"/>`;
 /** Talerz: elipsa, środek w (x, y). */
 export const plate = (x: number, y: number, r: number, c = '#fbf4e4') => `<ellipse fill="${c}" cx="${x}" cy="${y}" rx="${r}" ry="${r * 0.24}"/><ellipse fill="#00000012" cx="${x}" cy="${y - 0.3}" rx="${r * 0.7}" ry="${r * 0.14}"/>`;
 /** Krąg sera z boku: lewy dolny róg w (x, y). */
