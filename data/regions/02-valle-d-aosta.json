@@ -358,6 +358,67 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Polenta_concia"
       ]
+    },
+    {
+      "id": "boudin",
+      "scene": "pick",
+      "name": {
+        "it": "Boudin",
+        "en": "Valdostan beetroot sausage"
+      },
+      "category": "salume",
+      "provinces": [
+        "AO"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "A dark red sausage of potato, beetroot, lard and pork blood."
+      },
+      "guide": {
+        "ingredients": [
+          "potatoes",
+          "beetroot",
+          "lard",
+          "pork blood",
+          "wine",
+          "spices"
+        ],
+        "special": "Potatoes and beetroot make up much of it. The beetroot gives colour and also helps it keep.",
+        "good": "After about ten days it is good to boil or bake. When it is older and firmer, it is sliced and eaten cold."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Boudin_(insaccato)"
+      ]
+    },
+    {
+      "id": "brossa",
+      "scene": "pick",
+      "name": {
+        "it": "Brossa",
+        "en": "Valdostan whey cream"
+      },
+      "category": "formaggio",
+      "provinces": [
+        "AO"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "A soft, creamy dairy food skimmed from the whey left after making cheese."
+      },
+      "guide": {
+        "ingredients": [
+          "cow's milk whey"
+        ],
+        "special": "Nothing is wasted here: what is left from cheese making becomes a cream for polenta.",
+        "good": "It is fresh, white and slightly sour. Keep it cold and eat it soon."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Brossa"
+      ]
     }
   ]
 }

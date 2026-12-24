@@ -416,6 +416,270 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Coppa_piacentina"
       ]
+    },
+    {
+      "id": "squacquerone",
+      "scene": "pick",
+      "name": {
+        "it": "Squacquerone di Romagna",
+        "en": "Fresh Romagna cheese"
+      },
+      "category": "formaggio",
+      "provinces": [
+        "RA",
+        "FC",
+        "RN"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "A very soft, spreadable fresh cheese, the classic filling for piadina."
+      },
+      "guide": {
+        "ingredients": [
+          "cow's milk"
+        ],
+        "special": "It is so soft that it has no rind and does not hold a shape. The name describes how it melts.",
+        "history": "A letter from Cardinal Bellisomi, Bishop of Cesena, mentions it on 15 February 1800.",
+        "good": "It is pearly white, very creamy, and balanced between sweet and slightly sour."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Squacquerone_di_Romagna",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "zampone-modena",
+      "scene": "pick",
+      "name": {
+        "it": "Zampone Modena",
+        "en": "Stuffed pig's trotter"
+      },
+      "category": "salume",
+      "provinces": [
+        "MO"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "Spiced minced pork in the skin of a pig's trotter, cooked slowly and eaten at New Year with lentils."
+      },
+      "guide": {
+        "ingredients": [
+          "pork",
+          "salt",
+          "spices"
+        ],
+        "special": "The casing is the trotter itself, and it makes the meat soft and sticky.",
+        "history": "Tradition dates it to 1511, during the siege of Mirandola.",
+        "good": "The slice is bright pink to red, firm and even, and soft in the mouth."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Zampone_Modena",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "cotechino-modena",
+      "scene": "pick",
+      "name": {
+        "it": "Cotechino Modena",
+        "en": "Modena cooking sausage"
+      },
+      "category": "salume",
+      "provinces": [
+        "MO"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "A thick pork sausage with rind in the mix, boiled and served with lentils or mashed potato."
+      },
+      "guide": {
+        "ingredients": [
+          "pork",
+          "pork rind",
+          "salt",
+          "spices"
+        ],
+        "special": "It is made like zampone but in a normal casing. The rind, cotenna, gives it its name.",
+        "history": "Vincenzo Tanara wrote about it in 1644. Modena and Ferrara long argued over who made it first.",
+        "good": "It slices easily and is compact, pink to red, and slightly sticky."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Cotechino_Modena",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "gnocco-fritto",
+      "scene": "pick",
+      "name": {
+        "it": "Gnocco fritto",
+        "en": "Fried dough pillows"
+      },
+      "category": "pane",
+      "provinces": [
+        "MO",
+        "RE"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "Thin squares of dough fried until they puff up, eaten hot with cured meats."
+      },
+      "guide": {
+        "ingredients": [
+          "flour",
+          "lard",
+          "water",
+          "salt"
+        ],
+        "special": "Modena and Reggio serve it instead of bread with ham and salami.",
+        "history": "The lard in the dough has led some to look for its origin with the Lombards.",
+        "good": "It is hot, puffed and hollow, crisp and not greasy."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Gnocco_fritto"
+      ]
+    },
+    {
+      "id": "erbazzone",
+      "scene": "pick",
+      "name": {
+        "it": "Erbazzone",
+        "en": "Chard and Parmesan pie"
+      },
+      "category": "street",
+      "provinces": [
+        "RE"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "A thin savoury pie filled with chard and Parmigiano, sold by the slice."
+      },
+      "guide": {
+        "ingredients": [
+          "chard",
+          "Parmigiano Reggiano",
+          "onion",
+          "garlic",
+          "flour",
+          "lard"
+        ],
+        "special": "It is the snack of Reggio Emilia, eaten even at breakfast.",
+        "history": "Its other name, scarpazzone, comes from scarpa, the white stalk of the chard. Poor families used that part too.",
+        "good": "There is much more filling than dough, and the crust is thin and crisp."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Erbazzone"
+      ]
+    },
+    {
+      "id": "ciliegia-di-vignola",
+      "scene": "pick",
+      "name": {
+        "it": "Ciliegia di Vignola",
+        "en": "Vignola cherry"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "MO",
+        "BO"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "Sweet, firm, dark cherries from the Panaro valley."
+      },
+      "guide": {
+        "ingredients": [
+          "cherries"
+        ],
+        "special": "Several varieties ripen one after another here, from the early Mora to the dark Durone.",
+        "history": "In the 1930s Vignola became Italy's cherry capital, when farmers planted modern orchards.",
+        "good": "They are big, shiny and firm, with a green stalk."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Ciliegia_di_Vignola",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "salama-da-sugo",
+      "scene": "pick",
+      "name": {
+        "it": "Salama da sugo",
+        "en": "Ferrara wine sausage"
+      },
+      "category": "salume",
+      "provinces": [
+        "FE"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "A round, aged pork sausage with red wine and spices, cooked for hours and eaten with mashed potato."
+      },
+      "guide": {
+        "ingredients": [
+          "pork",
+          "red wine",
+          "salt",
+          "pepper",
+          "spices"
+        ],
+        "special": "A lot of strong red wine goes into the meat. It is tied in the shape of a small melon.",
+        "history": "Cristoforo di Messisbugo, steward to the Este dukes, described a similar sausage with wine in a book of 1549.",
+        "good": "It is so soft that you eat it with a spoon, with a dark, spicy sauce."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Salama_da_sugo",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "coppia-ferrarese",
+      "scene": "pick",
+      "name": {
+        "it": "Coppia ferrarese",
+        "en": "Ferrara twisted bread"
+      },
+      "category": "pane",
+      "provinces": [
+        "FE"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "A crisp bread with four curled horns joined in the middle."
+      },
+      "guide": {
+        "ingredients": [
+          "flour",
+          "lard",
+          "olive oil",
+          "natural yeast",
+          "malt",
+          "salt"
+        ],
+        "special": "The horns are nearly all crust, and only the middle has a soft crumb.",
+        "history": "City rules on bread go back to 1287. The twisted shape is linked to a carnival dinner for the duke in 1536.",
+        "good": "It is golden and dry, and the horns snap cleanly."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Coppia_ferrarese",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
     }
   ]
 }

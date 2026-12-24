@@ -8,7 +8,7 @@ export const AOSTA: City = {
   id: 'aosta', name: 'Aosta', label: 'AOSTA',
   lede: 'Aosta, the Aosta Valley: a map of alpine pastures with fontina, Arnad lard and mocetta.',
   alt: 'Paper-cut map of Aosta\'s region; there is no isometric board for this capital.',
-  dishes: ['fontina', 'fonduta-valdostana', 'lardo-di-arnad', 'carbonade-valdostana', 'seupa-valpellinentze', 'jambon-de-bosses', 'fromadzo', 'mocetta', 'tegole-valdostane', 'polenta-concia'],
+  dishes: ['fontina', 'fonduta-valdostana', 'lardo-di-arnad', 'carbonade-valdostana', 'seupa-valpellinentze', 'jambon-de-bosses', 'fromadzo', 'mocetta', 'tegole-valdostane', 'polenta-concia', 'boudin', 'brossa'],
   tags: VALLE_D_AOSTA.tags,
   build() { throw new Error('Aosta has no 3x3 board: its map is the paper map of the region'); },
 };

@@ -424,6 +424,131 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Taleggio"
       ]
+    },
+    {
+      "id": "michetta",
+      "scene": "pick",
+      "name": {
+        "it": "Michetta",
+        "en": "Milan star roll"
+      },
+      "category": "pane",
+      "provinces": [
+        "MI"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "A hollow bread roll with a star pattern on top."
+      },
+      "guide": {
+        "ingredients": [
+          "wheat flour",
+          "water",
+          "yeast",
+          "salt"
+        ],
+        "special": "It is Milan's sandwich roll: the empty centre leaves room for the filling.",
+        "history": "Austrian officials brought the Kaisersemmel to Milan in the 18th century, and the local bakers made it their own.",
+        "good": "It is light, hollow and very crisp. Eat it within a few hours, because it soon loses its crunch."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Michetta"
+      ]
+    },
+    {
+      "id": "bitto",
+      "scene": "pick",
+      "name": {
+        "it": "Bitto",
+        "en": "Valtellina mountain cheese"
+      },
+      "category": "formaggio",
+      "provinces": [
+        "SO"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "A semi-hard cheese made in summer on the high pastures of Valtellina."
+      },
+      "guide": {
+        "ingredients": [
+          "raw cow's milk"
+        ],
+        "special": "It is made on the mountain itself, twice a day, right after milking.",
+        "history": "PDO since 1996. Some herders kept to the older method and sell their cheese as Storico Ribelle, a Slow Food presidium.",
+        "good": "The paste is compact and straw yellow, sweet when young and stronger with age."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Bitto_(formaggio)",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "torrone-di-cremona",
+      "scene": "pick",
+      "name": {
+        "it": "Torrone di Cremona",
+        "en": "Cremona nougat"
+      },
+      "category": "dolce",
+      "provinces": [
+        "CR"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "A white bar of honey, egg white and toasted almonds between two wafers."
+      },
+      "guide": {
+        "ingredients": [
+          "almonds",
+          "honey",
+          "sugar",
+          "egg white"
+        ],
+        "special": "Cremona is still the home of Italy's big nougat makers, and it is eaten above all at Christmas.",
+        "history": "Legend says it was first served on 25 October 1441 at the wedding of Francesco Sforza and Bianca Maria Visconti, in the shape of the cathedral tower. The first sure record is from 1543.",
+        "good": "It has plenty of whole almonds and smells of honey."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Torrone"
+      ]
+    },
+    {
+      "id": "mostarda-di-cremona",
+      "scene": "pick",
+      "name": {
+        "it": "Mostarda di Cremona",
+        "en": "Candied fruit in mustard syrup"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "CR"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "Whole candied fruit in a clear, hot mustard syrup, eaten with boiled meat and cheese."
+      },
+      "guide": {
+        "ingredients": [
+          "candied fruit",
+          "sugar",
+          "mustard oil"
+        ],
+        "special": "It looks like a sweet but is eaten with savoury food. The heat comes from mustard oil.",
+        "history": "The name comes from the Latin mustum ardens, \"burning must\", although Cremona's version has no grape must.",
+        "good": "The fruit is whole and shiny, the syrup clear, and the heat goes up the nose."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Mostarda"
+      ]
     }
   ]
 }

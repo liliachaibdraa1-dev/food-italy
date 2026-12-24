@@ -8,7 +8,7 @@ export const ANCONA: City = {
   id: 'ancona', name: 'Ancona', label: 'ANCONA',
   lede: 'Ancona, Marche: a map of the city on the Adriatic, the fried olives of Ascoli and the maccheroncini of Campofilone.',
   alt: 'Paper-cut map of Ancona\'s region; there is no isometric board for this capital.',
-  dishes: ['olive-ascolane', 'vincisgrassi', 'brodetto', 'ciauscolo', 'casciotta-urbino', 'maccheroncini-di-campofilone', 'stoccafisso-anconetana', 'formaggio-di-fossa', 'frustingo', 'lonzino-di-fico'],
+  dishes: ['olive-ascolane', 'vincisgrassi', 'brodetto', 'ciauscolo', 'casciotta-urbino', 'maccheroncini-di-campofilone', 'stoccafisso-anconetana', 'formaggio-di-fossa', 'frustingo', 'lonzino-di-fico', 'mosciolo-di-portonovo', 'cicerchia-di-serra-de-conti', 'crescia', 'olio-cartoceto', 'mela-rosa-dei-sibillini'],
   tags: MARCHE.tags,
   build() { throw new Error('Ancona has no 3x3 board: its map is the paper map of the region'); },
 };

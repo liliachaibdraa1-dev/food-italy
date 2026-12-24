@@ -16,9 +16,12 @@ export const noDrawing = (s: string) => s.replace(/ \((?:cutaway: |the shed in )
 export function dishPlaces(id: string, tags: TagInfo[], nameOf: (id: string) => string): DishPlace[] {
   const mine = stems(nameOf(id));
   return tags.filter((t) => t.chip !== false && t.dishes?.includes(id)).map((t) => {
-    const others = t.dishes!.filter((x) => x !== id).flatMap((x) => stems(nameOf(x))).filter((w) => !mine.includes(w));
+    // nazwa samego miejsca nie wskazuje dania („Farro di Monteleone di Spoleto” w karcie Spoleto)
+    const here = t.name.includes(' · ') ? stems(t.name.split(' · ')[0]!) : [];
+    const others = t.dishes!.filter((x) => x !== id).flatMap((x) => stems(nameOf(x))).filter((w) => !mine.includes(w) && !here.includes(w));
     const says = (s: string, ws: string[]) => { const n = norm(s); return ws.some((w) => n.includes(w)); };
-    const own = !others.length || (says(t.name, mine) && !says(t.name, others));
+    // miejsce z jednym daniem w nazwie („Pozzuoli · fish and mussels”) opowiada przede wszystkim o pierwszym daniu z listy
+    const own = !others.length || (says(t.name, mine) && !says(t.name, others)) || (t.name.includes(' · ') && t.dishes![0] === id && !says(t.name, others));
     const about = (f: [string, string]) => says(f.join(' '), mine) && !(says(f[0], others) && !says(f[0], mine));
     let kept = true;
     const facts = (t.more ?? []).filter((f) => {

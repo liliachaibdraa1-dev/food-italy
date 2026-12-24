@@ -523,7 +523,7 @@ export const BARI: City = {
   id: 'bari', name: 'Bari', label: 'BARI',
   lede: 'The board shows Bari from the sea. The old town, Bari Vecchia, pushes out into the Adriatic behind its sea wall, with the white basilica, the cathedral and the castle. Along its harbour side are a bakery with focaccia and taralli, a fry shop with panzerotti, and tables where orecchiette are made in the street. A trattoria by the fishing pier serves the baked tiella of rice, potatoes and mussels. Around the city: the dairies of Andria and its burrata to the west, the bread ovens of Altamura to the south-west, the trulli and butcher-grills of the Valle d’Itria to the south-east, and Lecce with its pasticciotto further down the heel.',
   alt: 'Isometric pixel-art model of Bari seen from the sea: a white stone old town on a rounded peninsula with a sea wall, a pale basilica between two squat towers, a cathedral with a tall bell tower, and a square castle with corner towers. Behind it is a grid of cream and yellow city blocks with red tiled roofs, a boulevard with palms and a small garden. To one side is a harbour with a stone pier, small coloured fishing boats and a red pavilion on stilts with two small domes. On the edge of the old town are a bakery counter with round focaccias, a fry shop with a copper pan, and tables of yellow pasta in front of an arch between two white houses. Around the city are four small plots: a white farmhouse with white cheeses on a table, cows, and an eight-sided castle on a hill; a stone bakery with a glowing oven, rows of brown loaves and a wheat field; white round huts with grey cone roofs on red earth, with a house where meat roasts on upright spits; and a honey-coloured church front with a rose window beside a café with golden pastries.',
-  dishes: ['orecchiette-cime-di-rapa', 'focaccia-barese', 'taralli', 'panzerotti', 'riso-patate-e-cozze', 'fave-e-cicorie', 'burrata', 'pane-di-altamura', 'bombette', 'pasticciotto'],
+  dishes: ['orecchiette-cime-di-rapa', 'focaccia-barese', 'taralli', 'panzerotti', 'riso-patate-e-cozze', 'fave-e-cicorie', 'burrata', 'pane-di-altamura', 'bombette', 'pasticciotto', 'capocollo-di-martina-franca', 'frisella', 'lampascioni', 'olio-terra-di-bari', 'lenticchia-di-altamura'],
   north: [1, 0],
   // Tylko miejsca związane z jedzeniem. Bazylika, katedra, zamek, mury, Teatro Margherita, Castel del Monte i kościół w Lecce są scenografią.
   tags: [
@@ -545,31 +545,31 @@ export const BARI: City = {
       ['Leftover dough', 'It comes from the poorest Puglian cooking: small half-moons made with what was left of the bread dough, filled with pieces of cheese and tomato.'],
       ['The label', 'In Puglia it is recognised as a traditional food product (PAT).']],
       src: [['Wikipedia (it): Panzerotto', WIKI + 'Panzerotto']] },
-    { id: 'trattoria', name: 'Trattoria · tiella', text: 'A trattoria on the seafront by the fishing pier, with crates of mussels on the quay. On the tables: tiella of rice, potatoes and mussels, and a purée of dried broad beans with chicory.', dishes: ['riso-patate-e-cozze', 'fave-e-cicorie'], more: [
+    { id: 'trattoria', name: 'Trattoria · tiella', text: 'A trattoria on the seafront by the fishing pier, with crates of mussels on the quay. On the tables: tiella of rice, potatoes and mussels, and a purée of dried broad beans with chicory.', dishes: ['riso-patate-e-cozze', 'fave-e-cicorie', 'lampascioni'], more: [
       ['The pan', 'A tiella is the wide oven dish the food is layered in. The dish takes its name from the pan.'],
       ['In layers', 'Oil, tomatoes, onion, garlic and parsley on the bottom, then mussels on the half shell, rice, thin slices of potato and a few more tomatoes.'],
       ['All raw', 'Everything goes into the oven raw, so the cook has to judge the salt and the amount of broth exactly.'],
       ['Fave e cicorie', 'A typical Puglian dish, recognised by the region as a traditional food product. Matera, in Basilicata, also counts it as a local dish.']],
       src: [['Wikipedia (it): Tiella barese', WIKI + 'Tiella_barese'], ['Wikipedia (it): Fave bianche e cicorie', WIKI + 'Fave_bianche_e_cicorie']] },
-    { id: 'andria', name: 'Andria · burrata', text: 'West of Bari, on the Murge: a white masseria with a dairy open to the yard, a vat of hot water and a table of burrate. Cows graze in front, and an eight-sided castle stands on the hill behind.', dishes: ['burrata'], more: [
+    { id: 'andria', name: 'Andria · burrata', text: 'West of Bari, on the Murge: a white masseria with a dairy open to the yard, a vat of hot water and a table of burrate. Cows graze in front, and an eight-sided castle stands on the hill behind.', dishes: ['burrata', 'olio-terra-di-bari'], more: [
       ['Inside', 'A hand-shaped pouch of stretched curd about 2 mm thick. It holds stracciatella: cream and shreds of the same curd, torn by hand.'],
       ['The story', 'It is said to have been invented on a masseria near Andria around 1920 by the brothers Vincenzo and Lorenzo Bianchino. Heavy snow kept them from taking the milk to town, so they used it up, cream included.'],
       ['The label', 'Burrata di Andria has been a PGI since November 2016. It may be made anywhere in Puglia.']],
       src: [['Wikipedia (it): Burrata', WIKI + 'Burrata']] },
-    { id: 'altamura', name: 'Altamura · bread', text: 'South-west of Bari, on the Alta Murgia: a stone bakery with a wood-fired oven, loaves cooling on boards, a stack of firewood and a field of durum wheat.', dishes: ['pane-di-altamura'], more: [
+    { id: 'altamura', name: 'Altamura · bread', text: 'South-west of Bari, on the Alta Murgia: a stone bakery with a wood-fired oven, loaves cooling on boards, a stack of firewood and a field of durum wheat.', dishes: ['pane-di-altamura', 'lenticchia-di-altamura'], more: [
       ['The flour', 'Re-milled semolina of durum wheat grown in the towns of the Murgia.'],
       ['Two shapes', 'The tall, folded-over loaf is called “u sckuanète”. The lower one is “a cappidde de prèvete”, the priest’s hat.'],
       ['Public ovens', 'Women kneaded the bread at home and took it to a public oven. The baker stamped each loaf with the owner’s initials so that they did not get mixed up.'],
       ['Horace', 'In his Satires, in 37 BC, the poet wrote of the best bread in the world, which the careful traveller takes along for the rest of the journey.'],
       ['The label', 'A PDO since July 2003.']],
       src: [['Wikipedia (it): Pane di Altamura', WIKI + 'Pane_di_Altamura']] },
-    { id: 'itria', name: 'Valle d’Itria · bombette', text: 'South-east of Bari: white trulli with grey cone roofs, dry-stone walls and olive trees on red earth. A butcher with a wood oven in the wall roasts bombette on upright spits, and people eat at tables outside.', dishes: ['bombette', 'canestrato-pugliese'], more: [
+    { id: 'itria', name: 'Valle d’Itria · bombette', text: 'South-east of Bari: white trulli with grey cone roofs, dry-stone walls and olive trees on red earth. A butcher with a wood oven in the wall roasts bombette on upright spits, and people eat at tables outside.', dishes: ['bombette', 'canestrato-pugliese', 'capocollo-di-martina-franca'], more: [
       ['What they are', 'Thin slices of pork capocollo rolled around pieces of canestrato cheese, salt and pepper into parcels 3 to 5 cm across.'],
       ['The fornello', 'The wood oven is called a “fornello”. The spit stands upright beside the fire, so the fat that drips does not burn. A butcher who cooks this way is a “macelleria con fornello”.'],
       ['Since the 1980s', 'The dish took this name in the early 1980s in Cisternino and the other towns of the Valle d’Itria. In 2022 Puglia listed it as a traditional product with Cisternino as its place of origin.'],
       ['The name', 'From the round shape and small size, and the “explosion” of flavour from the filling.']],
       src: [['Wikipedia (it): Bombette', WIKI + 'Bombette']] },
-    { id: 'lecce', name: 'Lecce · pasticciotto', text: 'Down in the Salento, the heel of Italy: a square with a church front of honey-coloured stone and a café. On the counter are pasticciotti, oval shortcrust pastries filled with custard and baked.', dishes: ['pasticciotto'], more: [
+    { id: 'lecce', name: 'Lecce · pasticciotto', text: 'Down in the Salento, the heel of Italy: a square with a church front of honey-coloured stone and a café. On the counter are pasticciotti, oval shortcrust pastries filled with custard and baked.', dishes: ['pasticciotto', 'frisella'], more: [
       ['For breakfast', 'People in the Salento eat it for breakfast at the local bars and pastry shops.'],
       ['When', 'The custard pasticciotto was most likely adopted in the Salento at the end of the 19th century.'],
       ['Lecce and Galatina', 'The one from Lecce is golden. The one from Galatina, which claims its own tradition, is amber with a high dome, brushed with egg before baking.'],

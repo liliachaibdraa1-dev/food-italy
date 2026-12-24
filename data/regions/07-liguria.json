@@ -375,6 +375,167 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Oliva_taggiasca"
       ]
+    },
+    {
+      "id": "basilico-genovese",
+      "scene": "pick",
+      "name": {
+        "it": "Basilico genovese",
+        "en": "Genoese basil"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "GE"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "The small-leaved young basil used for pesto."
+      },
+      "guide": {
+        "ingredients": [
+          "basil"
+        ],
+        "special": "The most famous comes from the slopes of Pra', on the west side of Genoa. It is picked very young.",
+        "history": "Romans used it as medicine. It became a kitchen herb here in the 18th and 19th centuries, grown by the city's market gardeners.",
+        "good": "The leaves are small, pale green and oval. The scent is sweet, with no trace of mint."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Basilico_Genovese",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "trofie",
+      "scene": "pick",
+      "name": {
+        "it": "Trofie al pesto",
+        "en": "Twisted pasta with pesto"
+      },
+      "category": "primo",
+      "provinces": [
+        "GE"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "Short thin twists of pasta, usually dressed with pesto."
+      },
+      "guide": {
+        "ingredients": [
+          "flour",
+          "water",
+          "pesto",
+          "potatoes",
+          "green beans"
+        ],
+        "special": "The twist holds the pesto. It comes from the coast east of Genoa, around Recco and Sori.",
+        "history": "For a long time trofie were rolled by hand at home. The first machine that could make them started in Sori in 1977.",
+        "good": "They are thin, tapered and firm, coated in pesto that has never been cooked."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Trofie"
+      ]
+    },
+    {
+      "id": "canestrelli",
+      "scene": "pick",
+      "name": {
+        "it": "Canestrelli",
+        "en": "Flower-shaped butter biscuits"
+      },
+      "category": "dolce",
+      "provinces": [
+        "GE",
+        "SV"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "Crumbly butter biscuits shaped like a flower, with a hole in the middle and icing sugar on top."
+      },
+      "guide": {
+        "ingredients": [
+          "flour",
+          "butter",
+          "sugar",
+          "egg yolk"
+        ],
+        "special": "Every valley has its own recipe, in Liguria and in Piedmont.",
+        "history": "The name may come from canestro, the basket where they were left to cool.",
+        "good": "They melt in the mouth and taste of butter."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Canestrelli"
+      ]
+    },
+    {
+      "id": "olio-riviera-ligure",
+      "scene": "pick",
+      "name": {
+        "it": "Olio Riviera Ligure",
+        "en": "Ligurian olive oil"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "IM",
+        "SV",
+        "GE",
+        "SP"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "A gentle, sweet extra virgin olive oil from the terraces above the sea."
+      },
+      "guide": {
+        "ingredients": [
+          "olives"
+        ],
+        "special": "On the Riviera dei Fiori, in the west, it is made with at least 90% Taggiasca olives.",
+        "good": "It is golden, mild and slightly sweet, which is why it suits fish and pesto."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Riviera_Ligure_(olio_di_oliva)",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "acciughe-sotto-sale",
+      "scene": "pick",
+      "name": {
+        "it": "Acciughe sotto sale del Mar Ligure",
+        "en": "Ligurian salted anchovies"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "GE",
+        "IM",
+        "SV",
+        "SP"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "Whole anchovies layered with sea salt in jars and left to mature."
+      },
+      "guide": {
+        "ingredients": [
+          "anchovies",
+          "salt"
+        ],
+        "special": "They are packed in glass jars called arbanelle and can keep for two or three years.",
+        "good": "The fillets are firm and pink to brown. Rinse off the salt before eating."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Acciughe_sotto_sale",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
     }
   ]
 }

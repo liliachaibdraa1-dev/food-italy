@@ -358,6 +358,157 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Lonzino_di_fico"
       ]
+    },
+    {
+      "id": "mosciolo-di-portonovo",
+      "scene": "pick",
+      "name": {
+        "it": "Mosciolo selvatico di Portonovo",
+        "en": "Wild Conero mussels"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "AN"
+      ],
+      "tags": [
+        "Slow Food"
+      ],
+      "description": {
+        "en": "Wild mussels gathered from the rocks below Monte Conero."
+      },
+      "guide": {
+        "ingredients": [
+          "mussels"
+        ],
+        "special": "Most mussels in Italy are farmed. These grow wild on the rocks and are gathered by divers. Mosciolo is the Ancona word for mussel.",
+        "good": "The shell is rough and dark, and the meat tastes strongly of the sea."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Mytilus_galloprovincialis"
+      ]
+    },
+    {
+      "id": "cicerchia-di-serra-de-conti",
+      "scene": "pick",
+      "name": {
+        "it": "Cicerchia di Serra de' Conti",
+        "en": "Serra de' Conti grass peas"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "AN"
+      ],
+      "tags": [
+        "Slow Food"
+      ],
+      "description": {
+        "en": "A small, uneven, old-fashioned pulse for winter soups."
+      },
+      "guide": {
+        "ingredients": [
+          "grass peas"
+        ],
+        "special": "It nearly disappeared, and a few farmers of Serra de' Conti saved it.",
+        "history": "It was the food of poor farmers and is thought to have come from ancient Egypt.",
+        "good": "The seeds are small and speckled. Soak them for a long time, cook them well, and do not eat them every day."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Cicerchia_di_Serra_de'_Conti"
+      ]
+    },
+    {
+      "id": "crescia",
+      "scene": "pick",
+      "name": {
+        "it": "Crescia",
+        "en": "Marche flatbread"
+      },
+      "category": "pane",
+      "provinces": [
+        "PU",
+        "AN"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "A round flatbread from the Marche, eaten with ham, cheese or greens."
+      },
+      "guide": {
+        "ingredients": [
+          "flour",
+          "water",
+          "lard",
+          "salt"
+        ],
+        "special": "Each area has its own. Around Urbino it is flaky, and at Easter the same name means a tall cheese bread.",
+        "good": "It is hot, soft inside and golden, with browned spots."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Crescia"
+      ]
+    },
+    {
+      "id": "olio-cartoceto",
+      "scene": "pick",
+      "name": {
+        "it": "Olio Cartoceto",
+        "en": "Cartoceto olive oil"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "PU"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "Extra virgin olive oil from the hills behind Fano."
+      },
+      "guide": {
+        "ingredients": [
+          "olives"
+        ],
+        "special": "It comes from a few towns only, and was the first oil of the Marche with a PDO.",
+        "history": "It received its PDO in 2004, for the town of Cartoceto and a few neighbours.",
+        "good": "It is green to golden, fruity, with a light bitter and peppery taste."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Cartoceto_(olio_di_oliva)",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "mela-rosa-dei-sibillini",
+      "scene": "pick",
+      "name": {
+        "it": "Mela rosa dei Monti Sibillini",
+        "en": "Sibillini pink apple"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "MC",
+        "AP",
+        "FM"
+      ],
+      "tags": [
+        "PAT",
+        "Slow Food"
+      ],
+      "description": {
+        "en": "A small, flat, sweet and sharp mountain apple with a pink cheek."
+      },
+      "guide": {
+        "ingredients": [
+          "apple"
+        ],
+        "special": "It grows in the hills and mountains below the Sibillini.",
+        "history": "These apples were known in Roman times: an old writer said the apples of the Piceno were less pretty, but tasted better.",
+        "good": "It is small and irregular, with a pink blush, a strong scent and firm flesh."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Mela_rosa_dei_Monti_Sibillini"
+      ]
     }
   ]
 }

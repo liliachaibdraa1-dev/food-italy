@@ -767,7 +767,7 @@ export const FIRENZE: City = {
   id: 'firenze', name: 'Firenze', label: 'FIRENZE',
   lede: 'The board puts Piazza del Duomo in the middle, with a tripe cart, a trattoria, a wine window and a bakery around it. Five plots are built: the Val di Chiana to the south-east, with the white cattle behind bistecca alla fiorentina, Colonnata to the north-west, where lard cures in marble tubs, the port of Livorno to the west, home of cacciucco, to the south Siena with its panforte and the Val d’Orcia, where pici are rolled by hand, and to the south-west the Maremma, with cattle herders on horseback and a farm where pecorino ages.',
   alt: 'Isometric pixel-art model of Florence: the cathedral with its red-tiled dome, the bell tower and the octagonal baptistery in white, green and pink marble, houses with terracotta roofs, a lampredotto cart, trattoria tables, a wine window and a bakery. Next to it, a plot with white Chianina cattle in a pasture, a farmhouse, cypresses and olive trees, a plot with a white marble quarry, a stone village and a cellar of marble tubs filled with cured lard, a port with fishing boats, a fish market, an osteria and a red-brick fortress by the sea, and a plot with rolling wheat hills, cypresses and a farmhouse in front of a walled brick town with a tall tower and a shell-shaped square, and a coastal plot with grey long-horned cattle, a herder on horseback, sheep, umbrella pines on the dunes and a cellar of cheese wheels on wooden shelves.',
-  dishes: ['bistecca-fiorentina', 'lampredotto', 'ribollita', 'pappa-al-pomodoro', 'lardo-di-colonnata', 'cacciucco', 'pici', 'panforte', 'pecorino-toscano'],
+  dishes: ['bistecca-fiorentina', 'lampredotto', 'ribollita', 'pappa-al-pomodoro', 'lardo-di-colonnata', 'cacciucco', 'pici', 'panforte', 'pecorino-toscano', 'ricciarelli', 'cinta-senese', 'zafferano-di-san-gimignano', 'farro-della-garfagnana', 'castagnaccio', 'olio-chianti-classico'],
   sparkle: [50, 30, 71],
   // Tylko miejsca związane z jedzeniem. Katedra, dzwonnica, baptysterium i kamienice są scenografią: bez tagów, bez opisów.
   tags: [
@@ -776,7 +776,7 @@ export const FIRENZE: City = {
       ['The roll', 'The top half of the bun is dipped in the cooking broth: that is “bagnato”. A parsley green sauce and chili oil go on top.'],
       ['Where', 'Trippai and lampredottai sell it from carts and kiosks all over town.']],
       src: [['Atlas Obscura', 'https://atlasobscura.com/foods/lampredotto-sandwich-made-with-cows-fourth-stomach'], ['MICHELIN Guide', 'https://guide.michelin.com/en/article/travel/florence-street-food-guide-4-must-try-local-bites'], ['Juls’ Kitchen', 'https://en.julskitchen.com/tuscany/lampredotto-the-florentine-street-food']] },
-    { id: 'trattoria', name: 'Trattoria', text: 'A trattoria with the grill lit and wine in the cellar. The steak is the fiorentina: a cut of Chianina beef, on the bone.', dishes: ['bistecca-fiorentina', 'ribollita', 'pappa-al-pomodoro', 'finocchiona'], more: [
+    { id: 'trattoria', name: 'Trattoria', text: 'A trattoria with the grill lit and wine in the cellar. The steak is the fiorentina: a cut of Chianina beef, on the bone.', dishes: ['bistecca-fiorentina', 'ribollita', 'pappa-al-pomodoro', 'finocchiona', 'olio-chianti-classico'], more: [
       ['Also here', 'Ribollita and pappa al pomodoro, two dishes built on stale Tuscan bread.']],
       src: [['Visit Tuscany: Chianina', 'https://www.visittuscany.com/en/flavors/chianina/'], ['Visit Tuscany: Tuscan bread', 'https://www.visittuscany.com/en/flavors/tuscan-bread-dop/']] },
     { id: 'buchetta', name: 'Buchetta del vino', text: 'A wine window: a small opening in a palace wall, sized for a flask in its straw basket. Families with vineyards sold their own wine through it, straight to the street.', more: [
@@ -784,7 +784,7 @@ export const FIRENZE: City = {
       ['How many', 'Counts for Florence run from more than 150 to about 170. There is no official list.'],
       ['Today', 'An association, Buchette del Vino, has looked after them since 2015. Some are in use again, for wine, coffee or gelato.']],
       src: [['Smithsonian Magazine', 'https://www.smithsonianmag.com/smart-news/wine-windows-florence-medieval-disease-180975517/'], ['Buchette del Vino', 'https://buchettedelvino.org/home%2520eng/who-%2526-what.html'], ['Visit Tuscany', 'https://www.visittuscany.com/en/ideas/the-wine-windows-of-florence/']] },
-    { id: 'forno', name: 'Forno · bakery', text: 'A bakery with Tuscan bread in the baskets: bread made without salt.', dishes: ['ribollita', 'pappa-al-pomodoro', 'cantucci'], more: [
+    { id: 'forno', name: 'Forno · bakery', text: 'A bakery with Tuscan bread in the baskets: bread made without salt.', dishes: ['ribollita', 'pappa-al-pomodoro', 'cantucci', 'castagnaccio'], more: [
       ['The bread', 'Pane Toscano has been a PDO since March 2016. It is raised with sourdough, and the wheat and flour come from Tuscany.'],
       ['In the pot', 'It goes hard quickly, and the stale bread is the base of ribollita, pappa al pomodoro and panzanella.'],
       ['Why no salt', 'The stories differ: Pisa cutting off or taxing the salt trade, or a salt tax in medieval Florence.']],
@@ -799,7 +799,7 @@ export const FIRENZE: City = {
       ['Where', 'The province of Siena, above all the Val d’Orcia and the Val di Chiana.'],
       ['The sauce', 'Classic with aglione, the big local garlic, cooked in tomato. Another old way is with fried breadcrumbs: pici con le briciole.']],
       src: [['Visit Tuscany: pici all’aglione', 'https://www.visittuscany.com/en/recipes/pici-allaglione'], ['Wikipedia: Pici', 'https://en.wikipedia.org/wiki/Pici'], ['Juls’ Kitchen', 'https://en.julskitchen.com/first-course/fresh-pasta/fresh-pasta-pici-aglione-valdorcia']] },
-    { id: 'siena', name: 'Siena · panforte', text: 'The Campo under the Torre del Mangia, and a stall with rounds of panforte: a dense cake of honey, almonds, candied fruit and spices.', dishes: ['panforte'], more: [
+    { id: 'siena', name: 'Siena · panforte', text: 'The Campo under the Torre del Mangia, and a stall with rounds of panforte: a dense cake of honey, almonds, candied fruit and spices.', dishes: ['panforte', 'ricciarelli', 'cinta-senese', 'zafferano-di-san-gimignano'], more: [
       ['Inside', 'Almonds, honey, sugar, candied orange, a little flour and spices, baked on a sheet of wafer paper.'],
       ['Dark and white', 'The older, spicier dark version was called panpepato. The white Margherita, under powdered sugar, is dated to 1879 and Queen Margherita’s visit to Siena.'],
       ['The label', 'Panforte di Siena is a PGI, made in the province of Siena.']],
@@ -815,7 +815,7 @@ export const FIRENZE: City = {
       ['Where', 'All of Tuscany, plus a few neighbouring municipalities in Umbria and Lazio.'],
       ['The herd', 'Maremmana cattle are greyish white with large horns: lyre-shaped on the cows, crescent-shaped on the bulls. The butteri are the mounted herders who work them.']],
       src: [['Visit Tuscany: Pecorino Toscano', 'https://www.visittuscany.com/en/flavors/pdo-tuscan-pecorino/'], ['Wikipedia: Pecorino toscano', 'https://en.wikipedia.org/wiki/Pecorino_toscano'], ['Visit Tuscany: Maremmana', 'https://www.visittuscany.com/en/flavors/maremmana/'], ['Parco della Maremma', 'https://parco-maremma.it/en/?p=23458']] },
-    { id: 'colonnata', name: 'Colonnata · lardo', text: 'A marble village in the Apuan Alps above Carrara. In its cellars, pork back fat cures in marble tubs called conche.', dishes: ['lardo-di-colonnata'], more: [
+    { id: 'colonnata', name: 'Colonnata · lardo', text: 'A marble village in the Apuan Alps above Carrara. In its cellars, pork back fat cures in marble tubs called conche.', dishes: ['lardo-di-colonnata', 'farro-della-garfagnana'], more: [
       ['The tubs', 'The conche are cut from local marble and rubbed with garlic. The fat goes in in layers with salt, black pepper, rosemary and garlic. Each maker adds their own spices.'],
       ['How long', 'At least six months in the tub before it can be sold.'],
       ['The label', 'A PGI since 2004. Only lard cured in Colonnata, a hamlet of Carrara, can carry the name.'],

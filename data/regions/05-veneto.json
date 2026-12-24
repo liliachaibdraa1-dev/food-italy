@@ -383,6 +383,157 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Sopressa_vicentina"
       ]
+    },
+    {
+      "id": "carciofo-di-sant-erasmo",
+      "scene": "pick",
+      "name": {
+        "it": "Carciofo violetto di Sant'Erasmo",
+        "en": "Venetian lagoon artichoke"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "VE"
+      ],
+      "tags": [
+        "PAT",
+        "Slow Food"
+      ],
+      "description": {
+        "en": "A small violet artichoke grown on the islands of the Venetian lagoon."
+      },
+      "guide": {
+        "ingredients": [
+          "artichoke"
+        ],
+        "special": "Its first bud, the castraura, is the most prized and is eaten raw.",
+        "history": "The island of Sant'Erasmo holds a festival for it every May.",
+        "good": "It is long, tender, fleshy and spiny, with violet leaves."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Carciofo_violetto_di_Sant'Erasmo"
+      ]
+    },
+    {
+      "id": "asparago-di-bassano",
+      "scene": "pick",
+      "name": {
+        "it": "Asparago bianco di Bassano",
+        "en": "Bassano white asparagus"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "VI"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "Thick white asparagus from the banks of the Brenta, served with eggs in spring."
+      },
+      "guide": {
+        "ingredients": [
+          "asparagus"
+        ],
+        "special": "It grows covered with earth, away from the light, so it stays white.",
+        "history": "One story says a hailstorm around 1500 destroyed the tips, and farmers ate what was left underground. A Venetian bill of 1534 already lists asparagus.",
+        "good": "The spears are white, straight and tender, with closed tips and no woody part."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Asparago_bianco_di_Bassano_del_Grappa",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "radicchio-di-castelfranco",
+      "scene": "pick",
+      "name": {
+        "it": "Radicchio variegato di Castelfranco",
+        "en": "Castelfranco radicchio"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "TV",
+        "PD",
+        "VE"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "A pale, open head of leaves speckled with red, called the edible flower."
+      },
+      "guide": {
+        "ingredients": [
+          "radicchio"
+        ],
+        "special": "It opens like a rose and is eaten raw, unlike its red cousin from Treviso, which is often grilled.",
+        "history": "It appeared in the 18th century, apparently a cross between a broad-leaved endive and Treviso radicchio. PGI since 1996.",
+        "good": "The leaves are cream-coloured, wavy and speckled with red or violet, with a mild taste."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Radicchio_variegato_di_Castelfranco",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "riso-vialone-nano",
+      "scene": "pick",
+      "name": {
+        "it": "Riso Vialone Nano Veronese",
+        "en": "Verona risotto rice"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "VR"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "A short round rice from the plain south of Verona."
+      },
+      "guide": {
+        "ingredients": [
+          "rice"
+        ],
+        "special": "The paddies are fed by spring water. It is the rice for risi e bisi and all'onda risotto.",
+        "good": "The grains take in a lot of broth and make a creamy risotto, but stay whole."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Riso_Nano_Vialone_Veronese",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "monte-veronese",
+      "scene": "pick",
+      "name": {
+        "it": "Monte Veronese",
+        "en": "Lessinia cheese"
+      },
+      "category": "formaggio",
+      "provinces": [
+        "VR"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "A cow's milk cheese from the mountains north of Verona."
+      },
+      "guide": {
+        "ingredients": [
+          "cow's milk"
+        ],
+        "special": "There are two kinds: a mild one from whole milk, and the aged d'allevo.",
+        "history": "The name may come from monta, the local word for milking. PDO since 1996.",
+        "good": "The whole milk one is soft and milky. The d'allevo is harder, with a stronger taste."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Monte_Veronese",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
     }
   ]
 }

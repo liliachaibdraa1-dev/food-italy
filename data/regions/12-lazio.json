@@ -515,6 +515,224 @@
         "https://it.wikipedia.org/wiki/Ricotta_romana",
         "https://it.wikipedia.org/wiki/Ricotta"
       ]
+    },
+    {
+      "id": "coda-alla-vaccinara",
+      "scene": "pick",
+      "name": {
+        "it": "Coda alla vaccinara",
+        "en": "Roman oxtail stew"
+      },
+      "category": "secondo",
+      "provinces": [
+        "RM"
+      ],
+      "description": {
+        "en": "Oxtail stewed slowly with tomato, celery and other vegetables."
+      },
+      "guide": {
+        "ingredients": [
+          "oxtail",
+          "tomato",
+          "celery",
+          "carrot",
+          "onion",
+          "white wine"
+        ],
+        "special": "It is called the queen of the quinto quarto, the \"fifth quarter\" left once the prized cuts had been sold to the rich.",
+        "history": "It was born in the Regola district, home of the vaccinari, the men who worked with cattle. Ada Boni gave a recipe in 1929.",
+        "good": "The meat falls off the bone, and the sauce is thick, dark and full of celery."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Coda_alla_vaccinara"
+      ]
+    },
+    {
+      "id": "trippa-alla-romana",
+      "scene": "pick",
+      "name": {
+        "it": "Trippa alla romana",
+        "en": "Roman tripe"
+      },
+      "category": "secondo",
+      "provinces": [
+        "RM"
+      ],
+      "description": {
+        "en": "Tripe in tomato sauce with pecorino romano and Roman mint."
+      },
+      "guide": {
+        "ingredients": [
+          "tripe",
+          "tomato",
+          "onion",
+          "carrot",
+          "celery",
+          "pecorino romano",
+          "mint"
+        ],
+        "special": "Roman mint and pecorino are what make it Roman.",
+        "history": "It was the Saturday lunch. Old trattorias still hang a sign saying \"Sabato trippa\".",
+        "good": "The tripe is soft but not mushy, and the mint is fresh."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Trippa_alla_romana"
+      ]
+    },
+    {
+      "id": "puntarelle",
+      "scene": "pick",
+      "name": {
+        "it": "Puntarelle",
+        "en": "Chicory shoots with anchovy"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "RM"
+      ],
+      "description": {
+        "en": "Crisp chicory shoots, cut thin and dressed raw with anchovy, garlic and oil."
+      },
+      "guide": {
+        "ingredients": [
+          "chicory shoots",
+          "anchovies",
+          "garlic",
+          "olive oil",
+          "vinegar"
+        ],
+        "special": "The rest of Italy cooks this chicory. Rome eats the young shoots raw, as a winter salad.",
+        "good": "The shoots are pale, crisp and curled, with a light bitterness."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Cicoria_asparago"
+      ]
+    },
+    {
+      "id": "carciofo-romanesco",
+      "scene": "pick",
+      "name": {
+        "it": "Carciofo romanesco del Lazio",
+        "en": "Roman artichoke"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "RM",
+        "LT",
+        "VT"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "The large round artichoke without spines used in Rome's artichoke dishes."
+      },
+      "guide": {
+        "ingredients": [
+          "artichoke"
+        ],
+        "special": "It is the artichoke for carciofi alla giudia and alla romana.",
+        "history": "Columella, a farming writer of ancient Rome, already praised the plant. PGI since 2002.",
+        "good": "The head is round, tight and spineless, so almost all of it can be eaten."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Carciofo_romanesco_del_Lazio",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "pane-di-genzano",
+      "scene": "pick",
+      "name": {
+        "it": "Pane casareccio di Genzano",
+        "en": "Genzano bread"
+      },
+      "category": "pane",
+      "provinces": [
+        "RM"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "A big country loaf with a dark crust, from the Castelli Romani hills."
+      },
+      "guide": {
+        "ingredients": [
+          "wheat flour",
+          "natural yeast",
+          "bran",
+          "salt"
+        ],
+        "special": "It was the first bread in Italy to receive the European PGI mark, in 1997.",
+        "history": "Bread was already well known here around 1600, when Prince Cesarini Sforza gave some to the pope.",
+        "good": "The crust is dark and about 3 mm thick, dusted with bran. The crumb is soft and full of holes, and smells of grain."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Pane_casareccio_di_Genzano",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "guanciale",
+      "scene": "pick",
+      "name": {
+        "it": "Guanciale",
+        "en": "Cured pork jowl"
+      },
+      "category": "salume",
+      "provinces": [
+        "RI"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "Salted, peppered and aged pork jowl, the base of Rome's great pasta sauces."
+      },
+      "guide": {
+        "ingredients": [
+          "pork jowl",
+          "salt",
+          "pepper"
+        ],
+        "special": "Carbonara, amatriciana and gricia all start with it.",
+        "good": "It is firmer than pancetta, with thin streaks of lean meat, and has a stronger taste. In the pan the fat turns clear and the edges crisp."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Guanciale_(gastronomia)"
+      ]
+    },
+    {
+      "id": "olio-sabina",
+      "scene": "pick",
+      "name": {
+        "it": "Olio Sabina",
+        "en": "Sabina olive oil"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "RI",
+        "RM"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "Extra virgin olive oil from the hills between Rome and Rieti."
+      },
+      "guide": {
+        "ingredients": [
+          "olives"
+        ],
+        "special": "The groves stand on the terraces of the Tiber valley, in the old land of the Sabines.",
+        "history": "Oil has been made here since before Rome. It was one of the first Italian oils with a protected origin.",
+        "good": "It is yellow-green with golden shades, fruity and smooth. Very fresh oil is also bitter and peppery."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Sabina_(olio_di_oliva)",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
     }
   ]
 }

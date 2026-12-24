@@ -11,7 +11,7 @@ export const FAMILY_OF: Record<string, FamilyKey> = {
   'riso-patate-e-cozze': 'rice', arancine: 'rice', suppli: 'rice',
 
   farinata: 'pizza', 'focaccia-di-recco': 'pizza', 'focaccia-genovese': 'pizza', sardenaira: 'pizza',
-  'pizza-napoletana': 'pizza', 'pizza-fritta': 'pizza', 'focaccia-barese': 'pizza', panzerotti: 'pizza',
+  'pizza-napoletana': 'pizza', 'pizza-fritta': 'pizza', 'focaccia-barese': 'pizza', panzerotti: 'pizza', sfincione: 'pizza',
 
   'cacio-e-pepe': 'roman', carbonara: 'roman', amatriciana: 'roman',
 };

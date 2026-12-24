@@ -388,6 +388,194 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Finocchiona"
       ]
+    },
+    {
+      "id": "ricciarelli",
+      "scene": "pick",
+      "name": {
+        "it": "Ricciarelli di Siena",
+        "en": "Siena almond biscuits"
+      },
+      "category": "dolce",
+      "provinces": [
+        "SI"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "Soft oval almond biscuits covered in icing sugar."
+      },
+      "guide": {
+        "ingredients": [
+          "almonds",
+          "sugar",
+          "egg white",
+          "candied orange",
+          "vanilla"
+        ],
+        "special": "With panforte, they are the Christmas sweet of Siena.",
+        "history": "They date from the 14th century. Legend says a knight, Ricciardetto Della Gherardesca, brought the idea back from the Crusades.",
+        "good": "They are soft inside, cracked on top, and taste of almonds."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Ricciarelli",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "cinta-senese",
+      "scene": "pick",
+      "name": {
+        "it": "Cinta senese",
+        "en": "Belted Tuscan pig"
+      },
+      "category": "salume",
+      "provinces": [
+        "SI"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "Meat and cured meats from the black Tuscan pig with a white belt."
+      },
+      "guide": {
+        "ingredients": [
+          "pork"
+        ],
+        "special": "It is an old Tuscan breed, named after the white band across its shoulders.",
+        "history": "Ambrogio Lorenzetti painted one in 1338 in the town hall of Siena.",
+        "good": "The meat is red and juicy, with soft, tasty fat."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Cinta_senese",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "zafferano-di-san-gimignano",
+      "scene": "pick",
+      "name": {
+        "it": "Zafferano di San Gimignano",
+        "en": "San Gimignano saffron"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "SI"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "Whole saffron threads grown around the towers of San Gimignano."
+      },
+      "guide": {
+        "ingredients": [
+          "saffron"
+        ],
+        "special": "It can only be grown in the municipality of San Gimignano.",
+        "good": "It is sold as whole threads, dark red and strongly scented."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Zafferano_di_San_Gimignano",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "farro-della-garfagnana",
+      "scene": "pick",
+      "name": {
+        "it": "Farro della Garfagnana",
+        "en": "Garfagnana spelt"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "LU"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "An ancient wheat from the valleys above Lucca, used in soups and savoury pies."
+      },
+      "guide": {
+        "ingredients": [
+          "farro"
+        ],
+        "special": "Garfagnana is the only part of Tuscany where people never stopped growing it.",
+        "history": "Farro has been grown since about 7000 BC and was common in Roman Italy. It came back into fashion from the 1970s.",
+        "good": "The grains stay whole and slightly chewy after cooking."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Farro_della_Garfagnana",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "castagnaccio",
+      "scene": "pick",
+      "name": {
+        "it": "Castagnaccio",
+        "en": "Chestnut flour cake"
+      },
+      "category": "dolce",
+      "provinces": [
+        "FI",
+        "LU"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "A thin, dark cake of chestnut flour with pine nuts, raisins and rosemary."
+      },
+      "guide": {
+        "ingredients": [
+          "chestnut flour",
+          "water",
+          "olive oil",
+          "pine nuts",
+          "raisins",
+          "rosemary"
+        ],
+        "special": "It has no added sugar and no yeast: the sweetness comes from the chestnuts.",
+        "history": "A book from 1553 names Pilade da Lucca as the first to make it.",
+        "good": "It is thin and moist, with small cracks on top."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Castagnaccio"
+      ]
+    },
+    {
+      "id": "olio-chianti-classico",
+      "scene": "pick",
+      "name": {
+        "it": "Olio Chianti Classico",
+        "en": "Chianti Classico olive oil"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "FI",
+        "SI"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "Extra virgin olive oil from the hills between Florence and Siena."
+      },
+      "guide": {
+        "ingredients": [
+          "olives"
+        ],
+        "special": "It comes from the same hills as the wine.",
+        "good": "It is slightly peppery and well balanced, with a light bitterness. Try the new oil in autumn, on toasted bread."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Chianti_Classico_(olio_di_oliva)",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
     }
   ]
 }

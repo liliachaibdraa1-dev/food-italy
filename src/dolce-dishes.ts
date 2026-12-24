@@ -105,6 +105,27 @@ const M: Record<string, Motif> = {
   liquirizia: (a, b) => [[-20, 18], [0, 30], [18, 44]].map(([r, y]) => at(32, y, r, S('M-24-3.500L22-4.500C25-4 25 4 22 4.500L-24 3.500C-26 2-26-2-24-3.500Z', a) + S(el(22.5, 0, 2.2, 4.3), b, 0, 0) + L('M-18 0H-8M-2-1H8'))).join(''),
   melanzana: (a, b) => S('M20 22C30 14 42 24 50 34C58 46 48 58 36 55C20 51 10 34 20 22Z', a) + S('M13 24C13 15 22 12 29 17C27 21 25 22 26 27C22 25 19 26 17 31C15 29 13 27 13 24Z', b) + L('M17 16C14 13 13 10 14 6M40 28C46 33 49 39 48 45'),
   mela: (a, b) => S('M32 21C40 14 55 18 55 34C55 47 44 58 37 57C34 56 30 56 27 57C20 58 9 47 9 34C9 18 24 14 32 21Z', a) + L('M32 22C32 16 33 11 36 7M24 23C28 26 36 26 40 23M16 33C16 29 18 26 21 25') + leaf(35, 13, 10, 1.2, b),
+  pomodorini: (a, b) => L('M32 4C31 20 33 34 32 46M32 14Q24 16 20 20M32 18Q41 18 45 23M32 28Q24 28 20 34M32 32Q41 32 45 37') + [[19, 25, -8], [46, 28, 8], [19, 40, -6], [46, 43, 6], [32, 51, 0]].map(([x, y, r]) => at(x, y, r, S('M0-7.500C6-8 8.500-3 7.500 1.500C6 6 2 7 0 9.500C-2 7-6 6-7.500 1.500C-8.500-3-6-8 0-7.500Z', a, 1.200, 1.200) + S('M0-7L-5-9.500L-2-6L-4-3L0-5L4-3L2-6L5-9.500Z', b, 0, 0))).join(''),
+  struffoli: (a, b) => PLATE + [[14, 39], [23, 42], [32, 43], [41, 42], [50, 39], [18, 32], [27, 34], [37, 34], [46, 32], [23, 25], [32, 26], [41, 25], [28, 18], [37, 18]].map(([x, y], i) => S(el(x, y, 5.200), i % 3 === 1 ? b : a, 0.9, 0.9)).join('') + dots([18, 30], [32, 41], [37, 32], [28, 16], [46, 30], [23, 40]),
+  fico: (a, b) => S('M29 12C28 7 31 5 33 5L36 12C46 19 56 32 52 45C48 57 18 57 13 45C9 32 20 19 29 12Z', a) + S('M31 27C39 27 45 34 44 42C42 50 22 50 20 42C19 34 24 27 31 27Z', b, 0, 0) + dots([28, 35], [34, 33], [38, 38], [26, 41], [32, 40], [36, 44], [30, 45]) + leaf(35, 11, 5, 1, 'salvia'),
+  michetta: (a, b) => S('M32 8C44 6 55 14 56 26C62 37 55 50 43 52C36 59 22 58 17 51C7 47 3 34 9 25C11 13 22 6 32 8Z', a) + S(el(32, 32, 7), b, 0, 0) + L('M32 25C30 18 34 14 32 8M38.500 30C45 27 49 29 56 26M36 38C38 44 42 46 43 52M27 37C22 41 21 46 17 51M25.500 30C20 26 14 28 9 25'),
+  peperone: (a, b) => S('M31 18C38 11 54 13 55 27C56 42 48 57 40 57C36 57 35 54 32 54S27 58 22 56C13 53 7 39 9 27C11 14 24 12 31 18Z', a) + L('M27 22C22 32 23 44 28 53M38 21C43 32 41 44 37 53') + S('M23 18C26 14 29 14 30 13C30 9 28 7 25 6L29 3C34 5 35 9 35 13C38 14 41 15 43 18C37 21 29 21 23 18Z', b, 0, 0),
+  cardo: (a, b) => [[-7, -12], [0, 0], [7, 12]].map(([x, r]) => at(32 + x, 58, r, S('M-3.500 0C-6-16-5-30-2-42H3C5-30 5-16 3.500 0Z', a, 1, 1) + L('M-1-3C-2-16-1-28 0-38M1.500-3C2-16 2-28 1.500-38') + S('M0-40C-8-42-9-50-4-53C-4-50-1-51 0-55C2-51 5-50 6-53C10-49 8-42 0-40Z', b, 0.8, 0.8))).join('') + L('M20 50Q32 55 44 50M20 53Q32 58 44 53'),
+  asparagi: (a, b) => [[-14, -9], [-7, -4], [0, 0], [7, 4], [14, 9]].map(([x, r]) => at(32 + x, 58, r, S('M-3 0V-40C-3-47-1-51 0-53C1-51 3-47 3-40V0Z', a, 0.9, 0.9) + S('M-3-39C-3-47-1-51 0-53C1-51 3-47 3-39Q0-36-3-39Z', b, 0, 0) + L('M-2-28L1-31M-1-18L2-21'))).join('') + S('M15 37H49V43H15Z', b, 0, 0) + L('M29 37L25 31M35 37L39 31'),
+  spiga: (a, b) => [[-7, -15, a], [0, 0, b], [7, 15, a]].map(([x, r, t]) => at(32 + (x as number), 60, r as number, L('M0 0V-50M-6-44L-10-54M6-44L10-54M0-50V-57') + [0, 7, 14, 21].map((k) => S(`M0 ${-22 - k}C-7 ${-22 - k}-8 ${-29 - k}-6 ${-32 - k}C-2 ${-31 - k} 0 ${-27 - k} 0 ${-22 - k}Z`, t as Tint, 0.7, 0.7) + S(`M0 ${-22 - k}C7 ${-22 - k} 8 ${-29 - k} 6 ${-32 - k}C2 ${-31 - k} 0 ${-27 - k} 0 ${-22 - k}Z`, t as Tint, 0.7, 0.7)).join(''), 0.95)).join(''),
+  aglio: (a, b) => S('M30 6C29 16 28 21 21 26C10 32 6 41 12 49C18 57 46 57 52 49C58 41 54 32 43 26C36 21 35 16 35 6Z', a) + L('M32 22C23 31 21 43 27 54M32 22C41 31 43 43 37 54M30 9H35M22 28C15 35 13 43 18 52M42 28C49 35 51 43 46 52') + L('M27 55l-2 4M32 55v5M37 55l2 4') + leaf(35, 13, 15, 0.8, b),
+  basilico: (a, b) => L('M32 60C31 46 33 34 32 20') + [[31, 44, 195, 1.700, a], [33, 44, -15, 1.700, a], [31, 32, 205, 1.600, b], [33, 32, -25, 1.600, b], [32, 22, 235, 1.300, a], [32, 22, -55, 1.300, a]].map(([x, y, r, k, t]) => at(x as number, y as number, r as number, S('M0 0C1-7 9-9 15-1C10 7 2 7 0 0Z', t as Tint, 0.7, 0.7) + L('M0 0Q6-1 12-1M5-1L7-4M6-1L8 2'), k as number)).join(''),
+  zampone: (a, b) => S('M8 40C5 28 15 18 28 19C38 20 43 15 49 10L53 5L57 9L61 7L60 14C58 22 53 28 49 35C43 47 34 54 23 53C15 52 10 48 8 40Z', a) + L('M49 10L55 16M57 9L54 14M43 19Q48 21 50 27') + `<path d="${el(22, 36, 10, 11)}" fill="${T[b]}" stroke="${INK}"/>` + W(el(19, 32, 1.700)) + W(el(25, 36, 1.900)) + W(el(20, 41, 1.600)) + L('M35 26q3 4 1 9M40 24q3 4 1 8'),
+  gnoccofritto: (a, b) => [[21, 26, -10, a], [43, 24, 12, b], [32, 43, 2, a]].map(([x, y, r, t]) => at(x as number, y as number, r as number, S('M-13-7C-8-12 8-12 13-7C16-3 16 4 12 8C6 12-6 12-12 8C-16 4-16-3-13-7Z', t as Tint, 1.200, 1.200) + L('M-7-4Q0-8 7-4M-9 5Q-6 3-3 5M4 3Q7 1 10 3'))).join(''),
+  ciliegie: (a, b) => L('M20 38C22 24 30 14 42 7M44 42C46 28 46 16 42 7') + S(el(20, 46, 11.500, 10.500), a) + S(el(44, 48, 11.500, 10.500), a) + L('M15 37.500Q20 40 25 37.500M39 39.500Q44 42 49 39.500M13 47Q13 51 16 53M37 49Q37 53 40 55') + leaf(42, 8, 170, 1.300, b),
+  salama: (a, b) => S('M32 14C48 14 56 26 55 37C54 50 44 57 32 57S10 50 9 37C8 26 16 14 32 14Z', a) + `<path d="M32 14C24 24 24 46 32 57M32 14C40 24 40 46 32 57M31 14C13 24 13 46 30 57M33 14C51 24 51 46 34 57" fill="none" stroke="${T[b]}" stroke-width="2.600"/>` + L('M32 14C24 24 24 46 32 57M32 14C40 24 40 46 32 57M31 14C13 24 13 46 30 57M33 14C51 24 51 46 34 57') + L('M28 14Q32 17 36 14M32 14C31 9 34 6 38 6C41 7 39 10 36 9'),
+  coppia: (a, b) => S('M32 27C24 22 14 20 7 9C6 7 8 5 10 7C18 14 28 16 32 23C36 16 46 14 54 7C56 5 58 7 57 9C50 20 40 22 32 27Z', a) + S('M32 37C24 42 14 44 7 55C6 57 8 59 10 57C18 50 28 48 32 41C36 48 46 50 54 57C56 59 58 57 57 55C50 44 40 42 32 37Z', a) + S('M22 32C22 25 27 22 32 22S42 25 42 32S37 42 32 42S22 39 22 32Z', b) + L('M26 28Q32 33 38 28M26 36Q32 31 38 36M15 14l3-2M20 18l3-2M49 14l-3-2M44 18l-3-2M15 50l3 2M20 46l3 2M49 50l-3 2M44 46l-3 2'),
+  patate: (a, b) => S('M28 17C38 9 56 13 57 26C58 37 46 41 38 38C28 36 20 25 28 17Z', a) + S('M8 39C8 28 20 24 30 29C41 33 47 43 41 50C34 58 9 55 8 39Z', b) + dots([38, 20], [48, 24], [44, 32], [17, 37], [27, 36], [24, 46], [35, 45]) + L('M13 44q3 4 7 5M50 17q3 2 3 6'),
+  cozze: (a, b) => [[20, 24, -30], [45, 25, 25], [32, 44, -4]].map(([x, y, r]) => at(x, y, r, S('M0-15C9-12 13 0 9 9C6 15-6 15-9 9C-13 0-9-12 0-15Z', a) + S('M0-9C5-7 8 1 5 7C3 10-3 10-5 7C-8 1-5-7 0-9Z', b, 0, 0) + L('M-7 10Q0 16 7 10'))).join(''),
+  ferratella: (a, b) => S('M32 30C24 26 18 18 20 11C23 5 41 5 44 11C46 18 40 26 32 30Z', a) + S('M34 32C38 24 46 18 53 20C59 23 59 41 53 44C46 46 38 40 34 32Z', b) + S('M32 34C40 38 46 46 44 53C41 59 23 59 20 53C18 46 24 38 32 34Z', a) + S('M30 32C26 40 18 46 11 44C5 41 5 23 11 20C18 18 26 24 30 32Z', b) + L('M25 9L38 23M39 9L26 23M32 6V28M55 25L41 38M55 39L41 26M58 32H36M39 55L26 41M25 55L38 41M32 58V36M9 39L23 26M9 25L23 38M6 32H28'),
+  arancia: (a, b) => S(el(26, 28, 20, 19.500), a) + dots([18, 24], [24, 20], [21, 33], [31, 37], [14, 30], [28, 28]) + leaf(26, 9, 8, 1.200, b) + W(el(44, 43, 15.500)) + `<path d="${el(44, 43, 12.500)}" fill="${T[a]}" stroke="${INK}" stroke-width=".9"/>` + L('M44 30.500V55.500M31.500 43H56.500M35.200 34.200L52.800 51.800M52.800 34.200L35.200 51.800') + W(el(44, 43, 1.600)),
+  ficodindia: (a, b) => S('M30 60C14 58 8 44 13 32C17 22 30 20 37 28C46 38 44 58 30 60Z', b) + [[17, 21, -22], [32, 16, 4], [46, 25, 32]].map(([x, y, r]) => at(x, y, r, S('M-5 8C-9 1-8-8-4-10H4C8-8 9 1 5 8Q0 11-5 8Z', a, 1.200, 1.200) + L('M-4-10Q0-7 4-10') + dots([-3, -3], [3, -2], [0, 3]))).join('') + L('M21 36l2 2m0-2l-2 2M31 34l2 2m0-2l-2 2M26 45l2 2m0-2l-2 2M35 44l2 2m0-2l-2 2M19 48l2 2m0-2l-2 2'),
+  sale: (a, b) => S('M4 50C10 47 16 53 22 50S34 47 40 50S54 53 60 50V57H4Z', b, 0, 0) + S('M7 50C13 42 17 28 23 22C27 27 32 41 37 50Q22 53 7 50Z', a) + S('M29 50C36 39 40 21 45 13C50 22 54 40 58 50Q44 53 29 50Z', a) + dots([22, 32], [18, 41], [27, 43], [45, 24], [41, 35], [49, 37], [44, 45], [52, 46]) + L('M12 12l3 3m0-3l-3 3M26 9l2 2m0-2l-2 2M9 28l2 2m0-2l-2 2'),
   nocciole: (a, b) => ([[21, 26, -14], [43, 25, 16], [32, 45, 4]] as [number, number, number][]).map(([x, y, r]) => at(x, y, r, S('M0-13C8-11 13-4 12 3C11 10 5 13 0 14C-5 13-11 10-12 3C-13-4-8-11 0-13Z', a) + S('M-12 3C-7 7 7 7 12 3C11 10 5 13 0 14C-5 13-11 10-12 3Z', b, 0, 0) + L('M-3-9C-6-6-7-3-7 0M4-9C6-6 7-3 7 0'))).join(''),
   pistacchi: (a, b) => ([[20, 22, -30], [43, 24, 25], [30, 45, -8]] as [number, number, number][]).map(([x, y, r]) => at(x, y, r, S('M0-14C9-11 12-2 10 5C8 12 3 14 0 14C-3 14-8 12-10 5C-12-2-9-11 0-14Z', b) + S('M0-13C5-8 6 2 0 11C-6 2-5-8 0-13Z', a, 0, 0) + L('M0-8V5'))).join(''),
   capperi: (a, b) => ([[18, 24], [34, 18], [47, 30], [26, 38], [41, 46], [17, 50]] as [number, number][]).map(([x, y], i) => at(x, y, i * 31 - 40, S('M0-8C6-6 8 0 6 5C4 9-4 9-6 5C-8 0-6-6 0-8Z', a, 1, 1) + L('M0-8C-3-3-3 3 0 8M0-8C3-3 3 3 0 8M0 8V13'))).join('') + leaf(50, 14, 10, 0.9, b),
@@ -279,6 +300,103 @@ put('provolone', 'burro', 'ocra', 'provolone-del-monaco');
 put('salame', 'cotto', 'salvia', 'finocchiona');
 put('salame', 'rosa', 'panna', 'coppa-piacentina sopressa-vicentina');
 put('penne', 'burro', 'rosa', 'pasta-alla-gricia');
+put('pomodorini', 'cotto', 'salvia', 'pomodorino-del-piennolo pomodoro-di-pachino');
+put('cime', 'salvia', 'burro', 'friarielli');
+put('ciambella', 'ocra', 'panna', 'casatiello');
+put('struffoli', 'ocra', 'cotto', 'struffoli');
+put('limone', 'burro', 'salvia', 'limone-costa-d-amalfi');
+put('mela', 'cotto', 'salvia', 'melannurca-campana');
+put('carciofo', 'salvia', 'malva', 'carciofo-di-paestum carciofo-romanesco');
+put('fico', 'burro', 'ocra', 'fico-bianco-del-cilento');
+put('nocciole', 'ocra', 'cacao', 'nocciola-di-giffoni');
+put('stufato', 'cotto', 'salvia', 'coda-alla-vaccinara');
+put('zuppa', 'cotto', 'panna', 'trippa-alla-romana');
+put('cime', 'salvia', 'panna', 'puntarelle');
+put('pane', 'cacao', 'panna', 'pane-di-genzano');
+put('lardo', 'panna', 'cotto', 'guanciale');
+put('bottiglia', 'salvia', 'burro', 'olio-sabina olio-cartoceto');
+put('michetta', 'ocra', 'panna', 'michetta');
+put('forma', 'ocra', 'burro', 'bitto');
+put('tavoletta', 'panna', 'ocra', 'torrone-di-cremona');
+put('coppa', 'cotto', 'burro', 'mostarda-di-cremona');
+put('torta', 'cacao', 'ocra', 'bonet');
+put('peperone', 'cotto', 'salvia', 'peperone-di-carmagnola');
+put('biscotti', 'ocra', 'cacao', 'baci-di-dama');
+put('mozzarella', 'panna', 'salvia', 'robiola-di-roccaverano vastedda-del-belice');
+put('cardo', 'panna', 'salvia', 'cardo-gobbo');
+put('forma', 'sabbia', 'panna', 'toma-piemontese');
+put('carciofo', 'malva', 'salvia', 'carciofo-di-sant-erasmo');
+put('asparagi', 'panna', 'salvia', 'asparago-di-bassano');
+put('radicchio', 'panna', 'cotto', 'radicchio-di-castelfranco');
+put('spiga', 'burro', 'ocra', 'riso-vialone-nano');
+put('spicchio', 'burro', 'ocra', 'monte-veronese');
+put('taleggio', 'ocra', 'burro', 'stelvio');
+put('pesce', 'cielo', 'rosa', 'salmerino-del-trentino');
+put('bottiglia', 'burro', 'salvia', 'olio-garda-trentino');
+put('bottiglia', 'salvia', 'ocra', 'olio-tergeste olio-terra-di-bari');
+put('spirale', 'ocra', 'malva', 'putizza');
+put('radicchio', 'cotto', 'rosa', 'rosa-di-gorizia');
+put('aglio', 'rosa', 'salvia', 'aglio-di-resia');
+put('basilico', 'salvia', 'salvia', 'basilico-genovese');
+put('penne', 'burro', 'salvia', 'trofie');
+put('biscotti', 'burro', 'panna', 'canestrelli');
+put('bottiglia', 'burro', 'ocra', 'olio-riviera-ligure');
+put('sarde', 'cielo', 'rosa', 'acciughe-sotto-sale');
+put('burrata', 'panna', 'salvia', 'squacquerone');
+put('zampone', 'rosa', 'cotto', 'zampone-modena');
+put('salame', 'rosa', 'cotto', 'cotechino-modena');
+put('gnoccofritto', 'ocra', 'panna', 'gnocco-fritto');
+put('focaccia', 'ocra', 'salvia', 'erbazzone');
+put('ciliegie', 'cotto', 'salvia', 'ciliegia-di-vignola');
+put('salama', 'cotto', 'sabbia', 'salama-da-sugo');
+put('coppia', 'ocra', 'panna', 'coppia-ferrarese');
+put('biscotti', 'panna', 'sabbia', 'ricciarelli');
+put('prosciutto', 'cotto', 'panna', 'cinta-senese');
+put('zafferano', 'malva', 'cotto', 'zafferano-di-san-gimignano');
+put('spiga', 'ocra', 'sabbia', 'farro-della-garfagnana');
+put('focaccia', 'cacao', 'salvia', 'castagnaccio');
+put('bottiglia', 'salvia', 'salvia', 'olio-chianti-classico');
+put('tartufo', 'cacao', 'malva', 'tartufo-nero-di-norcia');
+put('patate', 'rosa', 'sabbia', 'patata-di-colfiorito');
+put('spiga', 'ocra', 'cacao', 'farro-di-monteleone');
+put('torta', 'cacao', 'malva', 'pampepato-di-terni');
+put('cozze', 'malva', 'rosa', 'mosciolo-di-portonovo');
+put('legumi', 'sabbia', 'ocra', 'cicerchia-di-serra-de-conti');
+put('piadina', 'ocra', 'burro', 'crescia');
+put('mela', 'rosa', 'salvia', 'mela-rosa-dei-sibillini');
+put('aglio', 'malva', 'salvia', 'aglio-rosso-di-sulmona');
+put('legumi', 'cacao', 'sabbia', 'lenticchia-di-santo-stefano');
+put('forma', 'cacao', 'panna', 'pecorino-di-farindola');
+put('crostata', 'ocra', 'cacao', 'bocconotto');
+put('ferratella', 'ocra', 'burro', 'ferratelle');
+put('caciocavallo', 'panna', 'ocra', 'scamorza-molisana');
+put('bottiglia', 'burro', 'cotto', 'olio-molise');
+put('salame', 'cotto', 'panna', 'capocollo-di-martina-franca');
+put('taralli', 'ocra', 'sabbia', 'frisella');
+put('cipolla', 'rosa', 'salvia', 'lampascioni');
+put('legumi', 'salvia', 'sabbia', 'lenticchia-di-altamura');
+put('forma', 'cacao', 'burro', 'pecorino-di-filiano');
+put('olive', 'malva', 'salvia', 'olive-di-ferrandina');
+put('patate', 'sabbia', 'ocra', 'patata-della-sila');
+put('forma', 'ocra', 'panna', 'pecorino-crotonese');
+put('salame', 'cotto', 'rosa', 'capocollo-di-calabria');
+put('arancia', 'ocra', 'salvia', 'clementine-di-calabria');
+put('limone', 'salvia', 'salvia', 'cedro-di-santa-maria');
+put('pesce', 'panna', 'cotto', 'stocco-di-mammola');
+put('arancia', 'cotto', 'salvia', 'arancia-rossa-di-sicilia');
+put('ficodindia', 'ocra', 'salvia', 'ficodindia-dell-etna');
+put('panino', 'ocra', 'burro', 'panelle');
+put('focaccia', 'cotto', 'burro', 'sfincione');
+put('fico', 'rosa', 'salvia', 'frutta-martorana');
+put('sale', 'panna', 'cielo', 'sale-marino-di-trapani');
+put('aglio', 'cotto', 'salvia', 'aglio-rosso-di-nubia');
+put('pane', 'cacao', 'burro', 'pane-nero-di-castelvetrano');
+put('carciofo', 'salvia', 'ocra', 'carciofo-spinoso-di-sardegna');
+put('zafferano', 'malva', 'ocra', 'zafferano-di-sardegna');
+put('bistecca', 'rosa', 'salvia', 'agnello-di-sardegna');
+put('caciocavallo', 'burro', 'ocra', 'casizolu');
+put('salame', 'malva', 'cotto', 'boudin');
+put('coppa', 'panna', 'burro', 'brossa');
 
 /** ikony z src/icons (filtry kategorii, dania bez rysunku) */
 const ICON_ROWS: Record<string, Row> = {

@@ -8,7 +8,7 @@ export const TRENTO: City = {
   id: 'trento', name: 'Trento', label: 'TRENTO',
   lede: 'Trento, Trentino-Alto Adige: a map of Tyrolean valleys under the Dolomites, with speck, canederli and Schüttelbrot.',
   alt: 'Paper-cut map of Trento\'s region; there is no isometric board for this capital.',
-  dishes: ['canederli', 'speck-alto-adige', 'strudel-di-mele', 'schuttelbrot', 'spatzle', 'strangolapreti', 'puzzone-di-moena', 'kaiserschmarrn', 'zelten', 'carne-salada'],
+  dishes: ['canederli', 'speck-alto-adige', 'strudel-di-mele', 'schuttelbrot', 'spatzle', 'strangolapreti', 'puzzone-di-moena', 'kaiserschmarrn', 'zelten', 'carne-salada', 'stelvio', 'salmerino-del-trentino', 'olio-garda-trentino'],
   tags: TRENTINO_ALTO_ADIGE.tags,
   build() { throw new Error('Trento has no 3x3 board: its map is the paper map of the region'); },
 };

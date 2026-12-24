@@ -373,6 +373,95 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Mela_Val_di_Non"
       ]
+    },
+    {
+      "id": "stelvio",
+      "scene": "pick",
+      "name": {
+        "it": "Stelvio",
+        "en": "Stilfser cheese"
+      },
+      "category": "formaggio",
+      "provinces": [
+        "BZ"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "A cow's milk cheese from the mountain farms of South Tyrol."
+      },
+      "guide": {
+        "ingredients": [
+          "cow's milk"
+        ],
+        "special": "It comes from the farms around the Stelvio, where the cows eat local fodder.",
+        "history": "From the 13th to the 16th century, Tyrolean mountain farms paid their taxes in cheese. The dairy in the village of Stilfs has records of this one from 1914.",
+        "good": "The rind is orange-brown, and the soft paste has small holes and a full, aromatic taste."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Stelvio_(formaggio)",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "salmerino-del-trentino",
+      "scene": "pick",
+      "name": {
+        "it": "Salmerino del Trentino",
+        "en": "Alpine char"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "TN"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "A delicate freshwater fish of the trout family, from cold mountain water."
+      },
+      "guide": {
+        "ingredients": [
+          "Alpine char"
+        ],
+        "special": "It lives in the clean, cold waters of Trentino.",
+        "history": "It is thought to have been brought to Trentino from the 15th century on.",
+        "good": "The flesh is lean, firm and pale to pink, with a delicate taste."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Salvelinus_alpinus",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "olio-garda-trentino",
+      "scene": "pick",
+      "name": {
+        "it": "Olio Garda Trentino",
+        "en": "Lake Garda olive oil"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "TN"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "A light extra virgin olive oil from the northern shore of Lake Garda."
+      },
+      "guide": {
+        "ingredients": [
+          "olives"
+        ],
+        "special": "These are some of the northernmost olive groves in the world. The lake keeps the climate mild at the foot of the Alps.",
+        "good": "It is delicate and lightly fruity, with a taste that lasts. The main olive is the local Casaliva."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Garda_(olio_di_oliva)",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
     }
   ]
 }

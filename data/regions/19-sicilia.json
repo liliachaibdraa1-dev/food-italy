@@ -496,6 +496,319 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Nocellara_del_Belice"
       ]
+    },
+    {
+      "id": "arancia-rossa-di-sicilia",
+      "scene": "pick",
+      "name": {
+        "it": "Arancia rossa di Sicilia",
+        "en": "Sicilian blood orange"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "CT",
+        "SR",
+        "EN"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "Oranges with red flesh from the plains near Etna."
+      },
+      "guide": {
+        "ingredients": [
+          "orange"
+        ],
+        "special": "Three varieties carry the name: Tarocco, Moro and Sanguinello. Cold nights near the volcano turn the flesh red.",
+        "history": "Tarocco and Moro are of Italian origin, Sanguinello came from Spain. PGI since the 1990s.",
+        "good": "The skin is orange with red shades. Moro is almost black inside, Tarocco streaked and very sweet."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Arancia_Rossa_di_Sicilia",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "ficodindia-dell-etna",
+      "scene": "pick",
+      "name": {
+        "it": "Ficodindia dell'Etna",
+        "en": "Etna prickly pear"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "CT"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "Sweet prickly pears grown on lava soil."
+      },
+      "guide": {
+        "ingredients": [
+          "prickly pear"
+        ],
+        "special": "The cactus grows on the lava around Etna.",
+        "history": "The plant came from the Americas at the end of the 16th century. People thought they were the Indies, hence the name.",
+        "good": "There are three colours: orange-yellow, red and white. The flesh is sweet and juicy, with many small seeds."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Ficodindia_dell'Etna",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "panelle",
+      "scene": "pick",
+      "name": {
+        "it": "Panelle",
+        "en": "Chickpea fritters"
+      },
+      "category": "street",
+      "provinces": [
+        "PA"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "Thin fritters of chickpea flour and parsley, eaten in a soft roll."
+      },
+      "guide": {
+        "ingredients": [
+          "chickpea flour",
+          "water",
+          "parsley",
+          "oil"
+        ],
+        "special": "It is Palermo's daily snack, served in bread with lemon.",
+        "history": "Romans already ate chickpea flour. The habit of frying it probably began under the Angevins.",
+        "good": "They are thin, hot and golden, crisp at the edges and soft inside."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Panella"
+      ]
+    },
+    {
+      "id": "sfincione",
+      "scene": "pick",
+      "name": {
+        "it": "Sfincione",
+        "en": "Palermo onion pizza"
+      },
+      "category": "street",
+      "provinces": [
+        "PA"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "Thick, soft pizza with onion, tomato, anchovy, caciocavallo and breadcrumbs."
+      },
+      "guide": {
+        "ingredients": [
+          "flour",
+          "tomato",
+          "onion",
+          "anchovies",
+          "caciocavallo",
+          "breadcrumbs",
+          "oregano"
+        ],
+        "special": "It is sold from three-wheeled carts all over Palermo.",
+        "history": "It goes back to about the 17th century. Tradition says the nuns of San Vito invented it. The name comes from the word for sponge.",
+        "good": "The dough is high and soft like a sponge, with plenty of onion and a crunchy top."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Sfincione"
+      ]
+    },
+    {
+      "id": "frutta-martorana",
+      "scene": "pick",
+      "name": {
+        "it": "Frutta di Martorana",
+        "en": "Marzipan fruit"
+      },
+      "category": "dolce",
+      "provinces": [
+        "PA"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "Almond paste shaped and painted to look like real fruit."
+      },
+      "guide": {
+        "ingredients": [
+          "almonds",
+          "sugar"
+        ],
+        "special": "The copies are so good that they look like real fruit. In Sicily they are made for All Souls' Day.",
+        "history": "It is named after the Martorana church in Palermo, next to a convent founded by Eloisa Martorana in 1194.",
+        "good": "The painting is fine, and the paste is soft and tastes of real almonds."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Frutta_di_Martorana"
+      ]
+    },
+    {
+      "id": "sale-marino-di-trapani",
+      "scene": "pick",
+      "name": {
+        "it": "Sale marino di Trapani",
+        "en": "Trapani sea salt"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "TP"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "Sea salt harvested by hand from the salt pans between Trapani and Paceco."
+      },
+      "guide": {
+        "ingredients": [
+          "sea salt"
+        ],
+        "special": "The sea, the sun and the wind do the work, in pans that are now a nature reserve.",
+        "good": "It takes 5 to 7 months to make and is gathered in July and August. The crystals are white and full of flavour."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Sale_marino_di_Trapani",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "aglio-rosso-di-nubia",
+      "scene": "pick",
+      "name": {
+        "it": "Aglio rosso di Nubia",
+        "en": "Nubia red garlic"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "TP"
+      ],
+      "tags": [
+        "PAT",
+        "Slow Food"
+      ],
+      "description": {
+        "en": "A strong garlic with purple-red cloves from the land behind the salt pans."
+      },
+      "guide": {
+        "ingredients": [
+          "garlic"
+        ],
+        "special": "Nubia is a village near Trapani, in Paceco. This is the garlic of pesto alla trapanese.",
+        "history": "It has been a Slow Food presidium since 2002.",
+        "good": "The outside is white and the skin of the cloves is bright red. A bulb has about twelve cloves and an intense taste."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Aglio_rosso_di_Nubia"
+      ]
+    },
+    {
+      "id": "vastedda-del-belice",
+      "scene": "pick",
+      "name": {
+        "it": "Vastedda della Valle del Belìce",
+        "en": "Stretched sheep's cheese"
+      },
+      "category": "formaggio",
+      "provinces": [
+        "TP",
+        "AG",
+        "PA"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "A flat, round, fresh sheep's milk cheese, stretched like mozzarella."
+      },
+      "guide": {
+        "ingredients": [
+          "raw sheep's milk"
+        ],
+        "special": "Stretched cheese is very rarely made with sheep's milk. This one is.",
+        "history": "A document of 1497 already names it. Herders first made it in summer to save pecorino spoiled by the heat.",
+        "good": "It is ivory white, smooth and without rind. Eat it fresh, a few days after it is made."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Vastedda_della_Valle_del_Belice",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "pane-nero-di-castelvetrano",
+      "scene": "pick",
+      "name": {
+        "it": "Pane nero di Castelvetrano",
+        "en": "Castelvetrano black bread"
+      },
+      "category": "pane",
+      "provinces": [
+        "TP"
+      ],
+      "tags": [
+        "Slow Food"
+      ],
+      "description": {
+        "en": "A dark round loaf with sesame seeds, made with an old Sicilian wheat."
+      },
+      "guide": {
+        "ingredients": [
+          "tumminia wheat flour",
+          "durum wheat flour",
+          "natural yeast",
+          "sesame"
+        ],
+        "special": "The dark colour comes from tumminia, an old local wheat.",
+        "history": "It is said to be one of the oldest breads in Sicily.",
+        "good": "The crust is hard, coffee-coloured and covered in sesame. The crumb is soft, yellow and slightly sweet."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Pane_nero_di_Castelvetrano"
+      ]
+    },
+    {
+      "id": "pomodoro-di-pachino",
+      "scene": "pick",
+      "name": {
+        "it": "Pomodoro di Pachino",
+        "en": "Pachino tomato"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "SR",
+        "RG"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "Sweet, shiny tomatoes from the south-eastern tip of Sicily, best known as cherry tomatoes."
+      },
+      "guide": {
+        "ingredients": [
+          "tomatoes"
+        ],
+        "special": "It is grown at the southern tip of the island, around Pachino.",
+        "history": "It is a modern product: the cherry type was brought here in 1989 by an Israeli seed company.",
+        "good": "They are firm, shiny and very sweet, and often sold on the vine."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Pomodoro_di_Pachino",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
     }
   ]
 }

@@ -380,6 +380,165 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Canestrato_pugliese"
       ]
+    },
+    {
+      "id": "capocollo-di-martina-franca",
+      "scene": "pick",
+      "name": {
+        "it": "Capocollo di Martina Franca",
+        "en": "Smoked pork neck"
+      },
+      "category": "salume",
+      "provinces": [
+        "TA",
+        "BR",
+        "BA"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "Pork neck cured in salt, cooked wine and spices, then lightly smoked."
+      },
+      "guide": {
+        "ingredients": [
+          "pork neck",
+          "salt",
+          "cooked wine",
+          "spices"
+        ],
+        "special": "It is smoked with herbs, almond shells and the bark of fragno, an oak that in Italy grows only in Puglia and Basilicata.",
+        "history": "It was already known in the Kingdom of Naples in the 18th century. PGI since 2025.",
+        "good": "The slice is marbled and tender, sweet with a light smell of smoke. It goes well with fresh figs."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Capocollo_di_Martina_Franca",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "frisella",
+      "scene": "pick",
+      "name": {
+        "it": "Friselle",
+        "en": "Twice-baked bread rings"
+      },
+      "category": "pane",
+      "provinces": [
+        "LE",
+        "BR",
+        "BA"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "Hard rings of bread, dipped in water and dressed with tomato, oil and oregano."
+      },
+      "guide": {
+        "ingredients": [
+          "durum wheat or barley flour",
+          "water",
+          "yeast",
+          "salt"
+        ],
+        "special": "They are baked, cut in half and baked again, so they keep for a long time. In Salento they are often made with barley.",
+        "history": "They are said to have been travel bread for Phoenician sailors, who softened them in sea water.",
+        "good": "They are dry and rough. Dip them for a few seconds: they should be soft outside and still firm inside."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Frisella"
+      ]
+    },
+    {
+      "id": "lampascioni",
+      "scene": "pick",
+      "name": {
+        "it": "Lampascioni",
+        "en": "Wild hyacinth bulbs"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "BA",
+        "FG",
+        "LE"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "Small bitter bulbs, boiled and dressed with oil, or fried."
+      },
+      "guide": {
+        "ingredients": [
+          "tassel hyacinth bulbs"
+        ],
+        "special": "They are the bulbs of a wild flower. Few places outside southern Italy eat them.",
+        "good": "They are pinkish, soft when cooked and pleasantly bitter. They are soaked first to make them milder."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Muscari_comosum"
+      ]
+    },
+    {
+      "id": "olio-terra-di-bari",
+      "scene": "pick",
+      "name": {
+        "it": "Olio Terra di Bari",
+        "en": "Bari olive oil"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "BA",
+        "BT"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "Strong extra virgin olive oil from the great olive groves around Bari."
+      },
+      "guide": {
+        "ingredients": [
+          "olives"
+        ],
+        "special": "In the Castel del Monte area, at least 80% must be Coratina, the olive of Corato and Andria.",
+        "good": "It is green with golden shades, fruity, bitter and peppery. A little is enough."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Terra_di_Bari_(olio_di_oliva)",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "lenticchia-di-altamura",
+      "scene": "pick",
+      "name": {
+        "it": "Lenticchia di Altamura",
+        "en": "Altamura lentils"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "BA"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "Large green lentils from the Murgia plateau."
+      },
+      "guide": {
+        "ingredients": [
+          "lentils"
+        ],
+        "special": "They come from the plateau between Puglia and Basilicata, on the same land as the wheat for Altamura bread.",
+        "history": "The crop was abandoned for decades, then came back. PGI since 2017.",
+        "good": "They keep their shape when cooked and have a delicate taste."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Lenticchia_di_Altamura",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
     }
   ]
 }

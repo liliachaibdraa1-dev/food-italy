@@ -384,6 +384,194 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Nocciola_del_Piemonte"
       ]
+    },
+    {
+      "id": "bonet",
+      "scene": "pick",
+      "name": {
+        "it": "Bonet",
+        "en": "Chocolate and amaretti pudding"
+      },
+      "category": "dolce",
+      "provinces": [
+        "CN",
+        "TO"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "A cold baked pudding of eggs, milk, cocoa and crushed amaretti, with a little rum."
+      },
+      "guide": {
+        "ingredients": [
+          "eggs",
+          "milk",
+          "sugar",
+          "cocoa",
+          "amaretti",
+          "rum"
+        ],
+        "special": "It is the pudding of Piedmont's trattorias, and amaretti give it its flavour.",
+        "history": "It took its present form in the early 19th century. A Piedmontese cookbook of 1822 already has it.",
+        "good": "It is smooth and dark, with the scent of amaretti and caramel."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Bonet"
+      ]
+    },
+    {
+      "id": "peperone-di-carmagnola",
+      "scene": "pick",
+      "name": {
+        "it": "Peperone di Carmagnola",
+        "en": "Carmagnola pepper"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "TO"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "Big sweet yellow or red peppers from the plain south of Turin."
+      },
+      "guide": {
+        "ingredients": [
+          "peppers"
+        ],
+        "special": "It comes in several shapes, from the square quadrato to the long corno di bue, which is a Slow Food presidium.",
+        "good": "The flesh is thick and sweet, and the colour is a full yellow or red."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Peperone_di_Carmagnola"
+      ]
+    },
+    {
+      "id": "baci-di-dama",
+      "scene": "pick",
+      "name": {
+        "it": "Baci di dama",
+        "en": "Lady's kisses"
+      },
+      "category": "dolce",
+      "provinces": [
+        "AL"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "Two small round nut biscuits held together with chocolate."
+      },
+      "guide": {
+        "ingredients": [
+          "hazelnuts or almonds",
+          "flour",
+          "butter",
+          "sugar",
+          "chocolate"
+        ],
+        "special": "The two halves look like lips meeting in a kiss, which gave them their name.",
+        "history": "They were born in Tortona in the second half of the 19th century, though nearby Novi Ligure also claims them.",
+        "good": "They are small, crumbly and even, with just enough chocolate to join them."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Baci_di_dama"
+      ]
+    },
+    {
+      "id": "robiola-di-roccaverano",
+      "scene": "pick",
+      "name": {
+        "it": "Robiola di Roccaverano",
+        "en": "Roccaverano goat cheese"
+      },
+      "category": "formaggio",
+      "provinces": [
+        "AT",
+        "AL"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "A small soft white cheese from the hills of the Langa Astigiana, made mostly with goat's milk."
+      },
+      "guide": {
+        "ingredients": [
+          "goat's milk",
+          "some cow's or sheep's milk"
+        ],
+        "special": "It comes from a small area of hills around Roccaverano.",
+        "history": "Its story goes back to the Ligurians. The Romans called it rubeola, from ruber, red, for the colour of its aged rind. PDO since 1996.",
+        "good": "Young, it is white, soft and mostly sweet. With age it turns straw yellow and saltier."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Robiola_di_Roccaverano",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "cardo-gobbo",
+      "scene": "pick",
+      "name": {
+        "it": "Cardo gobbo di Nizza Monferrato",
+        "en": "Hunchback cardoon"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "AT"
+      ],
+      "tags": [
+        "PAT",
+        "Slow Food"
+      ],
+      "description": {
+        "en": "A white cardoon with a bent stalk, eaten raw in bagna cauda."
+      },
+      "guide": {
+        "ingredients": [
+          "cardoon"
+        ],
+        "special": "Farmers partly bury the plant in the sandy soil by the Belbo. It bends as it looks for light, and that gives it its hump.",
+        "good": "The stalk is white, curved, and tender enough to eat raw."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Cardo_gobbo_di_Nizza_Monferrato"
+      ]
+    },
+    {
+      "id": "toma-piemontese",
+      "scene": "pick",
+      "name": {
+        "it": "Toma piemontese",
+        "en": "Piedmont mountain cheese"
+      },
+      "category": "formaggio",
+      "provinces": [
+        "CN",
+        "TO",
+        "BI"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "A round cow's milk cheese made in the valleys of Piedmont."
+      },
+      "guide": {
+        "ingredients": [
+          "cow's milk"
+        ],
+        "special": "Each valley has its own toma, and the taste changes with the pasture and the breed.",
+        "good": "It ages for at least 20 to 45 days, depending on its size. Young, it is soft and milky; older, it is firmer and stronger."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Toma_piemontese",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
     }
   ]
 }

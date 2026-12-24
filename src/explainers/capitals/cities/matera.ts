@@ -491,7 +491,7 @@ export const MATERA: City = {
   id: 'matera', name: 'Matera', label: 'MATERA',
   lede: 'Matera is the city of the Sassi: two quarters of houses cut into the rock, the Sasso Barisano and the Sasso Caveoso, with the Civita and its cathedral on the spur between them, above the gorge of the Gravina. In the Sasso Caveoso are a public oven with horn-shaped loaves, a courtyard cooking crapiata in a copper pot and an osteria in the rock with lagane e ceci. Around it: Podolica cows on the upland pastures and the lucanica of Picerno to the west, the beans of Sarconi and the cheese of Moliterno to the south-west, and the dried peppers of Senise and the red aubergines of Rotonda to the south.',
   alt: 'Isometric pixel-art model of Matera: a slope of small sand-coloured stone houses stepping down in terraces, their flat roofs forming the lanes above, with dark cave doorways in the rock between them. On the ridge in the middle stands a pale stone cathedral with a tiled roof and a tall bell tower; on the left is the upper town with red-tiled roofs. To the right a green gorge with a stream and a rope bridge, and beyond it a low scrubby plateau with goats and cave openings. In front, on stone terraces: an oven with a glowing mouth and benches of brown horn-shaped loaves, a courtyard with a copper pot over a fire and a long table of people, and a rock-cut doorway with tables. Around the town are four small plots: a hilly pasture with oaks, grey long-horned cows and a stone hut with yellow cheeses hanging in pairs; a hill village with racks of dark red sausages and a pen of pink pigs; a field of bean poles, a sheet of cream beans, sheep and goats and a castle tower; and a field of small red aubergines beside a tall house hung with long strings of red peppers.',
-  dishes: ['pane-di-matera', 'crapiata', 'lagane-e-ceci', 'lucanica', 'strascinati', 'caciocavallo-podolico', 'canestrato-di-moliterno', 'fagioli-di-sarconi', 'peperoni-cruschi', 'melanzana-rossa-di-rotonda'],
+  dishes: ['pane-di-matera', 'crapiata', 'lagane-e-ceci', 'lucanica', 'strascinati', 'caciocavallo-podolico', 'canestrato-di-moliterno', 'fagioli-di-sarconi', 'peperoni-cruschi', 'melanzana-rossa-di-rotonda', 'pecorino-di-filiano', 'olive-di-ferrandina'],
   north: [-1, -1],
   // Tylko miejsca związane z jedzeniem. Katedra, kościoły, kładka i groty Murgii są scenografią bez tagów.
   tags: [
@@ -508,7 +508,7 @@ export const MATERA: City = {
       ['At the table', 'It comes with Matera bread and primitivo wine from Matera.'],
       ['The label', 'A traditional food product of Basilicata (PAT) since 2022.']],
       src: [['Wikipedia (it): Crapiata', WIKI + 'Crapiata']] },
-    { id: 'osteria', name: 'Osteria · lagane e ceci', text: 'An osteria cut into the rock, at the top of the Sasso Caveoso. Lagane e ceci is pasta with chickpeas, garlic or leek, and bay leaf.', dishes: ['lagane-e-ceci'], more: [
+    { id: 'osteria', name: 'Osteria · lagane e ceci', text: 'An osteria cut into the rock, at the top of the Sasso Caveoso. Lagane e ceci is pasta with chickpeas, garlic or leek, and bay leaf.', dishes: ['lagane-e-ceci', 'olive-di-ferrandina'], more: [
       ['Lagane', 'An old pasta shape like tagliatelle, a little shorter and thicker.'],
       ['The brigand’s dish', 'It is also called piatto del brigante: the Lucanian brigands of the 1800s are said to have loved it.']],
       src: [['Wikipedia (it): Cucina lucana', WIKI + 'Cucina_lucana']] },
@@ -518,7 +518,7 @@ export const MATERA: City = {
       ['At the table', 'It is eaten only at the table, usually at the end of the meal.'],
       ['The breed', 'Podolica cows are raised in the inland South: Abruzzo, Basilicata, Calabria, Campania, Molise and Puglia.']],
       src: [['Wikipedia (it): Caciocavallo podolico', WIKI + 'Caciocavallo_podolico'], ['Wikipedia (it): Podolica', WIKI + 'Podolica']] },
-    { id: 'picerno', name: 'Picerno · lucanica', text: 'West of Matera, in the province of Potenza: a village with racks of Lucanica di Picerno, a pen of pigs and a table where strascinati are made.', dishes: ['lucanica', 'strascinati'], more: [
+    { id: 'picerno', name: 'Picerno · lucanica', text: 'West of Matera, in the province of Potenza: a village with racks of Lucanica di Picerno, a pen of pigs and a table where strascinati are made.', dishes: ['lucanica', 'strascinati', 'pecorino-di-filiano'], more: [
       ['The sausage', 'Pork only, flavoured with wild fennel seed; one variant adds sweet or hot chilli. It is curved into a U.'],
       ['The name', 'Varro wrote that a sausage was called lucanica because the Roman soldiers had learnt to make it from the Lucanians.'],
       ['The label', 'Lucanica di Picerno has been a PGI since 2018. It is made in Picerno, Tito, Satriano di Lucania and other towns of the province.'],

@@ -73,13 +73,13 @@ export const VALLE_D_AOSTA: RegionPlaces = {
     { id: 'trattoria', name: 'Trattoria · carbonade', text: 'Carbonade, a beef stew typical of the Aosta Valley: the meat and the onions, equal in weight, are stewed slowly under a robust red wine. It usually comes with polenta.', dishes: ['carbonade-valdostana', 'fonduta-valdostana', 'polenta-concia'], more: [
       ['Salted', 'Originally it was made with meat preserved in brine.']],
       src: [['Wikipedia (it): Carbonada', WIKI + 'Carbonada']] },
-    { id: 'arnad', name: 'Arnad · lard', text: 'In Arnad, in the lower Aosta Valley, pork back fat is cured in water boiled with salt and herbs such as pepper, rosemary, bay and sage.', dishes: ['lardo-di-arnad'], more: [
+    { id: 'arnad', name: 'Arnad · lard', text: 'In Arnad, in the lower Aosta Valley, pork back fat is cured in water boiled with salt and herbs such as pepper, rosemary, bay and sage.', dishes: ['lardo-di-arnad', 'boudin'], more: [
       ['The tubs', 'It used to cure in chestnut-wood tubs; today the containers are glass.'],
       ['Time', 'Curing lasts up to a year.'],
       ['The festival', 'The Fêhta dou lar, the lard festival, is held on the last weekend of August.'],
       ['The label', 'A PDO since 1996 (Regulation (EC) No 1263/96).']],
       src: [['Wikipedia (it): Valle d’Aosta Lard d’Arnad', WIKI + 'Valle_d%27Aosta_Lard_d%27Arnad'], ['Wikipedia (it): Arnad', WIKI + 'Arnad']] },
-    { id: 'valpelline', name: 'Valpelline · fontina', text: 'In Valpelline, the fontina visitor centre and its ageing store are in the old copper mines of the hamlet of Frissonière. Fontina is made only in the Aosta Valley, from the raw whole milk of Valdostana cows.', dishes: ['fontina', 'seupa-valpellinentze', 'fromadzo'], more: [
+    { id: 'valpelline', name: 'Valpelline · fontina', text: 'In Valpelline, the fontina visitor centre and its ageing store are in the old copper mines of the hamlet of Frissonière. Fontina is made only in the Aosta Valley, from the raw whole milk of Valdostana cows.', dishes: ['fontina', 'seupa-valpellinentze', 'fromadzo', 'brossa'], more: [
       ['One milking', 'Each cheese is made from the milk of a single milking and aged for at least three months.'],
       ['In the huts', 'Traditionally the arpian, the shepherds of the summer pastures, make fontina in their mountain huts.'],
       ['The name', 'It may come from a summer pasture called Fontin; other versions link it to the village of Fontinaz.'],
@@ -136,7 +136,7 @@ export const TRENTINO_ALTO_ADIGE: RegionPlaces = {
       ['The label', 'A PDO since March 2013.'],
       ['Strudel', 'Apples, pine nuts, raisins and cinnamon rolled in thin strudel pastry. In Italy it is traditionally made in Alto Adige, Trentino, Veneto and Friuli-Venezia Giulia, and Moena counts it among its local foods.']],
       src: [['Wikipedia (it): Puzzone di Moena', WIKI + 'Puzzone_di_Moena'], ['Wikipedia (it): Moena', WIKI + 'Moena'], ['Wikipedia (it): Strudel', WIKI + 'Strudel']] },
-    { id: 'funes', name: 'Val di Funes · speck', text: 'Every autumn the Speckfest is held at Santa Maddalena in the Val di Funes, at the foot of the Odle. Speck Alto Adige is a boned pork leg, dry-salted with spices for three weeks, lightly smoked at under 20 °C and matured for about 22 weeks.', dishes: ['speck-alto-adige', 'schuttelbrot'], more: [
+    { id: 'funes', name: 'Val di Funes · speck', text: 'Every autumn the Speckfest is held at Santa Maddalena in the Val di Funes, at the foot of the Odle. Speck Alto Adige is a boned pork leg, dry-salted with spices for three weeks, lightly smoked at under 20 °C and matured for about 22 weeks.', dishes: ['speck-alto-adige', 'schuttelbrot', 'stelvio'], more: [
       ['The rule', '“Little salt, little smoke and plenty of fresh air.”'],
       ['The label', 'A PGI since 1997.'],
       ['Schüttelbrot', 'A crisp, long-keeping rye bread of the Valle Isarco, where Funes is one of the communes. The name means “shaken bread”: the dough is shaken to flatten it.']],
@@ -146,7 +146,7 @@ export const TRENTINO_ALTO_ADIGE: RegionPlaces = {
       ['The name', 'Canederli is a borrowing from German; in German they are Semmelknödel.'],
       ['The chapel', 'It dates from 1131, older than the castle around it.']],
       src: [['Wikipedia (it): Canederli', WIKI + 'Canederli'], ['Wikipedia (it): Castel d’Appiano', WIKI + 'Castel_d%27Appiano']] },
-    { id: 'riva', name: 'Riva del Garda · carne salada', text: 'Riva del Garda looks out over Lake Garda. A copy of De arte coquinaria by Maestro Martino da Como found here describes a “carbonata di carne salata”.', dishes: ['carne-salada'], more: [
+    { id: 'riva', name: 'Riva del Garda · carne salada', text: 'Riva del Garda looks out over Lake Garda. A copy of De arte coquinaria by Maestro Martino da Como found here describes a “carbonata di carne salata”.', dishes: ['carne-salada', 'salmerino-del-trentino', 'olio-garda-trentino'], more: [
       ['The cure', 'The meat is cured with salt, black pepper and garlic for at least 15 days; injecting brine is not allowed.'],
       ['How it is eaten', 'Raw in thin slices or cooked, traditionally with beans.'],
       ['The label', 'A PGI, made in the whole province of Trento except three communes of the Tesino.']],
@@ -184,11 +184,11 @@ export const FRIULI_VENEZIA_GIULIA: RegionPlaces = {
   capital: 'trieste',
   theme: 'Kraina szynek: San Daniele na wzgórzu, wędzone Sauris w Karnii, montasio i frico',
   tags: [
-    { id: 'osteria', name: 'Osteria · jota', text: 'Jota in its best-known Trieste version: sour cabbage (capuzi garbi), beans and potatoes, flavoured with pork ribs or rind, cumin seeds and bay leaves.', dishes: ['jota', 'brovada-e-muset'], more: [
+    { id: 'osteria', name: 'Osteria · jota', text: 'Jota in its best-known Trieste version: sour cabbage (capuzi garbi), beans and potatoes, flavoured with pork ribs or rind, cumin seeds and bay leaves.', dishes: ['jota', 'brovada-e-muset', 'olio-tergeste'], more: [
       ['Across the border', 'It is common under the same name in the Slovene Littoral, especially on the Karst, and in Istria.'],
       ['On paper', 'The first record of jota is a document from Cividale.']],
       src: [['Wikipedia (it): Jota (gastronomia)', WIKI + 'Jota_(gastronomia)']] },
-    { id: 'pasticceria', name: 'Pasticceria · presnitz', text: 'Presnitz, an Easter cake of Trieste and Gorizia: pastry rolled around walnuts, almonds, pine nuts and figs and closed into a ring.', dishes: ['presnitz'], more: [
+    { id: 'pasticceria', name: 'Pasticceria · presnitz', text: 'Presnitz, an Easter cake of Trieste and Gorizia: pastry rolled around walnuts, almonds, pine nuts and figs and closed into a ring.', dishes: ['presnitz', 'putizza'], more: [
       ['The name', 'It comes from “Preis Prinzessin”, which the people of Trieste later bent into presnitz.'],
       ['Not Sissi’s', 'Calling it “Sissi’s cake” is a mistake of dates: it seems to have been first made in 1832, five years before the empress was born.']],
       src: [['Wikipedia (it): Presnitz', WIKI + 'Presnitz']] },
@@ -205,14 +205,14 @@ export const FRIULI_VENEZIA_GIULIA: RegionPlaces = {
       ['The label', 'A PGI since 2010 (Regulation (EU) No 320/2010).'],
       ['Cjarsons', 'Pasta parcels of the Alpine Carnia, sweet and savoury at once: the filling can hold raisins, dark chocolate or cocoa, cinnamon, spinach, chives, ricotta or jam. They are dressed with melted butter and smoked ricotta.']],
       src: [['Wikipedia (it): Prosciutto di Sauris', WIKI + 'Prosciutto_di_Sauris'], ['Wikipedia (it): Sauris', WIKI + 'Sauris'], ['Wikipedia (it): Cjarsons', WIKI + 'Cjarsons']] },
-    { id: 'montasio', name: 'Montasio · cheese', text: 'On the Montasio plateau, 1,600 to 1,800 m up on the southern side of the Jôf di Montasio in the Julian Alps, summer pastures and malghe make the cheese named after it.', dishes: ['montasio', 'frico'], more: [
+    { id: 'montasio', name: 'Montasio · cheese', text: 'On the Montasio plateau, 1,600 to 1,800 m up on the southern side of the Jôf di Montasio in the Julian Alps, summer pastures and malghe make the cheese named after it.', dishes: ['montasio', 'frico', 'aglio-di-resia'], more: [
       ['Since 1200', 'Cheese has been made on the plateau since the 1200s; the first methods were refined at the abbey of San Gallo in Moggio Udinese.'],
       ['Ages', 'It is sold as fresco, mezzano or stravecchio.'],
       ['The label', 'A PDO since 1996.'],
       ['Frico', 'The most typical dish of Friulian cooking, from cheese aged 6 to 12 months such as montasio: thin and crisp, of cheese alone, or soft with potatoes and onion and served with polenta.'],
       ['On paper', 'Frico was first described, as “caso in patellecte”, in De Arte Coquinaria in the mid-15th century.']],
       src: [['Wikipedia (it): Altopiano del Montasio', WIKI + 'Altopiano_del_Montasio'], ['Wikipedia (it): Montasio', WIKI + 'Montasio'], ['Wikipedia (it): Frico', WIKI + 'Frico']] },
-    { id: 'natisone', name: 'Natisone valleys · gubana', text: 'Gubana, a typical cake of the Natisone valleys: a snail-shaped spiral filled with walnuts, raisins, pine nuts, sugar, grappa and grated lemon zest. San Pietro al Natisone is commonly considered the main town of the valleys.', dishes: ['gubana'], more: [
+    { id: 'natisone', name: 'Natisone valleys · gubana', text: 'Gubana, a typical cake of the Natisone valleys: a snail-shaped spiral filled with walnuts, raisins, pine nuts, sugar, grappa and grated lemon zest. San Pietro al Natisone is commonly considered the main town of the valleys.', dishes: ['gubana', 'rosa-di-gorizia'], more: [
       ['When', 'It is made for big feasts, at Christmas and Easter.'],
       ['Old', 'It has been known since the late 16th century.'],
       ['The name', 'Probably from a word common to all the Slavic languages.']],
@@ -259,12 +259,12 @@ export const MARCHE: RegionPlaces = {
   capital: 'ancona',
   theme: 'Ancona, oliwki z Ascoli, makaron z Campofilone',
   tags: [
-    { id: 'osteria', name: 'Osteria · stoccafisso', text: 'Stoccafisso all’anconitana, a typical dish of Ancona: stockfish cooked with potatoes, tomatoes, anchovies and Verdicchio white wine, on a rack so that it does not touch the bottom of the pot.', dishes: ['stoccafisso-anconetana', 'lonzino-di-fico'], more: [
+    { id: 'osteria', name: 'Osteria · stoccafisso', text: 'Stoccafisso all’anconitana, a typical dish of Ancona: stockfish cooked with potatoes, tomatoes, anchovies and Verdicchio white wine, on a rack so that it does not touch the bottom of the pot.', dishes: ['stoccafisso-anconetana', 'lonzino-di-fico', 'cicerchia-di-serra-de-conti'], more: [
       ['Slow', 'After about twenty minutes over a lively flame it cooks on the lowest heat for about three hours.'],
       ['From the north', 'Stockfish spread in Italy from Venice in the 1400s; today a Norwegian archipelago is the largest producer in the world.'],
       ['The academy', 'In 1997 the Accademia dello stoccafisso all’anconitana was founded at Portonovo to protect the tradition.']],
       src: [['Wikipedia (it): Stoccafisso all’anconitana', WIKI + 'Stoccafisso_all%27anconitana']] },
-    { id: 'porto', name: 'Porto · brodetto', text: 'Brodetto, a fish soup made with many kinds of fish, at least nine or ten, which change with the season, poured over slices of toasted bread. Every port of the central and northern Adriatic has its own recipe, and brodetto all’anconetana is one of the most important.', dishes: ['brodetto'], more: [
+    { id: 'porto', name: 'Porto · brodetto', text: 'Brodetto, a fish soup made with many kinds of fish, at least nine or ten, which change with the season, poured over slices of toasted bread. Every port of the central and northern Adriatic has its own recipe, and brodetto all’anconetana is one of the most important.', dishes: ['brodetto', 'mosciolo-di-portonovo'], more: [
       ['Along the coast', 'In Porto Recanati it has saffron; in San Benedetto del Tronto no tomato, but peppers and vinegar; in Fano tomato paste and vinegar.']],
       src: [['Wikipedia (it): Brodetto', WIKI + 'Brodetto']] },
     { id: 'ascoli', name: 'Ascoli Piceno · olives', text: 'In Ascoli Piceno, green olives of the Ascolana Tenera variety are stuffed with pork and beef, nutmeg, egg yolk and grated Parmigiano Reggiano, then floured, dipped in egg, breaded and fried.', dishes: ['olive-ascolane', 'frustingo'], more: [
@@ -280,7 +280,7 @@ export const MARCHE: RegionPlaces = {
       ['Old', 'It was already known in the 15th century.'],
       ['The label', 'A PGI pasta: it may only be made in the commune of Campofilone.']],
       src: [['Wikipedia (it): Maccheroncini di Campofilone', WIKI + 'Maccheroncini_di_Campofilone'], ['Wikipedia (it): Campofilone', WIKI + 'Campofilone']] },
-    { id: 'urbino', name: 'Urbino · casciotta', text: 'Casciotta d’Urbino is made only in the province of Pesaro e Urbino, from 70 to 80% sheep’s milk and the rest cow’s milk, and matures for 20 to 30 days.', dishes: ['casciotta-urbino', 'formaggio-di-fossa'], more: [
+    { id: 'urbino', name: 'Urbino · casciotta', text: 'Casciotta d’Urbino is made only in the province of Pesaro e Urbino, from 70 to 80% sheep’s milk and the rest cow’s milk, and matures for 20 to 30 days.', dishes: ['casciotta-urbino', 'formaggio-di-fossa', 'crescia', 'olio-cartoceto'], more: [
       ['Fans', 'It was the favourite cheese of Michelangelo and of Pope Clement XIV.'],
       ['The label', 'A designation of origin since 1982 and a PDO since 1996.'],
       ['The town', 'Urbino reached its height under Duke Federico da Montefeltro.']],
@@ -289,7 +289,7 @@ export const MARCHE: RegionPlaces = {
       ['In 1779', 'Il cuoco maceratese by Antonio Nebbia, from its first editions in 1779, has a “lasagna in princisgrass”, with prosciutto and truffles but no béchamel or giblets.'],
       ['The Sferisterio', 'An open-air theatre in the historic centre of Macerata.']],
       src: [['Wikipedia (it): Vincisgrassi', WIKI + 'Vincisgrassi'], ['Wikipedia (it): Macerata', WIKI + 'Macerata']] },
-    { id: 'visso', name: 'Visso · ciauscolo', text: 'Ciauscolo has its origin in Visso, seat of the Monti Sibillini National Park: a pork salami so soft that it spreads like pâté, seasoned with white wine, garlic and pepper.', dishes: ['ciauscolo'], more: [
+    { id: 'visso', name: 'Visso · ciauscolo', text: 'Ciauscolo has its origin in Visso, seat of the Monti Sibillini National Park: a pork salami so soft that it spreads like pâté, seasoned with white wine, garlic and pepper.', dishes: ['ciauscolo', 'mela-rosa-dei-sibillini'], more: [
       ['The meat', 'Shoulder, belly, ham, loin, lard and other smaller cuts.'],
       ['The label', 'A PGI since 2009, for ciauscolo made in the provinces of Ancona, Macerata, Fermo and Ascoli Piceno.'],
       ['The name', 'Uncertain; most likely from the Latin ci(a)busculum, “small food”, a snack.']],

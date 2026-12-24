@@ -371,6 +371,191 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Tartufo_di_Pizzo"
       ]
+    },
+    {
+      "id": "patata-della-sila",
+      "scene": "pick",
+      "name": {
+        "it": "Patata della Sila",
+        "en": "Sila mountain potato"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "CS",
+        "CZ"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "A yellow-fleshed potato from the high plateau of the Sila."
+      },
+      "guide": {
+        "ingredients": [
+          "potatoes"
+        ],
+        "special": "It grows above 1,000 m and has more starch than most potatoes, so it fries very well.",
+        "history": "It is recorded in the statistics of the Kingdom of Naples in 1811. PGI since 2010.",
+        "good": "It is firm and full of flavour, and stays crisp when fried. The old local type had a purple skin."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Patata_della_Sila",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "pecorino-crotonese",
+      "scene": "pick",
+      "name": {
+        "it": "Pecorino crotonese",
+        "en": "Crotone sheep's cheese"
+      },
+      "category": "formaggio",
+      "provinces": [
+        "KR",
+        "CZ",
+        "CS"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "A sheep's milk cheese marked by the basket it is made in."
+      },
+      "guide": {
+        "ingredients": [
+          "sheep's milk"
+        ],
+        "special": "The milk comes only from sheep raised in the province of Crotone and the towns around it.",
+        "good": "It can age for up to two years. Young it is mild; old it is sharp and good for grating."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Pecorino_crotonese",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "capocollo-di-calabria",
+      "scene": "pick",
+      "name": {
+        "it": "Capocollo di Calabria",
+        "en": "Calabrian pork neck"
+      },
+      "category": "salume",
+      "provinces": [
+        "CZ",
+        "CS"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "Cured pork neck, often with chilli."
+      },
+      "guide": {
+        "ingredients": [
+          "pork neck",
+          "salt",
+          "pepper",
+          "chilli"
+        ],
+        "special": "Calabria has four protected cured meats: this one, soppressata, salsiccia and pancetta.",
+        "good": "The slice is bright red with veins of white fat, and the scent is delicate and spicy."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Capocollo_di_Calabria",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "clementine-di-calabria",
+      "scene": "pick",
+      "name": {
+        "it": "Clementine di Calabria",
+        "en": "Calabrian clementines"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "CS",
+        "CZ",
+        "RC"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "Sweet, seedless clementines from the plains by the sea."
+      },
+      "guide": {
+        "ingredients": [
+          "clementines"
+        ],
+        "special": "The plains between the mountains and the sea keep winters mild here.",
+        "good": "They are picked from November to January, when they are bright orange and sweet."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Clementine_di_Calabria",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "cedro-di-santa-maria",
+      "scene": "pick",
+      "name": {
+        "it": "Cedro di Santa Maria del Cedro",
+        "en": "Riviera citron"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "CS"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "A big, bumpy, fragrant citrus, used mostly for its thick peel."
+      },
+      "guide": {
+        "ingredients": [
+          "citron"
+        ],
+        "special": "Rabbis have come here for centuries to choose perfect citrons for the feast of Sukkot.",
+        "history": "The citron is the oldest citrus fruit grown in Europe.",
+        "good": "The skin is green to yellow and smells strongly. The white part is thick and is candied."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Citrus_medica",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "stocco-di-mammola",
+      "scene": "pick",
+      "name": {
+        "it": "Stocco di Mammola",
+        "en": "Mammola soaked stockfish"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "RC"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "Dried cod soaked in the spring water of Mammola, then cooked with tomato and potatoes."
+      },
+      "guide": {
+        "ingredients": [
+          "stockfish"
+        ],
+        "special": "The mountain water of Mammola runs through the soaking tanks and makes the fish white and tender.",
+        "history": "It was food for poor farm workers during heavy work. The village has held a festival for it every 9 August since 1978.",
+        "good": "It is white and thick, comes apart in large flakes, and is full of flavour."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Stocco_di_Mammola"
+      ]
     }
   ]
 }

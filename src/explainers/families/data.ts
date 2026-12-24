@@ -209,7 +209,7 @@ export const FAMILIES: Record<FamilyKey, Family> = {
           { t: 'doc', text: 'The art of the Neapolitan pizzaiuolo is on UNESCO’s intangible heritage list since 2017.', src: 'https://ich.unesco.org/en/RL/art-of-neapolitan-pizzaiuolo-00722' },
           { t: 'told', text: 'The Margherita was created for Queen Margherita in 1889. The letter that backs the story is disputed.' },
         ] },
-      { id: 'sfincione', kind: 'ghost', name: 'Sfincione', sub: 'Palermo', at: 1800, range: [1600, 1870], undated: true, lane: 3,
+      { id: 'sfincione', kind: 'dish', name: 'Sfincione', sub: 'Palermo', at: 1800, range: [1600, 1870], undated: true, lane: 3,
         note: 'Thick and spongy (the name is related to “sponge”), topped with tomato, onion, anchovy and breadcrumbs.',
         facts: [
           { t: 'told', text: 'First baked by the nuns of San Vito in Palermo for Christmas.' },

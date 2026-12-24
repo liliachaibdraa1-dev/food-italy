@@ -477,6 +477,285 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Colatura_di_alici_di_Cetara"
       ]
+    },
+    {
+      "id": "pomodorino-del-piennolo",
+      "scene": "pick",
+      "name": {
+        "it": "Pomodorino del Piennolo del Vesuvio",
+        "en": "Vesuvius hanging tomato"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "NA"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "Small pointed tomatoes grown on the slopes of Vesuvius and kept in hanging bunches through the winter."
+      },
+      "guide": {
+        "ingredients": [
+          "tomatoes"
+        ],
+        "special": "It grows only on the volcanic slopes of Vesuvius. The bunches are tied together and hung on balconies, so Naples has fresh tomatoes in winter.",
+        "history": "Farm school papers from Portici describe it in 1885, 1902 and 1916, and it was grown for keeping long before that. PDO since 2009.",
+        "good": "Each tomato weighs 30 grams at most, is slightly pear or heart shaped, and ends in a small point. The skin is thick and the taste intense."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Pomodorino_del_piennolo_del_Vesuvio",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "friarielli",
+      "scene": "pick",
+      "name": {
+        "it": "Friarielli",
+        "en": "Neapolitan broccoli greens"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "NA"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "Tender leafy broccoli greens, fried in olive oil with garlic and a little chilli."
+      },
+      "guide": {
+        "ingredients": [
+          "broccoli greens",
+          "garlic",
+          "olive oil",
+          "chilli"
+        ],
+        "special": "Naples has its own variety. With sausage it makes the city's best-known pairing, on a plate, in bread or on pizza.",
+        "history": "The name may come from the Neapolitan verb frìjere, to fry, or from the Spanish for winter greens.",
+        "good": "The greens are young and tender enough to go into the pan raw. They stay green, with a pleasant bitterness."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Broccolo_friariello_di_Napoli"
+      ]
+    },
+    {
+      "id": "casatiello",
+      "scene": "pick",
+      "name": {
+        "it": "Casatiello",
+        "en": "Neapolitan Easter bread"
+      },
+      "category": "pane",
+      "provinces": [
+        "NA"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "A rich savoury ring of bread with cheese, salami and pork, baked for Easter with whole eggs on top."
+      },
+      "guide": {
+        "ingredients": [
+          "flour",
+          "lard",
+          "cheese",
+          "salami",
+          "pork cracklings",
+          "eggs"
+        ],
+        "special": "The eggs sit whole on top. That is what sets it apart from its cousin, the tortano, where they are only inside.",
+        "history": "The name probably comes from caso, Neapolitan for cheese. Giambattista Basile mentions it in his Cinderella tale of 1634.",
+        "good": "The dough is soft and rich with lard, and every slice has cheese and salami in it."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Casatiello"
+      ]
+    },
+    {
+      "id": "struffoli",
+      "scene": "pick",
+      "name": {
+        "it": "Struffoli",
+        "en": "Honey dough balls"
+      },
+      "category": "dolce",
+      "provinces": [
+        "NA"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "Tiny fried balls of dough, coated in warm honey and piled into a ring for Christmas."
+      },
+      "guide": {
+        "ingredients": [
+          "flour",
+          "eggs",
+          "sugar",
+          "lard",
+          "anise liqueur",
+          "honey"
+        ],
+        "special": "It is the Christmas sweet of Naples, made in one big shared ring.",
+        "history": "Its origin is debated: one theory says it came from Spain. As a Christmas custom it seems fairly recent.",
+        "good": "The balls are no more than 1 cm wide, crisp outside, and held together by honey without swimming in it."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Struffoli"
+      ]
+    },
+    {
+      "id": "limone-costa-d-amalfi",
+      "scene": "pick",
+      "name": {
+        "it": "Limone Costa d'Amalfi",
+        "en": "Amalfi lemon"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "SA"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "A long, pointed, pale yellow lemon from the Amalfi coast, also called sfusato amalfitano."
+      },
+      "guide": {
+        "ingredients": [
+          "lemon"
+        ],
+        "special": "It grows only in the towns of the Amalfi coast, from Vietri to Positano.",
+        "history": "In the 11th century the Republic of Amalfi ordered its ships to always carry lemons on board.",
+        "good": "It has a tapered shape, a pale skin of medium thickness and a strong scent, because the peel is full of essential oils."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Limone_Costa_d'Amalfi",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "melannurca-campana",
+      "scene": "pick",
+      "name": {
+        "it": "Melannurca campana",
+        "en": "Annurca apple"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "NA",
+        "CE"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "A small red apple from Campania that finishes ripening on the ground, on beds of straw."
+      },
+      "guide": {
+        "ingredients": [
+          "apple"
+        ],
+        "special": "The apples are picked unripe in September, laid on straw in the sun and turned by hand until they are red.",
+        "history": "Paintings found at Herculaneum show similar apples. Pliny the Elder wrote about them in the 1st century and placed them near Pozzuoli.",
+        "good": "It is small, evenly red, crisp and fragrant, with white flesh."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Melannurca_campana",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "carciofo-di-paestum",
+      "scene": "pick",
+      "name": {
+        "it": "Carciofo di Paestum",
+        "en": "Paestum artichoke"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "SA"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "A round artichoke from the Sele plain, also called Tondo di Paestum."
+      },
+      "guide": {
+        "ingredients": [
+          "artichoke"
+        ],
+        "special": "It grows on the plain around the Greek temples of Paestum, on the same land as the buffalo farms.",
+        "history": "Artichokes on the Sele plain are recorded in 1811. They spread from the late 1920s, when the marshes were drained.",
+        "good": "The head is round and compact, green with violet and pink shades."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Carciofo_di_Paestum",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "fico-bianco-del-cilento",
+      "scene": "pick",
+      "name": {
+        "it": "Fico bianco del Cilento",
+        "en": "Cilento white fig"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "SA"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "Pale dried figs from the Cilento hills, south of Salerno."
+      },
+      "guide": {
+        "ingredients": [
+          "figs"
+        ],
+        "special": "Only the Dottato fig of the Cilento carries this name, and only when it is dried.",
+        "good": "The skin stays pale, the inside is light brown and very sweet, and it is smaller than a common red fig."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Fico_bianco_del_Cilento",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "nocciola-di-giffoni",
+      "scene": "pick",
+      "name": {
+        "it": "Nocciola di Giffoni",
+        "en": "Giffoni hazelnut"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "SA"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "A round hazelnut from the Picentini hills near Salerno."
+      },
+      "guide": {
+        "ingredients": [
+          "hazelnuts"
+        ],
+        "special": "It grows in a small group of towns around Giffoni Valle Piana.",
+        "good": "The nut is round and even, with firm white flesh. Its skin comes off easily after roasting, which is why pastry makers like it."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Nocciola_di_Giffoni",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
     }
   ]
 }

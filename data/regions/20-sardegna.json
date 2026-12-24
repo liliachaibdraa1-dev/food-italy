@@ -382,6 +382,128 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Pecorino_sardo"
       ]
+    },
+    {
+      "id": "carciofo-spinoso-di-sardegna",
+      "scene": "pick",
+      "name": {
+        "it": "Carciofo spinoso di Sardegna",
+        "en": "Sardinian spiny artichoke"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "CA",
+        "SS",
+        "OR"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "A long artichoke with yellow spines, tender enough to eat raw."
+      },
+      "guide": {
+        "ingredients": [
+          "artichoke"
+        ],
+        "special": "It is a local type grown across the island, often eaten raw with bottarga.",
+        "good": "The head is a long cone, green with violet and brown shades and yellow spines. The stem is tender too."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Carciofo_spinoso_di_Sardegna",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "zafferano-di-sardegna",
+      "scene": "pick",
+      "name": {
+        "it": "Zafferano di Sardegna",
+        "en": "Sardinian saffron"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "CA"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "Saffron threads from the Campidano plain, used in malloreddus, fregola and pardulas."
+      },
+      "guide": {
+        "ingredients": [
+          "saffron"
+        ],
+        "special": "It gives colour and scent to many Sardinian dishes, savoury and sweet.",
+        "history": "The Phoenicians are said to have brought it. A rule of the port of Cagliari already dealt with its export in 1317. PDO since 2009.",
+        "good": "The threads are bright red and whole, with an intense scent."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Zafferano_di_Sardegna",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "agnello-di-sardegna",
+      "scene": "pick",
+      "name": {
+        "it": "Agnello di Sardegna",
+        "en": "Sardinian lamb"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "NU",
+        "SS",
+        "OR"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "Lamb born, raised and butchered in Sardinia."
+      },
+      "guide": {
+        "ingredients": [
+          "lamb"
+        ],
+        "special": "The island has about three million sheep, and they live on natural pasture.",
+        "history": "Lamb was a dish for feast days. PGI since 2001.",
+        "good": "The meat is pale, tender and lean, with a delicate taste."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Agnello_di_Sardegna",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "casizolu",
+      "scene": "pick",
+      "name": {
+        "it": "Casizolu",
+        "en": "Pear-shaped Sardinian cheese"
+      },
+      "category": "formaggio",
+      "provinces": [
+        "OR"
+      ],
+      "tags": [
+        "PAT",
+        "Slow Food"
+      ],
+      "description": {
+        "en": "A stretched cow's milk cheese shaped like a pear, from the Montiferru hills."
+      },
+      "guide": {
+        "ingredients": [
+          "raw cow's milk"
+        ],
+        "special": "Sardinia is a land of sheep, but this cheese uses milk from cows that live outside all year.",
+        "good": "It is smooth and pale yellow, and turns golden with age, when the paste begins to flake. The Montiferru ones weigh 3 to 5 kg."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Casizolu"
+      ]
     }
   ]
 }

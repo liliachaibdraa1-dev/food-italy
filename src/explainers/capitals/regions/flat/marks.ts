@@ -113,7 +113,7 @@ export function layoutOf(R: FlatRegion, tags: (TagInfo | null)[], T: Record<stri
     const pt = s.near ? null : spotPt(t.id), base = pt ?? spotPt(s.near ?? '');
     if (!base || !s.vig) { console.warn('regions/flat: no point for', t.id); continue; }
     const nearName = s.near ? shortName(tags[T[s.near]] ?? t) : '';
-    spots.push({ tag, id: t.id, vig: s.vig, pt, at: add(base, s.off ?? [0, 0]), name: s.name ?? shortName(t), sub: s.near ? `beside ${nearName}` : s.sub, dishes: t.dishes ?? [] });
+    spots.push({ tag, id: t.id, vig: s.vig, pt, at: add(base, s.off ?? [0, 0]), name: s.name ?? shortName(t), sub: s.near ? `beside ${nearName}` : s.sub, /* etykieta mieści 4 rysunki; komplet jest w karcie i w panelu */ dishes: (t.dishes ?? []).slice(0, 4) });
   }
   for (const t of tags) {
     const s = t && SPOTS[t.id];

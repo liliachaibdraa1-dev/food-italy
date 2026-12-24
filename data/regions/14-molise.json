@@ -355,6 +355,66 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Tuber_magnatum"
       ]
+    },
+    {
+      "id": "scamorza-molisana",
+      "scene": "pick",
+      "name": {
+        "it": "Scamorza molisana",
+        "en": "Pear-shaped stretched cheese"
+      },
+      "category": "formaggio",
+      "provinces": [
+        "IS",
+        "CB"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "A small pear-shaped cow's milk cheese, eaten fresh, smoked or grilled."
+      },
+      "guide": {
+        "ingredients": [
+          "cow's milk"
+        ],
+        "special": "It is stretched by hand and tied at the neck, and the herders of Molise and Abruzzo make the best known.",
+        "history": "The name may come from capa mozza, \"cut head\", because of its shape. In nearby Abruzzo, monks are said to have made it in the 14th century.",
+        "good": "It is smooth, ivory and springy, and strings when it is grilled."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Scamorza"
+      ]
+    },
+    {
+      "id": "olio-molise",
+      "scene": "pick",
+      "name": {
+        "it": "Olio Molise",
+        "en": "Molise olive oil"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "CB",
+        "IS"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "Extra virgin olive oil from the hills of Molise."
+      },
+      "guide": {
+        "ingredients": [
+          "olives"
+        ],
+        "special": "The name is kept for oil made entirely inside this small region.",
+        "good": "It is yellow to green, lightly fruity, with a gentle bitter and peppery taste."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Molise_(olio)",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
     }
   ]
 }

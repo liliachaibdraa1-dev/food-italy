@@ -357,6 +357,164 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Ventricina"
       ]
+    },
+    {
+      "id": "aglio-rosso-di-sulmona",
+      "scene": "pick",
+      "name": {
+        "it": "Aglio rosso di Sulmona",
+        "en": "Sulmona red garlic"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "AQ"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "A garlic with wine-red skins from the Peligna valley."
+      },
+      "guide": {
+        "ingredients": [
+          "garlic"
+        ],
+        "special": "It is a local variety, grown for centuries around Sulmona.",
+        "good": "The outer skin is white, and the cloves inside are wrapped in wine red. The taste is strong."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Aglio_rosso_di_Sulmona"
+      ]
+    },
+    {
+      "id": "lenticchia-di-santo-stefano",
+      "scene": "pick",
+      "name": {
+        "it": "Lenticchia di Santo Stefano di Sessanio",
+        "en": "Gran Sasso lentils"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "AQ"
+      ],
+      "tags": [
+        "PAT",
+        "Slow Food"
+      ],
+      "description": {
+        "en": "Tiny dark lentils from the high fields of the Gran Sasso."
+      },
+      "guide": {
+        "ingredients": [
+          "lentils"
+        ],
+        "special": "They grow on the slopes of the Gran Sasso around one small village.",
+        "history": "They are recorded here since the 10th century, before the village itself was founded.",
+        "good": "They are very small and dark brown, and need no soaking."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Lenticchia_di_Santo_Stefano_di_Sessanio"
+      ]
+    },
+    {
+      "id": "pecorino-di-farindola",
+      "scene": "pick",
+      "name": {
+        "it": "Pecorino di Farindola",
+        "en": "Farindola sheep's cheese"
+      },
+      "category": "formaggio",
+      "provinces": [
+        "PE"
+      ],
+      "tags": [
+        "PAT",
+        "Slow Food"
+      ],
+      "description": {
+        "en": "A sheep's milk cheese set with pig's rennet, from the eastern side of the Gran Sasso."
+      },
+      "guide": {
+        "ingredients": [
+          "raw sheep's milk",
+          "pig's rennet"
+        ],
+        "special": "Pig's rennet is very rare in cheese, and it gives this one its scent.",
+        "history": "Roman authors such as Martial and Pliny praised the cheese of the Vestini, who lived here.",
+        "good": "The rind is brown and marked by the basket, and the paste is moist and straw yellow."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Pecorino_di_Farindola"
+      ]
+    },
+    {
+      "id": "bocconotto",
+      "scene": "pick",
+      "name": {
+        "it": "Bocconotto",
+        "en": "Chocolate and almond tartlet"
+      },
+      "category": "dolce",
+      "provinces": [
+        "CH"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "A small shortcrust cake filled with chocolate and almonds."
+      },
+      "guide": {
+        "ingredients": [
+          "flour",
+          "olive oil or lard",
+          "eggs",
+          "chocolate",
+          "almonds",
+          "cinnamon"
+        ],
+        "special": "The name means \"one bite\". The Abruzzo version has a dark filling of chocolate and almonds.",
+        "history": "Antonio Latini used the word in his cookbook of 1694.",
+        "good": "The pastry is crumbly, and the filling soft and dark."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Bocconotto"
+      ]
+    },
+    {
+      "id": "ferratelle",
+      "scene": "pick",
+      "name": {
+        "it": "Ferratelle",
+        "en": "Abruzzo waffles"
+      },
+      "category": "dolce",
+      "provinces": [
+        "TE",
+        "PE",
+        "CH",
+        "AQ"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "Thin waffles pressed between two patterned irons."
+      },
+      "guide": {
+        "ingredients": [
+          "flour",
+          "eggs",
+          "sugar",
+          "olive oil"
+        ],
+        "special": "Families have their own iron, and its pattern marks their waffles. They are also called pizzelle or neole.",
+        "history": "People link them to the crustulum, a cake of the ancient Romans.",
+        "good": "They are thin and crisp or soft and thick, and both are right. The pattern is sharp."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Ferratella"
+      ]
     }
   ]
 }

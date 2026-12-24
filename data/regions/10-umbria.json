@@ -360,6 +360,128 @@
         "https://it.wikipedia.org/wiki/Castiglione_del_Lago",
         "https://it.wikipedia.org/wiki/Cucina_umbra"
       ]
+    },
+    {
+      "id": "tartufo-nero-di-norcia",
+      "scene": "pick",
+      "name": {
+        "it": "Tartufo nero pregiato di Norcia",
+        "en": "Norcia black truffle"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "PG"
+      ],
+      "description": {
+        "en": "The prized black winter truffle of the Valnerina."
+      },
+      "guide": {
+        "ingredients": [
+          "black truffle"
+        ],
+        "special": "Truffle hunting is one of Norcia's old trades, next to pork butchery.",
+        "good": "The skin is black with small pyramid-shaped bumps, and the inside is dark with thin white veins. It can be warmed gently, unlike white truffle."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Tuber_melanosporum"
+      ]
+    },
+    {
+      "id": "patata-di-colfiorito",
+      "scene": "pick",
+      "name": {
+        "it": "Patata rossa di Colfiorito",
+        "en": "Colfiorito red potato"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "PG"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "A red-skinned potato with yellow flesh from the Colfiorito plateau."
+      },
+      "guide": {
+        "ingredients": [
+          "potatoes"
+        ],
+        "special": "The high plateau between Umbria and Marche suits it better than the old local white potato.",
+        "history": "It was first planted here in 1963, and has had its own festival since 1978.",
+        "good": "The skin is red, the flesh pale yellow and firm, good for gnocchi and roasting."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Patata_rossa_di_Colfiorito",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "farro-di-monteleone",
+      "scene": "pick",
+      "name": {
+        "it": "Farro di Monteleone di Spoleto",
+        "en": "Monteleone emmer wheat"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "PG"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "An old mountain wheat, used whole or cracked in soup."
+      },
+      "guide": {
+        "ingredients": [
+          "farro"
+        ],
+        "special": "It grows in the mountains around Monteleone di Spoleto.",
+        "history": "Every 5 December the parish priest hands out the \"farro of Saint Nicholas\", a soup for the eve of the feast.",
+        "good": "The grains are amber-brown and stay firm when cooked."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Minestra_di_farro",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "pampepato-di-terni",
+      "scene": "pick",
+      "name": {
+        "it": "Pampepato di Terni",
+        "en": "Terni spiced nut cake"
+      },
+      "category": "dolce",
+      "provinces": [
+        "TR"
+      ],
+      "tags": [
+        "IGP"
+      ],
+      "description": {
+        "en": "A small dark dome of nuts, chocolate, candied fruit, spices and cooked grape must."
+      },
+      "guide": {
+        "ingredients": [
+          "walnuts",
+          "almonds",
+          "hazelnuts",
+          "chocolate",
+          "honey",
+          "candied fruit",
+          "pepper",
+          "grape must"
+        ],
+        "special": "Cooked grape must is its \"secret\" ingredient, and in Terni it is bottled just for this cake.",
+        "history": "It has been made in Terni since about the 16th century, for Christmas.",
+        "good": "It is dark and dense, with more nuts than flour and a clear taste of pepper."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Pampepato",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
     }
   ]
 }

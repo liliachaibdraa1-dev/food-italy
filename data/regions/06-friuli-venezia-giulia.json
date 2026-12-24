@@ -359,6 +359,130 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Pitina"
       ]
+    },
+    {
+      "id": "olio-tergeste",
+      "scene": "pick",
+      "name": {
+        "it": "Olio Tergeste",
+        "en": "Trieste olive oil"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "TS"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "Extra virgin olive oil from the hills around Trieste."
+      },
+      "guide": {
+        "ingredients": [
+          "olives"
+        ],
+        "special": "It is made mainly with Bianchera, a local olive that copes with the climate here. Tergeste is the old Roman name of Trieste.",
+        "good": "It is fruity, bitter and peppery, and rich in polyphenols."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Tergeste_(olio)",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "putizza",
+      "scene": "pick",
+      "name": {
+        "it": "Putizza",
+        "en": "Rolled nut cake"
+      },
+      "category": "dolce",
+      "provinces": [
+        "TS",
+        "GO"
+      ],
+      "tags": [
+        "PAT"
+      ],
+      "description": {
+        "en": "A soft rolled cake filled with nuts, raisins and chocolate, for the holidays."
+      },
+      "guide": {
+        "ingredients": [
+          "flour",
+          "butter",
+          "eggs",
+          "walnuts",
+          "raisins",
+          "chocolate",
+          "rum"
+        ],
+        "special": "It belongs to the same family as gubana and presnitz, but the dough rises more, so it is softer.",
+        "history": "It came with the cooking of the Austrian Empire. The name is from the Slovenian potica.",
+        "good": "The slice shows a tight spiral with a lot of filling."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Putizza_(dolce)"
+      ]
+    },
+    {
+      "id": "rosa-di-gorizia",
+      "scene": "pick",
+      "name": {
+        "it": "Rosa di Gorizia",
+        "en": "Gorizia rose radicchio"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "GO"
+      ],
+      "tags": [
+        "PAT",
+        "Slow Food"
+      ],
+      "description": {
+        "en": "A red radicchio shaped like an open rose, eaten raw in winter."
+      },
+      "guide": {
+        "ingredients": [
+          "radicchio"
+        ],
+        "special": "It is grown only around Gorizia and really looks like a rose.",
+        "history": "It goes back to the time of the Habsburgs. Baron von Czoernig wrote about a \"reddish chicory\" of Gorizia in 1873.",
+        "good": "It is crisp and only slightly bitter, milder than the radicchi of Veneto."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Rosa_di_Gorizia"
+      ]
+    },
+    {
+      "id": "aglio-di-resia",
+      "scene": "pick",
+      "name": {
+        "it": "Aglio di Resia",
+        "en": "Resia garlic"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "UD"
+      ],
+      "tags": [
+        "PAT",
+        "Slow Food"
+      ],
+      "description": {
+        "en": "A small, strong red garlic from one Alpine valley."
+      },
+      "guide": {
+        "ingredients": [
+          "garlic"
+        ],
+        "special": "It is grown only in the municipality of Resia, in small plots up to 1,000 m, and planted by hand. Locals call it strok.",
+        "good": "The bulb is small, with 6 to 8 cloves and a reddish skin. It smells and tastes stronger than common garlic."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Aglio_di_Resia"
+      ]
     }
   ]
 }

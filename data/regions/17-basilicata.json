@@ -369,6 +369,65 @@
       "sources": [
         "https://it.wikipedia.org/wiki/Fagiolo_di_Sarconi"
       ]
+    },
+    {
+      "id": "pecorino-di-filiano",
+      "scene": "pick",
+      "name": {
+        "it": "Pecorino di Filiano",
+        "en": "Filiano sheep's cheese"
+      },
+      "category": "formaggio",
+      "provinces": [
+        "PZ"
+      ],
+      "tags": [
+        "DOP"
+      ],
+      "description": {
+        "en": "A hard sheep's milk cheese from the mountains of Basilicata."
+      },
+      "guide": {
+        "ingredients": [
+          "sheep's milk"
+        ],
+        "special": "Its rind is rubbed with local olive oil and wine vinegar while it ages.",
+        "good": "The rind goes from golden to dark brown with age, and the taste from sweet to sharp."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Pecorino_di_Filiano",
+        "https://it.wikipedia.org/wiki/Prodotti_DOP,_IGP,_STG_e_IG_italiani"
+      ]
+    },
+    {
+      "id": "olive-di-ferrandina",
+      "scene": "pick",
+      "name": {
+        "it": "Olive al forno di Ferrandina",
+        "en": "Ferrandina baked olives"
+      },
+      "category": "prodotto",
+      "provinces": [
+        "MT"
+      ],
+      "tags": [
+        "PAT",
+        "Slow Food"
+      ],
+      "description": {
+        "en": "Black olives salted and dried in the oven, soft and slightly sweet."
+      },
+      "guide": {
+        "ingredients": [
+          "Majatica olives",
+          "salt"
+        ],
+        "special": "They are made with the local Majatica olive, which also gives a delicate golden oil.",
+        "good": "They are wrinkled, black and shiny, with sweet flesh and little bitterness."
+      },
+      "sources": [
+        "https://it.wikipedia.org/wiki/Oliva_Majatica_di_Ferrandina"
+      ]
     }
   ]
 }

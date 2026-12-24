@@ -8,7 +8,7 @@ export const TRIESTE: City = {
   id: 'trieste', name: 'Trieste', label: 'TRIESTE',
   lede: 'Trieste, Friuli-Venezia Giulia: a map of the land of hams, from San Daniele to smoked Sauris, with montasio and frico.',
   alt: 'Paper-cut map of Trieste\'s region; there is no isometric board for this capital.',
-  dishes: ['frico', 'prosciutto-san-daniele', 'jota', 'montasio', 'cjarsons', 'gubana', 'prosciutto-di-sauris', 'brovada-e-muset', 'presnitz', 'pitina'],
+  dishes: ['frico', 'prosciutto-san-daniele', 'jota', 'montasio', 'cjarsons', 'gubana', 'prosciutto-di-sauris', 'brovada-e-muset', 'presnitz', 'pitina', 'olio-tergeste', 'putizza', 'rosa-di-gorizia', 'aglio-di-resia'],
   tags: FRIULI_VENEZIA_GIULIA.tags,
   build() { throw new Error('Trieste has no 3x3 board: its map is the paper map of the region'); },
 };

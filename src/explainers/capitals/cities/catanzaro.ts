@@ -555,7 +555,7 @@ export const CATANZARO: City = {
   id: 'catanzaro', name: 'Catanzaro', label: 'CATANZARO',
   lede: 'Catanzaro is called the city between two seas. The old town sits on a high ridge: a concrete arch bridge crosses the gorge to the west, and the slope runs down to the Lido on the Ionian Sea. On the square at the edge are an osteria with a pot of morzello, a salumeria with soppressata and strings of chilli, and a bakery with pitta ’mpigliata. Around it: the Sila plateau with caciocavallo to the north, the liquorice works of Rossano beyond it on the Ionian coast, Pizzo and its tartufo on the Tyrrhenian coast, Tropea’s red onions and the ’nduja of Spilinga further down that coast, and the bergamot groves of Reggio at the tip of the peninsula.',
   alt: 'Isometric pixel-art model of Catanzaro: a town of cream and ochre houses with tiled roofs on a high plateau, a white cathedral with a grey dome and a bell tower, and a pale concrete bridge with one big arch over a green gorge with a stream. In front, a terraced slope with olive trees and a red funicular car leads down to a row of pastel houses, a promenade with palms, a beach with umbrellas, a wooden pier and the blue sea. On the square at the edge of the plateau are a copper pot of red stew over a fire, a rail hung with dark red salami and bright red chilli strings, and a bakery under a striped awning. Around the town are five small plots: a mountain plateau with dark pines, a lake, cows and a stone hut with pale yellow cheeses hanging in a row; a brick works with a tall chimney among rows of green shrubs, with black paste in copper pots; a cliff-top square with an ice-cream shop, a stone castle with round towers and the sea below; fields of red onions, a hut with red sausages and chillies hanging outside, tall houses on a cliff above a white beach and a rock with a small church in the sea; and a grove of small trees with yellow-green fruit beside a seafront with palms and a ferry.',
-  dishes: ['morzello', 'soppressata-di-calabria', 'pitta-mpigliata', 'caciocavallo-silano', 'liquirizia-di-calabria', 'tartufo-di-pizzo', 'cipolla-tropea', 'nduja', 'fileja', 'bergamotto'],
+  dishes: ['morzello', 'soppressata-di-calabria', 'pitta-mpigliata', 'caciocavallo-silano', 'liquirizia-di-calabria', 'tartufo-di-pizzo', 'cipolla-tropea', 'nduja', 'fileja', 'bergamotto', 'patata-della-sila', 'pecorino-crotonese', 'capocollo-di-calabria', 'clementine-di-calabria', 'cedro-di-santa-maria', 'stocco-di-mammola'],
   // Tylko miejsca związane z jedzeniem. Wiadukt, katedra, kolejka, Lido i zamek w Pizzo są scenografią bez tagów.
   tags: [
     { id: 'osteria', name: 'Osteria · morzello', text: 'An osteria on the square, with a big pot over the fire. Morzello is a spicy stew of veal tripe and offal with tomato, chilli, oregano and bay.', dishes: ['morzello'], more: [
@@ -563,7 +563,7 @@ export const CATANZARO: City = {
       ['Morning snack', 'From about 1800 to about 1970 it was the mid-morning snack of labourers and workers.'],
       ['The name', 'From the dialect “morzha morzha”: cut into small pieces.']],
       src: [['Wikipedia (it): Morzello', WIKI + 'Morzello']] },
-    { id: 'salumeria', name: 'Salumeria · soppressata', text: 'A cured-meat shop on the square. Soppressate hang on a rail outside, between strings of dried chilli.', dishes: ['soppressata-di-calabria'], more: [
+    { id: 'salumeria', name: 'Salumeria · soppressata', text: 'A cured-meat shop on the square. Soppressate hang on a rail outside, between strings of dried chilli.', dishes: ['soppressata-di-calabria', 'capocollo-di-calabria'], more: [
       ['The meat', 'The best parts of the pig’s leg, minced and cleaned of sinew, seasoned with salt and hot red chilli. In the south of the region it is salt and black pepper instead.'],
       ['Pressed', 'In the north of Calabria the salami are laid under weights, which gives them their flattened shape, and then aged for five to six months.'],
       ['The label', 'A PDO since 1998 (Regulation (EC) No 134/98).']],
@@ -572,11 +572,11 @@ export const CATANZARO: City = {
       ['On paper', 'A notarial deed from San Giovanni in Fiore, dated 1728, already mentions it.'],
       ['When', 'It was made above all for weddings, and it is a typical Christmas sweet.']],
       src: [['Wikipedia (it): Pitta ’mpigliata', WIKI + 'Pitta_%27mpigliata']] },
-    { id: 'sila', name: 'Sila · caciocavallo', text: 'North of Catanzaro, on the Sila plateau: pines, a lake, cows on the pasture and a stone dairy hut with caciocavallo hanging on a rail.', dishes: ['caciocavallo-silano'], more: [
+    { id: 'sila', name: 'Sila · caciocavallo', text: 'North of Catanzaro, on the Sila plateau: pines, a lake, cows on the pasture and a stone dairy hut with caciocavallo hanging on a rail.', dishes: ['caciocavallo-silano', 'patata-della-sila', 'pecorino-crotonese'], more: [
       ['The shape', 'The cheese is said to look like a horse’s head, and the strings it hangs by like reins. One weighs between 1 and 2.5 kg.'],
       ['The label', 'Caciocavallo Silano has been a PDO since 1996 (Regulation (EC) No 1263/96). It is made in Calabria, Basilicata, Molise, Puglia and Campania; the original comes from the Sila.']],
       src: [['Wikipedia (it): Caciocavallo silano', WIKI + 'Caciocavallo_silano']] },
-    { id: 'rossano', name: 'Rossano · liquorice', text: 'Beyond the Sila, at Rossano on the Ionian coast: rows of liquorice shrubs and a concio, a liquorice works with a brick chimney. In the yard are bundles of roots and pots of black extract.', dishes: ['liquirizia-di-calabria'], more: [
+    { id: 'rossano', name: 'Rossano · liquorice', text: 'Beyond the Sila, at Rossano on the Ionian coast: rows of liquorice shrubs and a concio, a liquorice works with a brick chimney. In the yard are bundles of roots and pots of black extract.', dishes: ['liquirizia-di-calabria', 'clementine-di-calabria', 'cedro-di-santa-maria'], more: [
       ['The extract', 'The roots are cut and crushed, then boiled in hot water. The juice is clarified and boiled again until it is a dense black paste.'],
       ['The plant', 'Glycyrrhiza glabra of the Cordara variety, both cultivated and growing wild.'],
       ['The conci', 'Large works, called conci locally, are recorded in 1875. In Rossano, sources attest the founding of the Amarelli family’s concio in 1731; a liquorice museum opened there in 2001.'],
@@ -595,7 +595,7 @@ export const CATANZARO: City = {
       ['The festival', 'Since 1975 Spilinga has held its ’nduja festival every year on 8 August.'],
       ['Fileja', 'A pasta from the province of Vibo Valentia: a strip of dough twisted around a thin rod called a “virgula”. It is often dressed with a ’nduja sauce.']],
       src: [['Wikipedia (it): ’Nduja', WIKI + '%27Nduja'], ['Wikipedia (it): Fileja', WIKI + 'Fileja']] },
-    { id: 'reggio', name: 'Reggio · bergamot', text: 'At the tip of the peninsula, on the Strait of Messina: groves of bergamot, a small distillery with crates of fruit and a copper still, and the seafront with palms.', dishes: ['bergamotto'], more: [
+    { id: 'reggio', name: 'Reggio · bergamot', text: 'At the tip of the peninsula, on the Strait of Messina: groves of bergamot, a small distillery with crates of fruit and a copper still, and the seafront with palms.', dishes: ['bergamotto', 'stocco-di-mammola'], more: [
       ['Where', 'Along the coastal strip of the province of Reggio Calabria.'],
       ['The label', 'The essential oil, Bergamotto di Reggio Calabria, has been a PDO since 2001 (Regulation (EC) No 509/2001).']],
       src: [['Wikipedia (it): Bergamotto di Reggio Calabria – Olio essenziale', WIKI + 'Bergamotto_di_Reggio_Calabria_-_Olio_essenziale']] },
