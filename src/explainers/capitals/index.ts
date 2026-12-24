@@ -23,6 +23,7 @@ import { regionFlag } from '../../region-flag';
 import { demo } from '../../demo-flags';
 import { applyThumbs, createMinimap, thumbImg } from './demos';
 import { PLOT_WHERE } from './plot-geo';
+import { dress } from '../../city-style';
 import { REGION_CAPITALS } from '../../region-capitals';
 import { cuisineHtml, wireCuisine } from '../../cuisine';
 import { createPhoneStrip, type PhoneStrip } from './phone-strip';
@@ -560,6 +561,7 @@ export const mount: MountExplainer = (root, close, ctx) => {
     $<HTMLElement>('.cp-head h1').textContent = city.name;
     $<HTMLElement>('.cp-shield').innerHTML = shieldSvg(id, 34);
     // w miejscu mapy nazwa i herb stoją tylko w panelu obok (karta na planszy jest ukryta)
+    if (side) dress(sideBox, regionOf(id));
     if (side) sideBox.querySelector('.cp-side-shield')!.innerHTML = shieldSvg(id, 30);
     $<HTMLElement>('.cp-lede').textContent = city.lede;
     if (side) {

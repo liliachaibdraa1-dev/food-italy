@@ -1,6 +1,7 @@
 // Winieta miejsca jako miniatura malarska (motyw „Dolce Vita”): łukowe okno w złoconej ramie, niebo, wzgórza i budynek ze światłem
 // z lewej, bez konturów i bez obwódki naklejki. Rysunek zostaje ten sam (klasy c-* i d-* z regions/flat), zmienia się tylko farba.
 // Obrazek SVG jako adres data:, więc gradienty i filtry liczą się raz, a nie przy każdym ruchu mapy. Pole 100 × 80, jak winieta.
+import { city, signedVig } from './city-style';
 import { brush, INK, landscape, LANDSCAPE_DEFS, mix, pen } from './dolce-dishes';
 import { face } from './dolce-figures';
 import { DOLCE } from './theme';
@@ -128,8 +129,9 @@ function inlinePaint(vig: string): [art: string, defs: string] {
 
 const made = new Map<string, string>();
 /** Miniatura jako adres data:; `wide`: cały obraz 320 × 200 bez łukowej ramy (duża karta, książka miasta). */
-export function miniature(vig: string, wide = false): string {
-  const key = `${wide}${vig}`;
+export const miniature = (vig: string, wide = false): string => signedVig(vig, () => paintVig(vig, wide));
+function paintVig(vig: string, wide: boolean): string {
+  const key = `${wide}${city().style.accent}${vig}`;
   let u = made.get(key);
   if (u) return u;
   let h = 7;
@@ -164,7 +166,7 @@ function matter(hex: string, e: Element): string {
   const [x0, x1, y1, y0] = path ? extent(path) : [0, num('width') || 2 * (num('rx') || num('r')), num('y') + num('height'), num('y')], w = x1 - x0, h = y1 - y0;
   if (w < 14 || e.hasAttribute('opacity')) return ''; // przejrzyste kształty to światło i cień
   if (g === max && d > 24) return h > 24 || /[csqta]/i.test(path) ? 'l' : ''; // markiza i szyld bez liści
-  if (b === max && d > 24 && g > r + 8) return y0 >= 98 || w > 280 ? 'w' : h > 30 && /[csqtal]/i.test(path) ? 'k' : ''; // góra albo kopuła w oddali to skała, nie woda
+  if (b === max && d > 24 && g > r + 8) return d > 44 && y0 >= 90 ? 'w' : w <= 280 && h > 30 && /[csqtal]/i.test(path) ? 'k' : ''; // woda jest żywa i leży nisko; blade pasma gór i chmury nocy bez fal
   if (r === max && w > 34 && h < 60 && r < 200 && r - b > 60 && r - g < 75 && g < 135 && !/[csqta]/i.test(path)) return 't'; // lada, blat, półka
   if (r === max && w > 34 && !/[csqta]/i.test(path)) return r - g > 70 && g < 120 ? (/l/i.test(path) ? 'r' : h > 24 ? 'a' : '') : r > 170 && d < 110 ? 'p' : '';
   return '';
@@ -178,6 +180,7 @@ export function paintScene(svg: string): string {
   const root = box.querySelector('svg'), layers = root ? [...root.querySelectorAll('[data-layer]')] : [];
   if (!root || !layers.length) return svg;
   const shared = [...root.querySelectorAll('defs')].map((d) => d.innerHTML).join('');
+  const { style: { sky: [top, , low] }, seed } = city();
   const xml = new XMLSerializer(), tex = textures(2.2);
   layers.forEach((layer, n) => {
     const used = new Set<string>();
@@ -217,7 +220,7 @@ export function paintScene(svg: string): string {
     }
     const art = [...layer.childNodes].map((e) => xml.serializeToString(e)).join('');
     const inks = [...used].map((c) => lit(`x${c}`, mix(`#${c}`, '#c79a55', 0.1))).join('');
-    const img = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -20 360 240" width="1440" height="960"><style>${CSS}.o{filter:none}</style><defs>${DEFS.replace(textures(1), tex)}${SCENE_DEFS}${shared}${inks}</defs><g class="vig scene" filter="url(#ly)">${n ? art : `<g transform="translate(-24 -15) scale(1.15)" filter="url(#sky)">${art}</g><g filter="url(#sky)">${art}</g><path d="M-20 -20H340V130H-20Z" filter="url(#lk2)" opacity=".75"/>`}</g></svg>`;
+    const img = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="-20 -20 360 240" width="1440" height="960"><style>${CSS}.o{filter:none}</style><defs>${DEFS.replace(textures(1), tex)}${SCENE_DEFS}${shared}${inks}</defs><g class="vig scene" filter="url(#ly)">${n ? art : `<g transform="translate(-24 -15) scale(1.15)" filter="url(#sky)">${art}</g><g filter="url(#sky)">${art}</g><path d="M-20 -20H340V130H-20Z" filter="url(#lk2)" opacity=".75"/><linearGradient id="hour" x2="0" y2="1"><stop stop-color="${top}"/><stop offset=".55" stop-color="${[low, mix(low, '#ffffff', 0.3), '#f0a860'][seed % 3]}"/></linearGradient><path d="M-20 -20H340V220H-20z" fill="url(#hour)" opacity=".26"/>`}</g></svg>`;
     layer.innerHTML = `<image class="mini" x="-20" y="-20" width="360" height="240" href="data:image/svg+xml,${encodeURIComponent(img)}"/>`;
   });
   return box.innerHTML;

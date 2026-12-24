@@ -373,3 +373,7 @@
   :root[data-style='dolcevita'] .topbar .sp-views a:is(:hover, [aria-current='page']) { background: var(--accent); color: var(--paper-light); }
   :root[data-style='dolcevita'] .topbar .search:not(:focus-within) input { background-color: #f3e4c0; }
 }
+
+/* podpis regionu (city-style.ts): kolor tytułów i pasek ornamentu pod nazwą */
+:root[data-style='dolcevita'] .city-dress :is(.fm-card-text h2, h2.fm-cut, .cp-side-name h2) { color: var(--accent); }
+:root[data-style='dolcevita'] .city-dress :is(.fm-card-text h2, h2.fm-cut, .cp-side-name)::after { content: ''; display: block; flex-basis: 100%; width: 144px; height: 12px; margin-top: 8px; background: var(--frieze) 0 0 / 24px 12px repeat-x; }

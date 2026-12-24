@@ -44,6 +44,7 @@
 // prowincji, cień i herb jak bez pilota), więc w kadrze rysuje się jeden spód. Naklejki regionu z fokusem dostają podpisy
 // z nazwami miejsc jak na mapie z papieru (focus(), klasa .seamless-focused), a od B-223 także krążki dań na karteczkach
 // (osobny przycisk: karta dania) i miejsca w stolicy (szlak pieczątek albo lupa miasta; układ i rysunek z flat/marks.ts).
+import { signVigs } from '../city-style';
 import type { GeoProjection } from 'd3-geo';
 import '../explainers/capitals/regions/flat/flat.css';
 import { DOLCE } from '../theme';
@@ -216,6 +217,7 @@ export function createSeamless(o: {
   /** krążek dania na karteczce naklejki */
   openDish: (id: string) => void;
 }): Seamless {
+  signVigs(o.R.code, o.R.vig, o.R.dio?.vig);
   const { projection, R } = o, dio = !!o.dio, hq = HQ && !!o.clip && !rasterOff, mode = dio ? 'img' : hq ? 'hq' : o.mode;
   const rich = hq && R.code === HQ_RICH;
   const GEO = R.geo, code = R.code, bandKeys = R.bands;

@@ -1,3 +1,4 @@
+import { dress } from './city-style';
 import { CATEGORIES, type Category } from './categories';
 import { dishes, dishesByRegion, regionsMeta, catVars, type DishEntry } from './data';
 import { ABOUT } from './dish-about';
@@ -401,6 +402,7 @@ function supportHtml() {
 }
 
 export function renderPanel(el: HTMLElement, p: PanelState, ctx: Ctx) {
+  dress(el, p.kind === 'region' ? p.code : p.kind === 'dish' ? dishes.find((d) => d.id === p.id)?.region : undefined);
   const vis = (d: DishEntry) => ctx.activeCats.has(d.category);
   let html = '';
 

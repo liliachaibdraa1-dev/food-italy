@@ -6,6 +6,8 @@ const T = {
 };
 type Tint = keyof typeof T;
 /** ciemna sepia zamiast czerni */
+import { city, type CityStyle, type TreeKind } from './city-style';
+
 export const INK = '#4b2b1c';
 
 /** kolor `h` przesunięty ku `to` o `k` */
@@ -429,17 +431,38 @@ const row = (r: Row) => {
 /** plac w perspektywie, jak u Perugina i Piera della Francesca: jasne płyty zbiegające się na horyzoncie */
 const paving = (y: number) => `<path d="M-14 ${y}H114V80H-14Z" fill="#dcc79c"/><path d="${Array.from({ length: 13 }, (_, i) => `M${50 + (i - 6) * 9} ${y}L${50 + (i - 6) * 30} 80`).join('')}M-14 ${y + 3}H114M-14 ${y + 7.5}H114M-14 ${y + 14}H114" stroke="#96663f" stroke-width=".7" opacity=".6"/><path d="M-14 ${y}H114" stroke="#fbf0cf" stroke-width=".6"/>`;
 /** Pejzaż w tle miniatur i dań (pole −14…114 × 80), jak za postaciami Quattrocenta: góry we mgle, wzgórza, rzeka, cyprysy. `h`: odmiana, `y`: linia wzgórz */
-const SKIES = [['#2f5f94', '#9fc0c8', '#f4e6c0'], ['#3b6c98', '#c3cfc0', '#f3cfa0'], ['#2b5688', '#8fb6c4', '#efe6c8'], ['#47749a', '#cfd2bb', '#f5d998']];
 export const LANDSCAPE_DEFS = `${lit('lh', '#6f9468')}${lit('lg', '#6f8040')}${lit('lc', '#33492f')}<linearGradient id="lm" x2="0" y2="1"><stop stop-color="#4f7da0"/><stop offset="1" stop-color="#b4cdc6"/></linearGradient>
   <filter id="lf" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="1.6"/></filter>
   <filter id="ln" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".12 .2" numOctaves="4" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" xChannelSelector="R" yChannelSelector="G"/><feGaussianBlur stdDeviation=".25" result="d"/><feColorMatrix in="n" values=".9 0 0 0 .56 .9 0 0 0 .56 .8 0 0 0 .62 0 0 0 0 1"/><feComposite in="d" operator="arithmetic" k1="1"/></filter>
-  <filter id="lk" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".022 .075" numOctaves="5" seed="23" result="n"/><feColorMatrix values="0 0 0 0 .42 0 0 0 0 .47 0 0 0 0 .56 4 0 0 0 -2.2" result="a"/><feOffset in="n" dy="-1.1"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 .94 0 0 0 0 .8 5 0 0 0 -2.6" result="b"/><feMerge><feMergeNode in="a"/><feMergeNode in="b"/></feMerge><feComponentTransfer><feFuncA type="linear" slope=".8"/></feComponentTransfer></filter>${SKIES.map(([a, b, c], i) => `<linearGradient id="ls${i}" x2="0" y2="1"><stop stop-color="${a}"/><stop offset=".4" stop-color="${b}"/><stop offset=".68" stop-color="${c}"/></linearGradient>`).join('')}`;
+  <filter id="lk" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".022 .075" numOctaves="5" seed="23" result="n"/><feColorMatrix values="0 0 0 0 .42 0 0 0 0 .47 0 0 0 0 .56 4 0 0 0 -2.2" result="a"/><feOffset in="n" dy="-1.1"/><feColorMatrix values="0 0 0 0 1 0 0 0 0 .94 0 0 0 0 .8 5 0 0 0 -2.6" result="b"/><feMerge><feMergeNode in="a"/><feMergeNode in="b"/></feMerge><feComponentTransfer><feFuncA type="linear" slope=".8"/></feComponentTransfer></filter>`;
+/** Drzewo krajobrazu od podstawy (x, b): gatunek zależy od regionu. */
+const treeArt = (kind: TreeKind, x: number, b: number, k: number): string => {
+  const P = (d: string, fill = 'url(#lc)') => `<path transform="translate(${x} ${b}) scale(${k})" d="${d}" fill="${fill}"/>`, trunk = P('M-.5 0l.2-9h.7l.3 9z', '#5a3a26'), glow = (d: string) => `<path transform="translate(${x} ${b}) scale(${k})" d="${d}" stroke="#d8c77a" stroke-width=".45" fill="none" opacity=".75"/>`;
+  if (kind === 'fir') return trunk + P('M0-19l2.600 5h-1.200l2.600 4.500h-1.500l3 5.500H-5.500l3-5.500H-4L-1.400-14h-1.200z') + glow('M-.6-16.500l-1.600 3M-1.400-12l-1.900 3.200M-2-7.500l-1.900 3');
+  if (kind === 'pine') return P('M-.5 0q.2-7-.2-12h1.400q-.4 5 0 12z', '#5a3a26') + P('M-8-12c-1-3 3-4.500 5-4 2-2.500 6-2 7 0 3-.5 5 2 4 4-4 1.400-12 1.400-16 0z') + glow('M-6-13.600q2-1.600 4-1.200M0-15.200q2-1 4 .2');
+  if (kind === 'palm') return P('M-.6 0q1.200-7 0-14h1.200q1.200 7 .4 14z', '#6e5236') + P('M0-14c-3-3-7-1.500-8 2 2.500-1.500 5-1.500 7-.8-3 .5-5 3-5 6 1.600-2.400 3.600-3.800 5.600-4.400 0 2.400-.4 4-1 5.600 2-1.400 2.800-3.600 2.600-5.800 2 1.200 3.200 3 3.800 5 .7-2.600-.4-4.600-2.400-6 2.400 0 4.800.6 6.400 2.200-1.400-4-5.600-6.600-9-3.800z');
+  if (kind === 'olive') return P('M-1.200 0q1.600-3-.2-6l1.200-.4q.6 1.200 1 2.200.6-1.600 1.800-2.600l.8.800q-1.800 2.600-1 6z', '#6b5843') + P('M-6-6c-1.600-3 1-5 3-4.600.6-2.400 4-3 5.400-1.200 2-1 4.600.4 4.400 2.600 1.600 1 1 3.600-.8 3.600-3 1-9 1.200-12-.4z', '#6f8058') + glow('M-4.600-8.600q1-1.400 2.600-1M0-10.600q1.600-1 3 .2');
+  if (kind === 'poplar') return trunk + P('M0-20c2.400 3 3 8 2.400 13-.4 3-1.200 4-2.400 4s-2-1-2.400-4c-.6-5 0-10 2.400-13z', '#54703f') + glow('M-1.200-7q-.7-5 .7-9.500M.6-6q.6-4 0-8');
+  return P('M0 0C-3-3-2-12 0-18 2-12 3-3 0 0z') + glow('M-.9-4q-.3-6 .8-11');
+};
+/** Góry i morze na horyzoncie według regionu; `s`: przesunięcie miasta. */
+function horizon(y: number, s: number, { relief, sea }: CityStyle): string {
+  const snow = (x: number, t: number, w: number, h: number) => `<path d="M${x - w} ${t + h}L${x} ${t}l${w} ${h}q-${w * 0.3} -${h * 0.25}-${w * 0.5} .4t-${w * 0.55}-.3-${w * 0.5} .2z" fill="#f6f4ea" opacity=".9" filter="url(#ln)"/>`;
+  const far = relief === 'plain' ? '' : `<path d="M-14 ${y - 6}C${-4 + s} ${y - 9} ${1 + s} ${y - 18} ${8 + s} ${y - 17}S${16 + s} ${y - 9} ${24 + s} ${y - 12}S${34 + s} ${y - 23} ${42 + s} ${y - 21}S${54 + s} ${y - 10} ${64 + s} ${y - 11}S${78 + s} ${y - 20} ${86 + s} ${y - 18}S106 ${y - 9} 114 ${y - 10}V80H-14Z" fill="#9dbccb" opacity=".6" filter="url(#ln)"/>`;
+  const high = relief === 'alps' || relief === 'peaks', t = relief === 'alps' ? 27 : 21;
+  const tall = high ? `<path d="M-14 ${y - 8}L${2 + s} ${y - t + 6}l7 7 ${13} -${t * 0.55} 9 9 8-6 11 12 12-${t * 0.6} 8 7 7-5L114 ${y - 9}V80H-14z" fill="url(#lm)" opacity=".8" filter="url(#ln)"/>${snow(22 + s, y - t * 0.95 - (relief === 'alps' ? 1 : -2), 5.5, 6)}${relief === 'alps' ? snow(62 + s, y - 22, 5, 5) + snow(2 + s, y - t + 6, 4, 4) : ''}` : '';
+  const cone = relief === 'volcano' ? `<path d="M${30 + s} ${y}Q${48 + s} ${y - 8} ${55 + s} ${y - 21}q3 1.600 6.500 0Q${70 + s} ${y - 8} ${92 + s} ${y}z" fill="url(#lm)" filter="url(#ln)"/><path d="M${58 + s} ${y - 21}q-2-4 1-6t0-6q3 2 1.500 6t1 6z" fill="#f4ead8" opacity=".55" filter="url(#lf)"/>` : '';
+  const near = high ? '' : `<path d="M-14 ${y - 3}C-4 ${y - 5} ${4 + s} ${y - 8} ${12 + s} ${y - 12}S${22 + s} ${y - 6} ${32 + s} ${y - 7}S${52 + s} ${y - 14} ${60 + s} ${y - 12}S${72 + s} ${y - 5} ${82 + s} ${y - 6}S106 ${y - 12} 114 ${y - 10}V80H-14Z" fill="url(#lm)" opacity="${relief === 'plain' ? 0.35 : 0.8}" filter="url(#ln)"${relief === 'plain' ? ` transform="translate(0 ${(y * 0.45).toFixed(1)}) scale(1 .55)"` : ''}/>`;
+  const water = sea ? `<path d="M-14 ${y - 6}H114V${y + 6}H-14z" fill="#3f7fa0"/><path d="M-14 ${y - 6}H114M${4 + s} ${y - 4}h9M${30 + s} ${y - 3.4}h12M${58 + s} ${y - 4.4}h8M${80 + s} ${y - 3.6}h11" stroke="#eef6e6" stroke-width=".35" opacity=".7"/>` : '';
+  return far + tall + cone + near + water;
+}
 export function landscape(h: number, y: number, piazza = false): string {
-  const cy = (x: number, b: number, k: number) => `<path d="M${x} ${b}C${x - 3 * k} ${b - 3 * k} ${x - 2 * k} ${b - 12 * k} ${x} ${b - 18 * k}C${x + 2 * k} ${b - 12 * k} ${x + 3 * k} ${b - 3 * k} ${x} ${b}Z" fill="url(#lc)"/><path d="M${x - 0.9 * k} ${b - 4 * k}Q${x - 1.2 * k} ${b - 10 * k} ${x - 0.1 * k} ${b - 15 * k}" stroke="#d8b765" stroke-width="${0.45 * k}" fill="none" opacity=".75"/>`;
+  const { style, seed } = city(), [top, mid, low] = style.sky, hour = seed % 3; // pora dnia: ranek, południe, złota godzina
+  const tone = (c: string) => (hour === 1 ? c : mix(c, hour ? '#f0a860' : '#cfe0ea', hour ? 0.16 : 0.2));
+  const cy = (x: number, b: number, k: number) => treeArt(style.trees, x, b, k);
   const s = h % 9;
-  return `<path d="M-14 0H114V80H-14Z" fill="url(#ls${h % 4})"/><g transform="translate(${-(h % 90) * 4} 0)"><path d="M${(h % 90) * 4 - 14} 0h128v${y}h-128z" filter="url(#lk)"/></g>
-    <path d="M-14 ${y - 6}C${-4 + s} ${y - 9} ${1 + s} ${y - 18} ${8 + s} ${y - 17}S${16 + s} ${y - 9} ${24 + s} ${y - 12}S${34 + s} ${y - 23} ${42 + s} ${y - 21}S${54 + s} ${y - 10} ${64 + s} ${y - 11}S${78 + s} ${y - 20} ${86 + s} ${y - 18}S106 ${y - 9} 114 ${y - 10}V80H-14Z" fill="#9dbccb" opacity=".6" filter="url(#ln)"/>
-    <path d="M-14 ${y - 3}C-4 ${y - 5} ${4 + s} ${y - 8} ${12 + s} ${y - 12}S${22 + s} ${y - 6} ${32 + s} ${y - 7}S${52 + s} ${y - 14} ${60 + s} ${y - 12}S${72 + s} ${y - 5} ${82 + s} ${y - 6}S106 ${y - 12} 114 ${y - 10}V80H-14Z" fill="url(#lm)" opacity=".85" filter="url(#ln)"/>
+  return `<linearGradient id="ls" x2="0" y2="1"><stop stop-color="${tone(top)}"/><stop offset=".4" stop-color="${tone(mid)}"/><stop offset=".68" stop-color="${tone(low)}"/></linearGradient><path d="M-14 0H114V80H-14Z" fill="url(#ls)"/><g transform="translate(${-(h % 90) * 4} 0)"><path d="M${(h % 90) * 4 - 14} 0h128v${y}h-128z" filter="url(#lk)"/></g>
+    ${horizon(y, s, style)}
     <path d="M${26 + s} ${y - 2}q3-3 6-3.4v-2.4l1-1.8 1 1.8v1.6h2.2l1.4-1 1.4 1v-3l.8-2 .8 2v3h2q.2-2.6 2-3 1.8.4 2 3h2l1.2-1 1.2 1v2q3 .4 5 2.2z" fill="#7d98a6" opacity=".6"/>
     <path d="M${60 + s} 12q1.2-1.2 2 0 .9-1.2 2 0M${66 + s} 15q.9-.9 1.5 0 .7-.9 1.5 0M${57 + s} 17q.8-.8 1.3 0 .6-.8 1.3 0" fill="none" stroke="#3d3a44" stroke-width=".3" opacity=".7"/>
     <path d="M-14 ${y + 2}Q8 ${y - 8} 30 ${y - 1}T66 ${y - 3}T114 ${y - 4}V80H-14Z" fill="url(#lh)"/><path d="M${62 + s} ${y - 2}Q${40 + s} ${y + 2} ${58 + s} ${y + 6}T${40 + s} ${y + 16}H${52 + s}Q${72 + s} ${y + 8} ${64 + s} ${y + 5}T${66 + s} ${y - 2}Z" fill="#dbe4cc" opacity=".8"/>

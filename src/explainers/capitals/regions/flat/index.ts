@@ -11,6 +11,7 @@
 // leży SVG tej samej wielkości (pointer-events: none), więc przybliżanie, gesty, panel z miejscami, pasek kart na
 // telefonie i adresy miejsc działają jak przy makiecie. Miejsce pod kursorem liczy tagAt z prostokątów winiet.
 // Bez obrotu (mapa ma północ u góry); NIGHT kładzie na mapę granatową zasłonę.
+import { signVigs } from '../../../../city-style';
 import './flat.css';
 import type { Board, City, TagInfo } from '../../engine';
 import { sticker } from './art';
@@ -151,6 +152,7 @@ export function syncFlatCard(tag: number) { current?.syncCard(tag); }
 export const flatBoard = (R: FlatRegion, canvas = false, dio = false) => (cv: HTMLCanvasElement, city: City, opts: { night?: boolean } = {}) => createFlatBoard(R, cv, city, opts, canvas, dio && !canvas);
 
 function createFlatBoard(R0: FlatRegion, cv: HTMLCanvasElement, city: City, opts: { night?: boolean } = {}, canvas = false, dio = false): Board {
+  signVigs(R0.code, R0.vig, R0.dio?.vig);
   // diorama: winiety odrobinę większe, bo są główną ozdobą mapy (jak w canvas.ts, vigSize)
   const R = dio ? { ...R0, vigW: (R0.vigW ?? 26) * 1.12 } : R0;
   const { VX, VY, VW, VH } = metrics(R), frame = R.frame;

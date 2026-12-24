@@ -20,6 +20,7 @@ import { sceneVignette } from './art';
 import { aboutHtml } from '../../../../dish-about';
 import { coverScene } from './cover-scenes';
 import { paintScene } from '../../../../miniature';
+import { dress, inCity } from '../../../../city-style';
 import type { FlatRegion } from './region';
 import { unfilter } from './unfilter';
 import { still } from '../../../../motion-off';
@@ -323,7 +324,7 @@ export function createFlatCard(R: FlatRegion, TAGS: (TagInfo | null)[], host: Ca
     const u = `${++uid}`, name = shortName(t);
     const vig = s.vig ?? R.cityVig, cover = coverScene(t.id), own = cover ? undefined : R.scenes?.[t.id];
     // własne sceny regionu (R.scenes); inaczej winieta z mapy w powiększeniu
-    const scene = cover ?? (own ? own(u) : sceneVignette(R.vig[vig], esc(name), u));
+    const scene = cover ?? inCity(R.code, t.id, () => paintScene(own ? own(u) : sceneVignette(R.vig[vig], esc(name), u)));
     const kicker = s.near ? `Beside ${shortName(TAGS[T(s.near)] ?? t)} · no single place` : s.stamp ? `In ${REGION_CAPITALS[R.code].name}` : `${s.sub ? `${s.sub} · ` : ''}${R.name}`;
     const ds = (t.dishes ?? []).map(byDish).filter((d) => !!d);
     // znaczniki na scenie: numer ciekawostki (1, 2, …) tylko dla tych, które mają punkt na rysunku
@@ -348,6 +349,7 @@ export function createFlatCard(R: FlatRegion, TAGS: (TagInfo | null)[], host: Ca
     const { parent, phone, cls } = host.place();
     cardEl = document.createElement('div');
     cardEl.className = `fm-card${phone ? ' fm-card-phone' : ''}${cls ? ` ${cls}` : ''}`;
+    dress(cardEl, R.code);
     cardEl.setAttribute('role', 'dialog'); cardEl.setAttribute('aria-modal', 'true'); cardEl.setAttribute('aria-labelledby', `fm-ct-${u}`);
     // Escape zamyka tylko kartę (explainers/index.ts pomija zamknięcie objaśnienia, gdy jest element z data-own-escape)
     cardEl.dataset.ownEscape = '';
