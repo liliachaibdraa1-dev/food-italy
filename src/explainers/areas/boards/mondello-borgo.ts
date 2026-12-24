@@ -30,7 +30,6 @@ const WALLS = ['palT1', 'palP', 'palO', 'stoneL', 'palT2', 'mar1'];
 
 function build(w: World): CityActors {
   const { T, tag, set, get, B, strata, grass } = w;
-  const sea = (x: number, y: number) => { const c = cover(x, y); return c === '~' || (c === 'm' && !inside(x, y)); };
   const water = (x: number, y: number) => cover(x, y) === '~';
   const [tx, ty] = P.tower, nearTower = (x: number, y: number) => Math.hypot(x - tx, y - ty) < 4.5;
 

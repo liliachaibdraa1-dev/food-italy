@@ -47,7 +47,6 @@ const merlons = (x: number, y: number, w: number, k: number) => { const s = w / 
 const tower = (x: number, w: number, h: number, wall: string, k = 3) => P(`${merlons(x, -h, w, k)}V0H${n(x)}Z`, wall, 1.2) + D(arch(x + w / 2, -h * 0.5, 3, 7));
 const castle = (wall: string) => tower(-34, 15, 44, wall) + P(`${merlons(-19, -26, 38, 5)}V0H-19Z`, wall, 1.2) + tower(19, 15, 38, wall) + tower(-7, 16, 58, wall) + D(arch(-12, 0, 6, 10) + arch(13, -10, 3, 7));
 const temple = P(box(-42, -5, 84, 5), PAPER) + span(6, (i) => P(`M${-36 + i * 13.4} -5L${-35.4 + i * 13.4} -36h5L${-30 + i * 13.4 + 0.2} -5Z`, C.panna, 1.1)) + P(box(-40, -42, 80, 6), C.panna) + P('M-43-42L0-58L43-42Z', PAPER) + L('M-30-44L0-54L30-44Z', 0.8);
-const pantile = P(box(-22, -20, 44, 20), C.panna) + P('M-26-20L0-31L26-20Z', C.cotto) + D(arch(0, 0, 8, 13) + arch(-13, -5, 4, 8) + arch(13, -5, 4, 8));
 
 const colosseum = P('M-50 0V-46Q-30-52-8-50V-38L2-37V-28L22-26V-20L50-17V0Z', C.panna) + L('M-50-16H50M-50-31H0')
   + D(span(10, (i) => arch(-45 + i * 10, -3, 5.4, 10)) + span(9, (i) => arch(-45 + i * 10, -18, 4.6, 7)) + span(5, (i) => arch(-45 + i * 10, -34, 4.4, 8)));

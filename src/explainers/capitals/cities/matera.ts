@@ -13,7 +13,7 @@
 // (0, 2) Picerno na zachodzie (lucanica i strascinati), (1, 2) Sarconi i Moliterno na południowym zachodzie,
 // (2, 2) Senise i Rotonda na południu (przedni róg: nisko przy tylnym rogu działki). Wolne: (0, 0), (1, 0), (2, 0), (2, 1).
 import { COATS, M, h3 } from '../materials';
-import { N, SLOT, ZMIN, type City, type CityActors, type Mat, type World } from '../engine';
+import { N, SLOT, type City, type CityActors, type Mat, type World } from '../engine';
 
 const bump = (x: number, y: number, cx: number, cy: number, r: number, h: number) => { const d = Math.hypot(x - cx, y - cy) / r; return d >= 1 ? 0 : h * (0.5 + 0.5 * Math.cos(Math.PI * d)); };
 /** PE: granica Piano (e < PE) i Sassi */
@@ -43,7 +43,6 @@ function lev(x: number, y: number) {
 }
 const stream = (x: number, y: number) => { const e = x - y; return e === 72 || e === 73; };
 const sassi = (x: number, y: number) => { const e = x - y; return e > PE + 2 && e < 54; };
-const CATH = [56, 78, 44, 60];
 
 function build(w: World): CityActors {
   const { T, tag, set, get, B, light, chimney, seed, rnd, person, grass, plot } = w;
@@ -83,9 +82,6 @@ function build(w: World): CityActors {
       for (let k = 1; k <= Math.min(d - 1, 2); k++) set(x, y, top + k, (x + y + k) & 1 ? 'terra' : 'terra2');
     }
   }
-  const disc = (cx: number, cy: number, r: number, z0: number, z1: number, m: Mat | ((x: number, y: number, z: number) => Mat | 0)) => {
-    for (let y = Math.floor(cy - r); y <= Math.ceil(cy + r); y++) for (let x = Math.floor(cx - r); x <= Math.ceil(cx + r); x++) if (Math.hypot(x - cx, y - cy) <= r) for (let z = z0; z <= z1; z++) { const k = typeof m === 'function' ? m(x, y, z) : m; if (k) set(x, y, z, k); }
-  };
   const tree = (x: number, y: number, z: number, big = false, leaf: [Mat, Mat, Mat] = ['tree1', 'tree3', 'tree2']) => {
     set(x, y, z + 1, 'trunk'); if (big) set(x, y, z + 2, 'trunk');
     const c = z + (big ? 3 : 2);

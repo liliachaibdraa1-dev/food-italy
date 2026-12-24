@@ -61,10 +61,10 @@ function buildMap(R: FlatRegion, L: FlatLayout, dio = false, icons = false) {
   const vigs = dio ? { ...R.vig, ...R.dio?.vig } : R.vig;
   const { VX, VY, VW, VH, VIG_W, VS, VH2 } = metrics(R), GEO = R.geo;
   // k: skala podpisów i pieczątek na większych mapach (Kalabria i Sardynia: 1)
-  const k = R.ui ?? 1, sr = 4.3 * k, sd = 9.4 * k;
+  const k = R.ui ?? 1, sr = 4.3 * k;
   const hits: Hit[] = [];
   let places = '';
-  for (const { tag, id, vig, pt, at: [ax, ay], name, sub, dishes: ds } of L.spots) {
+  for (const { tag, vig, pt, at: [ax, ay], name, sub, dishes: ds } of L.spots) {
     const top = ay - VH2, bottom = ay + VH2;
     let g = '';
     if (pt && Math.hypot(pt[0] - ax, pt[1] - bottom) > 5 * k) g += `<path class="lead" d="M${pt[0].toFixed(1)} ${pt[1].toFixed(1)}L${ax.toFixed(1)} ${bottom.toFixed(1)}"/>`;
@@ -152,7 +152,7 @@ export const flatBoard = (R: FlatRegion, canvas = false, dio = false) => (cv: HT
 function createFlatBoard(R0: FlatRegion, cv: HTMLCanvasElement, city: City, opts: { night?: boolean } = {}, canvas = false, dio = false): Board {
   // diorama: winiety odrobinę większe, bo są główną ozdobą mapy (jak w canvas.ts, vigSize)
   const R = dio ? { ...R0, vigW: (R0.vigW ?? 26) * 1.12 } : R0;
-  const { VX, VY, VW, VH } = metrics(R), SPOTS = R.spots, frame = R.frame;
+  const { VX, VY, VW, VH } = metrics(R), frame = R.frame;
   const W = Math.round(VW * U), H = Math.round(VH * U);
   cv.width = W; cv.height = H;
   const TAGS: (TagInfo | null)[] = [null, ...city.tags];

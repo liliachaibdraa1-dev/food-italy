@@ -14,7 +14,7 @@
 // na Duomo w winiecie Mediolanu oraz wieże Città Alta nie są z tekstów tagów (dodane do rysunku).
 import GEO from '../data/lombardia.flat.json';
 import { compass, scaleBar } from './art';
-import { beam, cauldron, cheeseShelf, cow, fruitTree, house, mountain, person, pig, poplar, ripples, tower, vines } from './kit';
+import { cauldron, cheeseShelf, cow, fruitTree, house, mountain, person, pig, poplar, ripples, tower, vines } from './kit';
 import { VIG_DIO } from './lombardia-dio';
 import type { FlatRegion } from './region';
 

@@ -57,7 +57,6 @@ function drawCheese(svg: SVGSVGElement, p: Product, vv: Vis, opts: Opts = {}) {
   const front = `M${T} L${R2} L${R2[0]},${R2[1] + H} L${T[0]},${T[1] + H} Z`;
   // clip for the front face
   const cp = el('clipPath', { id: 'f' + uid }, defs); el('path', { d: front }, cp);
-  const pasteShade = shade(v.paste, -0.06);
   el('path', { d: front, fill: v.paste }, svg);
   const g = el('g', { 'clip-path': `url(#f${uid})` }, svg);
   // vertical shading gradient on face

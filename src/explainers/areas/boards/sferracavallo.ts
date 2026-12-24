@@ -101,7 +101,7 @@ const CHURCH = (d.named as Record<string, number>)['Chiesa dei Santi Cosma e Dam
 const P = d.points as Record<string, number[]>;
 
 export function sferraBuild(w: World, c: SferraCtx) {
-  const { T, tag, set, get, B, strata, grass, person, palazzo, light, bulb } = w;
+  const { T, tag, set, get, strata, grass, person, palazzo, light, bulb } = w;
   const SFE = T.sferracavallo, BAR = T.barcarello, GALLO = T['capo-gallo'];
   const tagOf = (tx: number, ty: number) => (isBar(tx, ty) ? BAR : SFE);
   const SEAM = 36;

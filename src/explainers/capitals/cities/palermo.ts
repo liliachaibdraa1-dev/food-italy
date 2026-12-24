@@ -19,7 +19,7 @@ const cone = (x: number, y: number, cx: number, cy: number, r: number, h: number
 const etna = (x: number, y: number) => Math.round(cone(x, y, 12, 29, 17, 27, 1.25));
 
 function build(w: World): CityActors {
-  const { T, tag, set, get, B, topZ, strata, light, chimney, seed, rnd, person, palazzo, grass, plot } = w;
+  const { T, tag, set, get, B, strata, light, chimney, seed, rnd, person, palazzo, grass, plot } = w;
   const WARM = [1, 0.8, 0.45], WHITE = [1, 0.96, 0.88];
   const tufa = (x: number, y: number, z: number): Mat => (h3(x, y, z) < 0.55 ? 'palT1' : 'palT2');
 

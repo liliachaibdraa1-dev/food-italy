@@ -2,7 +2,7 @@
 // oraz okolice i miejsca warstwy Places (te, które widać na mapie: live, draft tylko z ?demo=areas).
 // Normalizacja, punkty za nazwy i lista podpowiedzi: src/search-core.ts (wspólne z winami).
 import { CATEGORIES } from './categories';
-import { dishes, regionsMeta, iconFor, catVars, type DishEntry } from './data';
+import { dishes, regionsMeta, type DishEntry } from './data';
 import { regionName, cityName } from './strings';
 import { REGION_CAPITALS } from './region-capitals';
 import { dishStamp } from './stamp';

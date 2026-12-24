@@ -3,7 +3,7 @@
 // miejsc i ich faktów. Umowne: ludzie i ubrania, wygląd wsi i chat, układ planów, kolory; malunek w kaplicy (uproszczony),
 // winnice pod zamkiem, żaglówki i wieża nad Gardą.
 import { fx, shell } from './shell';
-import { bench, birds, boat, bottle, chalet, chapel, clouds, cow, cypress, DAY, fir, firs, land, man, olive, peaks, plate, pot, ridge, sail, sky, steam, street, town, tufts, vines, WARM, waves } from './figures';
+import { bench, birds, boat, bottle, chalet, chapel, clouds, cow, cypress, DAY, fir, firs, land, man, olive, peaks, plate, pot, ridge, sail, sky, steam, street, tufts, vines, WARM, waves } from './figures';
 
 /** Dolomity: bladoróżowe turnie o płaskich ścianach. */
 const dolomiti = (L: string, y = 0) => `<path ${L} fill="#c9b0a4" d="M0 ${88 + y}L18 ${70 + y}l6-20 10-4 6 18 14 6 6-30 9-14 8 10 5-18 10-6 8 24 10 10 8-16 9-2 8 26 14 8 8-24 10-10 9 14 7-12 9-4 9 30 16 8 10-20 10 4 10 18 14-6 12 12V200H0z"/><path d="M34 ${52 + y}v26M66 ${40 + y}l-3 30M84 ${32 + y}l4 34M126 ${54 + y}v22M168 ${40 + y}l-3 26M186 ${40 + y}l5 30M238 ${62 + y}l3 18" stroke="#a88c80" stroke-width="1.600" fill="none"/>`;

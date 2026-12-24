@@ -26,7 +26,7 @@ import { illustrationFor } from '../../../../illustrations';
 import { DISH_K } from './marks';
 import type { FlatRegion, FlatLayout } from './region';
 import { inlineClone } from './base';
-import { LIGHT, SEA_TILE_KM, SEA_TILE_PX, canvas, ctx2d, free, grain, paintSea, paintSheet, rng, textures } from './dio-paint';
+import { LIGHT, SEA_TILE_KM, SEA_TILE_PX, canvas, ctx2d, free, paintSea, paintSheet, rng, textures } from './dio-paint';
 import { still } from '../../../../motion-off';
 
 /** Warstwa mapy w createFlatBoard (index.ts): SVG albo Canvas. */

@@ -23,7 +23,6 @@ function svg(w: number, h: number, inner: string): SVGSVGElement {
 }
 const text = (s: string, x: number, y: number, size: number, fill: string, more = '') => `<text x="${x}" y="${y}" text-anchor="middle" font-family="${SERIF}" font-size="${size}" fill="${fill}" ${more}>${s}</text>`;
 
-let uid = 0;
 /** Kształt pieczątki: prostokąt, zaokrąglony, ścięte rogi, wklęsłe rogi (jak ramka starej etykiety). */
 const plate = (kind: number, i: number) => {
   const x = i, y = i, w = 144 - 2 * i, h = 96 - 2 * i, c = 9;

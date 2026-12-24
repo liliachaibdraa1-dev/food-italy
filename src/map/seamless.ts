@@ -334,7 +334,7 @@ export function createSeamless(o: {
       pxPerKm = scaleAt();
       shallow.setAttribute('d', d(coastThin));
       shallow.setAttribute('stroke-width', (SHALLOW_KM * pxPerKm).toFixed(3));
-      for (const [i, s] of sheets.entries()) {
+      for (const s of sheets) {
         s.sheet.setAttribute('d', d(s.rs));
         s.shadow.setAttribute('d', d(s.thin));
         s.shadow.setAttribute('transform', `translate(${(SHADOW.dx * pxPerKm).toFixed(3)} ${(SHADOW.dy * pxPerKm).toFixed(3)})`);

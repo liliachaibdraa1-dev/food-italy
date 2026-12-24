@@ -15,7 +15,6 @@ const oct = (dx: number, dy: number) => Math.max(Math.abs(dx), Math.abs(dy), (Ma
 const fr = (dx: number, dy: number) => { const q = Math.atan2(dy, dx) / (Math.PI / 4); return Math.abs(q - Math.round(q)); };
 const WH = (a: number, z: number) => (h3(a, z, 2) < 0.6 ? 'napW' : 'statW');
 /** okładzina z białego, zielonego i różowego marmuru: zielone pasy i ramy, różowe wstawki */
-const marble = (a: number, z: number): string => (z % 6 === 0 || a % 5 === 0 ? 'marG' : (a % 5 === 2 || a % 5 === 3) && z % 6 === 3 ? 'marP' : WH(a, z));
 const cup = (z: number) => (z % 2 ? 'cup1' : 'cup2');
 
 function build(w: World): CityActors {

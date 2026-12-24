@@ -200,7 +200,7 @@ const DRAW: Record<ShapeId, () => string> = {
     return s;
   },
   pici() {
-    const P: P[] = []; const R = rng(5);
+    const P: P[] = [];
     for (let t = 0; t <= Math.PI * 4.3; t += .06) {
       const rr = 18 + t * 3.6 + Math.sin(t * 7) * 1.2;
       P.push([100 + rr * Math.cos(t) * 1.3 + Math.sin(t * 3) * 1.5, 74 + rr * Math.sin(t) * .78]);
@@ -403,7 +403,7 @@ function malloreddu(_i: number) {
   return s;
 }
 function farfalla(seed: number) {
-  const k: K = 'd', c = PAL[k]; const R = rng(seed * 31);
+  const k: K = 'd', c = PAL[k];
   const wing = (side: number) => {
     const sx = side; let d = `M${3 * sx},-5C${12 * sx},-16 ${26 * sx},-22 ${34 * sx},-20`;
     for (let j = 0; j <= 10; j++) d += `L${f1((34 + (j % 2 ? 2.6 : 0)) * sx)},${f1(-20 + j * 4)}`;

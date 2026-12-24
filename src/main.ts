@@ -15,7 +15,7 @@ import { placeGroupsHtml, placeRowsHtml, refreshMarks, refreshMarkDots, renderPa
 import { createSheet, isPhone, type SheetState } from './bottom-sheet';
 import { initSearch } from './search';
 import { renderList, type GroupBy } from './listview';
-import { markOf, onProgressChange } from './progress';
+import { onProgressChange } from './progress';
 import { closeExplainer, openExplainer } from './explainers';
 import { watchMotion } from './motion-off';
 import { initPassportToast, stampCount } from './passport/toast';
@@ -26,7 +26,6 @@ import { CAPITAL_IDS, CAPITAL_OF, CAPITAL_OF_REGION, type CapitalId } from './ex
 import { SEASON_OF } from './explainers/seasons/members';
 import type { ExplainerContext } from './explainers';
 import { shieldArt } from './explainers/capitals/shields';
-import { DOLCE } from './theme';
 import { createMapLayers, isLayer, isThread, threadTitle, type Layer } from './map-layers';
 import { areaById, spotById, visibleAreas } from './areas';
 import { regionPlant } from './region-plant';
@@ -1106,7 +1105,7 @@ function drawCapitals() {
     .attr('data-seamless', (c) => (SEAMLESS_CODES.includes(c.code) ? c.code : null));
   enter.select<SVGGElement>('g.capital-mark').each(function (c) {
     // herb miasta (capitals/shields.ts): tarcza 12×14 przeskalowana do ok. 18×21 px, środkiem w mieście
-    const sc = (CAP_BUILT_R * (DOLCE ? 2.2 : 1.8)) / 12;
+    const sc = (CAP_BUILT_R * 1.8) / 12;
     select(this).append('g').attr('class', 'capital-shield')
       .attr('transform', `translate(${-6 * sc},${-7 * sc}) scale(${sc})`).html(shieldArt(CAPITAL_OF_REGION[c.code]));
   });

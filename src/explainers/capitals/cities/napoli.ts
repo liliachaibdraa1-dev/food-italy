@@ -10,7 +10,7 @@
 // ścianie kamienicy przy północnej krawędzi kafla (buildMural). Poprzednie plansze leżą w
 // /mnt/project-files/food-italy/app-capitals-archive/.
 import { M, h3 } from '../materials';
-import { MO, N, SLOT, ZMIN, type City, type CityActors, type Mat, type World } from '../engine';
+import { N, SLOT, ZMIN, type City, type CityActors, type Mat, type World } from '../engine';
 
 // Pola wokół miasta stoją w prawdziwych kierunkach od Neapolu, nie w slotach siatki 3×3 (zasady: docs/ZASADY-PLANSZ.md).
 // Współrzędne świata w układzie SLOT (kafel główny zajmuje 52..171), +x południe, +y zachód; kierunki z plot-geo.ts:
@@ -29,7 +29,6 @@ const dSea = (x: number, y: number) => Math.hypot(x - SCX, y - SCY) - coastR(ang
 /** punkt na wybrzeżu: kąt i odległość od brzegu w głąb lądu */
 const at = (a: number, ds: number): [number, number] => { const r = coastR(a) + ds; return [Math.round(SCX + Math.cos(a * RAD) * r), Math.round(SCY + Math.sin(a * RAD) * r)]; };
 const bump = (x: number, y: number, cx: number, cy: number, r: number, h: number) => { const d = Math.hypot(x - cx, y - cy) / r; return d >= 1 ? 0 : h * (0.5 + 0.5 * Math.cos(Math.PI * d)); };
-const cone = (x: number, y: number, cx: number, cy: number, r: number, h: number, p: number) => { const d = Math.hypot(x - cx, y - cy) / r; return d >= 1 ? 0 : h * Math.pow(1 - d, p); };
 
 // Wezuwiusz nie stoi na kaflu, tylko w tle na własnym, dużym polu (buildVolcano, World.field); na kaflu nie ma kodu zboczy.
 // wzgórza: Vomero i Capodimonte
@@ -60,7 +59,6 @@ function zone(x: number, y: number) {
   return 2;
 }
 /** tarasy na działce: wysokość pola w zależności od y */
-const lev = (y: number) => (y < 3 ? 5 : y < 9 ? 3 : y < 16 ? 2 : y < 23 ? 1 : 0);
 // tynki: żółty tuf, ochra, pompejańska czerwień, róż, krem
 const WALLS: Mat[] = ['tuff1', 'napO', 'napP', 'napR', 'napW', 'stC', 'stY', 'stO', 'stP', 'tuff2', 'napO', 'stY', 'tuff1', 'napP'];
 const ROOFS: (Mat | null)[] = [null, 'roofM', null, 'slate', 'terra', null, 'napG', 'roofM', 'terra2', null, 'stoneS', null];

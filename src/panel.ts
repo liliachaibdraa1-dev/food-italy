@@ -1,5 +1,5 @@
 import { CATEGORIES, type Category } from './categories';
-import { dishes, dishesByRegion, regionsMeta, iconFor, catVars, type DishEntry } from './data';
+import { dishes, dishesByRegion, regionsMeta, catVars, type DishEntry } from './data';
 import { ABOUT } from './dish-about';
 import { EXPLAINER_META, isExplainerId, type ExplainerId } from './explainers/ids';
 import { diagrams } from './explainers/menu';

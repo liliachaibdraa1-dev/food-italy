@@ -12,7 +12,7 @@
 // (Saint-Rhémy-en-Bosses). Arco di Augusto w winiecie stolicy nie jest z tagów (dodany, jak gondola w Wenecji).
 import GEO from '../data/aosta.flat.json';
 import { compass, scaleBar } from './art';
-import { barrel, cheeseShelf, cow, fir, ham, house, mountain, tower } from './kit';
+import { cheeseShelf, cow, fir, ham, house, mountain, tower } from './kit';
 import { VALLE_D_AOSTA as P } from './four-regions';
 import type { FlatRegion } from './region';
 

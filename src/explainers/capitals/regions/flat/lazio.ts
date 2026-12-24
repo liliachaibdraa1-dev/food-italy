@@ -12,7 +12,7 @@
 // w Ladispoli; miasteczko pod Monti della Laga, owce i guanciale schnące na zimnym powietrzu w Amatrice.
 import GEO from '../data/lazio.flat.json';
 import { compass, scaleBar } from './art';
-import { dome, house, mountain, ripples, sea, sheep, table, tree, wheel } from './kit';
+import { dome, house, mountain, ripples, sea, sheep, tree, wheel } from './kit';
 import { VIG_DIO } from './lazio-dio';
 import type { FlatRegion } from './region';
 
