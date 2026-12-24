@@ -3,7 +3,8 @@
 // łódź, owce, flaga) to klasy a-*; rożen obraca pętla spin() w index.ts według data-spit="cx cy kąt okres faza".
 // Winiety w stylu dioramy (mapa na Canvas) są w art-dio.ts, a ognisko pasterzy w scenes/pastori.ts (od B-091: pilot
 // ?seamless wczytuje ten plik dla naklejek, a tamte rysunki są tylko na planszy).
-import { DOLCE, vignette } from '../../../../theme';
+import { vigArt, vigScene } from '../../../../miniature';
+import { DOLCE } from '../../../../theme';
 
 /* ---------- winiety: pole 100 × 80, podstawa w (50, 80) ---------- */
 export const sheep = (x: number, y: number, s = 1, f = 1, d = 0) => `<g transform="translate(${x} ${y}) scale(${s * f} ${s})"><g class="a-graze" style="animation-delay:${d}s"><path class="c-sheep o" d="M-6 -3c-1-4 3-6 5-5 2-3 6-2 7 1 3 0 4 4 2 6-1 2-3 2-4 1-2 2-5 2-7 0-2 1-4 0-3-3z"/><path class="c-dark o" d="M5 -5c2-1 4 0 4 2s-2 3-3 2z"/><path class="l" d="M-3 0v3M3 0v3"/></g></g>`;
@@ -90,7 +91,9 @@ const PUFF_RE = /<circle class="a-smoke"[^>]*\/>/g;
  *  2. ta sama winieta bez filtra, z ruchem, na wierzchu;
  *  3. dym osobno, poza naklejką (obwódka robiła z kłębków jasne kwadraty). */
 export function sticker(vig: string, transform: string, filter: string) {
-  const body = vignette(vig).replace(PUFF_RE, ''), puffs = (vig.match(PUFF_RE) ?? []).join('');
+  // motyw „Dolce Vita”: malowana miniatura w ramie zamiast naklejki
+  if (DOLCE) return `<g class="vig still" transform="${transform}">${vigArt(vig)}</g>`;
+  const body = vig.replace(PUFF_RE, ''), puffs = (vig.match(PUFF_RE) ?? []).join('');
   // rożen w nieruchomej kopii stoi w położeniu startowym (strona skóry), bez data-spit, więc pętla go nie rusza
   const still = body.replace(/data-spit="(\S+) (\S+) (\S+)[^"]*"/g, 'transform="translate($1 $2) rotate($3)"');
   return `<g class="vig still" transform="${transform}" filter="url(#${filter})">${still}</g><g class="vig" transform="${transform}">${body}</g>${puffs ? `<g class="vig" transform="${transform}">${puffs}</g>` : ''}`;
@@ -123,10 +126,11 @@ export const nuraghe = (x: number, y: number, s: number) => `<g transform="trans
 /* ---------- sceny dużej karty: 320 × 200 (własne sceny miejsc: scenes/, ognisko pasterzy w scenes/pastori.ts) ---------- */
 /** Miejsce bez własnej sceny: jego winieta z mapy, powiększona, na papierowym tle. */
 export function sceneVignette(vig: string, label: string, u: string) {
+  if (DOLCE) return `<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${label}: the picture from the map, enlarged">${vigScene(vig)}</svg>`;
   const tr = 'translate(70 14) scale(1.8)';
   return `<svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${label}: the picture from the map, enlarged">
     <defs><filter id="fm-sv-${u}" x="-20%" y="-20%" width="140%" height="140%"><feMorphology in="SourceAlpha" operator="dilate" radius="3" result="d"/><feFlood flood-color="#fbf4e4"/><feComposite in2="d" operator="in" result="edge"/>
       <feDropShadow in="edge" dx="1" dy="1.6" stdDeviation="1.2" flood-color="#1d1208" flood-opacity=".45" result="sh"/><feMerge><feMergeNode in="sh"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-    <rect width="320" height="200" fill="${DOLCE ? '#dde5e5' : '#e9dcc0'}"/><path fill="${DOLCE ? '#e3dfbf' : '#dcd59c'}" d="M0 150c60-8 120-6 180-4s100-6 140-2v56H0z"/>
+    <rect width="320" height="200" fill="#e9dcc0"/><path fill="#dcd59c" d="M0 150c60-8 120-6 180-4s100-6 140-2v56H0z"/>
     ${sticker(vig, tr, `fm-sv-${u}`)}</svg>`;
 }

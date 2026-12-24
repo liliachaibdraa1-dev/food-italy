@@ -1,3 +1,4 @@
+import { DOLCE, WAVE, WAVE_H } from './theme';
 import './tokens.css';
 import './style.css';
 import './theme-dolcevita.css';
@@ -85,7 +86,7 @@ let provincesMesh: any = null;
 // Ich granice prowincji idą osobno od reszty, bo gasną razem z regionem pod spodem z papieru.
 const SEAMLESS = demo('seamless');
 /** Regiony w stylu dioramy (Lombardia, Wenecja Euganejska, Toskania, Lacjum, Sycylia, Sardynia); region wypada, gdy jego bitmapa się nie narysuje (loadSeamless), wtedy spód rysują ścieżki SVG */
-const dioramas = new Set(DIORAMA ? ['03', '05', '09', '12', '19', '20'] : []);
+const dioramas = new Set(!DIORAMA ? [] : DOLCE ? Array.from({ length: 20 }, (_, i) => String(i + 1).padStart(2, '0')) : ['03', '05', '09', '12', '19', '20']);
 /** ich własne ramy (R.frames) po wczytaniu mapy */
 const dioMaps = new Map<string, FlatRegion>();
 const SEAMLESS_REGIONS: Record<string, () => Promise<{ R: FlatRegion; clip?: { rings: number[][] }; dio?: boolean }>> = {
@@ -141,6 +142,10 @@ const SEAMLESS_REGIONS: Record<string, () => Promise<{ R: FlatRegion; clip?: { r
     // diorama bez maski: warstwy morza sięgają 26 km od brzegu, a ląd Kalabrii wycina samo malowanie (dioCutout)
     .then(([m, c]) => (dioramas.has('19') ? { R: m.REGION, dio: true } : { R: m.REGION, clip: c.default })),
 };
+// motyw „Dolce Vita”: każdy region jest rysowany piórkiem i akwarelą (dio-paint.ts), także te bez dioramy; gdy bitmapa się nie uda, zostają ścieżki SVG
+if (DOLCE) for (const [code, load] of Object.entries(SEAMLESS_REGIONS)) {
+  SEAMLESS_REGIONS[code] = () => load().then((m) => (m.dio || !m.clip || !dioramas.has(code) ? m : { R: { ...m.R, mask: m.clip }, clip: m.clip, dio: true }));
+}
 if (PIXEL) delete SEAMLESS_REGIONS['19']; // ?pixel: Sycylia jak przed B-124
 const SEAMLESS_CODES = SEAMLESS ? Object.keys(SEAMLESS_REGIONS) : [];
 const seamlessProvMesh: Record<string, any> = {};
@@ -161,8 +166,8 @@ const interior = createInterior(projection);
 const defs = svg.append('defs');
 for (const [name, inner] of ICONS) defs.append('symbol').attr('id', `ic-${name}`).attr('viewBox', '0 0 64 64').html(inner);
 // fale na morzu: deseń w jednostkach mapy, przeskalowany w rescale(), żeby miał stały rozmiar na ekranie
-const waves = defs.append('pattern').attr('id', 'waves').attr('patternUnits', 'userSpaceOnUse').attr('width', 26).attr('height', 12);
-waves.append('path').attr('d', 'M0 8q6.5-6 13 0t13 0').attr('fill', 'none').attr('stroke', 'var(--sea-wave)').attr('stroke-width', 1.2);
+const waves = defs.append('pattern').attr('id', 'waves').attr('patternUnits', 'userSpaceOnUse').attr('width', 26).attr('height', WAVE_H);
+waves.append('path').attr('d', WAVE).attr('fill', 'none').attr('stroke', 'var(--sea-wave)').attr('stroke-width', 1.2);
 
 const viewport = svg.append('g').attr('class', 'viewport');
 const gSea = viewport.append('rect').attr('class', 'sea').attr('fill', 'url(#waves)');

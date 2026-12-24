@@ -19,7 +19,7 @@ import { REGION_CAPITALS } from '../../../../region-capitals';
 import { sceneVignette } from './art';
 import { aboutHtml } from '../../../../dish-about';
 import { coverScene } from './cover-scenes';
-import { soften } from '../../../../theme';
+import { paintScene } from '../../../../miniature';
 import type { FlatRegion } from './region';
 import { unfilter } from './unfilter';
 import { still } from '../../../../motion-off';
@@ -354,7 +354,7 @@ export function createFlatCard(R: FlatRegion, TAGS: (TagInfo | null)[], host: Ca
     // fokus na treść karty, nie na przycisk (po kliknięciu myszą obwódka na przycisku wyglądała jak zaznaczenie);
     // treść przewija się pod przyciskiem, który stoi w miejscu
     cardEl.innerHTML = `<div class="fm-card-sheet"><div class="fm-card-paper"><div class="fm-card-shadow" aria-hidden="true"><div></div></div><div class="fm-card-box"><button type="button" class="fm-card-x">✕ Back to the map</button>
-      <div class="fm-card-in" tabindex="-1"><div class="fm-card-left"><div class="fm-card-scene">${soften(scene)}${cover ? '' : `<div class="fm-grain" style="background-image:url(${grainUrl()});${location.search.includes('nograin') ? 'display:none' : ''}"></div>`}</div>
+      <div class="fm-card-in" tabindex="-1"><div class="fm-card-left"><div class="fm-card-scene">${paintScene(scene)}${cover ? '' : `<div class="fm-grain" style="background-image:url(${grainUrl()});${location.search.includes('nograin') ? 'display:none' : ''}"></div>`}</div>
         ${tabs.length ? `<div class="fm-card-facts" role="group" aria-label="Notes on the scene">${tabs.join('')}</div>` : ''}</div>
       <div class="fm-card-text"><p class="fm-card-k">${regionFlag(R.code)}${esc(kicker)}</p><h2 id="fm-ct-${u}" class="fm-cut" aria-label="${esc(name)}">${cutTitle(name)}</h2>
         ${ds.map((d) => `<div class="fm-card-dish" data-dish="${esc(d.id)}">${dishRowsHtml([d])}${markRow(d)}${aboutHtml(d)}</div>`).join('')}

@@ -17,6 +17,7 @@ import { isVisited, markVisited } from './visited';
 import { threadListHtml, threadsHtml } from './threads';
 import { pixelStageHtml, mountPixelStage } from './pixel';
 import { nowHtml } from './now-ui';
+import { vigArt } from './miniature';
 import { DOLCE } from './theme';
 import { SCENE_IDS, SCENE_SHOWCASE } from './pixel/ids';
 import { cityName, regionName, regionSlug } from './strings';
@@ -324,7 +325,7 @@ export function placeGroupsHtml(rows: PlaceGroupRow[]) {
     return d ? `<li><button class="dish-row" data-place="${esc(r.id)}" data-id="${esc(id)}">${stamp(d, 34)}${markDot(d)}<span class="dish-text"><strong>${esc(d.name.it)}</strong>${sub ?? alt(d) ? `<small>${esc((sub ?? alt(d))!)}</small>` : ''}</span></button></li>` : '';
   };
   const group = (m: { name: string; vig: string }, id: string, items: string, about = '') => `<li class="pg"><h4><button class="pg-head" data-place="${esc(id)}">
-    <svg class="fm pg-vig" viewBox="-4 -4 108 88" aria-hidden="true"><g class="vig still">${stillVig(m.vig)}</g></svg><span><b>${esc(m.name)}</b>${about && `<small>${esc(about)}</small>`}</span></button></h4>${items && `<ul class="dish-list">${items}</ul>`}</li>`;
+    <svg class="fm pg-vig" viewBox="-4 -4 108 88" aria-hidden="true"><g class="vig still">${vigArt(m.vig)}</g></svg><span><b>${esc(m.name)}</b>${about && `<small>${esc(about)}</small>`}</span></button></h4>${items && `<ul class="dish-list">${items}</ul>`}</li>`;
   const inCity = rows.filter((r) => r.map?.in), rest = rows.filter((r) => r.map && !r.map.in);
   // miejsce w stolicy bez dania (np. okienko na wino): wiersz z samą nazwą
   const city = inCity.map((r) => r.dishes.map((id) => dish(r, id, r.name)).join('') || `<li><button class="dish-row" data-place="${esc(r.id)}">${noDish(r.glyph)}<span class="dish-text"><strong>${esc(r.name)}</strong></span></button></li>`).join('');

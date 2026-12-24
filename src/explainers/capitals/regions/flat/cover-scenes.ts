@@ -3,6 +3,7 @@
 // (cukiernia Santa Caterina, pasticceria: z plansze-palermo; Salina, eolie: z plansze-salina).
 // Czyta to card.ts, nie *-board.ts: pliki plansz wczytuje też Node (scripts/build-pages.ts), a on nie zna .webp ani adresu strony.
 import { SCENES_COVER } from '../../../../demo-flags';
+import { DOLCE } from '../../../../theme';
 
 const files = import.meta.glob<string>('../../../../illustrations/cover-places/*.webp', { eager: true, query: '?url', import: 'default' });
 const ALT: Record<string, string> = {
@@ -41,6 +42,7 @@ const file = (key: string) => files[`../../../../illustrations/cover-places/${ke
 export function coverScene(id: string): string | undefined {
   const own = ROTATE[id];
   let key = `${id}-${SCENES_COVER}`;
+  if (DOLCE && !file(key)) return undefined; // motyw „Dolce Vita”: malowana scena miejsca zamiast plakatu
   if (!file(key) && own) {
     turn[id] = (turn[id] ?? Math.floor(Math.random() * own.length)) + 1;
     key = `${id}-${own[turn[id] % own.length]}`;

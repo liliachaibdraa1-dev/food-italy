@@ -42,6 +42,7 @@ const U = 4;
 function titleSvg(R: FlatRegion) {
   const c = document.createElement('canvas').getContext('2d')!;
   c.font = 'italic 600 90px "Bodoni Moda", Georgia, serif';
+  if (R.mask && !R.titleAt) return ''; // region bez ustawionego tytułu: w rogu wchodziłby pod etykiety miast
   const [x0, y0] = R.titleAt ?? [R.frame[0] + 2, R.frame[1] + 12], y = 0;
   let x = 0;
   return `<g class="fm-title" transform="translate(${x0} ${y0}) scale(${R.ui ?? 1})">${[...R.name].map((ch, i) => {

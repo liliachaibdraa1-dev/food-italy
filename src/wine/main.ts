@@ -1,6 +1,7 @@
 // Strona napojów (docs/PLAN-WINA.md krok 5, docs/PLAN-NAPOJE.md): mapa z przybliżaniem, prowincje, pieczątki napojów
 // po przybliżeniu, panel start → region → prowincja → karta. Logika mapy wzorowana na src/main.ts, ale osobna, bo tamten
 // moduł importuje dania. Ta strona nie importuje src/data.ts (dania wczytuje dopiero karta z parami, src/wine/panel.ts).
+import { WAVE, WAVE_H } from '../theme';
 import '../tokens.css';
 import '../style.css';
 import '../theme-dolcevita.css';
@@ -68,8 +69,8 @@ const path = geoPath(projection);
 // ---------- warstwy SVG (te same klasy co na stronie dań) ----------
 const defs = svg.append('defs');
 for (const [name, inner] of ICONS) defs.append('symbol').attr('id', `wi-${name}`).attr('viewBox', '0 0 64 64').html(inner);
-const waves = defs.append('pattern').attr('id', 'waves').attr('patternUnits', 'userSpaceOnUse').attr('width', 26).attr('height', 12);
-waves.append('path').attr('d', 'M0 8q6.5-6 13 0t13 0').attr('fill', 'none').attr('stroke', 'var(--sea-wave)').attr('stroke-width', 1.2);
+const waves = defs.append('pattern').attr('id', 'waves').attr('patternUnits', 'userSpaceOnUse').attr('width', 26).attr('height', WAVE_H);
+waves.append('path').attr('d', WAVE).attr('fill', 'none').attr('stroke', 'var(--sea-wave)').attr('stroke-width', 1.2);
 const viewport = svg.append('g').attr('class', 'viewport');
 const gSea = viewport.append('rect').attr('class', 'sea').attr('fill', 'url(#waves)');
 const gLandShadow = viewport.append('path').attr('class', 'land-shadow');

@@ -5,21 +5,22 @@
 @import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..500;1,6..96,400..500&family=Jost:wght@500&display=swap');
 
 :root[data-style='dolcevita'] {
-  --ink: #111111;
-  --ink-muted: #5f5b55;
-  --paper: #f4efe6;
-  --paper-light: #ffffff;
-  --accent: #7d2a20;
-  --hair: #dcd8d0;
-  --gold: #b08d4a;
+  --ink: #2b1712;
+  --ink-muted: #665345;
+  --paper: #f1e6d0;
+  --paper-light: #fbf5e8;
+  --accent: #6b1a22;
+  --bottle: #1f3a2f;
+  --hair: #d9c69c;
+  --gold: #b4893c;
   --peach: #ecd3c4;
   --lemon: #f1e2ba;
   --sage: #d9dcc0;
-  --sky: #cddbe1;
+  --sky: #c9dccd;
 
-  --sea: #a9c0c9;
-  --sea-wave: #ffffff4d;
-  --sea-shadow: #7391a0;
+  --sea: #8aaeac;
+  --sea-wave: #f6f1d666;
+  --sea-shadow: #58807f;
   --land-1: #d59c80;
   --land-2: #e2c47a;
   --land-3: #f3ead8;
@@ -55,18 +56,18 @@
 /* ---------- nagłówek ---------- */
 /* bandeau: Faraglioni, Capri (CC BY 2.0, README.md, „Licencje danych”) na całą szerokość, na nim znak (cytryna z trzema liśćmi, jak trzy przylądki Sycylii) i nazwa
    geometrycznymi wersalikami; pod spodem biały pasek z nawigacją */
-:root[data-style='dolcevita'] .topbar { background: #fff; border-bottom: 1px solid #111; padding: 0 24px 10px; gap: 10px 28px; flex-wrap: wrap; }
+:root[data-style='dolcevita'] .topbar { background: var(--paper-light); border-bottom: 1px solid var(--ink); padding: 0 24px 10px; gap: 10px 28px; flex-wrap: wrap; }
 :root[data-style='dolcevita'] .brand {
   --banner-h: clamp(128px, 23vh, 216px);
   flex: 0 0 calc(100% + 48px); margin: 0 -24px; height: var(--banner-h); position: relative; overflow: hidden;
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(var(--banner-h) * 0.07); color: #fff;
-  background: linear-gradient(rgb(0 0 0 / 0.5), rgb(0 0 0 / 0.42)), #111 url('./img/capri-faraglioni.jpg') 50% 45% / 104% auto no-repeat; /* 104%: brzeg kliszy poza kadrem */
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: calc(var(--banner-h) * 0.07); color: var(--paper-light);
+  background: linear-gradient(rgb(0 0 0 / 0.5), rgb(0 0 0 / 0.42)), var(--ink) url('./img/capri-faraglioni.jpg') 50% 45% / 104% auto no-repeat; /* 104%: brzeg kliszy poza kadrem */
 }
 :root[data-style='dolcevita'] .brand::before { content: ''; width: calc(var(--banner-h) * 0.27); aspect-ratio: 1; background: url('./img/logo-limone.svg') center / contain no-repeat; }
 :root[data-style='dolcevita'] .brand p { display: none; }
 :root[data-style='dolcevita'] .brand h1 {
   font: 500 clamp(26px, 3.3vw, 46px)/1 'Jost', 'Futura', sans-serif; letter-spacing: 0.3em; margin-right: -0.3em;
-  text-transform: uppercase; white-space: nowrap; overflow: visible; color: #fff;
+  text-transform: uppercase; white-space: nowrap; overflow: visible; color: var(--paper-light);
 }
 .photo-credit { display: none; }
 :root[data-style='dolcevita'] .photo-credit { display: block; position: absolute; right: 12px; bottom: 7px; font: 10px/1.4 var(--font-ui); color: rgb(255 255 255 / 0.85); text-decoration: none; }
@@ -82,7 +83,7 @@
 :root[data-style='dolcevita'] .ql { border-color: transparent; background: none; }
 :root[data-style='dolcevita'] .ql:hover { border-color: var(--hair); }
 :root[data-style='dolcevita'] .ql-menu[open] > :is(.ql-drop, .ql-scene) { background: var(--ink); color: var(--paper-light); }
-:root[data-style='dolcevita'] .ql.pp-link { background: var(--ink); color: #fff; border-color: var(--ink); }
+:root[data-style='dolcevita'] .ql.pp-link { background: var(--ink); color: var(--paper-light); border-color: var(--ink); }
 :root[data-style='dolcevita'] .ql.pp-link b { color: var(--paper-light); }
 
 /* ---------- mapa ---------- */
@@ -107,7 +108,7 @@
 /* mapa regionu: te same tony (spód na płótnie bierze je z src/theme.ts); kremowe passe-partout ze złotą linią zamiast ceramicznej ramy */
 :root[data-style='dolcevita'] :is(.cp-stagewrap.fm-sea, .cp-full .cp-stagewrap.fm-sea) { background: var(--sea); }
 :root[data-style='dolcevita'] .fm .sea { fill: var(--sea); }
-:root[data-style='dolcevita'] .fm .shallow { stroke: #dbe5e6; }
+:root[data-style='dolcevita'] .fm .shallow { stroke: #d3dfd0; }
 :root[data-style='dolcevita'] .fm .area.seaname { fill: #41717d; }
 :root[data-style='dolcevita'] .fm .p0 { fill: #f7eed9; }
 :root[data-style='dolcevita'] .fm .p1 { fill: #f0e6c8; }
@@ -119,12 +120,13 @@
 :root[data-style='dolcevita'] .fm-frame::after { box-shadow: inset 0 0 0 1px var(--gold); }
 :root[data-style='dolcevita'] .region-plant { width: 104px; }
 :root[data-style='dolcevita'] .region-plant svg { filter: none; }
-:root[data-style='dolcevita'] .region-plant-note { background: #fff; color: #111; box-shadow: 0 0 0 1px #111; transform: none; }
-:root[data-style='dolcevita'] .region-plant-note :is(b, a) { color: #111; }
+:root[data-style='dolcevita'] .region-plant svg > g[stroke-width='7'] { display: none; } /* biały brzeg naklejki */
+:root[data-style='dolcevita'] .region-plant-note { background: var(--paper-light); color: var(--ink); box-shadow: 0 0 0 1px var(--ink); transform: none; }
+:root[data-style='dolcevita'] .region-plant-note :is(b, a) { color: var(--ink); }
 /* morze jest za jasne na znak plaży */
 :root[data-style='dolcevita'] :is(.layer-spot, .spot-row, .spot-kicker).kind-beach { --spot: #3f7488; }
 
-/* winiety miejsc: kolory c-* i d-* z flat.css w gamie rysunków dań (pastel() w src/theme.ts), kontur cienkim tuszem */
+/* winiety miejsc: kolory c-* i d-* z flat.css w scenach i znakach (małe winiety maluje src/miniature.ts); bez konturów, kreska miękką sepią */
 :root[data-style='dolcevita'] :is(.fm, .fm-card) {
   & :is(.c-stone, .c-granite, .d-wall, .d-granite, .d-pasta, .d-smoke, .c-cow, .c-sand, .c-cream, .c-sicily) { fill: #f1e4ca; }
   & :is(.c-stone2, .c-granite2, .d-skin, .d-stone, .d-granite2, .d-roe2) { fill: #dcc6a0; }
@@ -135,7 +137,7 @@
   & :is(.c-flame, .c-straw, .c-bread, .c-cheese, .d-reed, .d-ground, .d-wall2, .d-reed3, .d-fire3, .d-bread, .d-rind, .c-pasta, .c-berg, .c-lemon, .c-wheat, .c-honey, .c-yellow, .c-mustard) { fill: #e6c77f; }
   & :is(.c-white, .c-sheep, .d-wool, .d-marble, .c-lime, .c-fat, .c-snow, .c-marble, .c-mozz) { fill: #fffdf8; }
   & :is(.c-red, .c-rock, .c-cork, .d-shirt, .d-roof, .d-fire, .d-cork, .d-rock, .d-rock2, .c-brick, .c-brick2, .c-chili, .c-nduja, .c-salame, .c-ham, .c-tomato, .c-redearth) { fill: #bb6a50; }
-  & :is(.c-dark) { fill: #1a1a1a; }
+  & :is(.c-dark) { fill: var(--ink); }
   & :is(.c-fish, .d-stone2, .d-fish, .d-tin, .c-concrete, .c-grey, .c-trullo) { fill: #dcd7cc; }
   & :is(.d-reed2, .d-ground2, .d-cabbage, .d-copper, .d-copper2, .c-olive, .c-teal, .c-glassg, .c-rice) { fill: #a3ad80; }
   & :is(.d-marble2, .d-pink, .d-pink2, .d-pig, .d-pig2, .d-rosa, .d-lardo, .c-pig, .c-pink) { fill: #e0b3a0; }
@@ -145,77 +147,75 @@
   & :is(.c-onion2) { fill: #b08394; }
   & :is(.c-concrete2, .c-buffalo, .c-rockg, .c-lava) { fill: #a39d92; }
 }
-:root[data-style='dolcevita'] :is(.fm, .fm-card) .vig:not(.scene) :is(path, circle, ellipse, rect, polygon):not(.l, .lw, [stroke], [fill='none'], [fill^='url'], g[stroke] > *) { stroke: #1a1a1a; stroke-width: 0.9; stroke-linejoin: round; }
-:root[data-style='dolcevita'] .fm-card-scene .vig :is(path, circle, ellipse, rect, polygon):not(.l, .lw, [stroke], [opacity], [fill='none'], [fill^='url'], g[stroke] > *) { stroke: #1a1a1a; stroke-width: 0.5; stroke-linejoin: round; }
-:root[data-style='dolcevita'] :is(.fm, .fm-card) .vig .l { stroke: #1a1a1a; stroke-width: 0.8; }
-:root[data-style='dolcevita'] .fm-card-scene .vig .l { stroke-width: 0.5; }
+:root[data-style='dolcevita'] :is(.fm, .fm-card) .vig .o { stroke: none; }
+:root[data-style='dolcevita'] :is(.fm, .fm-card) .vig .l { stroke: #4b2b1c80; stroke-width: 0.8; }
+:root[data-style='dolcevita'] .fm-card-scene .vig .l { stroke-width: 0.6; }
 :root[data-style='dolcevita'] .fm-card-scene :is(.fm-sil-w, .fm-sil-d) { display: none; }
-:root[data-style='dolcevita'] :is(.fm, .fm-card) .vig .a-smoke { stroke: none; }
 
 /* karta miejsca i książka miasta: prosta biała karta, cienka czarna kreska, bez taśmy, postrzępionych brzegów i cieni */
-:root[data-style='dolcevita'] .fm-card { background: rgba(17, 17, 17, 0.45); color: #111; }
-:root[data-style='dolcevita'] .fm-card a { color: #111; }
-:root[data-style='dolcevita'] .fm-card :focus-visible { outline-color: #111; }
+:root[data-style='dolcevita'] .fm-card { background: rgba(17, 17, 17, 0.45); color: var(--ink); }
+:root[data-style='dolcevita'] .fm-card a { color: var(--ink); }
+:root[data-style='dolcevita'] .fm-card :focus-visible { outline-color: var(--ink); }
 :root[data-style='dolcevita'] .fm-card-sheet { transform: none; }
 :root[data-style='dolcevita'] .fm-card-sheet::before, :root[data-style='dolcevita'] .fm-card-sheet::after, :root[data-style='dolcevita'] .fm-card-shadow { display: none; }
-:root[data-style='dolcevita'] .fm-card-box { clip-path: none; background: #fff; }
-:root[data-style='dolcevita'] .fm-card-scene { box-shadow: 0 0 0 1px #111; background: #dde5e5; }
-:root[data-style='dolcevita'] .fm-card-scene::after { border: 0; }
+:root[data-style='dolcevita'] .fm-card-box { clip-path: none; background: var(--paper-light); }
+:root[data-style='dolcevita'] .fm-card-scene { box-shadow: 0 0 0 1px #7c5620, 0 0 0 5px #c99a45, 0 0 0 6px #7c5620; background: #dde5e5; }
+:root[data-style='dolcevita'] .fm-card-scene::after { border: 0; background: linear-gradient(#5f8fb866, #f4d79a26 42%, transparent 60%), radial-gradient(ellipse at 45% 45%, transparent 62%, #6b452a45); mix-blend-mode: multiply; }
 :root[data-style='dolcevita'] .fm-card-in { padding: 24px 6px 28px 24px; }
 :root[data-style='dolcevita'] .fm-card-facts { gap: 8px; padding: 14px 0 12px; }
-:root[data-style='dolcevita'] .fm-card-text h2 { font-weight: 400; color: #111; }
+:root[data-style='dolcevita'] .fm-card-text h2 { font-weight: 400; color: var(--ink); }
 :root[data-style='dolcevita'] .fm-card .fm-cut .fm-w i { background: none; box-shadow: none; transform: none; padding: 0; margin: 0; }
 :root[data-style='dolcevita'] :is(.fm-card-k, .fm-card-src, .fm-pp-n) { color: #6b675c; }
-:root[data-style='dolcevita'] .fm-tab { border-radius: 0; background: #fff; box-shadow: inset 0 0 0 1px #111; font-weight: 500 !important; }
+:root[data-style='dolcevita'] .fm-tab { border-radius: 0; background: var(--paper-light); box-shadow: inset 0 0 0 1px var(--ink); font-weight: 500 !important; }
 :root[data-style='dolcevita'] :is(.fm-tab:hover, .fm-tab.on, .fm-hs:hover, .fm-hs.on) { background: var(--lemon); }
-:root[data-style='dolcevita'] :is(.fm-tab, .fm-hs)[aria-expanded='true'] { background: #111; color: #fff; }
-:root[data-style='dolcevita'] .fm-hs { border: 1px solid #111; background: #fff; color: #111; box-shadow: none; font-weight: 500; }
-:root[data-style='dolcevita'] .fm-hs-tip { background: #fff; color: #111; box-shadow: 0 0 0 1px #111; transform: none; }
+:root[data-style='dolcevita'] :is(.fm-tab, .fm-hs)[aria-expanded='true'] { background: var(--ink); color: var(--paper-light); }
+:root[data-style='dolcevita'] .fm-hs { border: 1px solid var(--ink); background: var(--paper-light); color: var(--ink); box-shadow: none; font-weight: 500; }
+:root[data-style='dolcevita'] .fm-hs-tip { background: var(--paper-light); color: var(--ink); box-shadow: 0 0 0 1px var(--ink); transform: none; }
 :root[data-style='dolcevita'] .fm-pin { display: none; }
 :root[data-style='dolcevita'] .fm-hs-tn { color: #6b675c; }
 :root[data-style='dolcevita'] .fm-scrap { background: #f6f4ee; box-shadow: none; transform: none; }
-:root[data-style='dolcevita'] .fm-card-x { border: 1px solid #111; border-radius: 0; background: #fff; box-shadow: none; }
-:root[data-style='dolcevita'] .fm-card-x:hover { background: #111; color: #fff; }
+:root[data-style='dolcevita'] .fm-card-x { border: 1px solid var(--ink); border-radius: 0; background: var(--paper-light); box-shadow: none; }
+:root[data-style='dolcevita'] .fm-card-x:hover { background: var(--ink); color: var(--paper-light); }
 :root[data-style='dolcevita'] .fm-card-dish .dish-icon { border: 0; box-shadow: none; transform: none; }
-:root[data-style='dolcevita'] .fm-card-dish .tag { background: #fff; border-color: #111; transform: none; }
-:root[data-style='dolcevita'] .fm-pp-stamp { border: 1px solid #111; box-shadow: inset 0 0 0 4px #fff, inset 0 0 0 5px #111; color: #111; }
+:root[data-style='dolcevita'] .fm-card-dish .tag { background: var(--paper-light); border-color: var(--ink); transform: none; }
+:root[data-style='dolcevita'] .fm-pp-stamp { border: 1px solid var(--ink); box-shadow: inset 0 0 0 4px var(--paper-light), inset 0 0 0 5px var(--ink); color: var(--ink); }
 :root[data-style='dolcevita'] .fm-card-nav { margin: 12px 0 0; }
-:root[data-style='dolcevita'] .fm-card-nav button { min-height: 44px; padding: 0 18px; border-radius: 0; background: #fff; box-shadow: none; font-weight: 500 !important; transform: none; }
+:root[data-style='dolcevita'] .fm-card-nav button { min-height: 44px; padding: 0 18px; border-radius: 0; background: var(--paper-light); box-shadow: none; font-weight: 500 !important; transform: none; }
 :root[data-style='dolcevita'] .fm-card-nav button:hover { background: var(--lemon); }
-:root[data-style='dolcevita'] .fm-card-dots i.on { background: #111; box-shadow: 0 0 0 2px #fff; }
-:root[data-style='dolcevita'] .fm-unfold > .panel { background: #fff; box-shadow: 0 0 0 1px #111; }
-:root[data-style='dolcevita'] .cb-half { background: #fff; }
+:root[data-style='dolcevita'] .fm-card-dots i.on { background: var(--ink); box-shadow: 0 0 0 2px var(--paper-light); }
+:root[data-style='dolcevita'] .fm-unfold > .panel { background: var(--paper-light); box-shadow: 0 0 0 1px var(--ink); }
+:root[data-style='dolcevita'] .cb-half { background: var(--paper-light); }
 :root[data-style='dolcevita'] :is(.cb-l, .cb-r) { box-shadow: none; }
 :root[data-style='dolcevita'] :is(.cb-l, .cb-back)::after { background: linear-gradient(90deg, transparent, rgba(17, 17, 17, 0.07)); }
-:root[data-style='dolcevita'] .cb-cover { background: #111; color: #fff; border: 0; }
+:root[data-style='dolcevita'] .cb-cover { background: var(--ink); color: var(--paper-light); border: 0; }
 :root[data-style='dolcevita'] .cb-cover > div { border: 0; }
-:root[data-style='dolcevita'] .cb-thumb { border: 1px solid #111; box-shadow: none; }
+:root[data-style='dolcevita'] .cb-thumb { border: 1px solid var(--ink); box-shadow: none; }
 :root[data-style='dolcevita'] .cb .cb-name { font-weight: 500; }
-:root[data-style='dolcevita'] :is(.cb-name:hover, .cb-name span, .cb .cb-up, .cb .cb-up:hover) { color: #111; }
+:root[data-style='dolcevita'] :is(.cb-name:hover, .cb-name span, .cb .cb-up, .cb .cb-up:hover) { color: var(--ink); }
 :root[data-style='dolcevita'] .cb-line .dish-row:hover { background: #f6f4ee; }
-:root[data-style='dolcevita'] .cb-nav > [data-step] { background: #fff; }
+:root[data-style='dolcevita'] .cb-nav > [data-step] { background: var(--paper-light); }
 @media (max-width: 860px) { :root[data-style='dolcevita'] .fm-card-in { padding: 0 0 28px; } :root[data-style='dolcevita'] .fm-card-facts { padding: 12px 14px 8px; } }
 
-/* podpisy miejsc: białe tabliczki z cienką kreską, stolica czarna; bez taśmy, cienia i przekrzywienia */
+/* podpisy miejsc: tabliczki z kości słoniowej w złotej kresce, stolica w czerwieni pompejańskiej; bez taśmy, cienia i przekrzywienia */
 :root[data-style='dolcevita'] .place-icons :is(.pi-shade, .pi-tape) { display: none; }
-:root[data-style='dolcevita'] .place-icons .pi-box { fill: #fff; stroke: #111; stroke-width: 1px; rx: 0; }
-:root[data-style='dolcevita'] .place-icons .on .pi-box { fill: var(--lemon); stroke: #111; }
-:root[data-style='dolcevita'] .place-icons .pi-label text { font-weight: 500; fill: #111; }
-:root[data-style='dolcevita'] .place-icons .pi-capital .pi-box { fill: #111; stroke: #111; }
-:root[data-style='dolcevita'] .place-icons .pi-capital .on .pi-box { fill: #3a3a3a; stroke: #111; }
-:root[data-style='dolcevita'] .place-icons .pi-capital .pi-label text { fill: #fff; }
-:root[data-style='dolcevita'] .place-icons .pi-stem { stroke: #111; stroke-width: 1px; }
-:root[data-style='dolcevita'] :is(.place-icons .pi-pin, .seamless-pin) { fill: #111; stroke: #fff; }
-:root[data-style='dolcevita'] .fm-town circle { fill: #111; }
+:root[data-style='dolcevita'] .place-icons .pi-box { fill: #fdf8ec; stroke: #b08d4a; stroke-width: 1px; rx: 0; }
+:root[data-style='dolcevita'] .place-icons .on .pi-box { fill: #f3e2b4; stroke: #8a6426; }
+:root[data-style='dolcevita'] .place-icons .pi-label text { font-weight: 500; fill: #3a2418; }
+:root[data-style='dolcevita'] .place-icons .pi-capital .pi-box { fill: #7d2a20; stroke: #d5ab55; }
+:root[data-style='dolcevita'] .place-icons .pi-capital .on .pi-box { fill: #97392c; stroke: #f3d98f; }
+:root[data-style='dolcevita'] .place-icons .pi-capital .pi-label text { fill: #fdf3dc; }
+:root[data-style='dolcevita'] .place-icons .pi-stem { stroke: #8a6426; stroke-width: 1px; }
+:root[data-style='dolcevita'] :is(.place-icons .pi-pin, .seamless-pin) { fill: #7d2a20; stroke: #f8e3a4; }
+:root[data-style='dolcevita'] .fm-town circle { fill: var(--ink); }
 :root[data-style='dolcevita'] .fm-town circle + circle { display: none; }
-:root[data-style='dolcevita'] .fm .area { fill: #6b675c; stroke: #fffdf880; }
-:root[data-style='dolcevita'] .fm :is(.town, .lbl, .stl) { fill: #111; }
+:root[data-style='dolcevita'] .fm .area { fill: #5a4636; stroke: #f7eed9e6; stroke-width: 1.6; paint-order: stroke; } /* czytelne nad górami piórkiem */
+:root[data-style='dolcevita'] .fm :is(.town, .lbl, .stl) { fill: var(--ink); }
 :root[data-style='dolcevita'] .fm .stl { stroke: #fffdf8; }
 :root[data-style='dolcevita'] .fm .lbl { font-weight: 500; }
 :root[data-style='dolcevita'] .fm .lbl-bg { fill: #fffdf8; rx: 0; }
-:root[data-style='dolcevita'] .fm .fm-pl.on .lbl-bg { fill: var(--lemon); stroke: #111; }
-:root[data-style='dolcevita'] .fm .fm-pl.on .stl { fill: #111; text-decoration: underline; }
-:root[data-style='dolcevita'] .fm .lead { stroke: #111; stroke-width: 1px; }
+:root[data-style='dolcevita'] .fm .fm-pl.on .lbl-bg { fill: var(--lemon); stroke: var(--ink); }
+:root[data-style='dolcevita'] .fm .fm-pl.on .stl { fill: var(--ink); text-decoration: underline; }
+:root[data-style='dolcevita'] .fm .lead { stroke: #8a6426; stroke-width: 1px; }
 :root[data-style='dolcevita'] .fm .ins-area { fill: #8d877b; }
 :root[data-style='dolcevita'] :is(.capital-shield, .cp-shield, .cp-side-shield) { filter: none; }
 :root[data-style='dolcevita'] .capital-btn:focus-visible .capital-shield { filter: drop-shadow(0 0 2px #111111) drop-shadow(0 0 2px #111111); }
@@ -224,6 +224,8 @@
 :root[data-style='dolcevita'] :is(.panel h2, .sp-title, .plan-bar h1, .lv-section h2) { font-style: normal; color: var(--accent); }
 /* dania na start: pastelowe kafelki */
 :root[data-style='dolcevita'] .starter-grid { gap: 10px; }
+/* danie jako mały obraz (dolcePanel): cienka złota rama */
+:root[data-style='dolcevita'] .dish-icon.painted img { width: 100%; height: 100%; object-fit: cover; transform: none; filter: none; box-shadow: 0 0 0 1px #7c5620, 0 0 0 2.5px #c99a45; }
 :root[data-style='dolcevita'] .starter-grid .starter { padding: 10px 4px; border-radius: 0; background: var(--peach); }
 :root[data-style='dolcevita'] .starter-grid > :nth-child(4n+2):is(.starter, :has(.starter)), :root[data-style='dolcevita'] .starter-grid > :nth-child(4n+2) .starter { background: var(--lemon); }
 :root[data-style='dolcevita'] .starter-grid > :nth-child(4n+3):is(.starter, :has(.starter)), :root[data-style='dolcevita'] .starter-grid > :nth-child(4n+3) .starter { background: var(--sage); }
@@ -262,7 +264,7 @@
 
 /* ---------- czerń i biel wokół pastelowej mapy ---------- */
 :root[data-style='dolcevita'] .domain-switch a { font: 500 14px 'Jost', 'Futura', sans-serif; letter-spacing: 0.14em; text-transform: uppercase; }
-:root[data-style='dolcevita'] .domain-switch a[aria-current='page'] { color: #111; box-shadow: inset 0 -1.5px 0 #111; }
+:root[data-style='dolcevita'] .domain-switch a[aria-current='page'] { color: var(--ink); box-shadow: inset 0 -1.5px 0 var(--ink); }
 
 /* rysunki dań (src/dolce-dishes.ts) są płaskie jak druk: bez cienia pod figurką */
 :root[data-style='dolcevita'] :is(.dish-icon.has-illo, .fm-card-dish .dish-icon.has-illo) { filter: none; }
@@ -294,27 +296,27 @@
   :root[data-style='dolcevita'] .brand h1 { font-size: 20px; }
 }
 :root[data-style='dolcevita'] .region-flag { box-shadow: 0 0 0 1px #111111; border-radius: 0; }
-:root[data-style='dolcevita'] .place-glyph > circle:first-of-type { fill: #111; }
-:root[data-style='dolcevita'] .place-glyph > circle:nth-of-type(2) { fill: #fff; }
+:root[data-style='dolcevita'] .place-glyph > circle:first-of-type { fill: var(--ink); }
+:root[data-style='dolcevita'] .place-glyph > circle:nth-of-type(2) { fill: var(--paper-light); }
 
 /* plansza na telefonie i pasek na dole: biel, cienka czarna kreska, bez twardych cieni */
-:root[data-style='dolcevita'] :is(.cp, .cp-side) { --cp-ink: #111; --cp-muted: #6b675c; --cp-paper: #fff; --cp-light: #fff; --cp-accent: #111; }
-:root[data-style='dolcevita'] .cp-close.xp-x { border: 1px solid #111; border-radius: 0; background: #fff; box-shadow: none; }
-:root[data-style='dolcevita'] .cp-mini { border: 1px solid #111; border-radius: 0; background: #fff; box-shadow: none; }
+:root[data-style='dolcevita'] :is(.cp, .cp-side) { --cp-ink: var(--ink); --cp-muted: #6b675c; --cp-paper: var(--paper-light); --cp-light: var(--paper-light); --cp-accent: var(--ink); }
+:root[data-style='dolcevita'] .cp-close.xp-x { border: 1px solid var(--ink); border-radius: 0; background: var(--paper-light); box-shadow: none; }
+:root[data-style='dolcevita'] .cp-mini { border: 1px solid var(--ink); border-radius: 0; background: var(--paper-light); box-shadow: none; }
 :root[data-style='dolcevita'] .cp-mini-land { fill: #f0e6c8; }
-:root[data-style='dolcevita'] .cp-px { border: 1px solid #111; background: #fff; color: #111 !important; }
-:root[data-style='dolcevita'] .cp-px:is(:hover, [aria-pressed='true']) { background: #111; color: #fff !important; }
+:root[data-style='dolcevita'] .cp-px { border: 1px solid var(--ink); background: var(--paper-light); color: var(--ink) !important; }
+:root[data-style='dolcevita'] .cp-px:is(:hover, [aria-pressed='true']) { background: var(--ink); color: var(--paper-light) !important; }
 :root[data-style='dolcevita'] .cps { border-top-width: 1px; }
 :root[data-style='dolcevita'] :is(.cps-line-up, .cps-card, .cp-pc-dish, .cp-info, .cp-card) { border-width: 1px; border-radius: 0; box-shadow: none; }
 
 /* Plakaty miejsc (webp): te same spłowiałe pastele co rysowane sceny */
-:root[data-style='dolcevita'] .fm-card-scene image { filter: saturate(.5) contrast(.82) brightness(1.16) sepia(.08); }
+:root[data-style='dolcevita'] .fm-card-scene image:not(.mini) { filter: saturate(.5) contrast(.82) brightness(1.16) sepia(.08); }
 
 /* granice smaku i dziwne pizze: papier, tusz, cienkie linie (rysunki: borders/sprites.ts, passport/dolce.ts) */
-:root[data-style='dolcevita'] .tb { --tb-ink: #1a1a1a; --tb-muted: #5f5b55; --tb-paper: #fbf8f2; --tb-light: #fff; --tb-accent: #1a1a1a; --tb-rule: #dcd8d0; --tb-src: #4f6f5d; --tb-gen: #80603c; --tb-simp: #6b655b; --tb-unchk: #8f4a3a; }
+:root[data-style='dolcevita'] .tb { --tb-ink: var(--ink); --tb-muted: #5f5b55; --tb-paper: #fbf8f2; --tb-light: var(--paper-light); --tb-accent: var(--ink); --tb-rule: #dcd8d0; --tb-src: #4f6f5d; --tb-gen: #80603c; --tb-simp: #6b655b; --tb-unchk: #8f4a3a; }
 :root[data-style='dolcevita'] :is(.tb-tab, .tb-chip, .tb-card, .tb-trip, .tb-play, .tb-ro, .tb-map, .tb-sw, .tb-lg) { border-width: 1px; border-radius: 0; box-shadow: none; }
 :root[data-style='dolcevita'] .tb-tab:hover { transform: none; box-shadow: none; background: var(--lemon); }
-:root[data-style='dolcevita'] .tb-tab[aria-selected='true'] { transform: none; box-shadow: none; background: #1a1a1a; }
+:root[data-style='dolcevita'] .tb-tab[aria-selected='true'] { transform: none; box-shadow: none; background: var(--ink); }
 :root[data-style='dolcevita'] .tb-tab[aria-selected='true'] .tb-sprites { border-radius: 0; padding: 2px 4px; }
 :root[data-style='dolcevita'] .tb-px { image-rendering: auto; }
 :root[data-style='dolcevita'] :is(.tb-panel, .tb-trip, .tb-card) :is(h2, h3), :root[data-style='dolcevita'] .tb-evi summary, :root[data-style='dolcevita'] .tb-where { font-weight: 400; }
@@ -322,14 +324,14 @@
 :root[data-style='dolcevita'] .tb-map { background: var(--sea); }
 :root[data-style='dolcevita'] .tb-sea { fill: var(--sea); }
 :root[data-style='dolcevita'] .tb-landshadow { fill: var(--sea-shadow); }
-:root[data-style='dolcevita'] .tb-pinbg { fill: #fffdf8; stroke: #1a1a1a; stroke-width: 0.8; }
-:root[data-style='dolcevita'] .sp { --sp-ink: #1a1a1a; --sp-muted: #5f5b55; --sp-paper: #fbf8f2; --sp-light: #fff; --sp-accent: #8f4a3a; --sp-pizza: #1a1a1a; --sp-green: #7f8c5c; --sp-ok: #4f6f5d; --sp-gen: #80603c; --sp-pixel: var(--font-ui); }
+:root[data-style='dolcevita'] .tb-pinbg { fill: #fffdf8; stroke: var(--ink); stroke-width: 0.8; }
+:root[data-style='dolcevita'] .sp { --sp-ink: var(--ink); --sp-muted: #5f5b55; --sp-paper: #fbf8f2; --sp-light: var(--paper-light); --sp-accent: #8f4a3a; --sp-pizza: var(--ink); --sp-green: #7f8c5c; --sp-ok: #4f6f5d; --sp-gen: #80603c; --sp-pixel: var(--font-ui); }
 :root[data-style='dolcevita'] :is(.sp-menu, .sp-btn, .sp-meter, .sp-stage, .sp-where) { border-width: 1px; border-radius: 0; box-shadow: none; }
-:root[data-style='dolcevita'] .sp-btn:is(:hover, :active) { box-shadow: none; background: #1a1a1a; color: #fff; }
+:root[data-style='dolcevita'] .sp-btn:is(:hover, :active) { box-shadow: none; background: var(--ink); color: var(--paper-light); }
 :root[data-style='dolcevita'] .sp :is(h1, h2, h3, .sp-nm) { font-weight: 400; }
 :root[data-style='dolcevita'] .sp-item { border-radius: 0; }
 :root[data-style='dolcevita'] .sp-item:hover { background: var(--lemon); }
-:root[data-style='dolcevita'] .sp-item[aria-current='true'] { background: #1a1a1a; }
+:root[data-style='dolcevita'] .sp-item[aria-current='true'] { background: var(--ink); }
 :root[data-style='dolcevita'] :is(.sp-shock i, .sp-bar i) { border-width: 1px; border-radius: 50%; }
 :root[data-style='dolcevita'] :is(.sp-chips button, .sp-tag) { border-width: 1px; border-radius: 0; }
 :root[data-style='dolcevita'] .sp-pizza { filter: saturate(.62) brightness(1.1); }
@@ -342,12 +344,12 @@
 :root[data-style='dolcevita'] .sp-bubble::after { border-width: 0 1px 1px 0; bottom: -6px; }
 :root[data-style='dolcevita'] .sp-t::after { left: 10px; }
 :root[data-style='dolcevita'] .sp-c::after { right: 10px; }
-:root[data-style='dolcevita'] .xp-overlay .xp-x.xp-x.xp-x { background: #fff; color: #1a1a1a; border: 1px solid #1a1a1a; border-radius: 0; box-shadow: none; }
-:root[data-style='dolcevita'] .xp-overlay .xp-x.xp-x.xp-x:hover { background: #1a1a1a; color: #fff; }
+:root[data-style='dolcevita'] .xp-overlay .xp-x.xp-x.xp-x { background: var(--paper-light); color: var(--ink); border: 1px solid var(--ink); border-radius: 0; box-shadow: none; }
+:root[data-style='dolcevita'] .xp-overlay .xp-x.xp-x.xp-x:hover { background: var(--ink); color: var(--paper-light); }
 :root[data-style='dolcevita'] .sp-sun { display: none; }
 :root[data-style='dolcevita'] .sp-badge { flex: none; }
 :root[data-style='dolcevita'] .sp-stage { height: 230px; background: #7d2a20; image-rendering: auto; }
-:root[data-style='dolcevita'] .sp-floor { height: 14px; background: #f4efe6; border-top: 1px solid #1a1a1a; box-shadow: none; }
+:root[data-style='dolcevita'] .sp-floor { height: 14px; background: #f4efe6; border-top: 1px solid var(--ink); box-shadow: none; }
 :root[data-style='dolcevita'] .sp-actor { width: 116px; height: auto; bottom: 14px; }
 :root[data-style='dolcevita'] .sp-actor .statue small { color: #f4efe6; background: #7d2a20; padding: 4px 0 6px; font-size: 9px; }
 :root[data-style='dolcevita'] .sp-actor .statue small b { color: #f4efe6; font-size: 13px; }
@@ -359,4 +361,15 @@
   :root[data-style='dolcevita'] .sp-bubble { font-size: 13px; max-width: 34%; }
   :root[data-style='dolcevita'] .sp-t { left: calc(4% + 92px); }
   :root[data-style='dolcevita'] .sp-c { right: calc(4% + 92px); top: 104px; }
+}
+
+/* tła domu mody: kość słoniowa i krem, butelkowa zieleń paska, bordo i złoto */
+:root[data-style='dolcevita'] .topbar { background: var(--bottle); border-bottom: 2px solid var(--gold); }
+:root[data-style='dolcevita'] .ql.pp-link { background: var(--accent); border-color: var(--gold); }
+:root[data-style='dolcevita'] .topbar :is(.domain-switch a, .sp-views a, .ql-menu > summary, .ql:not(.pp-link)) { color: #f3e4c0; }
+:root[data-style='dolcevita'] .topbar :is(.domain-switch, .sp-views) a:is(:hover, [aria-current='page']) { color: var(--paper-light); box-shadow: inset 0 -2px 0 var(--gold); }
+@media (max-width: 800px) {
+  :root[data-style='dolcevita'] .topbar nav.sp-views.sp-views a:not([aria-current='page'], :hover) { color: var(--ink); }
+  :root[data-style='dolcevita'] .topbar .sp-views a:is(:hover, [aria-current='page']) { background: var(--accent); color: var(--paper-light); }
+  :root[data-style='dolcevita'] .topbar .search:not(:focus-within) input { background-color: #f3e4c0; }
 }

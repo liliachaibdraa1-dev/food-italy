@@ -2,6 +2,7 @@
 // z punktem dania i winiety miejsc, w których się je je. Historia, adres (#dish/…) i stan panelu zostają w main.ts:
 // kartka to tylko inne miejsce na danie, więc zdejmuje ją setPanel, gdy danie znika.
 import { fold } from '../explainers/capitals/regions/flat/card';
+import { vigArt } from '../miniature';
 import type { DishPlaceRow } from './focus-card';
 
 export interface DishCardOps {
@@ -56,7 +57,7 @@ export function showDishCard(o: DishCardOps) {
   void o.places.then((ps) => {
     if (!nav.isConnected || !ps.length) return;
     region.querySelector('svg')!.outerHTML = o.map(ps.flatMap((p) => (p.at ? [p.at] : [])));
-    nav.insertAdjacentHTML('beforeend', ps.map((p) => `<button data-dc-place="${esc(p.id)}"><svg class="fm pg-vig" viewBox="-4 -4 108 88" aria-hidden="true"><g class="vig still">${p.vig}</g></svg><span><small>${esc(p.town ?? 'Place')}</small><b>${esc(p.name)}</b></span></button>`).join(''));
+    nav.insertAdjacentHTML('beforeend', ps.map((p) => `<button data-dc-place="${esc(p.id)}"><svg class="fm pg-vig" viewBox="-4 -4 108 88" aria-hidden="true"><g class="vig still">${vigArt(p.vig)}</g></svg><span><small>${esc(p.town ?? 'Place')}</small><b>${esc(p.name)}</b></span></button>`).join(''));
     nav.querySelectorAll<HTMLButtonElement>('[data-dc-place]').forEach((b) => (b.onclick = () => o.openPlace(b.dataset.dcPlace!, b)));
   }, () => {});
   body.focus({ preventScroll: true });

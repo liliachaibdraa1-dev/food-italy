@@ -1,17 +1,17 @@
 // Papier dioramy (docs/NAKLEJKI.md, zasady 1–5): faktury, morze z warstw i arkusze wysokości rysowane na płótnie 2D.
 // Wspólne dla mapy na Canvas (canvas.ts, ?render=canvas) i dla spodu mapy SVG (base.ts rysuje nim obraz spodu).
 import type { FlatRegion } from './region';
-import { DOLCE } from '../../../../theme';
+import { DOLCE, WAVE, WAVE_H } from '../../../../theme';
 
 /** Światło: złota godzina, słońce od zachodu (NAKLEJKI.md, zasada 4). Dzień i wieczór z próby na razie bez przełącznika. */
 export const LIGHT = { dx: 2.3, dy: 1.0, blur: 3.0, col: DOLCE ? 'rgba(70,60,45,.16)' : 'rgba(80,36,8,.42)', grade: '#ffcf8f', gradeA: 0.24 };
 /** arkusze od najniższego (NAKLEJKI.md, zasada 5) */
 const LAND = DOLCE ? ['#f7eed9', '#f0e6c8', '#e3dfbf', '#ccc99a', '#b0b57f'] : ['#efe2bd', '#d3d39a', '#aac27f', '#86a565', '#66854f'];
 /** głębokie morze: to samo co --sea w tokens.css, żeby plansza miała morze mapy kraju */
-const [SEA_DEEP, SHALLOW] = DOLCE ? ['#a9c0c9', '#dbe5e6'] : ['#2f6f86', '#7fb3b8'];
+const [SEA_DEEP, SHALLOW] = DOLCE ? ['#8aaeac', '#d3dfd0'] : ['#2f6f86', '#7fb3b8'];
 /** dwie warstwy morza wzdłuż wybrzeża (km, kolor) i jeziora */
-const SEA_STEPS = DOLCE ? [[26, '#b6cad1'], [12, '#c5d5da']] as const : [[26, '#3a7a8b'], [12, '#4f92a1']] as const;
-const LAKE = DOLCE ? '#8cadba' : '#4b9ab5';
+const SEA_STEPS = DOLCE ? [[26, '#9dbdb8'], [12, '#b5cdc4']] as const : [[26, '#3a7a8b'], [12, '#4f92a1']] as const;
+const LAKE = DOLCE ? '#76a0a4' : '#4b9ab5';
 /** kafel głębokiego morza: 36 km */
 export const SEA_TILE_KM = 36, SEA_TILE_PX = 1024;
 
@@ -52,8 +52,8 @@ export function textures(): Tex {
   sx.globalAlpha = 0.22; sx.globalCompositeOperation = 'overlay'; sx.fillStyle = sx.createPattern(fibres, 'repeat')!; sx.fillRect(0, 0, SEA_TILE_PX, SEA_TILE_PX);
   sx.globalCompositeOperation = 'source-over'; sx.globalAlpha = 1;
   // łuk 26 × 12 z mapy kraju: 3 na szerokość i 6 rzędów na kafel, na planszy podobnej wielkości co na mapie kraju
-  sx.scale(SEA_TILE_PX / 78, SEA_TILE_PX / 72); sx.strokeStyle = DOLCE ? 'rgba(255,255,255,.3)' : 'rgba(255,255,255,.16)'; sx.lineWidth = 1.2;
-  for (let y = 0; y < 72; y += 12) for (let x = 0; x < 78; x += 26) sx.stroke(new Path2D(`M${x} ${y + 8}q6.5-6 13 0t13 0`));
+  sx.scale(SEA_TILE_PX / 78, SEA_TILE_PX / 72); sx.strokeStyle = DOLCE ? 'rgba(246,241,214,.5)' : 'rgba(255,255,255,.16)'; sx.lineWidth = 1.2;
+  for (let y = 0; y < 72; y += WAVE_H) for (let x = 0; x < 78; x += 26) sx.stroke(new Path2D(`M${x} ${y}${WAVE.replace('M', 'm')}`));
   return (TEX = { noise, fibres, fibresW, sea });
 }
 /** ziarno w pikselach bitmapy, niezależnie od skali kontekstu (k = piksele na km) */
@@ -80,6 +80,7 @@ export function paintSea(c: CanvasRenderingContext2D, k: number, coast: Path2D, 
 }
 /** Arkusz wysokości `i` (0: wybrzeże) z grubością, cieniem i postrzępionym brzegiem (zasady 1 i 2). */
 export function paintSheet(c: CanvasRenderingContext2D, k: number, path: Path2D, i: number, col = LAND[Math.min(i, LAND.length - 1)]) {
+  if (DOLCE) return washSheet(c, k, path, i, col);
   const tex = textures();
   const n = Math.hypot(LIGHT.dx, LIGHT.dy);
   // grubość arkusza po stronie cienia: trzy przesunięte kopie, ciemniejsze o 42%
@@ -93,6 +94,79 @@ export function paintSheet(c: CanvasRenderingContext2D, k: number, path: Path2D,
   c.save(); c.clip(path); c.strokeStyle = 'rgba(255,226,170,.55)'; c.lineWidth = 0.9; c.translate(0.35, 0.18); c.stroke(path); c.restore();
   c.save(); const fp = c.createPattern(tex.fibresW, 'repeat')!; fp.setTransform(new DOMMatrix().scale(1.1 / k)); c.strokeStyle = fp; c.lineWidth = 0.7; c.lineJoin = 'round'; c.stroke(path); c.restore();
   c.save(); c.strokeStyle = 'rgba(255,252,240,.6)'; c.lineWidth = 0.2; c.lineJoin = 'round'; c.stroke(path); c.restore();
+}
+
+/** Motyw „Dolce Vita”: zamiast wyciętego arkusza lawowanie akwarelą. Ląd ma brzeg piórkiem, wyższe piętra rozlany brzeg bez cienia. */
+function washSheet(c: CanvasRenderingContext2D, k: number, path: Path2D, i: number, col: string) {
+  c.save(); c.lineJoin = 'round';
+  if (!i) {
+    c.fillStyle = col; c.fill(path);
+    c.save(); c.clip(path); grain(c, stains(), k, 0.5, 'multiply', 1.6); c.restore();
+    c.strokeStyle = 'rgba(75,43,28,.75)'; c.lineWidth = 0.42; c.stroke(path);
+  } else {
+    // sam rozmyty cień kształtu narysowanego poza kadrem: miękki brzeg także w Safari (bez ctx.filter)
+    const far = 2 * c.canvas.width / k + 2000;
+    c.shadowColor = col; c.shadowBlur = 4.5 * k; c.shadowOffsetX = far * k; c.fillStyle = '#000'; c.globalAlpha = 0.8;
+    c.translate(-far, 0); c.fill(path);
+  }
+  c.restore();
+}
+/** plamy wody na papierze: jeden kafel miękkich zacieków */
+let STAINS: HTMLCanvasElement | null = null;
+function stains() {
+  if (STAINS) return STAINS;
+  const s = canvas(512, 512), x = ctx2d(s), r = rng(23);
+  x.fillStyle = '#fff'; x.fillRect(0, 0, 512, 512);
+  for (let i = 0; i < 90; i++) {
+    const X = r() * 512, Y = r() * 512, R = 24 + r() * 80, a = 0.05 + r() * 0.09, tint = ['190,160,105', '150,165,120', '205,165,130'][i % 3];
+    for (const ox of [-512, 0, 512]) for (const oy of [-512, 0, 512]) {
+      const g = x.createRadialGradient(X + ox, Y + oy, 0, X + ox, Y + oy, R);
+      g.addColorStop(0, `rgba(${tint},${a * 0.5})`); g.addColorStop(0.82, `rgba(${tint},${a})`); g.addColorStop(1, `rgba(${tint},0)`);
+      x.fillStyle = g; x.fillRect(X + ox - R, Y + oy - R, 2 * R, 2 * R);
+    }
+  }
+  return (STAINS = s);
+}
+/** Góry jak na malowanych mapach XVI wieku (Galleria delle Carte Geografiche): kopczyki piórkiem, kreskowane od wschodu, z lawowaniem; niżej
+ *  kępy drzew. `sheets`: kontury pięter (pierwszy to ląd), `inside`: granica regionu, gdy ma sąsiadów na lądzie. */
+function drawHills(c: CanvasRenderingContext2D, R: FlatRegion, sheets: Path2D[], inside: Path2D | null) {
+  const t = ctx2d(canvas(1, 1)), [vx, vy, vw, vh] = R.geo.viewBox, r = rng(41), at = (p: Path2D, x: number, y: number) => t.isPointInPath(p, x, y);
+  const step = Math.max(5.5, Math.sqrt(vw * vh) / 34), n = (v: number) => (r() - 0.5) * v;
+  c.save(); c.lineCap = c.lineJoin = 'round'; c.globalAlpha = 0.86;
+  for (let y = vy; y < vy + vh; y += step * 0.62) for (let x = vx + (Math.round((y - vy) / (step * 0.62)) % 2) * step * 0.5; x < vx + vw; x += step) {
+    const X = x + n(step * 0.45), Y = y + n(step * 0.35), keep = r();
+    let lvl = 0;
+    while (lvl + 1 < sheets.length && at(sheets[lvl + 1], X, Y)) lvl++;
+    if (!lvl || (lvl === 2 && keep < 0.38) || (lvl === 3 && keep < 0.2) || !at(sheets[0], X, Y) || (inside && !at(inside, X, Y))) continue;
+    const top = lvl / (sheets.length - 1), s = step * (0.3 + 0.52 * top) * (0.75 + r() * 0.55), dome = 1 - top;
+    c.save(); c.translate(X, Y);
+    if (lvl === 1 && sheets.length > 2) {
+      // przedgórze: rzadkie kępy drzew i niskie pagórki
+      if (keep < 0.42) {
+        const q = step * 0.16;
+        c.lineWidth = 0.2; c.strokeStyle = 'rgba(75,43,28,.6)'; c.fillStyle = 'rgba(108,128,74,.75)';
+        for (const [dx, dy] of [[-1.1, 0.2], [0, -0.3], [1.1, 0.3]]) { c.beginPath(); c.ellipse(dx * q, dy * q, q * 0.62, q * 0.8, 0, 0, 7); c.fill(); c.stroke(); c.beginPath(); c.moveTo(dx * q, dy * q + q * 0.8); c.lineTo(dx * q, dy * q + q * 1.25); c.stroke(); }
+      } else if (keep < 0.6) { c.lineWidth = 0.22; c.strokeStyle = 'rgba(75,43,28,.5)'; c.beginPath(); c.moveTo(-s, 0); c.quadraticCurveTo(0, -s * 0.9, s, 0); c.stroke(); }
+      c.restore(); continue;
+    }
+    // stok zachodni w świetle, wschodni w cieniu; szczyt lekko przesunięty, żeby żaden kopczyk nie był taki sam
+    const px = n(s * 0.4), ph = s * (0.62 + 0.75 * top), w = s * (1.25 - 0.2 * top), k1 = n(s * 0.25), k2 = n(s * 0.25);
+    const west = (go: 'moveTo' | 'lineTo') => { c[go](-w, 0); c.bezierCurveTo(-w * (0.6 + 0.1 * dome), -ph * (0.3 + 0.35 * dome) + k1, px - w * (0.3 + 0.2 * dome), -ph * (0.75 + 0.27 * dome), px, -ph); };
+    const east = () => c.bezierCurveTo(px + w * (0.25 + 0.2 * dome), -ph * (0.7 + 0.32 * dome) + k2 * top, w * (0.6 + 0.15 * dome), -ph * (0.35 + 0.25 * dome), w, 0.04 * s);
+    c.beginPath(); west('moveTo'); east(); c.quadraticCurveTo(0, s * 0.22, -w, 0);
+    const g = c.createLinearGradient(-w, 0, w, 0);
+    g.addColorStop(0, 'rgba(250,240,214,.95)'); g.addColorStop(0.45, top > 0.7 ? 'rgba(214,205,176,.95)' : 'rgba(205,206,158,.95)'); g.addColorStop(1, top > 0.7 ? 'rgba(128,122,108,.95)' : 'rgba(122,134,88,.95)');
+    c.fillStyle = g; c.fill();
+    c.strokeStyle = 'rgba(75,43,28,.8)'; c.lineWidth = 0.24; c.beginPath(); west('moveTo'); c.stroke();
+    c.lineWidth = 0.34; c.beginPath(); c.moveTo(px, -ph); east(); c.stroke();
+    // grzbiet i kreski schodzące po stronie cienia
+    c.lineWidth = 0.17; c.strokeStyle = 'rgba(75,43,28,.62)'; c.beginPath();
+    c.moveTo(px, -ph); c.quadraticCurveTo(px + n(s * 0.3), -ph * 0.55, px * 0.4 + s * 0.08, -ph * 0.18);
+    for (let j = 1; j <= 6; j++) { const f = j / 7, hx = px + (w - px) * f * 0.92, hy = -ph * (1 - f) * 0.9; c.moveTo(hx, hy); c.lineTo(hx - s * 0.2 - n(0.1), hy + (ph * 0.42 + n(s * 0.2)) * (1 - f * 0.55)); }
+    c.moveTo(px - w * 0.3, -ph * 0.55); c.lineTo(px - w * 0.36, -ph * 0.28);
+    c.stroke(); c.restore();
+  }
+  c.restore();
 }
 
 /** Maska regionu z sąsiadami na lądzie (R.mask, stopnie) jako ścieżka w km mapy; przelicznik jak w generatorze (flat-map). */
@@ -184,6 +258,7 @@ export function dioPainter(R: FlatRegion): BasePainter {
         if (!live()) return false;
         c.save(); if (mask) c.clip(mask, 'evenodd'); paintSheet(c, k, p, i); c.restore();
       }
+      if (DOLCE) drawHills(c, R, sheets, R.geo.region ? new Path2D(R.geo.region) : null);
       paintLakes(c, R);
     }
     if (R.geo.region) paintSheet(c, k, nb, 0, NEIGHBOUR);
@@ -203,10 +278,11 @@ export async function dioCutout(R: FlatRegion, c: HTMLCanvasElement, box: number
   x.setTransform(k, 0, 0, k, -box[0] * k, -box[1] * k);
   // region z maską: mapa kraju przycina go 6,5 km od brzegu, więc szerokie warstwy morza miałyby ostry koniec
   // woda w granicy regionu (laguna, która w ISTAT jest lądem): kryjące tło, inaczej prześwituje ląd mapy kraju
-  if (R.mask && R.geo.region) { x.fillStyle = DOLCE ? '#b6cad1' : '#4f92a1'; x.fill(new Path2D(R.geo.region)); }
+  if (R.mask && R.geo.region) { x.fillStyle = DOLCE ? '#9dbdb8' : '#4f92a1'; x.fill(new Path2D(R.geo.region)); }
   paintSea(x, k, own, !R.mask);
   if (R.geo.region) { x.save(); x.globalCompositeOperation = 'destination-out'; x.fill(nb); x.restore(); }
   for (const [i, p] of sheets.entries()) { await new Promise<void>((r) => setTimeout(r, 0)); paintSheet(x, k, p, i); }
+  if (DOLCE) drawHills(x, R, sheets, null);
   paintLakes(x, R);
   landLight(x, own, R);
 }

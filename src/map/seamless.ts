@@ -62,7 +62,7 @@ import { createRaster } from './raster';
 /** krycie spodu: 0 przy FADE_K0 (próg prowincji mapy kraju), 1 przy FADE_K1 (region mniej więcej wypełnia ekran), liniowo po log k */
 export const FADE_K0 = 2.2, FADE_K1 = 4;
 const NS = 'http://www.w3.org/2000/svg';
-const COLOR = { shallow: DOLCE ? '#dbe5e6' : '#6aa6b6', sheets: DOLCE ? ['#f7eed9', '#f0e6c8', '#e3dfbf', '#ccc99a', '#b0b57f', '#959e69'] : ['#f0e1b6', '#dcd59c', '#bcbf7f', '#9ca566', '#7f8e52', '#66753f'], shadow: '#1d1208' };
+const COLOR = { shallow: DOLCE ? '#d3dfd0' : '#6aa6b6', sheets: DOLCE ? ['#f7eed9', '#f0e6c8', '#e3dfbf', '#ccc99a', '#b0b57f', '#959e69'] : ['#f0e1b6', '#dcd59c', '#bcbf7f', '#9ca566', '#7f8e52', '#66753f'], shadow: '#1d1208' };
 /** cień arkusza (filtr fm-paper w regions/flat/index.ts): przesunięcie w km; bez rozmycia, więc słabszy */
 const SHADOW = { dx: 0.35, dy: 0.55, opacity: 0.32 };
 /** płycizna: obwódka wybrzeża szeroka na 7 km (index.ts, path.shallow) */
@@ -363,7 +363,7 @@ export function createSeamless(o: {
   async function bake() {
     const [VX, VY, VW, VH] = imgBox();
     // płótno Safari na iOS: bok 4096 i 16,7 Mpx
-    const ppk = dio ? Math.min(DIO_PPK, 4096 / Math.max(VW, VH), Math.sqrt(12e6 / (VW * VH))) : IMG_PPK;
+    const ppk = dio ? Math.min(DIO_PPK, 4096 / Math.max(VW, VH), Math.sqrt(16e6 / (VW * VH))) : IMG_PPK;
     const w = Math.round(VW * ppk), h = Math.round(VH * ppk);
     const cv = document.createElement('canvas');
     cv.width = w; cv.height = h;
