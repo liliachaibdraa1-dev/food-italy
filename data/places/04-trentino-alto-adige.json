@@ -1,0 +1,117 @@
+{
+  "region": "04",
+  "places": [
+    {
+      "id": "vogele-bolzano",
+      "name": "Vögele",
+      "type": "ristorante",
+      "comune": "Bolzano",
+      "province": "BZ",
+      "address": "Via Goethe 3",
+      "coords": [
+        11.3525,
+        46.49903
+      ],
+      "dishes": [
+        {
+          "dish": "canederli",
+          "note": "A traditional inn. The ricotta dumplings come in broth."
+        }
+      ],
+      "recommendedBy": [
+        "Michelin Guide",
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://guide.michelin.com/us/en/trentino-alto-adige/bolzano/restaurant/vogele",
+        "https://www.gamberorosso.it/ristoranti/dove-mangiare-a-bolzano-migliori-ristoranti-trattorie-e-pause-gourmet/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "osteria-il-cappello-trento",
+      "name": "Osteria Il Cappello",
+      "type": "osteria",
+      "comune": "Trento",
+      "province": "TN",
+      "coords": [
+        11.12974,
+        46.10295
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "strangolapreti",
+          "note": "On the official Trentino list of places for this dish."
+        }
+      ],
+      "recommendedBy": [
+        "Visit Trentino"
+      ],
+      "sources": [
+        "https://www.visittrentino.info/it/gusto/gusto-rurale/dove-mangiare-gli-strangolapreti"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "maso-tratta-lavis",
+      "name": "Maso Tratta",
+      "type": "ristorante",
+      "comune": "Lavis",
+      "province": "TN",
+      "address": "Via Masi di Pressano 22",
+      "coords": [
+        11.10627,
+        46.15437
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "strangolapreti",
+          "note": "With melted butter and sage."
+        }
+      ],
+      "recommendedBy": [
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.scattidigusto.it/trentino-7-piatti-imperdibili"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "vecchia-sorni-lavis",
+      "name": "Vecchia Sorni",
+      "type": "trattoria",
+      "comune": "Lavis",
+      "province": "TN",
+      "address": "Piazza dell'Assunta 40",
+      "coords": [
+        11.125,
+        46.17213
+      ],
+      "dishes": [
+        {
+          "dish": "canederli",
+          "note": "In the hamlet of Sorni, among the vineyards."
+        },
+        {
+          "dish": "strangolapreti"
+        }
+      ],
+      "recommendedBy": [
+        "Scatti di Gusto",
+        "Visit Trentino"
+      ],
+      "sources": [
+        "https://www.scattidigusto.it/trentino-7-piatti-imperdibili",
+        "https://www.visittrentino.info/it/gusto/gusto-rurale/dove-mangiare-gli-strangolapreti"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+  "region": "01",
+  "places": [
+    {
+      "id": "antiche-sere-torino",
+      "name": "Antiche Sere",
+      "type": "osteria",
+      "comune": "Torino",
+      "province": "TO",
+      "address": "Via Cenischia 9",
+      "coords": [
+        7.64289,
+        45.07093
+      ],
+      "dishes": [
+        {
+          "dish": "vitello-tonnato",
+          "note": "A well-known osteria outside the tourist area."
+        },
+        {
+          "dish": "agnolotti-del-plin",
+          "note": "Agnolotti are always among the regional dishes here."
+        },
+        {
+          "dish": "tajarin"
+        }
+      ],
+      "recommendedBy": [
+        "Michelin Guide"
+      ],
+      "sources": [
+        "https://guide.michelin.com/us/en/piemonte/torino/restaurant/antiche-sere"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "antica-trattoria-cirio-torino",
+      "name": "Antica Trattoria Cirio",
+      "type": "trattoria",
+      "comune": "Torino",
+      "province": "TO",
+      "address": "Corso Moncalieri 216/F",
+      "coords": [
+        7.6829,
+        45.04069
+      ],
+      "dishes": [
+        {
+          "dish": "vitello-tonnato",
+          "note": "A trattoria that keeps to the Piedmontese classics."
+        },
+        {
+          "dish": "agnolotti-del-plin"
+        }
+      ],
+      "recommendedBy": [
+        "Michelin Guide"
+      ],
+      "sources": [
+        "https://guide.michelin.com/nz/en/piemonte/torino/restaurant/antica-trattoria-cirio"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "consorzio-torino",
+      "name": "Consorzio",
+      "type": "ristorante",
+      "comune": "Torino",
+      "province": "TO",
+      "address": "Via Monte di Pietà 23",
+      "coords": [
+        7.67937,
+        45.0715
+      ],
+      "dishes": [
+        {
+          "dish": "agnolotti-del-plin",
+          "note": "Known for its meat-filled agnolotti gobbi, a larger cousin of the plin."
+        }
+      ],
+      "recommendedBy": [
+        "Michelin Guide"
+      ],
+      "sources": [
+        "https://guide.michelin.com/us/en/piemonte/torino/restaurant/consorzio"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "tre-galline-torino",
+      "name": "Tre Galline",
+      "type": "ristorante",
+      "comune": "Torino",
+      "province": "TO",
+      "address": "Via Bellezia 37",
+      "coords": [
+        7.68249,
+        45.06776
+      ],
+      "dishes": [
+        {
+          "dish": "vitello-tonnato",
+          "note": "Traditional Piedmontese cooking in the old centre."
+        },
+        {
+          "dish": "agnolotti-del-plin"
+        }
+      ],
+      "recommendedBy": [
+        "Michelin Guide"
+      ],
+      "sources": [
+        "https://guide.michelin.com/us/en/piemonte/torino/restaurant/tre-galline"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open",
+      "coordsApprox": true
+    },
+    {
+      "id": "osteria-dell-arco-alba",
+      "name": "Osteria dell'Arco",
+      "type": "osteria",
+      "comune": "Alba",
+      "province": "CN",
+      "address": "Piazza Michele Ferrero 5",
+      "coords": [
+        8.03494,
+        44.69686
+      ],
+      "dishes": [
+        {
+          "dish": "tajarin",
+          "note": "Served with sausage ragù or with truffle in season."
+        },
+        {
+          "dish": "tartufo-bianco-alba",
+          "note": "White truffle can be added in the autumn season."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso",
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/tartufo-bianco-trattorie-alba/",
+        "https://www.scattidigusto.it/osteria-slow-food-alba-dellarco"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    }
+  ]
+}

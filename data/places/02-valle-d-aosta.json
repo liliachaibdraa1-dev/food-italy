@@ -1,0 +1,121 @@
+{
+  "region": "02",
+  "places": [
+    {
+      "id": "osteria-da-nando-aosta",
+      "name": "Osteria da Nando",
+      "type": "osteria",
+      "comune": "Aosta",
+      "province": "AO",
+      "address": "Via Sant'Anselmo 99",
+      "coords": [
+        7.32566,
+        45.73863
+      ],
+      "dishes": [
+        {
+          "dish": "fonduta-valdostana",
+          "note": "Open since 1957, with polenta and fondue."
+        },
+        {
+          "dish": "polenta-concia"
+        }
+      ],
+      "recommendedBy": [
+        "Michelin Guide",
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://guide.michelin.com/us/en/valle-d-aosta/aosta/restaurant/osteria-da-nando",
+        "https://www.gamberorosso.it/ristoranti/fonduta-valdostana-aosta/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "l-osteria-aosta",
+      "name": "L'Osteria",
+      "type": "osteria",
+      "comune": "Aosta",
+      "province": "AO",
+      "address": "Via Porta Pretoria 13",
+      "coords": [
+        7.3204,
+        45.73731
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "fonduta-valdostana",
+          "note": "Valley cooking in the middle of the old town."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/fonduta-valdostana-aosta/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "le-bar-a-vin-aosta",
+      "name": "Le Bar à Vin",
+      "type": "trattoria",
+      "comune": "Aosta",
+      "province": "AO",
+      "coords": [
+        7.3204,
+        45.73731
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "fonduta-valdostana",
+          "note": "The fondue comes in a small cocotte."
+        },
+        {
+          "dish": "carbonade-valdostana"
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/fonduta-valdostana-aosta/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "trattoria-praetoria-aosta",
+      "name": "Trattoria Praetoria",
+      "type": "trattoria",
+      "comune": "Aosta",
+      "province": "AO",
+      "coords": [
+        7.3204,
+        45.73731
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "carbonade-valdostana",
+          "note": "Served with polenta."
+        },
+        {
+          "dish": "fonduta-valdostana"
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/fonduta-valdostana-aosta/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    }
+  ]
+}

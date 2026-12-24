@@ -1,0 +1,194 @@
+{
+  "region": "13",
+  "places": [
+    {
+      "id": "antica-trattoria-dei-gemelli-l-aquila",
+      "name": "Antica Trattoria dei Gemelli",
+      "type": "trattoria",
+      "comune": "L'Aquila",
+      "province": "AQ",
+      "address": "Via Rosso Guelfaglione 27",
+      "coords": [
+        13.39894,
+        42.34781
+      ],
+      "dishes": [
+        {
+          "dish": "spaghetti-alla-chitarra",
+          "note": "In the historic centre."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/pasta-chitarra-laquila/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "la-fenice-alle-99-cannelle-l-aquila",
+      "name": "La Fenice alle 99 Cannelle",
+      "type": "osteria",
+      "comune": "L'Aquila",
+      "province": "AQ",
+      "address": "Via Borgo Rivera 25",
+      "coords": [
+        13.3899,
+        42.3499
+      ],
+      "dishes": [
+        {
+          "dish": "spaghetti-alla-chitarra",
+          "note": "With little meatballs, near the medieval fountain of 99 spouts."
+        },
+        {
+          "dish": "arrosticini"
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/pasta-chitarra-laquila/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "alla-brace-pescara",
+      "name": "Alla Brace",
+      "type": "ristorante",
+      "comune": "Pescara",
+      "province": "PE",
+      "address": "Via Caboto 44",
+      "coords": [
+        14.21753,
+        42.46196
+      ],
+      "dishes": [
+        {
+          "dish": "arrosticini",
+          "note": "Classic, or made with liver."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/rubriche/miniguide/dove-mangiare-arrosticini-pescara/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "alla-chitarra-antica-pescara",
+      "name": "Alla Chitarra Antica",
+      "type": "ristorante",
+      "comune": "Pescara",
+      "province": "PE",
+      "address": "Via Sulmona 2",
+      "coords": [
+        14.20913,
+        42.4713
+      ],
+      "dishes": [
+        {
+          "dish": "spaghetti-alla-chitarra",
+          "note": "A fresh-pasta shop with a hot counter, open since 1965."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/dove-mangiare-a-pescara-i-migliori-ristoranti/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "clemente-sulmona",
+      "name": "Clemente",
+      "type": "ristorante",
+      "comune": "Sulmona",
+      "province": "AQ",
+      "address": "Piazza Santa Monica",
+      "coords": [
+        13.92355,
+        42.05061
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "spaghetti-alla-chitarra",
+          "note": "Homemade, with ingredients from Abruzzo only."
+        },
+        {
+          "dish": "zafferano-dell-aquila"
+        }
+      ],
+      "recommendedBy": [
+        "Michelin Guide"
+      ],
+      "sources": [
+        "https://guide.michelin.com/hr/en/abruzzo/sulmona/restaurant/clemente"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "confetti-pelino-sulmona",
+      "name": "Confetti Pelino",
+      "type": "pasticceria",
+      "comune": "Sulmona",
+      "province": "AQ",
+      "address": "Via Stazione Introdacqua 55",
+      "coords": [
+        13.92225,
+        42.03841
+      ],
+      "dishes": [
+        {
+          "dish": "confetti-di-sulmona",
+          "note": "The factory has a museum of old sugared-almond machines. Call before you go."
+        }
+      ],
+      "recommendedBy": [
+        "Ministero della Cultura"
+      ],
+      "sources": [
+        "https://cultura.gov.it/luogo/museo-dell-arte-e-della-tecnologia-confettiera"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "tosto-atri",
+      "name": "Tosto",
+      "type": "ristorante",
+      "comune": "Atri",
+      "province": "TE",
+      "address": "Via Angelo Probi 8/10",
+      "coords": [
+        13.97688,
+        42.58047
+      ],
+      "dishes": [
+        {
+          "dish": "scrippelle-mbusse",
+          "note": "Very thin, in a clear broth."
+        }
+      ],
+      "recommendedBy": [
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.scattidigusto.it/abruzzo-ristoranti-tosto-don-aurelio"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    }
+  ]
+}

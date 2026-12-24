@@ -1,0 +1,112 @@
+{
+  "region": "14",
+  "places": [
+    {
+      "id": "la-grotta-di-zi-concetta-campobasso",
+      "name": "La Grotta di Zì Concetta",
+      "type": "trattoria",
+      "comune": "Campobasso",
+      "province": "CB",
+      "address": "Via Larino 7",
+      "coords": [
+        14.65755,
+        41.56202
+      ],
+      "dishes": [
+        {
+          "dish": "caciocavallo-agnone",
+          "note": "The caciocavallo is served grilled. The menu is typed on a single page, so book."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/ristoranti/grotta-zi-concetta-campobasso-migliore-trattoria-molise-tre-gamberi"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "z-bass-termoli",
+      "name": "Z' Bass",
+      "type": "trattoria",
+      "comune": "Termoli",
+      "province": "CB",
+      "address": "Via Oberdan 8",
+      "coords": [
+        14.99604,
+        42.00319
+      ],
+      "dishes": [
+        {
+          "dish": "brodetto-alla-termolese",
+          "note": "A seafood trattoria. Book well ahead."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso",
+        "Italia.it"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/rubriche/classifiche/mangiare-alle-tremiti-e-a-termoli-i-ristoranti-le-trattorie/",
+        "https://www.italia.it/en/molise/termoli/where-to-eat/zbass-trattoria-di-mare"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "l-opera-trattoria-termoli",
+      "name": "L'Opera Trattoria",
+      "type": "trattoria",
+      "comune": "Termoli",
+      "province": "CB",
+      "address": "Via Adriatica 32",
+      "coords": [
+        14.99469,
+        42.00235
+      ],
+      "dishes": [
+        {
+          "dish": "brodetto-alla-termolese",
+          "note": "Made to order, so call first."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/rubriche/classifiche/mangiare-alle-tremiti-e-a-termoli-i-ristoranti-le-trattorie/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "caseificio-di-nucci-agnone",
+      "name": "Caseificio Di Nucci",
+      "type": "caseificio",
+      "comune": "Agnone",
+      "province": "IS",
+      "coords": [
+        14.37424,
+        41.80317
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "caciocavallo-agnone",
+          "note": "A family of cheesemakers with a small museum of tools from the shepherds’ migrations."
+        }
+      ],
+      "recommendedBy": [
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.scattidigusto.it/17-indirizzi-migliori-molise",
+        "https://www.museionline.info/musei/museo-di-arte-casearia-e-della-transumanza"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    }
+  ]
+}

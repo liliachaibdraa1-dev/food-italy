@@ -7,7 +7,7 @@ import { regionFlag } from '../../../../region-flag';
 import './flat.css';
 import type { TagInfo } from '../../engine';
 import { dishes, dishesByRegion, type DishEntry } from '../../../../data';
-import { dishRowsHtml, refreshMarks as refreshPanelMarks, renderPanel } from '../../../../panel';
+import { dishRowsHtml, eatPlacesHtml, refreshMarks as refreshPanelMarks, renderPanel } from '../../../../panel';
 import { cardDish as urlDish } from '../../../../card-dish';
 import { DISH_CARD } from '../../../../demo-flags';
 import { markOf, onProgressChange, toggleMark, type Mark } from '../../../../progress';
@@ -20,6 +20,7 @@ import { sceneVignette } from './art';
 import { aboutHtml } from '../../../../dish-about';
 import { coverScene } from './cover-scenes';
 import { paintScene } from '../../../../miniature';
+import { placesFor } from '../../../../places';
 import { dress, inCity } from '../../../../city-style';
 import type { FlatRegion } from './region';
 import { unfilter } from './unfilter';
@@ -360,6 +361,7 @@ export function createFlatCard(R: FlatRegion, TAGS: (TagInfo | null)[], host: Ca
         ${tabs.length ? `<div class="fm-card-facts" role="group" aria-label="Notes on the scene">${tabs.join('')}</div>` : ''}</div>
       <div class="fm-card-text"><p class="fm-card-k">${regionFlag(R.code)}${esc(kicker)}</p><h2 id="fm-ct-${u}" class="fm-cut" aria-label="${esc(name)}">${cutTitle(name)}</h2>
         ${ds.map((d) => `<div class="fm-card-dish" data-dish="${esc(d.id)}">${dishRowsHtml([d])}${markRow(d)}${aboutHtml(d)}</div>`).join('')}
+        ${((l) => l && `<section class="tri"><h5>Where to taste</h5>${l}</section>`)(eatPlacesHtml([...new Set(ds.flatMap((d) => placesFor(d.id).map((x) => x.place)))], 2))}
         <p>${esc(t.text)}</p>
         <p class="share-row">${shareHtml(`place/${R.city}/${t.id}/`, name)}</p>
         ${t.src?.length ? `<p class="fm-card-src">Sources: ${t.src.map(([l, href]) => `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(l)}</a>`).join(', ')}</p>` : ''}

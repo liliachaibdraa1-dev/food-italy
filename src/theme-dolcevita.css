@@ -377,3 +377,25 @@
 /* podpis regionu (city-style.ts): kolor tytułów i pasek ornamentu pod nazwą */
 :root[data-style='dolcevita'] .city-dress :is(.fm-card-text h2, h2.fm-cut, .cp-side-name h2) { color: var(--accent); }
 :root[data-style='dolcevita'] .city-dress :is(.fm-card-text h2, h2.fm-cut, .cp-side-name)::after { content: ''; display: block; flex-basis: 100%; width: 144px; height: 12px; margin-top: 8px; background: var(--frieze) 0 0 / 24px 12px repeat-x; }
+
+/* trzy części miasta (panel.ts): surowce, dania, gdzie spróbować */
+.tri { margin: 10px 0 0; }
+.tri h5, .tri-h { margin: 0 0 4px; font: 600 12px/1.4 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.pg .tri { padding-left: 14px; border-left: 1px solid var(--gold, #b4893c); }
+.pg .tri .dish-list { padding-left: 8px; }
+.pg .tri .mark-dot { left: 0; }
+.taste .eat-name { font-size: 17px; }
+.taste-for { margin: 4px 0 0; font: 500 14px/1.4 var(--font-ui); color: var(--accent); }
+.taste-more summary, .town summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; gap: 8px; font: 600 14px var(--font-ui); }
+.town { border-top: 1px solid var(--hair, #d9c9a8); }
+.town summary { justify-content: space-between; }
+.town summary b { font: 400 21px var(--font-display); }
+.town summary small { font: 400 13px var(--font-ui); color: var(--ink-muted); text-align: right; }
+.town[open] { padding-bottom: 14px; }
+.taste-town { margin: 14px 0 6px; font: 400 20px var(--font-display); }
+.cb-taste { margin-top: 20px; }
+/* wąska karta: etykiety DOP/PAT pod nazwą, nie obok, żeby długa nazwa miała całą szerokość */
+.cps-card .town .dish-row { flex-wrap: wrap; }
+.cps-card .town .dish-row .dish-text { flex: 1 1 calc(100% - 72px); }
+.cps-card .town .dish-row .dish-text ~ * { margin-left: 0; }
+.town summary small { flex: 0 1 60%; }

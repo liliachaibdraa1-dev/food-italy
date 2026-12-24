@@ -1,0 +1,197 @@
+{
+  "region": "03",
+  "places": [
+    {
+      "id": "al-matarel-milano",
+      "name": "Al Matarel",
+      "type": "trattoria",
+      "comune": "Milano",
+      "province": "MI",
+      "address": "Via Laura Solera Mantegazza 4",
+      "coords": [
+        9.18266,
+        45.47547
+      ],
+      "dishes": [
+        {
+          "dish": "ossobuco",
+          "note": "The dish to order here, together with yellow risotto."
+        },
+        {
+          "dish": "risotto-alla-milanese"
+        }
+      ],
+      "recommendedBy": [
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.scattidigusto.it/dove-mangiare-il-risotto-alla-milanese-a-milano"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "antica-trattoria-della-pesa-milano",
+      "name": "Antica Trattoria della Pesa",
+      "type": "trattoria",
+      "comune": "Milano",
+      "province": "MI",
+      "address": "Viale Pasubio 10",
+      "coords": [
+        9.18408,
+        45.48179
+      ],
+      "dishes": [
+        {
+          "dish": "risotto-alla-milanese",
+          "note": "A trattoria since 1880."
+        },
+        {
+          "dish": "ossobuco"
+        }
+      ],
+      "recommendedBy": [
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.scattidigusto.it/dove-mangiare-il-risotto-alla-milanese-a-milano"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "trattoria-masuelli-san-marco-milano",
+      "name": "Trattoria Masuelli San Marco",
+      "type": "trattoria",
+      "comune": "Milano",
+      "province": "MI",
+      "address": "Viale Umbria 80",
+      "coords": [
+        9.21719,
+        45.4564
+      ],
+      "dishes": [
+        {
+          "dish": "risotto-alla-milanese",
+          "note": "On the menu since 1921."
+        }
+      ],
+      "recommendedBy": [
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.scattidigusto.it/dove-mangiare-il-risotto-alla-milanese-a-milano"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "trattoria-del-nuovo-macello-milano",
+      "name": "Trattoria del Nuovo Macello",
+      "type": "trattoria",
+      "comune": "Milano",
+      "province": "MI",
+      "address": "Via Cesare Lombroso 20",
+      "coords": [
+        9.22596,
+        45.45608
+      ],
+      "dishes": [
+        {
+          "dish": "cotoletta-alla-milanese",
+          "note": "In the same family since 1959."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso",
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/dove-mangiare-cotoletta-milano-migliori-ristoranti-gambero-rosso/",
+        "https://www.scattidigusto.it/milano-10-piatti-della-tradizione-e-i-migliori-ristoranti-in-cui-provarli"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "al-garghet-milano",
+      "name": "Al Garghet",
+      "type": "trattoria",
+      "comune": "Milano",
+      "province": "MI",
+      "address": "Via Selvanesco",
+      "coords": [
+        9.2034,
+        45.42007
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "cassoeula",
+          "note": "An old farmhouse on the southern edge of the city."
+        }
+      ],
+      "recommendedBy": [
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.scattidigusto.it/milano-10-piatti-della-tradizione-e-i-migliori-ristoranti-in-cui-provarli"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "lo-scalco-grasso-mantova",
+      "name": "Lo Scalco Grasso",
+      "type": "ristorante",
+      "comune": "Mantova",
+      "province": "MN",
+      "address": "Via Trieste 55",
+      "coords": [
+        10.79648,
+        45.15386
+      ],
+      "dishes": [
+        {
+          "dish": "tortelli-di-zucca",
+          "note": "With melted butter, or with a sausage and tomato sauce."
+        }
+      ],
+      "recommendedBy": [
+        "Michelin Guide"
+      ],
+      "sources": [
+        "https://guide.michelin.com/gb/en/lombardia/mantova/restaurant/lo-scalco-grasso"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "antica-trattoria-la-colombina-bergamo",
+      "name": "Antica Trattoria La Colombina",
+      "type": "trattoria",
+      "comune": "Bergamo",
+      "province": "BG",
+      "address": "Via Borgo Canale 12",
+      "coords": [
+        9.65629,
+        45.70622
+      ],
+      "dishes": [
+        {
+          "dish": "casoncelli",
+          "note": "In the upper town, with a view of the hills."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/dove-mangiare-casoncelli-bergamo-ristoranti/",
+        "https://visitbergamo.net/en/object-details/448-la-colombina"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    }
+  ]
+}

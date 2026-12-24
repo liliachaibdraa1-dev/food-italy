@@ -1,0 +1,167 @@
+{
+  "region": "06",
+  "places": [
+    {
+      "id": "buffet-da-pepi-trieste",
+      "name": "Buffet da Pepi",
+      "type": "osteria",
+      "comune": "Trieste",
+      "province": "TS",
+      "address": "Via della Cassa di Risparmio 3",
+      "coords": [
+        13.77041,
+        45.65087
+      ],
+      "dishes": [
+        {
+          "dish": "jota",
+          "note": "A Trieste buffet open since 1897, also famous for boiled pork."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/articoli-food/miniguida-di-trieste-cucina-cosmopolita-ed-eleganti-caffe-tra-jota-prosciutto-in-crosta-e-sacher-torte/",
+        "https://www.gamberorosso.it/attualita/migliori-buffet-trieste-rebechin/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "buffet-da-siora-rosa-trieste",
+      "name": "Buffet da Siora Rosa",
+      "type": "osteria",
+      "comune": "Trieste",
+      "province": "TS",
+      "address": "Piazza Hortis",
+      "coords": [
+        13.76463,
+        45.64687
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "jota",
+          "note": "Served next to the boiled meats."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/articoli-food/miniguida-di-trieste-cucina-cosmopolita-ed-eleganti-caffe-tra-jota-prosciutto-in-crosta-e-sacher-torte/",
+        "https://www.gamberorosso.it/attualita/migliori-buffet-trieste-rebechin/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "la-bomboniera-trieste",
+      "name": "La Bomboniera",
+      "type": "pasticceria",
+      "comune": "Trieste",
+      "province": "TS",
+      "coords": [
+        13.77728,
+        45.64965
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "presnitz",
+          "note": "A 19th-century pastry shop that still bakes in a wood oven."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/attualita/bomboniera-trieste-pasticceria/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "eppinger-caffe-trieste",
+      "name": "Eppinger Caffè",
+      "type": "pasticceria",
+      "comune": "Trieste",
+      "province": "TS",
+      "address": "Via Dante Alighieri 2",
+      "coords": [
+        13.76864,
+        45.60395
+      ],
+      "dishes": [
+        {
+          "dish": "presnitz"
+        },
+        {
+          "dish": "putizza",
+          "note": "Both Trieste holiday cakes, in one shop."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/articoli-food/miniguida-di-trieste-cucina-cosmopolita-ed-eleganti-caffe-tra-jota-prosciutto-in-crosta-e-sacher-torte/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "hostaria-alla-tavernetta-udine",
+      "name": "Hostaria alla Tavernetta",
+      "type": "ristorante",
+      "comune": "Udine",
+      "province": "UD",
+      "address": "Via Artico di Prampero 2",
+      "coords": [
+        13.23708,
+        46.06167
+      ],
+      "dishes": [
+        {
+          "dish": "frico",
+          "note": "Made with Montasio and potatoes."
+        }
+      ],
+      "recommendedBy": [
+        "Michelin Guide"
+      ],
+      "sources": [
+        "https://guide.michelin.com/us/en/friuli-venezia-giulia/udine/restaurant/hostaria-alla-tavernetta"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "la-casa-del-prosciutto-alberti-1906-san-daniele-del-friuli",
+      "name": "La Casa del Prosciutto – Alberti 1906",
+      "type": "salumeria",
+      "comune": "San Daniele del Friuli",
+      "province": "UD",
+      "address": "Via Teobaldo Ciconi 24",
+      "coords": [
+        13.00958,
+        46.15731
+      ],
+      "dishes": [
+        {
+          "dish": "prosciutto-san-daniele",
+          "note": "A ham house in the town where San Daniele is cured."
+        }
+      ],
+      "recommendedBy": [
+        "Italia.it"
+      ],
+      "sources": [
+        "https://www.italia.it/en/friuli-venezia-giulia/san-daniele-del-friuli/where-to-eat/la-casa-del-prosciutto-alberti-1906"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    }
+  ]
+}

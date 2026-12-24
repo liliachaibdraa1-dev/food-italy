@@ -1,0 +1,143 @@
+{
+  "region": "18",
+  "places": [
+    {
+      "id": "trattoria-talarico-catanzaro",
+      "name": "Trattoria Talarico",
+      "type": "trattoria",
+      "comune": "Catanzaro",
+      "province": "CZ",
+      "address": "Via Alessandro Turco 16",
+      "coords": [
+        16.58552,
+        38.9111
+      ],
+      "dishes": [
+        {
+          "dish": "morzello",
+          "note": "Served from ten in the morning since 1972."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso",
+        "Slow Food"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/luoghi/locali/trattoria/trattoria-talarico/",
+        "https://scattidigusto.it/2023/10/19/osterie-ditalia-2024-chiocciole-slow-food"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "morzelleria-catanzaro",
+      "name": "Morzelleria",
+      "type": "trattoria",
+      "comune": "Catanzaro",
+      "province": "CZ",
+      "address": "Via Greco 134",
+      "coords": [
+        16.59605,
+        38.90764
+      ],
+      "dishes": [
+        {
+          "dish": "morzello",
+          "note": "In the round pitta bread, or on a plate."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/luoghi/locali/trattoria/morzelleria/",
+        "https://www.gamberorosso.it/notizie/rubriche/miniguide/cose-e-dove-mangiare-il-morzello-mitica-ricetta-simbolo-di-catanzaro/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open",
+      "coordsApprox": true
+    },
+    {
+      "id": "bar-gelateria-ercole-pizzo",
+      "name": "Bar Gelateria Ercole",
+      "type": "gelateria",
+      "comune": "Pizzo",
+      "province": "VV",
+      "address": "Piazza della Repubblica 18",
+      "coords": [
+        16.16095,
+        38.73542
+      ],
+      "dishes": [
+        {
+          "dish": "tartufo-di-pizzo",
+          "note": "Three generations of ice-cream makers on the main square."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/scheda-bar/ercole"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "gelateria-belvedere-pizzo",
+      "name": "Gelateria Belvedere",
+      "type": "gelateria",
+      "comune": "Pizzo",
+      "province": "VV",
+      "address": "Piazza della Repubblica 43",
+      "coords": [
+        16.16139,
+        38.73572
+      ],
+      "dishes": [
+        {
+          "dish": "tartufo-di-pizzo",
+          "note": "Said to be the oldest ice-cream shop in town, from 1901."
+        }
+      ],
+      "recommendedBy": [
+        "ArrivalGuides"
+      ],
+      "sources": [
+        "https://www.arrivalguides.com/en/Travelguide/LAMEZIATERME/cafes/gelateria-belvedere-11136"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "porta-vaticana-tropea",
+      "name": "Porta Vaticana",
+      "type": "ristorante",
+      "comune": "Tropea",
+      "province": "VV",
+      "address": "Via Margherita di Savoia",
+      "coords": [
+        15.89485,
+        38.67527
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "fileja",
+          "note": "Alla tropeana: homemade, with tomato and ’nduja."
+        },
+        {
+          "dish": "nduja"
+        }
+      ],
+      "recommendedBy": [
+        "ArrivalGuides"
+      ],
+      "sources": [
+        "https://www.arrivalguides.com/en/Travelguide/Lameziaterme/dining/porta-vaticana-11131"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    }
+  ]
+}

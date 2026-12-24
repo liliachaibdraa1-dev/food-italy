@@ -1,0 +1,126 @@
+{
+  "region": "17",
+  "places": [
+    {
+      "id": "trattoria-del-caveoso-matera",
+      "name": "Trattoria del Caveoso",
+      "type": "trattoria",
+      "comune": "Matera",
+      "province": "MT",
+      "address": "Via Bruno Buozzi 21",
+      "coords": [
+        16.61103,
+        40.66226
+      ],
+      "dishes": [
+        {
+          "dish": "crapiata",
+          "note": "The old soup of beans and grains of the Sassi."
+        },
+        {
+          "dish": "strascinati",
+          "note": "With crisp dried peppers."
+        },
+        {
+          "dish": "peperoni-cruschi"
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso",
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/rubriche/classifiche/migliori-ristoranti-di-matera-dove-assaggiare-i-piatti-della-tradizione/",
+        "https://www.scattidigusto.it/matera-21-migliori-indirizzi-ristoranti-cibo-basilicata"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "trattoria-lucana-matera",
+      "name": "Trattoria Lucana",
+      "type": "trattoria",
+      "comune": "Matera",
+      "province": "MT",
+      "address": "Via Lucana 48",
+      "coords": [
+        16.60453,
+        40.66753
+      ],
+      "dishes": [
+        {
+          "dish": "crapiata",
+          "note": "A plain, long-running trattoria."
+        },
+        {
+          "dish": "peperoni-cruschi",
+          "note": "On the orecchiette with turnip tops."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/rubriche/classifiche/migliori-ristoranti-di-matera-dove-assaggiare-i-piatti-della-tradizione/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "panificio-perrone-il-forno-di-gennaro-matera",
+      "name": "Panificio Perrone – Il Forno di Gennaro",
+      "type": "forno",
+      "comune": "Matera",
+      "province": "MT",
+      "address": "Via Nazionale 52",
+      "coords": [
+        16.60053,
+        40.67339
+      ],
+      "dishes": [
+        {
+          "dish": "pane-di-matera",
+          "note": "Also focaccia with greens and dried peppers."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso",
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/attualita/guida-gastronomica-di-matera-cosa-e-dove-mangiare-nella-citta-dei-sassi/",
+        "https://www.scattidigusto.it/matera-21-migliori-indirizzi-ristoranti-cibo-basilicata"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "pane-e-pace-matera",
+      "name": "Pane e Pace",
+      "type": "forno",
+      "comune": "Matera",
+      "province": "MT",
+      "coords": [
+        16.60633,
+        40.66703
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "pane-di-matera",
+          "note": "One of the city’s reference bakeries."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso",
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/attualita/guida-gastronomica-di-matera-cosa-e-dove-mangiare-nella-citta-dei-sassi/",
+        "https://www.scattidigusto.it/matera-21-migliori-indirizzi-ristoranti-cibo-basilicata"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "region": "11",
+  "places": [
+    {
+      "id": "trattoria-13-cannelle-ancona",
+      "name": "Trattoria 13 Cannelle",
+      "type": "trattoria",
+      "comune": "Ancona",
+      "province": "AN",
+      "coords": [
+        13.5171,
+        43.61701
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "stoccafisso-anconetana",
+          "note": "Also in a sauce for spaghetti."
+        },
+        {
+          "dish": "mosciolo-di-portonovo"
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/stoccafisso-anconetana-ancona/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "trattoria-carotti-ancona",
+      "name": "Trattoria Carotti",
+      "type": "trattoria",
+      "comune": "Ancona",
+      "province": "AN",
+      "coords": [
+        13.5171,
+        43.61701
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "stoccafisso-anconetana",
+          "note": "The strongest dish on the menu, close to the centre."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/stoccafisso-anconetana-ancona/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "la-moretta-ancona",
+      "name": "La Moretta",
+      "type": "trattoria",
+      "comune": "Ancona",
+      "province": "AN",
+      "coords": [
+        13.5171,
+        43.61701
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "stoccafisso-anconetana",
+          "note": "On one of the central squares."
+        },
+        {
+          "dish": "brodetto",
+          "note": "About a dozen kinds of fish, with vinegar and herbs."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/stoccafisso-anconetana-ancona/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "da-giacchetti-ancona",
+      "name": "Da Giacchetti",
+      "type": "ristorante",
+      "comune": "Ancona",
+      "province": "AN",
+      "address": "Portonovo",
+      "coords": [
+        13.5931,
+        43.56191
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "mosciolo-di-portonovo",
+          "note": "On the bay, with wild mussels sautéed or with pasta."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/notizie-ristoranti/dove-mangiare-sulla-riviera-del-conero-i-posti-migliori/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "il-laghetto-ancona",
+      "name": "Il Laghetto",
+      "type": "ristorante",
+      "comune": "Ancona",
+      "province": "AN",
+      "address": "Portonovo",
+      "coords": [
+        13.5931,
+        43.56191
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "mosciolo-di-portonovo",
+          "note": "Recommended by the chef Moreno Cedroni, who cooks on the same bay."
+        }
+      ],
+      "recommendedBy": [
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.scattidigusto.it/moreno-cedroni-consiglia-5-ristoranti-ottimi-tra-il-mare-e-le-colline-di-ancona"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "migliori-ascoli-piceno",
+      "name": "Migliori",
+      "type": "friggitoria",
+      "comune": "Ascoli Piceno",
+      "province": "AP",
+      "address": "Piazza Arringo",
+      "coords": [
+        13.57761,
+        42.85361
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "olive-ascolane",
+          "note": "The city’s best-known shop for stuffed fried olives."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/classifiche/dove-mangiare-le-migliori-olive-allascolana-delle-marche"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "caffe-meletti-ascoli-piceno",
+      "name": "Caffè Meletti",
+      "type": "bar",
+      "comune": "Ascoli Piceno",
+      "province": "AP",
+      "address": "Piazza del Popolo 56",
+      "coords": [
+        13.5755,
+        42.85466
+      ],
+      "dishes": [
+        {
+          "dish": "olive-ascolane",
+          "note": "A historic café. The olives come with the aperitivo."
+        }
+      ],
+      "recommendedBy": [
+        "Michelin Guide",
+        "Italia.it"
+      ],
+      "sources": [
+        "https://guide.michelin.com/ie/en/marche/ascoli-piceno/restaurant/caffe-meletti",
+        "https://www.italia.it/en/marche/ascoli-piceno/caffe-meletti"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    }
+  ]
+}

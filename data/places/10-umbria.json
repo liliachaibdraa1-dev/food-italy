@@ -1,0 +1,139 @@
+{
+  "region": "10",
+  "places": [
+    {
+      "id": "osteria-a-priori-perugia",
+      "name": "Osteria a Priori",
+      "type": "osteria",
+      "comune": "Perugia",
+      "province": "PG",
+      "address": "Via dei Priori 39",
+      "coords": [
+        12.38741,
+        43.11185
+      ],
+      "dishes": [
+        {
+          "dish": "strangozzi-al-tartufo",
+          "note": "An all-Umbrian menu from small producers."
+        },
+        {
+          "dish": "fagiolina-del-trasimeno"
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/dove-mangiare-a-perugia-i-migliori-ristoranti-street-food-e-pizzerie/",
+        "https://doeatbetterexperience.com/it/blog/torta-al-testo-strangozzi-perugia/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "cukuc-perugia",
+      "name": "Cukuc",
+      "type": "street stall",
+      "comune": "Perugia",
+      "province": "PG",
+      "coords": [
+        12.403,
+        43.10703
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "torta-al-testo",
+          "note": "Filled with greens and sausage, or with ham."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/dove-mangiare-a-perugia-i-migliori-ristoranti-street-food-e-pizzerie/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "granaro-del-monte-norcia",
+      "name": "Granaro del Monte",
+      "type": "ristorante",
+      "comune": "Norcia",
+      "province": "PG",
+      "address": "Via Vittorio Alfieri 12",
+      "coords": [
+        13.09245,
+        42.79292
+      ],
+      "dishes": [
+        {
+          "dish": "tartufo-nero-di-norcia",
+          "note": "On the main street, back in its old home. Black truffle is in season from December to mid-March."
+        }
+      ],
+      "recommendedBy": [
+        "Michelin Guide"
+      ],
+      "sources": [
+        "https://guide.michelin.com/pt/pt_PT/umbria/norcia/restaurant/granaro-del-monte"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "lu-soccio-norcia",
+      "name": "Lu Soccio",
+      "type": "trattoria",
+      "comune": "Norcia",
+      "province": "PG",
+      "coords": [
+        13.09293,
+        42.79241
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "lenticchie-castelluccio",
+          "note": "The owner cooks the local recipes, above all the lentils."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://gamberorosso.it/notizie/notizie-ristoranti/dove-mangiare-norcia-ristoranti"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "norcineria-laudani-norcia",
+      "name": "Norcineria Laudani",
+      "type": "salumeria",
+      "comune": "Norcia",
+      "province": "PG",
+      "coords": [
+        13.09293,
+        42.79241
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "prosciutto-di-norcia",
+          "note": "A shop with a few tables for cured meats, lentils and truffle."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://gamberorosso.it/notizie/notizie-ristoranti/dove-mangiare-norcia-ristoranti"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,229 @@
+{
+  "region": "16",
+  "places": [
+    {
+      "id": "panificio-fiore-bari",
+      "name": "Panificio Fiore",
+      "type": "forno",
+      "comune": "Bari",
+      "province": "BA",
+      "address": "Strada Palazzo di Città 38",
+      "coords": [
+        16.87095,
+        41.1297
+      ],
+      "dishes": [
+        {
+          "dish": "focaccia-barese",
+          "note": "A wood oven inside a small old church, in Bari Vecchia."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso",
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/rubriche/miniguide/migliori-focacce-bari/",
+        "https://www.scattidigusto.it/2021/03/09/focaccia-barese-i-12-migliori-panifici-di-bari-per-mangiare-il-piatto-cult/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "panificio-santa-rita-bari",
+      "name": "Panificio Santa Rita",
+      "type": "forno",
+      "comune": "Bari",
+      "province": "BA",
+      "address": "Strada Dottula 8",
+      "coords": [
+        16.86851,
+        41.12765
+      ],
+      "dishes": [
+        {
+          "dish": "focaccia-barese",
+          "note": "Expect a queue in mid-morning and around five."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso",
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/rubriche/miniguide/migliori-focacce-bari/",
+        "https://www.scattidigusto.it/2021/03/09/focaccia-barese-i-12-migliori-panifici-di-bari-per-mangiare-il-piatto-cult/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "el-focacciaro-bari",
+      "name": "El Focacciaro",
+      "type": "forno",
+      "comune": "Bari",
+      "province": "BA",
+      "address": "Via Cognetti 43",
+      "coords": [
+        16.87551,
+        41.12327
+      ],
+      "dishes": [
+        {
+          "dish": "focaccia-barese",
+          "note": "Close to the seafront."
+        },
+        {
+          "dish": "panzerotti"
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso",
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/rubriche/miniguide/migliori-focacce-bari/",
+        "https://www.scattidigusto.it/2021/03/09/focaccia-barese-i-12-migliori-panifici-di-bari-per-mangiare-il-piatto-cult/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "ghiotto-panzerotto-bari",
+      "name": "Ghiotto Panzerotto",
+      "type": "friggitoria",
+      "comune": "Bari",
+      "province": "BA",
+      "address": "Via Papa Pio XII 43",
+      "coords": [
+        16.86203,
+        41.12578
+      ],
+      "dishes": [
+        {
+          "dish": "panzerotti",
+          "note": "Twenty-seven kinds. Start with the classic one."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/rubriche/classifiche/dove-mangiare-migliori-panzerotti-bari/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open",
+      "coordsApprox": true
+    },
+    {
+      "id": "la-cantina-dello-zio-bari",
+      "name": "La Cantina dello Zio",
+      "type": "trattoria",
+      "comune": "Bari",
+      "province": "BA",
+      "coords": [
+        16.86203,
+        41.12578
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "riso-patate-e-cozze",
+          "note": "The dish to order, in Bari Vecchia."
+        },
+        {
+          "dish": "orecchiette-cime-di-rapa",
+          "note": "Orecchiette are the other choice. The sauce can change."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/notizie-ristoranti/dove-mangiare-bari-vecchia-migliori-ristoranti/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "antico-forno-santa-chiara-altamura",
+      "name": "Antico Forno Santa Chiara",
+      "type": "forno",
+      "comune": "Altamura",
+      "province": "BA",
+      "address": "Via Luca Martucci 10",
+      "coords": [
+        16.55421,
+        40.82697
+      ],
+      "dishes": [
+        {
+          "dish": "pane-di-altamura",
+          "note": "An old bakery inside the historic centre."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/migliori-panifici-altamura/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "caffe-alvino-lecce",
+      "name": "Caffè Alvino",
+      "type": "pasticceria",
+      "comune": "Lecce",
+      "province": "LE",
+      "address": "Piazza Sant'Oronzo 30",
+      "coords": [
+        18.17309,
+        40.35283
+      ],
+      "dishes": [
+        {
+          "dish": "pasticciotto",
+          "note": "On the main square."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/classifiche/dove-trovare-i-migliori-pasticciotti-del-salento/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "pasticceria-ascalone-galatina",
+      "name": "Pasticceria Ascalone",
+      "type": "pasticceria",
+      "comune": "Galatina",
+      "province": "LE",
+      "address": "Via Vittorio Emanuele II 17",
+      "coords": [
+        18.17036,
+        40.17397
+      ],
+      "dishes": [
+        {
+          "dish": "pasticciotto",
+          "note": "A historic shop in Galatina, about 25 km from Lecce."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso",
+        "Rolling Stone Italia"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/classifiche/dove-trovare-i-migliori-pasticciotti-del-salento/",
+        "https://www.rollingstone.it/food/prodotti/dulcis-in-fundo-la-guida-completa-alla-pasticceria-del-salento/777518/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    }
+  ]
+}

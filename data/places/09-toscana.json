@@ -1,0 +1,243 @@
+{
+  "region": "09",
+  "places": [
+    {
+      "id": "da-burde-firenze",
+      "name": "Da Burde",
+      "type": "trattoria",
+      "comune": "Firenze",
+      "province": "FI",
+      "address": "Via Pistoiese 154",
+      "coords": [
+        11.18613,
+        43.79409
+      ],
+      "dishes": [
+        {
+          "dish": "bistecca-fiorentina",
+          "note": "Grilled over wood embers, outside the centre. It began as a grocery shop."
+        }
+      ],
+      "recommendedBy": [
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.scattidigusto.it/bistecca-alla-fiorentina-migliori-firenze"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "trattoria-sostanza-firenze",
+      "name": "Trattoria Sostanza",
+      "type": "trattoria",
+      "comune": "Firenze",
+      "province": "FI",
+      "address": "Via del Porcellana 25/R",
+      "coords": [
+        11.24705,
+        43.77259
+      ],
+      "dishes": [
+        {
+          "dish": "bistecca-fiorentina",
+          "note": "Cooked on the embers."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/rubriche/miniguide/migliori-trattorie-firenze/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "la-casalinga-firenze",
+      "name": "La Casalinga",
+      "type": "trattoria",
+      "comune": "Firenze",
+      "province": "FI",
+      "address": "Via dei Michelozzi 9/R",
+      "coords": [
+        11.24847,
+        43.76665
+      ],
+      "dishes": [
+        {
+          "dish": "ribollita",
+          "note": "Open since 1963, near Santo Spirito."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/dove-mangiare-la-ribollita-a-firenze/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "trattoria-baldini-firenze",
+      "name": "Trattoria Baldini",
+      "type": "trattoria",
+      "comune": "Firenze",
+      "province": "FI",
+      "address": "Via Il Prato 96/R",
+      "coords": [
+        11.24032,
+        43.7775
+      ],
+      "dishes": [
+        {
+          "dish": "ribollita",
+          "note": "One of eight addresses picked for this soup."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/dove-mangiare-la-ribollita-a-firenze/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "osteria-tripperia-il-magazzino-firenze",
+      "name": "Osteria Tripperia Il Magazzino",
+      "type": "osteria",
+      "comune": "Firenze",
+      "province": "FI",
+      "address": "Piazza della Passera 2",
+      "coords": [
+        11.25039,
+        43.7673
+      ],
+      "dishes": [
+        {
+          "dish": "lampredotto",
+          "note": "A sit-down place for tripe and lampredotto."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/rubriche/miniguide/migliori-trattorie-firenze/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "l-ortone-firenze",
+      "name": "L'Ortone",
+      "type": "trattoria",
+      "comune": "Firenze",
+      "province": "FI",
+      "address": "Piazza Lorenzo Ghiberti 87/R",
+      "coords": [
+        11.26747,
+        43.77056
+      ],
+      "dishes": [
+        {
+          "dish": "lampredotto",
+          "note": "Next to the Sant'Ambrogio market."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/rubriche/miniguide/migliori-trattorie-firenze/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "taverna-di-san-giuseppe-siena",
+      "name": "Taverna di San Giuseppe",
+      "type": "ristorante",
+      "comune": "Siena",
+      "province": "SI",
+      "address": "Via Giovanni Dupré 132",
+      "coords": [
+        11.33171,
+        43.31542
+      ],
+      "dishes": [
+        {
+          "dish": "pici",
+          "note": "With wild boar ragù."
+        }
+      ],
+      "recommendedBy": [
+        "Frommer's"
+      ],
+      "sources": [
+        "https://www.frommers.com/destinations/siena/restaurants/taverna-san-giuseppe/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "nannini-siena",
+      "name": "Nannini",
+      "type": "pasticceria",
+      "comune": "Siena",
+      "province": "SI",
+      "address": "Via Banchi di Sopra 24",
+      "coords": [
+        11.33082,
+        43.32064
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "panforte",
+          "note": "The central café where locals also buy their sweets."
+        },
+        {
+          "dish": "ricciarelli"
+        }
+      ],
+      "recommendedBy": [
+        "Fodor's"
+      ],
+      "sources": [
+        "https://www.fodors.com/world/europe/italy/tuscany/things-to-do/shopping/reviews/nannini-113252"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "melafumo-livorno",
+      "name": "Melafumo",
+      "type": "ristorante",
+      "comune": "Livorno",
+      "province": "LI",
+      "coords": [
+        10.30913,
+        43.55073
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "cacciucco",
+          "note": "One of six addresses picked for this fish stew."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/rubriche/miniguide/dove-mangiare-cacciucco-livorno/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "region": "05",
+  "places": [
+    {
+      "id": "la-vedova-venezia",
+      "name": "La Vedova",
+      "type": "osteria",
+      "comune": "Venezia",
+      "province": "VE",
+      "address": "Cannaregio 3912",
+      "coords": [
+        12.32704,
+        45.44383
+      ],
+      "dishes": [
+        {
+          "dish": "sarde-in-saor",
+          "note": "A bàcaro by the Ca' d'Oro. Eat standing at the counter."
+        }
+      ],
+      "recommendedBy": [
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://www.scattidigusto.it/bacari-migliori-venezia"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "osteria-ai-promessi-sposi-venezia",
+      "name": "Osteria Ai Promessi Sposi",
+      "type": "osteria",
+      "comune": "Venezia",
+      "province": "VE",
+      "address": "Calle dell'Oca 4367",
+      "coords": [
+        12.33459,
+        45.43719
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "sarde-in-saor",
+          "note": "Also known for its meatballs and whipped cod."
+        },
+        {
+          "dish": "bigoli-in-salsa"
+        }
+      ],
+      "recommendedBy": [
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://scattidigusto.it/ristoranti/26-trattorie-venezia-mangi-bene-spendi-poco"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "osteria-da-codroma-venezia",
+      "name": "Osteria da Codroma",
+      "type": "osteria",
+      "comune": "Venezia",
+      "province": "VE",
+      "address": "Fondamenta Briati 2540",
+      "coords": [
+        12.31977,
+        45.43316
+      ],
+      "dishes": [
+        {
+          "dish": "bigoli-in-salsa",
+          "note": "Always on the menu, next to the local fish."
+        }
+      ],
+      "recommendedBy": [
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://scattidigusto.it/ristoranti/26-trattorie-venezia-mangi-bene-spendi-poco"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "vini-da-gigio-venezia",
+      "name": "Vini da Gigio",
+      "type": "trattoria",
+      "comune": "Venezia",
+      "province": "VE",
+      "address": "Calle Stua 3628A",
+      "coords": [
+        12.33341,
+        45.44212
+      ],
+      "dishes": [
+        {
+          "dish": "fegato-alla-veneziana",
+          "note": "A family trattoria in Cannaregio."
+        }
+      ],
+      "recommendedBy": [
+        "Scatti di Gusto"
+      ],
+      "sources": [
+        "https://scattidigusto.it/ristoranti/26-trattorie-venezia-mangi-bene-spendi-poco"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "le-beccherie-treviso",
+      "name": "Le Beccherie",
+      "type": "ristorante",
+      "comune": "Treviso",
+      "province": "TV",
+      "address": "Piazza Giannino Ancilotto 9",
+      "coords": [
+        12.24658,
+        45.66634
+      ],
+      "dishes": [
+        {
+          "dish": "tiramisu",
+          "note": "The restaurant most often linked to the birth of tiramisù, though the story is disputed."
+        }
+      ],
+      "recommendedBy": [
+        "Michelin Guide"
+      ],
+      "sources": [
+        "https://guide.michelin.com/tr/en/veneto/treviso/restaurant/le-beccherie"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "toni-del-spin-treviso",
+      "name": "Toni del Spin",
+      "type": "trattoria",
+      "comune": "Treviso",
+      "province": "TV",
+      "address": "Via Inferiore 7",
+      "coords": [
+        12.24497,
+        45.66657
+      ],
+      "dishes": [
+        {
+          "dish": "radicchio-di-treviso",
+          "note": "Try it in the risotto."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/dove-mangiare-risotto-radicchio-treviso-ristoranti-gambero-rosso/",
+        "https://www.falstaff.com/en/restaurants/toni-del-spin-treviso"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "trattoria-da-palmerino-sandrigo",
+      "name": "Trattoria da Palmerino",
+      "type": "trattoria",
+      "comune": "Sandrigo",
+      "province": "VI",
+      "address": "Via Piave 13",
+      "coords": [
+        11.60784,
+        45.66162
+      ],
+      "dishes": [
+        {
+          "dish": "baccala-alla-vicentina",
+          "note": "Fourth generation, in the town where the brotherhood of this dish was founded."
+        }
+      ],
+      "recommendedBy": [
+        "Michelin Guide"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/veneto/sandrigo/restaurant/trattoria-da-palmerino"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "angolo-palladio-vicenza",
+      "name": "Angolo Palladio",
+      "type": "ristorante",
+      "comune": "Vicenza",
+      "province": "VI",
+      "address": "Piazzetta Andrea Palladio 12",
+      "coords": [
+        11.54627,
+        45.54643
+      ],
+      "dishes": [
+        {
+          "dish": "baccala-alla-vicentina",
+          "note": "Slow-cooked, with stone-ground Marano polenta."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/ristoranti/baccala-vicentina-vicenza/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "region": "20",
+  "places": [
+    {
+      "id": "lillicu-cagliari",
+      "name": "Lillicu",
+      "type": "trattoria",
+      "comune": "Cagliari",
+      "province": "CA",
+      "address": "Via Sardegna 78",
+      "coords": [
+        9.11382,
+        39.21391
+      ],
+      "dishes": [
+        {
+          "dish": "fregola-con-arselle",
+          "note": "In the Marina quarter, in the same family since 1938."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/notizie-ristoranti/dove-mangiare-fregula-cagliari-gambero-rosso/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "sa-domu-sarda-cagliari",
+      "name": "Sa Domu Sarda",
+      "type": "trattoria",
+      "comune": "Cagliari",
+      "province": "CA",
+      "address": "Via Sassari 51",
+      "coords": [
+        9.11063,
+        39.21696
+      ],
+      "dishes": [
+        {
+          "dish": "malloreddus"
+        },
+        {
+          "dish": "culurgiones"
+        },
+        {
+          "dish": "fregola-con-arselle",
+          "note": "The classic Sardinian pastas under one roof."
+        },
+        {
+          "dish": "seadas"
+        }
+      ],
+      "recommendedBy": [
+        "Michelin Guide",
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://guide.michelin.com/us/en/sardegna/cagliari/restaurant/sa-domu-sarda",
+        "https://www.gamberorosso.it/notizie/notizie-ristoranti/dove-mangiare-fregula-cagliari-gambero-rosso/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "antica-hostaria-cagliari",
+      "name": "Antica Hostaria",
+      "type": "ristorante",
+      "comune": "Cagliari",
+      "province": "CA",
+      "address": "Via Cavour 60",
+      "coords": [
+        9.11371,
+        39.21436
+      ],
+      "dishes": [
+        {
+          "dish": "fregola-con-arselle",
+          "note": "First opened as an inn in 1852."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/notizie/notizie-ristoranti/dove-mangiare-fregula-cagliari-gambero-rosso/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "saseada-cagliari",
+      "name": "Saseada",
+      "type": "pasticceria",
+      "comune": "Cagliari",
+      "province": "CA",
+      "address": "Via Porto Scalas 25",
+      "coords": [
+        9.11188,
+        39.21827
+      ],
+      "dishes": [
+        {
+          "dish": "seadas",
+          "note": "It makes nothing else. Open in the evening."
+        }
+      ],
+      "recommendedBy": [
+        "Gambero Rosso"
+      ],
+      "sources": [
+        "https://www.gamberorosso.it/attualita/seadas-cagliari-saseada/"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    },
+    {
+      "id": "su-gologone-oliena",
+      "name": "Su Gologone",
+      "type": "ristorante",
+      "comune": "Oliena",
+      "province": "NU",
+      "address": "Località Su Gologone",
+      "coords": [
+        9.40304,
+        40.27226
+      ],
+      "coordsApprox": true,
+      "dishes": [
+        {
+          "dish": "porceddu",
+          "note": "Roasted on the spit."
+        },
+        {
+          "dish": "culurgiones"
+        }
+      ],
+      "recommendedBy": [
+        "Michelin Guide"
+      ],
+      "sources": [
+        "https://guide.michelin.com/en/sardegna/oliena/restaurant/su-gologone"
+      ],
+      "verifiedAt": "2026-12-24",
+      "status": "open"
+    }
+  ]
+}
