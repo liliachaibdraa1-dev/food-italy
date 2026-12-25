@@ -1,0 +1,26 @@
+{
+  "region": "14",
+  "verifiedAt": "2026-12-24",
+  "markets": [
+    {"id":"mercato-coperto-campobasso","name":"Mercato Coperto","town":"Campobasso","kind":"covered","coords":[14.6573,41.5596],"source":"https://www.openstreetmap.org/way/265500390"},
+    {"id":"weekly-market-agnone","name":"Weekly market","town":"Agnone","kind":"street","day":"Saturday","coords":[14.378,41.81],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21184388_Mercato+Settimanale+Di+Agnone.html"},
+    {"id":"mercato-coperto-ponte","name":"Mercato coperto","town":"Ponte","kind":"covered","coords":[14.6941,41.2154],"source":"https://www.openstreetmap.org/way/311611473"},
+    {"id":"mercato-coperto-san-salvo","name":"Mercato Coperto","town":"San Salvo","kind":"covered","coords":[14.7323,42.0457],"source":"https://www.openstreetmap.org/way/864198756"},
+    {"id":"piazza-garibaldi-market-sulmona","name":"Piazza Garibaldi market","town":"Sulmona","kind":"street","day":"Wednesday and Saturday","coords":[13.9275,42.0455],"source":"https://www.italia.it/en/abruzzo/l-aquila/piazza-garibaldi"},
+    {"id":"mercato-domenicale-di-riardo","name":"Mercato Domenicale di Riardo","town":"Riardo","kind":"street","coords":[14.1485,41.2642],"source":"https://www.openstreetmap.org/way/1119404744"},
+    {"id":"mercato-di-alvignano","name":"Mercato di Alvignano","town":"Alvignano","kind":"street","coords":[14.3382,41.246],"source":"https://www.openstreetmap.org/node/10760000176"},
+    {"id":"weekly-market-termoli","name":"Weekly market","town":"Termoli","kind":"street","day":"Tuesday","coords":[14.99,42],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21184520_Mercato+Settimanale+Di+Termoli.html"},
+    {"id":"weekly-market-vasto","name":"Weekly market","town":"Vasto","kind":"street","day":"Saturday","coords":[14.708,42.112],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21186160_Mercato+Settimanale+Di+Vasto.html"},
+    {"id":"mercato-di-santa-chiara-vasto","name":"Mercato di Santa Chiara","town":"Vasto","kind":"street","coords":[14.7088,42.11],"source":"https://www.openstreetmap.org/way/202181100"}
+  ],
+  "towns": {
+    "Campobasso": {"at":[14.6667,41.5603],"markets":[{"id":"mercato-coperto-campobasso","km":1},{"id":"weekly-market-agnone","km":37},{"id":"mercato-coperto-ponte","km":38}]},
+    "Agnone": {"at":[14.375,41.811],"markets":[{"id":"weekly-market-agnone","km":0},{"id":"mercato-coperto-campobasso","km":36},{"id":"mercato-coperto-san-salvo","km":39}]},
+    "Capracotta": {"at":[14.27,41.83],"markets":[{"id":"weekly-market-agnone","km":9},{"id":"mercato-coperto-campobasso","km":44},{"id":"piazza-garibaldi-market-sulmona","km":37}]},
+    "San Pietro Avellana": {"at":[14.18,41.79],"markets":[{"id":"weekly-market-agnone","km":17},{"id":"mercato-coperto-campobasso","km":47},{"id":"piazza-garibaldi-market-sulmona","km":35}]},
+    "Conca Casale": {"at":[14.01,41.49],"markets":[{"id":"weekly-market-agnone","km":47},{"id":"mercato-domenicale-di-riardo","km":28},{"id":"mercato-di-alvignano","km":39}]},
+    "Montenero": {"at":[14.78,41.96],"markets":[{"id":"weekly-market-termoli","km":18},{"id":"weekly-market-agnone","km":37},{"id":"mercato-coperto-campobasso","km":46}]},
+    "Termoli": {"at":[14.99,42],"markets":[{"id":"weekly-market-termoli","km":0},{"id":"mercato-coperto-san-salvo","km":22},{"id":"weekly-market-vasto","km":26},{"id":"mercato-di-santa-chiara-vasto","km":26}]},
+    "San Martino": {"at":[14.97,41.87],"markets":[{"id":"weekly-market-termoli","km":15},{"id":"mercato-coperto-campobasso","km":43},{"id":"weekly-market-agnone","km":50}]}
+  }
+}

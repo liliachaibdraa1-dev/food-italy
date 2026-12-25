@@ -28,7 +28,9 @@ import { passportHref, stampCount } from './passport/toast';
 import { places, placesFor, mapsHref, placeRegions } from './places';
 import { gygHref, donateHref, affiliateOn } from './monetize';
 import { areaById, spotById, spotMapsHref, KIND_LABEL, type AreaEntry } from './areas';
-import type { Place } from './schema';
+import type { Market, Place } from './schema';
+import { marketsFor, townAt } from './markets';
+import { fillGoogle, type GoogleKind } from './google-places';
 import { PROVINCE_NAMES } from './province-names';
 
 export type PanelState =
@@ -327,21 +329,59 @@ const chapterHtml = (n: number, title: string, body: string, attrs = '') => `<se
 /** Równy rząd rysunków z nazwą; `sub`: miejscowość pod nazwą. */
 const tile = (d: DishEntry, sub = '', attrs = '') => `<li${attrs}><button class="dish-row ch-tile" data-id="${esc(d.id)}">${stamp(d, 56)}${markDot(d)}<span class="dish-text"><strong lang="it">${esc(d.name.it)}</strong>${sub && `<small>${esc(sub)}</small>`}</span></button></li>`;
 const tilesHtml = (tiles: string[]) => `<ul class="ch-grid">${tiles.join('')}</ul>`;
-/** Rozdziały jednego miasta (karta miejsca, książka stolicy): zawsze trzy; czego miasto nie ma, to z całego regionu, z dopiskiem. */
-export function townChapters(code: string, town: string, ds: DishEntry[], body: (ds: DishEntry[]) => string = (l) => tilesHtml(l.map((d) => tile(d))), top = 3) {
-  const note = `<p class="ch-none muted">From all of ${esc(regionName(code))}.</p>`;
+/* ---------- książeczka miasta (karta miejsca, książka stolicy): cztery strony ---------- */
+export interface TownPage { tab: string; title: string; html: string }
+const MARKET_KIND: Record<Market['kind'], string> = { covered: 'Covered market', street: 'Open-air market', farmers: 'Farmers’ market', fish: 'Fish market' };
+const gSearch = (q: string) => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+const gMore = (q: string, label: string) => `<p class="bk-g"><a href="${esc(gSearch(q))}" target="_blank" rel="noopener">${esc(label)} ↗</a></p>`;
+const marketsHtml = (list: { market: Market; km: number }[]) => `<ul class="eat-list">${list.map(({ market: m, km }) => `<li class="taste"><p class="eat-name">${esc(m.name)}</p>
+    <p class="eat-meta">${MARKET_KIND[m.kind]}${m.town ? ` · ${esc(cityName(m.town))}` : ''}${km >= 8 ? ` · about ${km} km away` : ''}</p>${m.day ? `<p class="taste-for">${esc(m.day)}</p>` : ''}
+    <p class="eat-links"><a href="${esc(gSearch([m.name, m.town, 'Italia'].filter(Boolean).join(', ')))}" target="_blank" rel="noopener">Google Maps and reviews ↗</a><a href="${esc(m.source)}" target="_blank" rel="noopener">${esc(siteOf(m.source))} ↗</a></p></li>`).join('')}</ul>`;
+/** Do pięciu lokali: z miasta, potem z jego daniami, potem najbliższe w regionie. */
+function eatNear(code: string, town: string, ids: string[]): Place[] {
+  const [x, y] = townAt(code, town).at, far = (p: Place) => (p.coords ? Math.hypot((p.coords[0] - x) * 0.74, p.coords[1] - y) : 9);
+  const serves = (p: Place) => p.dishes.some((d) => ids.includes(d.dish));
+  const here = placesIn(code).filter((p) => p.comune === comuneOf(town)).sort((a, b) => +serves(b) - +serves(a));
+  return [...here, ...placesIn(code).filter((p) => !here.includes(p)).sort((a, b) => far(a) - 0.15 * +serves(a) - far(b) + 0.15 * +serves(b))].slice(0, 5);
+}
+/** Strony książeczki: surowce, dania, restauracje, targi. Pod tym, co miasto ma swojego, stoi reszta specjałów regionu. */
+export function townPages(code: string, name: string, ds: DishEntry[], body: (ds: DishEntry[]) => string = (l) => tilesHtml(l.map((d) => tile(d)))): TownPage[] {
+  const region = regionName(code), town = townAt(code, name).name, label = cityName(town);
   const food = (raw: boolean) => {
     const own = ds.filter((d) => isRaw(d) === raw);
-    return own.length ? body(own) : note + tilesHtml(dishesByRegion(code).filter((d) => isRaw(d) === raw).sort((a, b) => +!!b.canon - +!!a.canon).slice(0, 6).map((d) => tile(d, where(d))));
+    const rest = dishesByRegion(code).filter((d) => isRaw(d) === raw && !own.includes(d)).sort((a, b) => +!!b.canon - +!!a.canon).slice(0, own.length ? 6 : 9);
+    return `${own.length ? body(own) : ''}${rest.length ? `<h4 class="taste-town">${own.length ? 'Also from' : 'From all of'} ${esc(region)}</h4>${tilesHtml(rest.map((d) => tile(d, where(d))))}` : ''}`;
   };
-  const own = eatIn(code, town), same = own.length ? own : eatFor(code, town, ds.map((d) => d.id)), eat = same.length ? same : placesIn(code);
-  return chapterHtml(1, 'Signature ingredients', food(true)) + chapterHtml(2, 'Traditional dishes', food(false)) + chapterHtml(3, 'Restaurants', (own.length ? '' : note) + eatPlacesHtml(eat, top));
+  const live = (kind: GoogleKind, html: string) => `<div data-google="${kind}" data-code="${code}" data-town="${esc(town)}" data-dishes="${esc(kind === 'eat' ? ds.filter((d) => !isRaw(d)).map((d) => d.name.it).join('|') : '')}">${html}</div>`;
+  const eat = eatNear(code, town, ds.map((d) => d.id)), markets = marketsFor(code, town);
+  return [
+    { tab: 'Ingredients', title: 'Signature ingredients', html: food(true) },
+    { tab: 'Dishes', title: 'Traditional dishes', html: food(false) },
+    { tab: 'Restaurants', title: 'Restaurants', html: `${live('eat', eatPlacesHtml(eat, 5))}${gMore(`ristoranti cucina tipica ${town} Italia`, `More restaurants in ${label} on Google Maps, with reviews`)}` },
+    { tab: 'Markets', title: 'Markets', html: `${live('market', `${marketsHtml(markets)}<p class="eat-foot muted">Market days can change, so check before you go.</p>`)}${gMore(`mercato alimentare ${town} Italia`, `More markets around ${label} on Google Maps, with reviews`)}` },
+  ];
 }
+const ROMAN = ['I', 'II', 'III', 'IV', 'V'];
+/** Zakładki stron; `attr`: atrybut przycisku z numerem strony. */
+export const pageTabs = (tabs: string[], at: number, attr: (i: number) => string) => `<nav class="bk-tabs" aria-label="Pages of this booklet">${tabs.map((t, i) => `<button type="button" ${attr(i)}${i === at ? ' aria-current="page"' : ''}><i aria-hidden="true">${ROMAN[i]}</i>${esc(t)}</button>`).join('')}</nav>`;
+export const pageHead = (i: number, title: string) => `<h3 class="ch-h"><span class="ch-n" aria-hidden="true">${ROMAN[i]}</span>${esc(title)}</h3>`;
+/** Książeczka w karcie miejsca: jedna strona naraz, zakładki u góry i przejście do następnej strony na dole. */
+export const bookletHtml = (pages: TownPage[]) => `<div class="bk">${pageTabs(pages.map((p) => p.tab), 0, (i) => `data-bk="${i}"`)}${pages.map((p, i) => `<section class="bk-page"${i ? ' hidden' : ''} tabindex="-1" aria-label="${esc(p.title)}">${pageHead(i, p.title)}${p.html}
+  ${pages[i + 1] ? `<p class="bk-next"><button type="button" data-bk="${i + 1}">Next page: ${esc(pages[i + 1].title)} →</button></p>` : ''}</section>`).join('')}</div>`;
+if (typeof document !== 'undefined') document.addEventListener('click', (e) => {
+  const b = (e.target as Element).closest?.<HTMLElement>('[data-bk]'), bk = b?.closest<HTMLElement>('.bk');
+  if (!b || !bk) return;
+  const pages = [...bk.querySelectorAll<HTMLElement>('.bk-page')], to = +b.dataset.bk!;
+  pages.forEach((p, i) => (p.hidden = i !== to));
+  bk.querySelectorAll('.bk-tabs button').forEach((t, i) => (i === to ? t.setAttribute('aria-current', 'page') : t.removeAttribute('aria-current')));
+  if (b.closest('.bk-next')) { pages[to].focus({ preventScroll: true }); bk.scrollIntoView({ block: 'start' }); }
+  fillGoogle(pages[to]);
+});
 /** Lokale z data/places: pierwsze `top`, reszta pod przyciskiem; przy każdym to, po co tam iść. */
 function eatPlacesHtml(list: Place[], top = 3) {
   const item = (p: Place) => `<li class="taste"><p class="eat-name">${esc(p.name)}</p><p class="eat-meta">${esc(p.type[0].toUpperCase() + p.type.slice(1))} · ${p.address ? `${esc(p.address)}, ` : ''}${esc(cityName(p.comune))}</p>
     <p class="taste-for">For ${p.dishes.map((x) => esc(dishes.find((d) => d.id === x.dish)?.name.it ?? '')).filter(Boolean).join(', ')}</p>${p.dishes.find((x) => x.note) ? `<p class="eat-note">${esc(p.dishes.find((x) => x.note)!.note!)}</p>` : ''}
-    <p class="eat-links"><a href="${esc(mapsHref(p))}" target="_blank" rel="noopener">Open in Maps ↗</a>${p.sources.map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(siteOf(u))} ↗</a>`).join('')}</p></li>`;
+    <p class="eat-links"><a href="${esc(mapsHref(p))}" target="_blank" rel="noopener">Google Maps and reviews ↗</a>${p.sources.map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(siteOf(u))} ↗</a>`).join('')}</p></li>`;
   if (!list.length) return '';
   const more = list.slice(top);
   return `<ul class="eat-list">${list.slice(0, top).map(item).join('')}</ul>${more.length ? `<details class="taste-more"><summary>${more.length} more ${more.length === 1 ? 'address' : 'addresses'}</summary><ul class="eat-list">${more.map(item).join('')}</ul></details>` : ''}`;

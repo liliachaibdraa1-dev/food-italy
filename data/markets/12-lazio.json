@@ -1,0 +1,36 @@
+{
+  "region": "12",
+  "verifiedAt": "2026-12-24",
+  "markets": [
+    {"id":"nuovo-mercato-testaccio-roma","name":"Nuovo Mercato Testaccio","town":"Roma","kind":"covered","coords":[12.4738,41.8776],"source":"https://www.openstreetmap.org/relation/15258037"},
+    {"id":"campo-de-fiori-roma","name":"Campo de’ Fiori","town":"Roma","kind":"street","coords":[12.4722,41.8955],"source":"https://www.turismoroma.it/en/page/mercati-rionali"},
+    {"id":"mercato-trionfale-roma","name":"Mercato Trionfale","town":"Roma","kind":"covered","coords":[12.4497,41.9083],"source":"https://www.turismoroma.it/en/page/mercati-rionali"},
+    {"id":"mercato-magna-grecia-metronio-roma","name":"Mercato Magna Grecia – Metronio","town":"Roma","kind":"street","coords":[12.5082,41.8828],"source":"https://www.openstreetmap.org/way/99847362"},
+    {"id":"mercato-di-campagna-amica-circo-massimo-roma","name":"Mercato di Campagna Amica Circo Massimo","town":"Roma","kind":"farmers","coords":[12.4832,41.8888],"source":"https://www.openstreetmap.org/node/4573901189"},
+    {"id":"mercato-coperto-di-genzano-genzano-di-roma","name":"Mercato Coperto di Genzano","town":"Genzano di Roma","kind":"covered","coords":[12.6899,41.7057],"source":"https://www.openstreetmap.org/way/425383913"},
+    {"id":"mercato-coperto-grottaferrata","name":"Mercato Coperto","town":"Grottaferrata","kind":"covered","coords":[12.6658,41.7878],"source":"https://www.openstreetmap.org/relation/10328295"},
+    {"id":"mercato-settimanale-grottaferrata","name":"Mercato settimanale","town":"Grottaferrata","kind":"street","coords":[12.6644,41.789],"source":"https://www.openstreetmap.org/way/421593967"},
+    {"id":"mercato-contadino-frascati","name":"Mercato Contadino","town":"Frascati","kind":"farmers","coords":[12.6559,41.8405],"source":"https://www.openstreetmap.org/node/6829815411"},
+    {"id":"mercato-settimanale-frascati","name":"Mercato Settimanale","town":"Frascati","kind":"street","coords":[12.6885,41.8192],"source":"https://www.openstreetmap.org/node/4288626018"},
+    {"id":"mercato-coperto-aprilia","name":"Mercato coperto","town":"Aprilia","kind":"covered","coords":[12.6484,41.5935],"source":"https://www.openstreetmap.org/way/934065696"},
+    {"id":"mercato-di-mezzocammino-roma","name":"Mercato di Mezzocammino","town":"Roma","kind":"street","coords":[12.4406,41.7948],"source":"https://www.openstreetmap.org/way/172059775"},
+    {"id":"mercato-di-tor-de-cenci-roma","name":"Mercato di Tor de Cenci","town":"Roma","kind":"street","coords":[12.4386,41.7754],"source":"https://www.openstreetmap.org/way/172117506"},
+    {"id":"weekly-market-norcia","name":"Weekly market","town":"Norcia","kind":"street","day":"Thursday","coords":[13.093,42.793],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21185868_Mercato+Settimanale+Di+Norcia.html"},
+    {"id":"weekly-market-cascia","name":"Weekly market","town":"Cascia","kind":"street","day":"Wednesday","coords":[13.013,42.718],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21185817_Mercato+Settimanale+Di+Cascia.html"},
+    {"id":"piazza-duomo-market-l-aquila","name":"Piazza Duomo market","town":"L’Aquila","kind":"street","day":"Monday to Saturday","coords":[13.3985,42.3487],"source":"https://lifeinabruzzo.com/markets-in-laquila-province/"},
+    {"id":"mercato-contadino-l-aquila","name":"Mercato Contadino L’Aquila","town":"L'Aquila","kind":"farmers","coords":[13.3817,42.3532],"source":"https://www.openstreetmap.org/way/549007426"},
+    {"id":"mercato-di-piazza-d-armi-l-aquila","name":"Mercato di Piazza d’Armi","town":"L'Aquila","kind":"street","coords":[13.3815,42.36],"source":"https://www.openstreetmap.org/relation/8711391"},
+    {"id":"weekly-market-cerveteri","name":"Weekly market","town":"Cerveteri","kind":"street","day":"Friday","coords":[12.099,42],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21185400_Mercato+Settimanale+Di+Cerveteri.html"},
+    {"id":"piazza-del-mercato-cerveteri","name":"Piazza del Mercato","town":"Cerveteri","kind":"street","coords":[12.0583,41.978],"source":"https://www.openstreetmap.org/way/468536959"},
+    {"id":"mercato-settimanale-del-sabato-bracciano","name":"Mercato settimanale del sabato","town":"Bracciano","kind":"street","coords":[12.1617,42.0989],"source":"https://www.openstreetmap.org/node/9737286052"},
+    {"id":"mercato-rionale-bracciano","name":"Mercato Rionale","town":"Bracciano","kind":"street","coords":[12.1684,42.1031],"source":"https://www.openstreetmap.org/relation/13393361"},
+    {"id":"mercato-comunale-di-anguillara-sabazia","name":"Mercato Comunale di Anguillara Sabazia","town":"Anguillara Sabazia","kind":"covered","coords":[12.2888,42.077],"source":"https://www.openstreetmap.org/node/7622807780"}
+  ],
+  "towns": {
+    "Roma": {"at":[12.4964,41.9028],"markets":[{"id":"nuovo-mercato-testaccio-roma","km":3},{"id":"campo-de-fiori-roma","km":2},{"id":"mercato-trionfale-roma","km":4},{"id":"mercato-magna-grecia-metronio-roma","km":2},{"id":"mercato-di-campagna-amica-circo-massimo-roma","km":2}]},
+    "Ariccia": {"at":[12.67,41.72],"markets":[{"id":"mercato-coperto-di-genzano-genzano-di-roma","km":2},{"id":"mercato-coperto-grottaferrata","km":8},{"id":"mercato-settimanale-grottaferrata","km":8},{"id":"mercato-contadino-frascati","km":13},{"id":"mercato-settimanale-frascati","km":11}]},
+    "Campagna Romana": {"at":[12.5,41.65],"markets":[{"id":"mercato-coperto-aprilia","km":14},{"id":"mercato-di-mezzocammino-roma","km":17},{"id":"mercato-coperto-di-genzano-genzano-di-roma","km":17},{"id":"mercato-di-tor-de-cenci-roma","km":15},{"id":"nuovo-mercato-testaccio-roma","km":25}]},
+    "Amatrice": {"at":[13.29,42.63],"markets":[{"id":"weekly-market-norcia","km":24},{"id":"weekly-market-cascia","km":25},{"id":"piazza-duomo-market-l-aquila","km":32},{"id":"mercato-contadino-l-aquila","km":32},{"id":"mercato-di-piazza-d-armi-l-aquila","km":31}]},
+    "Ladispoli": {"at":[12.07,41.95],"markets":[{"id":"weekly-market-cerveteri","km":6},{"id":"piazza-del-mercato-cerveteri","km":3},{"id":"mercato-settimanale-del-sabato-bracciano","km":18},{"id":"mercato-rionale-bracciano","km":19},{"id":"mercato-comunale-di-anguillara-sabazia","km":23}]}
+  }
+}

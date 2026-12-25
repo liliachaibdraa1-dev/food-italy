@@ -1,5 +1,6 @@
 // Książka stolicy (B-237, B-265): kliknięcie samej stolicy w fokusie regionu (main.ts) i na planszy (regions/flat/index.ts)
-// otwiera książkę pop-up. Strona -1 to spis: miejsca w mieście, a pod każdym jego dania; dalej jedna rozkładówka na miejsce.
+// otwiera książkę pop-up. Strony -1…2 to surowce, dania, restauracje i targi (townPages w panel.ts), 3 to spis miejsc w mieście,
+// a od FIRST jedna rozkładówka na miejsce.
 // Dane i sceny te same co w dużej karcie miejsca (regions/flat/card.ts); danie rozkłada się na książce jak na karcie (B-255).
 // Historia: każda strona i każde danie to wpis z tym samym adresem i znacznikiem fmBook, więc „wstecz” cofa strony, a na
 // końcu zamyka książkę. Bez zmiany adresu nie ma hashchange, a swoje popstate książka zatrzymuje, więc router nic nie robi.
@@ -17,7 +18,8 @@ import { fold, popUp } from '../explainers/capitals/regions/flat/card';
 import type { FlatRegion } from '../explainers/capitals/regions/flat/region';
 import { unfilter } from '../explainers/capitals/regions/flat/unfilter';
 import { still } from '../motion-off';
-import { dishRowsHtml, townChapters, refreshMarkDots, refreshMarks, renderPanel, stillVig } from '../panel';
+import { fillGoogle } from '../google-places';
+import { dishRowsHtml, pageHead, pageTabs, townPages, refreshMarkDots, refreshMarks, renderPanel, stillVig } from '../panel';
 import { onProgressChange } from '../progress';
 import { REGION_CAPITALS } from '../region-capitals';
 import { regionFlag } from '../region-flag';
@@ -29,6 +31,8 @@ interface Place { name: string; about: string; t: TagInfo; ds: DishEntry[] }
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);
 const byId = (id: string) => dishes.find((d) => d.id === id);
 const count = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+/** Strona spisu miejsc i pierwsza strona miejsca. */
+const TOC = 3, FIRST = 4;
 let uid = 0, drop: (() => void) | null = null;
 
 /** Miejsca w samej stolicy: pieczątka przy mieście albo (Kalabria, B-102) winieta stojąca w punkcie stolicy. */
@@ -60,16 +64,17 @@ export function openCityBook(R: FlatRegion, tags: (TagInfo | null)[], shown?: (o
   const cards = (ds: DishEntry[]) => ds.map((d) => `<div class="fm-card-dish">${dishRowsHtml([d])}${aboutHtml(d)}</div>`).join('');
   const total = new Set(places.flatMap((p) => p.ds)).size;
   const cityHead = `<p class="fm-card-k">${regionFlag(R.code)}Capital of ${esc(R.name)} · ${count(n, 'place', 'places')} · ${count(total, 'dish', 'dishes')}</p><h2 class="fm-cut" aria-label="${esc(city)}">${cutTitle(city)}</h2>`;
-  // trzy rozdziały miasta, pod nimi jego miejsca (strony książki)
   const own = [...new Set(places.flatMap((p) => p.ds))];
-  const contents = () => `${townChapters(R.code, city, own, undefined, 4)}<h3 class="ch-h">Places in ${esc(city)}</h3><div class="cb-toc">${places.map((p, i) => `<section class="cb-line" data-line="${i}"><button type="button" class="cb-thumb" data-page="${i}" tabindex="-1" aria-hidden="true">${thumb(i)}</button>
-    <div><h3><button type="button" class="cb-name" data-page="${i}">${esc(p.name)} <span aria-hidden="true">→</span></button></h3><small>${esc(p.ds.length ? p.ds.map((d) => d.name.it).join(' · ') : p.about)}</small></div></section>`).join('')}</div>`;
-  const story = ({ t, name, ds }: Place) => `<button type="button" class="cb-up" data-page="-1">↑ All places in ${esc(city)}</button><h2 class="fm-cut" aria-label="${esc(name)}">${cutTitle(name)}</h2>
+  const chapters = townPages(R.code, city, own, cards), tabs = [...chapters.map((c) => c.tab), 'Places'], last = FIRST + n - 1;
+  const pageName = (i: number) => (i < TOC ? chapters[i + 1]?.tab : i === TOC ? `Places in ${city}` : places[i - FIRST]?.name) ?? '';
+  const contents = () => `${pageHead(4, `Places in ${city}`)}<div class="cb-toc">${places.map((p, i) => `<section class="cb-line"><button type="button" class="cb-thumb" data-page="${i + FIRST}" tabindex="-1" aria-hidden="true">${thumb(i)}</button>
+    <div><h3><button type="button" class="cb-name" data-page="${i + FIRST}">${esc(p.name)} <span aria-hidden="true">→</span></button></h3><small>${esc(p.ds.length ? p.ds.map((d) => d.name.it).join(' · ') : p.about)}</small></div></section>`).join('')}</div>`;
+  const story = ({ t, name, ds }: Place) => `<button type="button" class="cb-up" data-page="${TOC}">↑ All places in ${esc(city)}</button><h2 class="fm-cut" aria-label="${esc(name)}">${cutTitle(name)}</h2>
     ${isPhone() ? cards(ds) : ''}<p>${esc(t.text)}</p>${(t.more ?? []).map(([k, v]) => `<div class="fm-scrap"><b>${esc(k)}</b> ${esc(v)}</div>`).join('')}
     ${t.src?.length ? `<p class="fm-card-src">Sources: ${t.src.map(([l, h]) => `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(l)}</a>`).join(', ')}</p>` : ''}`;
   // komputer: pod sceną nazwa miasta albo dania miejsca; telefon: górna strona to sama scena, reszta na dolnej
-  const left = (i: number) => `<div class="fm-card-scene">${scene(i)}</div>${isPhone() ? '' : `<div class="fm-card-text">${i < 0 ? cityHead : cards(places[i].ds)}</div>`}`;
-  const right = (i: number) => `<div class="fm-card-text">${i < 0 ? `${isPhone() ? cityHead : ''}${contents()}` : story(places[i])}</div>`;
+  const left = (i: number) => `<div class="fm-card-scene">${scene(i < FIRST ? (i < 0 || i === TOC ? -1 : i % n) : i - FIRST)}</div>${isPhone() ? '' : `<div class="fm-card-text">${i < FIRST ? cityHead : cards(places[i - FIRST].ds)}</div>`}`;
+  const right = (i: number) => `<div class="fm-card-text">${i < FIRST ? `${isPhone() && i < 0 ? cityHead : ''}${pageTabs(tabs, i + 1, (k) => `data-page="${k - 1}"`)}${i === TOC ? contents() : pageHead(i + 1, chapters[i + 1].title) + chapters[i + 1].html}` : story(places[i - FIRST])}</div>`;
 
   /* ---------- okno ---------- */
   const el = document.createElement('div');
@@ -85,6 +90,7 @@ export function openCityBook(R: FlatRegion, tags: (TagInfo | null)[], shown?: (o
   /** Rozkładówka `i`: scena staje z kartki i na komputerze pochyla się za myszą (jak w card.ts). */
   function land(i: number, fresh = true) {
     if (fresh) { put(L, left(i)); put(Rt, right(i)); }
+    fillGoogle(Rt);
     const s = L.querySelector<HTMLElement>('.fm-card-scene')!, tilt = popUp(s);
     if (!tilt || isPhone()) return;
     s.onpointermove = (e) => {
@@ -97,8 +103,8 @@ export function openCityBook(R: FlatRegion, tags: (TagInfo | null)[], shown?: (o
   function labels(i: number) {
     book.querySelectorAll<HTMLButtonElement>('[data-step]').forEach((b) => {
       const to = i + +b.dataset.step!;
-      b.style.visibility = to < -1 || to >= n ? 'hidden' : '';
-      b.querySelector('b')!.textContent = to < 0 ? city : places[to]?.name ?? '';
+      b.style.visibility = to < -1 || to > last ? 'hidden' : '';
+      b.querySelector('b')!.textContent = pageName(to);
     });
   }
   /** Kartka na grzbiecie (telefon: w poziomie): `front` z prawej połowy, `back` na odwrocie ląduje na lewej. */
@@ -170,7 +176,7 @@ export function openCityBook(R: FlatRegion, tags: (TagInfo | null)[], shown?: (o
   let popping = false;
   const pop = (steps: number) => { popping = true; history.go(-steps); };
   function goPage(to: number) {
-    if (popping || to < -1 || to >= n || (to === at.page && !at.dish)) return;
+    if (popping || to < -1 || to > last || (to === at.page && !at.dish)) return;
     // strona, z której przyszliśmy: krok wstecz zamiast nowego wpisu
     if (at.prev === to) pop(1); else push(to);
   }
@@ -218,7 +224,7 @@ export function openCityBook(R: FlatRegion, tags: (TagInfo | null)[], shown?: (o
     if (!b || t.closest('.fm-unfold')) return;
     if (b.dataset.step) goPage(at.page + +b.dataset.step);
     else if (b.dataset.page) goPage(+b.dataset.page);
-    else if (b.dataset.id) openDish(b.dataset.id, +(b.closest<HTMLElement>('[data-line]')?.dataset.line ?? at.page));
+    else if (b.dataset.id) openDish(b.dataset.id);
   });
 
   document.body.append(el); shown?.(true);

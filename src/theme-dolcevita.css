@@ -404,3 +404,23 @@
 .cb .cb-toc { margin-top: 4px; }
 .fm-card-text > .ch-h { margin-top: 26px; }
 @media (max-width: 800px) { .ch-town, .ch-card { min-height: 44px; } }
+
+/* książeczka miasta: zakładki stron, przejście dalej, linki i oceny Google */
+.bk { scroll-margin-top: 70px; }
+.bk-tabs { display: flex; margin: 14px 0 18px; border-block: 1px solid var(--gold); }
+.fm-card .bk-tabs button { flex: 1 1 auto; display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 52px; padding: 7px 4px; border: 0; background: none; color: var(--ink); font: 500 13.5px/1.2 var(--font-ui); cursor: pointer; }
+.bk-tabs button + button { border-left: 1px solid var(--gold); }
+.bk-tabs i { font: italic 400 19px/1 var(--font-display); color: var(--accent); }
+.bk-tabs button:hover { background: var(--paper); }
+.fm-card .bk-tabs [aria-current] { background: var(--accent); color: var(--paper-light); }
+.bk-tabs [aria-current] i { color: inherit; }
+.bk-page { outline: none; } .bk-page[hidden] { display: none; }
+.bk-next { margin: 26px 0 0; text-align: right; }
+.fm-card .bk-next button { min-height: 44px; padding: 0 18px; border: 1px solid var(--accent); background: none; color: var(--accent); font: italic 400 18px/1.2 var(--font-display); cursor: pointer; }
+.fm-card .bk-next button:hover { background: var(--accent); color: var(--paper-light); }
+.bk-g { margin: 14px 0 0; } .bk-g a { font: 600 14px/1.4 var(--font-ui); color: var(--accent); }
+.cb-r .bk-tabs { margin-top: 0; } .cb-r .taste-town { margin-top: 20px; }
+.bk-page .taste-town { margin-top: 20px; }
+.g-box { padding: 12px; border: 1px solid var(--gold); background: var(--paper); }
+.g-box gmp-place-search { width: 100%; margin: 0; border: 0; color-scheme: light; }
+@media (max-width: 800px) { .fm-card .bk-tabs button { font-size: 11.5px; padding-inline: 2px; min-width: 0; } }

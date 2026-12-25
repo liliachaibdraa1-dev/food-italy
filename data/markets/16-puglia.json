@@ -1,0 +1,28 @@
+{
+  "region": "16",
+  "verifiedAt": "2026-12-24",
+  "markets": [
+    {"id":"n-derr-la-lanze-fish-market-bari","name":"N’derr la Lanze fish market","town":"Bari","kind":"fish","coords":[16.8735,41.1275],"source":"https://doeatbetterexperience.com/it/blog/nderr-la-lanze-bari-pesce-crudo/"},
+    {"id":"mercato-della-terra-bitonto","name":"Mercato della Terra","town":"Bitonto","kind":"farmers","coords":[16.69,41.108],"source":"https://www.fondazioneslowfood.com/en/nazioni-mercati/italy-en/"},
+    {"id":"mercato-coperto-sammichele-di-bari","name":"Mercato coperto","town":"Sammichele di Bari","kind":"covered","coords":[16.9468,40.8799],"source":"https://www.openstreetmap.org/way/230555624"},
+    {"id":"mercato-della-frutta-polignano-a-mare","name":"Mercato della Frutta","town":"Polignano a Mare","kind":"street","coords":[17.2202,40.9911],"source":"https://www.openstreetmap.org/way/419985780"},
+    {"id":"weekly-market-trani","name":"Weekly market","town":"Trani","kind":"street","day":"Tuesday","coords":[16.417,41.277],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21181126_Mercato+Settimanale+Di+Trani.html"},
+    {"id":"weekly-market-barletta","name":"Weekly market","town":"Barletta","kind":"street","day":"Saturday","coords":[16.281,41.319],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21181221_Mercato+Settimanale+Di+Barletta.html"},
+    {"id":"weekly-market-ostuni","name":"Weekly market","town":"Ostuni","kind":"street","day":"Saturday","coords":[17.577,40.73],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21181158_Mercato+Settimanale+Di+Ostuni.html"},
+    {"id":"piazza-mercato-nuova-grottaglie","name":"Piazza Mercato Nuova","town":"Grottaglie","kind":"street","coords":[17.4323,40.5422],"source":"https://www.openstreetmap.org/way/422908831"},
+    {"id":"mercato-fadini-taranto","name":"Mercato Fadini","town":"Taranto","kind":"street","coords":[17.2528,40.4683],"source":"https://www.openstreetmap.org/way/397710317"},
+    {"id":"mercato-orsini-taranto","name":"Mercato Orsini","town":"Taranto","kind":"street","coords":[17.2252,40.4864],"source":"https://www.openstreetmap.org/way/997007339"},
+    {"id":"mercato-porta-rudiae-lecce","name":"Mercato Porta Rudiae","town":"Lecce","kind":"street","coords":[18.1641,40.3512],"source":"https://www.openstreetmap.org/way/299724515"},
+    {"id":"zona-mercato-copertino","name":"Zona mercato Copertino","town":"Copertino","kind":"covered","coords":[18.044,40.2636],"source":"https://www.openstreetmap.org/node/7930775697"},
+    {"id":"mercato-coperto-cellino-san-marco","name":"Mercato Coperto","town":"Cellino San Marco","kind":"covered","coords":[17.9644,40.4709],"source":"https://www.openstreetmap.org/node/3405252529"},
+    {"id":"mercato-settimanale-galatina","name":"Mercato settimanale","town":"Galatina","kind":"street","coords":[18.1606,40.1673],"source":"https://www.openstreetmap.org/node/2164440560"},
+    {"id":"mercato-settimanale-nardo","name":"Mercato Settimanale","town":"Nardò","kind":"street","coords":[18.0257,40.1682],"source":"https://www.openstreetmap.org/node/13657791968"}
+  ],
+  "towns": {
+    "Bari": {"at":[16.8719,41.1171],"markets":[{"id":"n-derr-la-lanze-fish-market-bari","km":1},{"id":"mercato-della-terra-bitonto","km":15},{"id":"mercato-coperto-sammichele-di-bari","km":27},{"id":"mercato-della-frutta-polignano-a-mare","km":32},{"id":"weekly-market-trani","km":42}]},
+    "Andria": {"at":[16.29,41.23],"markets":[{"id":"weekly-market-barletta","km":10},{"id":"weekly-market-trani","km":12},{"id":"mercato-della-terra-bitonto","km":36}]},
+    "Altamura": {"at":[16.55,40.83],"markets":[{"id":"mercato-della-terra-bitonto","km":33},{"id":"mercato-coperto-sammichele-di-bari","km":34},{"id":"n-derr-la-lanze-fish-market-bari","km":43}]},
+    "Valle d’Itria": {"at":[17.42,40.74],"markets":[{"id":"weekly-market-ostuni","km":13},{"id":"piazza-mercato-nuova-grottaglie","km":22},{"id":"mercato-della-frutta-polignano-a-mare","km":33},{"id":"mercato-fadini-taranto","km":33},{"id":"mercato-orsini-taranto","km":33}]},
+    "Lecce": {"at":[18.17,40.35],"markets":[{"id":"mercato-porta-rudiae-lecce","km":1},{"id":"zona-mercato-copertino","km":14},{"id":"mercato-coperto-cellino-san-marco","km":22},{"id":"mercato-settimanale-galatina","km":20},{"id":"mercato-settimanale-nardo","km":24}]}
+  }
+}

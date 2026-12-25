@@ -1,0 +1,41 @@
+{
+  "region": "09",
+  "verifiedAt": "2026-12-24",
+  "markets": [
+    {"id":"mercato-centrale-di-san-lorenzo-firenze","name":"Mercato Centrale di San Lorenzo","town":"Firenze","kind":"covered","coords":[11.2533,43.7766],"source":"https://www.visittuscany.com/en/ideas/food-markets-tuscany/"},
+    {"id":"mercato-di-sant-ambrogio-firenze","name":"Mercato di Sant’Ambrogio","town":"Firenze","kind":"street","coords":[11.2669,43.7705],"source":"https://www.openstreetmap.org/way/25025766"},
+    {"id":"la-spesa-in-campagna-firenze","name":"La Spesa in Campagna","town":"Firenze","kind":"farmers","coords":[11.2645,43.7864],"source":"https://www.openstreetmap.org/node/12120033665"},
+    {"id":"campagna-amica-firenze","name":"Campagna amica","town":"Firenze","kind":"farmers","coords":[11.2393,43.7703],"source":"https://www.openstreetmap.org/way/1393301515"},
+    {"id":"mercato-delle-cure-firenze","name":"Mercato delle Cure","town":"Firenze","kind":"street","coords":[11.2685,43.7868],"source":"https://www.openstreetmap.org/node/7021374100"},
+    {"id":"piazza-signorelli-market-cortona","name":"Piazza Signorelli market","town":"Cortona","kind":"street","day":"Saturday","coords":[11.985,43.2755],"source":"https://www.tuscanynowandmore.com/discover-italy/essential-advice/best-farmers-markets-tuscany-umbria"},
+    {"id":"weekly-market-montepulciano","name":"Weekly market","town":"Montepulciano","kind":"street","day":"Thursday","coords":[11.787,43.099],"source":"https://www.tuscanynowandmore.com/discover-italy/essential-advice/best-farmers-markets-tuscany-umbria"},
+    {"id":"weekly-market-pienza","name":"Weekly market","town":"Pienza","kind":"street","day":"Friday","coords":[11.679,43.077],"source":"https://www.tuscanynowandmore.com/discover-italy/essential-advice/best-farmers-markets-tuscany-umbria"},
+    {"id":"la-lizza-farmers-market-siena","name":"La Lizza farmers’ market","town":"Siena","kind":"farmers","day":"Friday","coords":[11.326,43.3226],"source":"https://www.visittuscany.com/en/ideas/food-markets-tuscany/"},
+    {"id":"mercato-di-taverne-d-arbia-siena","name":"Mercato di Taverne d’Arbia","town":"Siena","kind":"street","coords":[11.3981,43.2952],"source":"https://www.openstreetmap.org/node/11607947911"},
+    {"id":"weekly-market-montalcino","name":"Weekly market","town":"Montalcino","kind":"street","day":"Friday","coords":[11.49,43.0585],"source":"https://www.tuscanynowandmore.com/discover-italy/essential-advice/best-farmers-markets-tuscany-umbria"},
+    {"id":"mercato-del-petriccio-siena","name":"Mercato del Petriccio","town":"Siena","kind":"street","coords":[11.3004,43.332],"source":"https://www.openstreetmap.org/node/11607947908"},
+    {"id":"mercato-di-san-miniato-siena","name":"Mercato di San Miniato","town":"Siena","kind":"street","coords":[11.3281,43.347],"source":"https://www.openstreetmap.org/node/11607947910"},
+    {"id":"mercato-della-tognazza-monteriggioni","name":"Mercato della Tognazza","town":"Monteriggioni","kind":"street","coords":[11.2849,43.3444],"source":"https://www.openstreetmap.org/node/12078965820"},
+    {"id":"mercato-centrale-livorno","name":"Mercato Centrale","town":"Livorno","kind":"covered","coords":[10.3126,43.55],"source":"https://www.openstreetmap.org/way/58304991"},
+    {"id":"mercato-del-pesce-livorno","name":"Mercato del pesce","town":"Livorno","kind":"fish","coords":[10.3047,43.5525],"source":"https://www.openstreetmap.org/way/58665508"},
+    {"id":"mercato-tradizionale-di-piazza-cavallotti-livorno","name":"Mercato Tradizionale di Piazza Cavallotti","town":"Livorno","kind":"street","coords":[10.3108,43.5503],"source":"https://www.openstreetmap.org/way/905397486"},
+    {"id":"mercatino-del-venerdi-livorno","name":"Mercatino del venerdì","town":"Livorno","kind":"street","coords":[10.3173,43.5247],"source":"https://www.openstreetmap.org/way/600776965"},
+    {"id":"mercato-di-campagna-amica-pontedera","name":"Mercato di Campagna Amica","town":"Pontedera","kind":"farmers","coords":[10.629,43.6626],"source":"https://www.openstreetmap.org/node/13386833531"},
+    {"id":"mercato-coperto-grosseto","name":"Mercato Coperto","town":"Grosseto","kind":"covered","coords":[11.1162,42.7585],"source":"https://www.openstreetmap.org/way/185169394"},
+    {"id":"mercato-comunale-orbetello","name":"Mercato Comunale","town":"Orbetello","kind":"covered","coords":[11.2099,42.4373],"source":"https://www.openstreetmap.org/way/717007876"},
+    {"id":"mercato-di-forte-dei-marmi","name":"Mercato di Forte dei Marmi","town":"Forte dei Marmi","kind":"street","coords":[10.17,43.9575],"source":"https://www.openstreetmap.org/node/4044143416"},
+    {"id":"mercato-ittico-viareggio","name":"Mercato Ittico","town":"Viareggio","kind":"fish","coords":[10.238,43.8574],"source":"https://www.openstreetmap.org/way/1332163823"},
+    {"id":"mercato-piazza-cavour-viareggio","name":"Mercato Piazza Cavour","town":"Viareggio","kind":"street","coords":[10.2478,43.8705],"source":"https://www.openstreetmap.org/way/174768422"},
+    {"id":"mercato-contadino-biologico-lucca","name":"Mercato Contadino Biologico","town":"Lucca","kind":"farmers","coords":[10.5105,43.8454],"source":"https://www.openstreetmap.org/node/9132354381"},
+    {"id":"mercato-contadino-al-foro-boario-lucca","name":"Mercato contadino al Foro Boario","town":"Lucca","kind":"farmers","coords":[10.5082,43.8563],"source":"https://www.openstreetmap.org/way/1491572113"}
+  ],
+  "towns": {
+    "Firenze": {"at":[11.2558,43.7696],"markets":[{"id":"mercato-centrale-di-san-lorenzo-firenze","km":1},{"id":"mercato-di-sant-ambrogio-firenze","km":1},{"id":"la-spesa-in-campagna-firenze","km":2},{"id":"campagna-amica-firenze","km":1},{"id":"mercato-delle-cure-firenze","km":2}]},
+    "Val di Chiana": {"at":[11.86,43.35],"markets":[{"id":"piazza-signorelli-market-cortona","km":13},{"id":"weekly-market-montepulciano","km":28},{"id":"weekly-market-pienza","km":34},{"id":"la-lizza-farmers-market-siena","km":43},{"id":"mercato-di-taverne-d-arbia-siena","km":38}]},
+    "Val d’Orcia": {"at":[11.68,43.08],"markets":[{"id":"weekly-market-pienza","km":0},{"id":"weekly-market-montepulciano","km":9},{"id":"weekly-market-montalcino","km":16},{"id":"piazza-signorelli-market-cortona","km":33},{"id":"la-lizza-farmers-market-siena","km":39}]},
+    "Siena": {"at":[11.33,43.32],"markets":[{"id":"la-lizza-farmers-market-siena","km":0},{"id":"mercato-del-petriccio-siena","km":3},{"id":"mercato-di-san-miniato-siena","km":3},{"id":"mercato-della-tognazza-monteriggioni","km":5},{"id":"mercato-di-taverne-d-arbia-siena","km":6}]},
+    "Livorno": {"at":[10.31,43.55],"markets":[{"id":"mercato-centrale-livorno","km":0},{"id":"mercato-del-pesce-livorno","km":1},{"id":"mercato-tradizionale-di-piazza-cavallotti-livorno","km":0},{"id":"mercatino-del-venerdi-livorno","km":3},{"id":"mercato-di-campagna-amica-pontedera","km":29}]},
+    "Maremma": {"at":[11.1,42.7],"markets":[{"id":"mercato-coperto-grosseto","km":7},{"id":"mercato-comunale-orbetello","km":31}]},
+    "Colonnata": {"at":[10.12,44.06],"markets":[{"id":"mercato-di-forte-dei-marmi","km":12},{"id":"mercato-ittico-viareggio","km":24},{"id":"mercato-piazza-cavour-viareggio","km":23},{"id":"mercato-contadino-biologico-lucca","km":39},{"id":"mercato-contadino-al-foro-boario-lucca","km":38}]}
+  }
+}

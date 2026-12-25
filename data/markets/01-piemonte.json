@@ -1,0 +1,30 @@
+{
+  "region": "01",
+  "verifiedAt": "2026-12-24",
+  "markets": [
+    {"id":"porta-palazzo-torino","name":"Porta Palazzo","town":"Torino","kind":"street","coords":[7.684,45.0765],"source":"https://turismotorino.org/fr/decouvrir/evenements/mercato-di-porta-palazzo"},
+    {"id":"mercato-di-campagna-amica-torino","name":"Mercato di Campagna Amica","town":"Torino","kind":"farmers","coords":[7.682,45.0729],"source":"https://www.openstreetmap.org/way/327272869"},
+    {"id":"mercato-di-campagna-amica-torino-2","name":"Mercato di Campagna Amica","town":"Torino","kind":"farmers","coords":[7.6774,45.0693],"source":"https://www.openstreetmap.org/way/327270186"},
+    {"id":"mercato-santa-giulia-torino","name":"Mercato Santa Giulia","town":"Torino","kind":"street","coords":[7.7002,45.0702],"source":"https://www.openstreetmap.org/node/3345410629"},
+    {"id":"mercato-don-grioli-torino","name":"Mercato Don Grioli","town":"Torino","kind":"street","coords":[7.6363,45.0365],"source":"https://www.openstreetmap.org/way/862447319"},
+    {"id":"mercato-della-terra-alba","name":"Mercato della Terra","town":"Alba","kind":"farmers","coords":[8.036,44.701],"source":"https://www.fondazioneslowfood.com/it/mercati-della-terra-slow-food/mercato-della-terra-di-alba/"},
+    {"id":"mercato-della-terra-bra","name":"Mercato della Terra","town":"Bra","kind":"farmers","coords":[7.854,44.698],"source":"https://www.fondazioneslowfood.com/it/regioni-mercati/piemonte-it/"},
+    {"id":"weekly-market-costigliole-d-asti","name":"Weekly Market","town":"Costigliole d'Asti","kind":"street","coords":[8.1825,44.7862],"source":"https://www.openstreetmap.org/node/5660570695"},
+    {"id":"mercato-coperto-asti","name":"Mercato coperto","town":"Asti","kind":"covered","coords":[8.2075,44.8984],"source":"https://www.openstreetmap.org/way/60611997"},
+    {"id":"weekly-market-nizza-monferrato","name":"Weekly market","town":"Nizza Monferrato","kind":"street","day":"Friday","coords":[8.357,44.774],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21183028_Mercato+Settimanale+Di+Nizza+Monferrato.html"},
+    {"id":"weekly-market-caraglio","name":"Weekly market","town":"Caraglio","kind":"street","day":"Wednesday","coords":[7.432,44.419],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21183117_Mercato+Settimanale+Di+Caraglio.html"},
+    {"id":"mercato-coperto-cuneo","name":"Mercato Coperto","town":"Cuneo","kind":"covered","coords":[7.5477,44.3911],"source":"https://www.openstreetmap.org/way/181931437"},
+    {"id":"weekly-market-dronero","name":"Weekly market","town":"Dronero","kind":"street","day":"Monday","coords":[7.362,44.466],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21183177_Mercato+Settimanale+Di+Dronero.html"},
+    {"id":"mercato-della-terra-saluzzo","name":"Mercato della Terra","town":"Saluzzo","kind":"farmers","coords":[7.49,44.645],"source":"https://www.fondazioneslowfood.com/it/regioni-mercati/piemonte-it/"},
+    {"id":"weekly-market-mondovi","name":"Weekly Market","town":"Mondovì","kind":"street","coords":[7.8172,44.3906],"source":"https://www.openstreetmap.org/node/6724068263"},
+    {"id":"mercato-di-montechiaro-martedi-montechiaro-d-asti","name":"Mercato di Montechiaro (martedì)","town":"Montechiaro d'Asti","kind":"street","coords":[8.1123,45.008],"source":"https://www.openstreetmap.org/node/11710853666"},
+    {"id":"mercato-settimanale-mondovi","name":"Mercato settimanale","town":"Mondovì","kind":"street","coords":[7.8204,44.3907],"source":"https://www.openstreetmap.org/node/5658664209"}
+  ],
+  "towns": {
+    "Torino": {"at":[7.6869,45.0703],"markets":[{"id":"porta-palazzo-torino","km":1},{"id":"mercato-di-campagna-amica-torino","km":0},{"id":"mercato-di-campagna-amica-torino-2","km":1},{"id":"mercato-santa-giulia-torino","km":1},{"id":"mercato-don-grioli-torino","km":5}]},
+    "Langhe": {"at":[8.03,44.7],"markets":[{"id":"mercato-della-terra-alba","km":0},{"id":"mercato-della-terra-bra","km":14},{"id":"weekly-market-costigliole-d-asti","km":15},{"id":"mercato-coperto-asti","km":26},{"id":"weekly-market-nizza-monferrato","km":27}]},
+    "Valle Grana": {"at":[7.45,44.41],"markets":[{"id":"weekly-market-caraglio","km":2},{"id":"mercato-coperto-cuneo","km":8},{"id":"weekly-market-dronero","km":9},{"id":"mercato-della-terra-saluzzo","km":26},{"id":"weekly-market-mondovi","km":29}]},
+    "Monferrato": {"at":[8.21,44.9],"markets":[{"id":"mercato-coperto-asti","km":0},{"id":"weekly-market-costigliole-d-asti","km":13},{"id":"mercato-di-montechiaro-martedi-montechiaro-d-asti","km":14},{"id":"weekly-market-nizza-monferrato","km":18},{"id":"mercato-della-terra-alba","km":26}]},
+    "Carrù": {"at":[7.88,44.48],"markets":[{"id":"mercato-settimanale-mondovi","km":11},{"id":"weekly-market-mondovi","km":11},{"id":"mercato-della-terra-bra","km":24},{"id":"mercato-della-terra-alba","km":27},{"id":"mercato-coperto-cuneo","km":28}]}
+  }
+}

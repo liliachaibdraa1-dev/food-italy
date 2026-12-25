@@ -1,0 +1,25 @@
+{
+  "region": "18",
+  "verifiedAt": "2026-12-24",
+  "markets": [
+    {"id":"mercato-rionale-di-casciolino-catanzaro","name":"Mercato rionale di Casciolino","town":"Catanzaro","kind":"street","coords":[16.6297,38.8286],"source":"https://www.openstreetmap.org/node/10595199622"},
+    {"id":"weekly-market-soverato","name":"Weekly market","town":"Soverato","kind":"street","day":"Friday","coords":[16.55,38.686],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21181823_Mercato+Settimanale+Di+Soverato.html"},
+    {"id":"mercato-coperto-serra-san-bruno","name":"Mercato Coperto","town":"Serra San Bruno","kind":"covered","coords":[16.3293,38.5766],"source":"https://www.openstreetmap.org/node/2376046113"},
+    {"id":"farmer-market-crotone","name":"Farmer Market","town":"Crotone","kind":"farmers","coords":[17.1167,39.0814],"source":"https://www.openstreetmap.org/way/120303853"},
+    {"id":"mercato-del-lunedi-vibo-valentia","name":"Mercato del Lunedì","town":"Vibo Valentia","kind":"street","coords":[16.1233,38.7154],"source":"https://www.openstreetmap.org/way/977560089"},
+    {"id":"campagna-amica-cosenza","name":"Campagna Amica","town":"Cosenza","kind":"farmers","coords":[16.2574,39.2942],"source":"https://www.openstreetmap.org/node/7364302043"},
+    {"id":"mercato-acri-cs","name":"Mercato Acri (CS)","town":"Acri","kind":"street","coords":[16.3808,39.4884],"source":"https://www.openstreetmap.org/node/5673094795"},
+    {"id":"mercato-amantea","name":"Mercato","town":"Amantea","kind":"street","coords":[16.0756,39.1323],"source":"https://www.openstreetmap.org/way/1262704452"},
+    {"id":"mercato-comunale-palmi","name":"Mercato comunale","town":"Palmi","kind":"covered","coords":[15.8481,38.359],"source":"https://www.openstreetmap.org/node/7553505692"},
+    {"id":"mercato-coperto-melito-di-porto-salvo","name":"Mercato Coperto","town":"Melito di Porto Salvo","kind":"covered","coords":[15.7829,37.9207],"source":"https://www.openstreetmap.org/way/1457574646"}
+  ],
+  "towns": {
+    "Catanzaro": {"at":[16.5987,38.9098],"markets":[{"id":"mercato-rionale-di-casciolino-catanzaro","km":9},{"id":"weekly-market-soverato","km":25},{"id":"mercato-coperto-serra-san-bruno","km":44},{"id":"farmer-market-crotone","km":49},{"id":"mercato-del-lunedi-vibo-valentia","km":46}]},
+    "Sila": {"at":[16.45,39.33],"markets":[{"id":"campagna-amica-cosenza","km":17},{"id":"mercato-acri-cs","km":19},{"id":"mercato-amantea","km":39}]},
+    "Rossano": {"at":[16.63,39.57],"markets":[{"id":"mercato-acri-cs","km":23},{"id":"campagna-amica-cosenza","km":44}]},
+    "Pizzo": {"at":[16.16,38.73],"markets":[{"id":"mercato-del-lunedi-vibo-valentia","km":4},{"id":"mercato-coperto-serra-san-bruno","km":22},{"id":"weekly-market-soverato","km":34},{"id":"mercato-rionale-di-casciolino-catanzaro","km":42},{"id":"mercato-amantea","km":45}]},
+    "Tropea": {"at":[15.9,38.68],"markets":[{"id":"mercato-del-lunedi-vibo-valentia","km":20},{"id":"mercato-comunale-palmi","km":36},{"id":"mercato-coperto-serra-san-bruno","km":39}]},
+    "Spilinga": {"at":[15.91,38.63],"markets":[{"id":"mercato-del-lunedi-vibo-valentia","km":21},{"id":"mercato-comunale-palmi","km":31},{"id":"mercato-coperto-serra-san-bruno","km":37}]},
+    "Reggio": {"at":[15.65,38.11],"markets":[{"id":"mercato-coperto-melito-di-porto-salvo","km":24},{"id":"mercato-comunale-palmi","km":33}]}
+  }
+}

@@ -24,6 +24,7 @@ import { BORDER_OF } from '../src/explainers/borders/members';
 import { LENSES } from '../src/explainers/borders/data';
 import { CAPITAL_IDS, CAPITAL_OF, CAPITAL_OF_REGION } from '../src/explainers/capitals/members';
 import { CITIES } from '../src/explainers/capitals/cities';
+import { MarketsFileSchema } from '../src/schema';
 import { dishPlaces } from '../src/dish-places';
 import { THREADS } from '../src/threads-data';
 import { PROVINCE_NAMES } from '../src/province-names';
@@ -381,6 +382,21 @@ if (existsSync(placesDir)) for (const file of readdirSync(placesDir).filter((f) 
     urls.push(...p.sources, ...(p.website ? [p.website] : []));
   }
 }
+// Targi (data/markets/*.json): schemat, unikalne id w pliku, miejscowości wskazują istniejące targi.
+const marketsDir = join(root, 'data', 'markets');
+let marketCount = 0;
+for (const file of readdirSync(marketsDir).filter((f) => f.endsWith('.json')).sort()) {
+  const parsed = MarketsFileSchema.safeParse(JSON.parse(readFileSync(join(marketsDir, file), 'utf8')));
+  if (!parsed.success) { for (const i of parsed.error.issues) errors.push(`markets/${file}: ${i.path.join('.')} — ${i.message}`); continue; }
+  const own = new Set(parsed.data.markets.map((m) => m.id));
+  marketCount += own.size;
+  if (own.size !== parsed.data.markets.length) errors.push(`markets/${file}: powtórzone id`);
+  for (const [t, v] of Object.entries(parsed.data.towns)) {
+    if (!v.markets.length) errors.push(`markets/${file}/${t}: brak targów`);
+    for (const m of v.markets) if (!own.has(m.id)) errors.push(`markets/${file}/${t}: nieznany targ "${m.id}"`);
+  }
+  urls.push(...new Set(parsed.data.markets.map((m) => m.source).filter((u) => !u.includes('openstreetmap.org'))));
+}
 if (stale.length) console.warn(`Uwaga: miejsca sprawdzone ponad rok temu, do ponownej weryfikacji: ${stale.join(', ')}`);
 
 // Warstwa Places (data/areas/*.json, docs/PLAN-MIEJSCA.md): unikalne id okolic i miejsc, prowincja w regionie,
@@ -495,5 +511,5 @@ if (errors.length) {
   console.error(errors.map((e) => '✗ ' + e).join('\n'));
   process.exit(1);
 }
-console.log(`✓ ${regions.size} regionów, ${count} dań (kanon: ${canonCount}, profil smaku: ${tasteCount}), ${placeCount} miejsc, ${areaCount} okolic Places (${spotCount} miejsc) — dane poprawne.`);
+console.log(`✓ ${regions.size} regionów, ${count} dań (kanon: ${canonCount}, profil smaku: ${tasteCount}), ${placeCount} miejsc, ${marketCount} targów, ${areaCount} okolic Places (${spotCount} miejsc) — dane poprawne.`);
 if (!existsSync(join(root, 'public/data/regions.topo.json'))) console.warn('Brak granic — uruchom npm run geo');

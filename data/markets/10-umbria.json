@@ -1,0 +1,22 @@
+{
+  "region": "10",
+  "verifiedAt": "2026-12-24",
+  "markets": [
+    {"id":"pian-di-massiano-market-perugia","name":"Pian di Massiano market","town":"Perugia","kind":"street","day":"Saturday","coords":[12.36,43.1005],"source":"https://ciaotutti.nl/wp-content/uploads/2025/07/Markten-in-Umbrie-Villa-in-Umbria.pdf"},
+    {"id":"mercato-contadino-perugia","name":"Mercato Contadino","town":"Perugia","kind":"farmers","coords":[12.3634,43.0955],"source":"https://www.openstreetmap.org/way/222603428"},
+    {"id":"weekly-market-assisi","name":"Weekly market","town":"Assisi","kind":"street","day":"Saturday","coords":[12.618,43.071],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21185812_Mercato+Settimanale+Di+Assisi.html"},
+    {"id":"weekly-market-castiglione-del-lago","name":"Weekly market","town":"Castiglione del Lago","kind":"street","day":"Wednesday","coords":[12.053,43.1265],"source":"https://ciaotutti.nl/wp-content/uploads/2025/07/Markten-in-Umbrie-Villa-in-Umbria.pdf"},
+    {"id":"piazza-del-mercato-spoleto","name":"Piazza del Mercato","town":"Spoleto","kind":"street","day":"Friday","coords":[12.737,42.734],"source":"https://ciaotutti.nl/wp-content/uploads/2025/07/Markten-in-Umbrie-Villa-in-Umbria.pdf"},
+    {"id":"campagna-amica-terni","name":"Campagna amica","town":"Terni","kind":"farmers","coords":[12.6517,42.5621],"source":"https://www.openstreetmap.org/node/13340506316"},
+    {"id":"weekly-market-cascia","name":"Weekly market","town":"Cascia","kind":"street","day":"Wednesday","coords":[13.013,42.718],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21185817_Mercato+Settimanale+Di+Cascia.html"},
+    {"id":"weekly-market-norcia","name":"Weekly market","town":"Norcia","kind":"street","day":"Thursday","coords":[13.093,42.793],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21185868_Mercato+Settimanale+Di+Norcia.html"}
+  ],
+  "towns": {
+    "Perugia": {"at":[12.3888,43.1107],"markets":[{"id":"pian-di-massiano-market-perugia","km":3},{"id":"mercato-contadino-perugia","km":3},{"id":"weekly-market-assisi","km":19},{"id":"weekly-market-castiglione-del-lago","km":27}]},
+    "Trasimeno": {"at":[12.053,43.128],"markets":[{"id":"weekly-market-castiglione-del-lago","km":0},{"id":"pian-di-massiano-market-perugia","km":25},{"id":"mercato-contadino-perugia","km":25},{"id":"weekly-market-assisi","km":46}]},
+    "Assisi": {"at":[12.6175,43.0706],"markets":[{"id":"weekly-market-assisi","km":0},{"id":"pian-di-massiano-market-perugia","km":21},{"id":"mercato-contadino-perugia","km":21},{"id":"piazza-del-mercato-spoleto","km":39},{"id":"weekly-market-castiglione-del-lago","km":46}]},
+    "Spoleto": {"at":[12.7386,42.7339],"markets":[{"id":"piazza-del-mercato-spoleto","km":0},{"id":"campagna-amica-terni","km":20},{"id":"weekly-market-cascia","km":23},{"id":"weekly-market-norcia","km":30},{"id":"weekly-market-assisi","km":39}]},
+    "Norcia": {"at":[13.0932,42.7926],"markets":[{"id":"weekly-market-norcia","km":0},{"id":"weekly-market-cascia","km":11},{"id":"piazza-del-mercato-spoleto","km":30},{"id":"campagna-amica-terni","km":44},{"id":"weekly-market-assisi","km":50}]},
+    "Castelluccio": {"at":[13.207,42.828],"markets":[{"id":"weekly-market-norcia","km":10},{"id":"weekly-market-cascia","km":20},{"id":"piazza-del-mercato-spoleto","km":40}]}
+  }
+}

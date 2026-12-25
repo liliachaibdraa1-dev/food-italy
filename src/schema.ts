@@ -98,6 +98,29 @@ export const PlacesFileSchema = z.object({
 });
 export type PlacesFile = z.infer<typeof PlacesFileSchema>;
 
+/* ---------- Targi i hale (data/markets/NN-region.json) ---------- */
+export const MARKET_KINDS = ['covered', 'street', 'farmers', 'fish'] as const;
+export const MarketSchema = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  name: z.string().min(1),
+  /** Gmina, w której stoi targ. */
+  town: z.string(),
+  kind: z.enum(MARKET_KINDS),
+  /** Dzień targowy po angielsku, tylko gdy podaje go źródło. */
+  day: z.string().optional(),
+  coords: LonLat,
+  source: z.string().url(),
+});
+export type Market = z.infer<typeof MarketSchema>;
+export const MarketsFileSchema = z.object({
+  region: z.string().regex(/^\d{2}$/),
+  verifiedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  markets: z.array(MarketSchema),
+  /** Miejscowość z mapy → jej punkt i targi od najlepiej dobranego, `km` w linii prostej. */
+  towns: z.record(z.string(), z.object({ at: LonLat, markets: z.array(z.object({ id: z.string(), km: z.number() })).max(5) })),
+});
+export type MarketsFile = z.infer<typeof MarketsFileSchema>;
+
 /* ---------- Warstwa Places: okolice i miejsca z postów kanału (docs/PLAN-MIEJSCA.md) ---------- */
 /** Tekst po angielsku (strona) i po polsku (slajdy na kanał). Puste `pl` walidator tylko ostrzega. */
 const EnPl = z.object({ en: z.string().min(1), pl: z.string() });

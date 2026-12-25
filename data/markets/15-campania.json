@@ -1,0 +1,34 @@
+{
+  "region": "15",
+  "verifiedAt": "2026-12-24",
+  "markets": [
+    {"id":"mercato-di-porta-nolana-napoli","name":"Mercato di Porta Nolana","town":"Napoli","kind":"fish","coords":[14.27,40.8487],"source":"https://www.napolike.it/migliori-mercati-rionali-napoli"},
+    {"id":"mercato-all-aperto-del-borgo-sant-antonio-abate-napoli","name":"Mercato all’aperto del Borgo Sant’Antonio Abate","town":"Napoli","kind":"street","coords":[14.2658,40.857],"source":"https://www.openstreetmap.org/way/287903091"},
+    {"id":"mercato-di-campagna-amica-centro-direzionale-di-napoli","name":"Mercato di Campagna Amica - Centro Direzionale di Napoli","town":"Napoli","kind":"farmers","coords":[14.2821,40.8565],"source":"https://www.openstreetmap.org/way/806784438"},
+    {"id":"mercato-rionale-di-antignano-napoli","name":"Mercato Rionale di Antignano","town":"Napoli","kind":"street","coords":[14.2301,40.8486],"source":"https://www.openstreetmap.org/way/413620715"},
+    {"id":"mercato-della-pignasecca-napoli","name":"Mercato della Pignasecca","town":"Napoli","kind":"street","coords":[14.2476,40.8464],"source":"https://www.openstreetmap.org/node/3969137393"},
+    {"id":"mercato-di-scafati","name":"Mercato di Scafati","town":"Scafati","kind":"street","coords":[14.5179,40.7621],"source":"https://www.openstreetmap.org/way/136572162"},
+    {"id":"mercato-comunale-casalnuovo-di-napoli","name":"Mercato Comunale","town":"Casalnuovo di Napoli","kind":"covered","coords":[14.3471,40.9181],"source":"https://www.openstreetmap.org/node/4582989848"},
+    {"id":"mercato-ittico-di-pozzuoli","name":"Mercato Ittico di Pozzuoli","town":"Pozzuoli","kind":"fish","coords":[14.122,40.826],"source":"https://www.napolike.it/migliori-mercati-rionali-napoli"},
+    {"id":"mercatino-di-monterusciello-pozzuoli","name":"Mercatino di Monterusciello","town":"Pozzuoli","kind":"street","coords":[14.0868,40.8723],"source":"https://www.openstreetmap.org/way/402958736"},
+    {"id":"mercato-settimanale-di-trentola-ducenta-lusciano","name":"Mercato settimanale di Trentola Ducenta","town":"Lusciano","kind":"street","coords":[14.1724,40.9655],"source":"https://www.openstreetmap.org/way/889000460"},
+    {"id":"mercato-di-giugliano-giugliano-in-campania","name":"Mercato di Giugliano","town":"Giugliano in Campania","kind":"street","coords":[14.174,40.9277],"source":"https://www.openstreetmap.org/way/733642582"},
+    {"id":"mercato-di-sant-agnello","name":"Mercato di Sant’Agnello","town":"Sant'Agnello","kind":"street","coords":[14.3964,40.6337],"source":"https://www.openstreetmap.org/way/1127539328"},
+    {"id":"mercato-rionale-di-san-francesco-massa-lubrense","name":"Mercato rionale di San Francesco","town":"Massa Lubrense","kind":"street","coords":[14.3514,40.6092],"source":"https://www.openstreetmap.org/way/1051494671"},
+    {"id":"weekly-market-castellammare-di-stabia","name":"Weekly market","town":"Castellammare di Stabia","kind":"street","day":"Thursday","coords":[14.487,40.7],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21183920_Mercato+Settimanale+Di+Castellammare+Di+Stabia.html"},
+    {"id":"mercato-coperto-cava-de-tirreni","name":"Mercato Coperto","town":"Cava de' Tirreni","kind":"covered","coords":[14.7015,40.7051],"source":"https://www.openstreetmap.org/way/162142553"},
+    {"id":"mercato-settimanale-nocera-superiore","name":"Mercato Settimanale","town":"Nocera Superiore","kind":"street","coords":[14.6654,40.7446],"source":"https://www.openstreetmap.org/way/398808139"},
+    {"id":"mercato-rionale-bagnoli-napoli","name":"Mercato Rionale Bagnoli","town":"Napoli","kind":"street","coords":[14.1697,40.818],"source":"https://www.openstreetmap.org/way/225231112"},
+    {"id":"mercato-all-aperto-di-bagnoli-napoli","name":"Mercato all’aperto di Bagnoli","town":"Napoli","kind":"street","coords":[14.1626,40.8164],"source":"https://www.openstreetmap.org/node/2507398034"},
+    {"id":"mercato-rionale-di-cavalleggeri-d-aosta-napoli","name":"Mercato Rionale di Cavalleggeri d’Aosta","town":"Napoli","kind":"street","coords":[14.1891,40.8182],"source":"https://www.openstreetmap.org/way/248985878"},
+    {"id":"mercato-rionale-l-andronico-napoli","name":"Mercato Rionale L. Andronico","town":"Napoli","kind":"street","coords":[14.1886,40.8442],"source":"https://www.openstreetmap.org/way/259758705"}
+  ],
+  "towns": {
+    "Napoli": {"at":[14.2681,40.8518],"markets":[{"id":"mercato-di-porta-nolana-napoli","km":0},{"id":"mercato-all-aperto-del-borgo-sant-antonio-abate-napoli","km":1},{"id":"mercato-di-campagna-amica-centro-direzionale-di-napoli","km":1},{"id":"mercato-rionale-di-antignano-napoli","km":3},{"id":"mercato-della-pignasecca-napoli","km":2}]},
+    "Vesuvio": {"at":[14.43,40.82],"markets":[{"id":"mercato-di-porta-nolana-napoli","km":14},{"id":"mercato-di-campagna-amica-centro-direzionale-di-napoli","km":13},{"id":"mercato-di-scafati","km":10},{"id":"mercato-comunale-casalnuovo-di-napoli","km":13},{"id":"mercato-all-aperto-del-borgo-sant-antonio-abate-napoli","km":14}]},
+    "Castel Volturno": {"at":[13.95,41.03],"markets":[{"id":"mercato-ittico-di-pozzuoli","km":27},{"id":"mercatino-di-monterusciello-pozzuoli","km":21},{"id":"mercato-settimanale-di-trentola-ducenta-lusciano","km":20},{"id":"mercato-di-giugliano-giugliano-in-campania","km":22},{"id":"mercato-di-porta-nolana-napoli","km":34}]},
+    "Sorrento": {"at":[14.37,40.63],"markets":[{"id":"mercato-di-sant-agnello","km":2},{"id":"mercato-rionale-di-san-francesco-massa-lubrense","km":3},{"id":"weekly-market-castellammare-di-stabia","km":13},{"id":"mercato-di-porta-nolana-napoli","km":26},{"id":"mercato-di-scafati","km":19}]},
+    "Gragnano": {"at":[14.52,40.69],"markets":[{"id":"weekly-market-castellammare-di-stabia","km":3},{"id":"mercato-di-scafati","km":8},{"id":"mercato-di-sant-agnello","km":12},{"id":"mercato-coperto-cava-de-tirreni","km":15},{"id":"mercato-settimanale-nocera-superiore","km":14}]},
+    "Pozzuoli": {"at":[14.12,40.82],"markets":[{"id":"mercato-ittico-di-pozzuoli","km":1},{"id":"mercato-rionale-bagnoli-napoli","km":4},{"id":"mercato-all-aperto-di-bagnoli-napoli","km":4},{"id":"mercato-rionale-di-cavalleggeri-d-aosta-napoli","km":6},{"id":"mercato-rionale-l-andronico-napoli","km":6}]}
+  }
+}

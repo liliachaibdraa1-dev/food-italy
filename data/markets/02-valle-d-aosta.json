@@ -1,0 +1,12 @@
+{
+  "region": "02",
+  "verifiedAt": "2026-12-24",
+  "markets": [
+    {"id":"mercato-coperto-halles-d-aoste-aosta","name":"Mercato coperto / Halles d’Aoste","town":"Aosta","kind":"covered","coords":[7.3251,45.7362],"source":"https://www.openstreetmap.org/way/119557168"},
+    {"id":"mercato-di-gressoney-saint-jean","name":"Mercato di Gressoney-Saint-Jean","town":"Gressoney-Saint-Jean","kind":"street","coords":[7.8256,45.78],"source":"https://www.openstreetmap.org/node/11173970513"},
+    {"id":"mercato-della-domenica-periodo-estivo-gressoney-la-trinite","name":"Mercato della domenica periodo estivo","town":"Gressoney-La-Trinité","kind":"street","coords":[7.8225,45.8322],"source":"https://www.openstreetmap.org/node/11172012893"}
+  ],
+  "towns": {
+    "Aosta": {"at":[7.3201,45.737],"markets":[{"id":"mercato-coperto-halles-d-aoste-aosta","km":0},{"id":"mercato-di-gressoney-saint-jean","km":40},{"id":"mercato-della-domenica-periodo-estivo-gressoney-la-trinite","km":40}]}
+  }
+}

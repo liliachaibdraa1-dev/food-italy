@@ -1,0 +1,13 @@
+{
+  "region": "04",
+  "verifiedAt": "2026-12-24",
+  "markets": [
+    {"id":"mercato-contadino-di-piazza-dante-trento","name":"Mercato contadino di Piazza Dante","town":"Trento","kind":"farmers","coords":[11.1205,46.0717],"source":"https://www.openstreetmap.org/node/12833081724"},
+    {"id":"mercato-coperto-campagna-amica-trento","name":"Mercato coperto - Campagna Amica","town":"Trento","kind":"covered","coords":[11.1241,46.0716],"source":"https://www.openstreetmap.org/node/991704176"},
+    {"id":"mercato-dei-prodotti-alimentari-trento","name":"Mercato dei prodotti alimentari","town":"Trento","kind":"street","coords":[11.1235,46.0671],"source":"https://www.openstreetmap.org/node/1429981461"},
+    {"id":"friday-s-market-carisolo","name":"Friday’s Market","town":"Carisolo","kind":"street","coords":[10.7649,46.1697],"source":"https://www.openstreetmap.org/node/2063478045"}
+  ],
+  "towns": {
+    "Trento": {"at":[11.1217,46.0679],"markets":[{"id":"mercato-contadino-di-piazza-dante-trento","km":0},{"id":"mercato-coperto-campagna-amica-trento","km":0},{"id":"mercato-dei-prodotti-alimentari-trento","km":0},{"id":"friday-s-market-carisolo","km":30}]}
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "region": "17",
+  "verifiedAt": "2026-12-24",
+  "markets": [
+    {"id":"piazza-ascanio-persio-market-matera","name":"Piazza Ascanio Persio market","town":"Matera","kind":"street","coords":[16.605,40.668],"source":"https://www.foodwinetravel.com.au/food/markets/central-market-matera-italy/"},
+    {"id":"weekly-market-matera","name":"Weekly market","town":"Matera","kind":"street","day":"Saturday","coords":[16.597,40.67],"source":"https://www.eventiesagre.it/Mercatini_Vari/21182714_Mercati+Settimanali+A+Matera.html"},
+    {"id":"mercato-di-piccianello-matera","name":"Mercato di Piccianello","town":"Matera","kind":"street","coords":[16.5994,40.6768],"source":"https://www.openstreetmap.org/node/2514041775"},
+    {"id":"mercato-coperto-di-piazza-della-liberta-grassano","name":"Mercato coperto di Piazza della Libertà","town":"Grassano","kind":"covered","coords":[16.2823,40.6316],"source":"https://www.openstreetmap.org/node/8992108488"},
+    {"id":"mercato-coperto-bernalda","name":"Mercato Coperto","town":"Bernalda","kind":"covered","coords":[16.6871,40.4102],"source":"https://www.openstreetmap.org/way/966940614"},
+    {"id":"weekly-market-potenza","name":"Weekly market","town":"Potenza","kind":"street","day":"Wednesday","coords":[15.805,40.64],"source":"https://www.eventiesagre.it/Mercatini_Vari/21182711_Mercati+Settimanali+A+Potenza.html"},
+    {"id":"weekly-market-picerno","name":"Weekly market","town":"Picerno","kind":"street","day":"Thursday","coords":[15.64,40.64],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21184483_Mercato+Settimanale+Di+Picerno.html"},
+    {"id":"mercato-della-frutta-tricarico","name":"Mercato della frutta","town":"Tricarico","kind":"street","coords":[16.1466,40.6221],"source":"https://www.openstreetmap.org/node/5931835879"},
+    {"id":"piazza-mercato-picerno","name":"Piazza Mercato","town":"Picerno","kind":"street","coords":[15.646,40.6405],"source":"https://www.openstreetmap.org/way/267065240"},
+    {"id":"mercatino-dei-prodotti-tipici-sarconi","name":"Mercatino dei prodotti tipici","town":"Sarconi","kind":"street","coords":[15.8892,40.2478],"source":"https://www.openstreetmap.org/way/359391693"},
+    {"id":"mercato-coperto-lauria","name":"Mercato Coperto","town":"Lauria","kind":"covered","coords":[15.8396,40.0528],"source":"https://www.openstreetmap.org/way/108244197"},
+    {"id":"mercato-coperto-tursi","name":"Mercato Coperto","town":"Tursi","kind":"covered","coords":[16.4687,40.247],"source":"https://www.openstreetmap.org/way/1032077971"}
+  ],
+  "towns": {
+    "Matera": {"at":[16.6044,40.6664],"markets":[{"id":"piazza-ascanio-persio-market-matera","km":0},{"id":"weekly-market-matera","km":1},{"id":"mercato-di-piccianello-matera","km":1},{"id":"mercato-coperto-di-piazza-della-liberta-grassano","km":27},{"id":"mercato-coperto-bernalda","km":29}]},
+    "Pastures": {"at":[15.92,40.73],"markets":[{"id":"weekly-market-potenza","km":14},{"id":"weekly-market-picerno","km":26},{"id":"mercato-della-frutta-tricarico","km":23},{"id":"piazza-mercato-picerno","km":25},{"id":"mercato-coperto-di-piazza-della-liberta-grassano","km":32}]},
+    "Picerno": {"at":[15.64,40.64],"markets":[{"id":"weekly-market-picerno","km":0},{"id":"piazza-mercato-picerno","km":1},{"id":"weekly-market-potenza","km":14},{"id":"mercato-della-frutta-tricarico","km":43},{"id":"mercatino-dei-prodotti-tipici-sarconi","km":48}]},
+    "Sarconi": {"at":[15.89,40.25],"markets":[{"id":"mercatino-dei-prodotti-tipici-sarconi","km":0},{"id":"mercato-coperto-lauria","km":22},{"id":"weekly-market-potenza","km":44},{"id":"weekly-market-picerno","km":48},{"id":"mercato-coperto-tursi","km":49}]},
+    "Moliterno": {"at":[15.87,40.24],"markets":[{"id":"mercatino-dei-prodotti-tipici-sarconi","km":2},{"id":"mercato-coperto-lauria","km":21},{"id":"weekly-market-potenza","km":45},{"id":"weekly-market-picerno","km":49},{"id":"piazza-mercato-picerno","km":48}]},
+    "Senise": {"at":[16.29,40.15],"markets":[{"id":"mercato-coperto-tursi","km":19},{"id":"mercatino-dei-prodotti-tipici-sarconi","km":36},{"id":"mercato-coperto-lauria","km":40},{"id":"mercato-coperto-bernalda","km":44}]},
+    "Rotonda": {"at":[16.04,39.95],"markets":[{"id":"mercato-coperto-lauria","km":21},{"id":"mercatino-dei-prodotti-tipici-sarconi","km":35},{"id":"mercato-coperto-tursi","km":49}]}
+  }
+}

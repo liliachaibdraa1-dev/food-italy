@@ -7,7 +7,7 @@ import { regionFlag } from '../../../../region-flag';
 import './flat.css';
 import type { TagInfo } from '../../engine';
 import { dishes, dishesByRegion, type DishEntry } from '../../../../data';
-import { dishRowsHtml, townChapters, refreshMarks as refreshPanelMarks, renderPanel } from '../../../../panel';
+import { bookletHtml, dishRowsHtml, townPages, refreshMarks as refreshPanelMarks, renderPanel } from '../../../../panel';
 import { cardDish as urlDish } from '../../../../card-dish';
 import { DISH_CARD } from '../../../../demo-flags';
 import { markOf, onProgressChange, toggleMark, type Mark } from '../../../../progress';
@@ -359,12 +359,12 @@ export function createFlatCard(R: FlatRegion, TAGS: (TagInfo | null)[], host: Ca
       <div class="fm-card-in" tabindex="-1"><div class="fm-card-left"><div class="fm-card-scene">${paintScene(scene)}${cover ? '' : `<div class="fm-grain" style="background-image:url(${grainUrl()});${location.search.includes('nograin') ? 'display:none' : ''}"></div>`}</div>
         ${tabs.length ? `<div class="fm-card-facts" role="group" aria-label="Notes on the scene">${tabs.join('')}</div>` : ''}</div>
       <div class="fm-card-text"><p class="fm-card-k">${regionFlag(R.code)}${esc(kicker)}</p><h2 id="fm-ct-${u}" class="fm-cut" aria-label="${esc(name)}">${cutTitle(name)}</h2>
-        ${townChapters(R.code, name, ds, (l) => l.map((d) => `<div class="fm-card-dish" data-dish="${esc(d.id)}">${dishRowsHtml([d])}${markRow(d)}${aboutHtml(d)}</div>`).join(''))}
+        ${bookletHtml([...townPages(R.code, name, ds, (l) => l.map((d) => `<div class="fm-card-dish" data-dish="${esc(d.id)}">${dishRowsHtml([d])}${markRow(d)}${aboutHtml(d)}</div>`).join('')), { tab: 'The place', title: `About ${name}`, html: `
         <p>${esc(t.text)}</p>
         <p class="share-row">${shareHtml(`place/${R.city}/${t.id}/`, name)}</p>
         ${t.src?.length ? `<p class="fm-card-src">Sources: ${t.src.map(([l, href]) => `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(l)}</a>`).join(', ')}</p>` : ''}
         ${cover ? '' : scraps.join('')}
-        ${ds[0] ? passHtml(ds[0].region) : ''}
+        ${ds[0] ? passHtml(ds[0].region) : ''}` }])}
       </div>${cover && scraps.length ? `<div class="fm-card-extra">${scraps.join('')}</div>` : ''}</div></div></div>${nav}</div>`;
     parent.append(cardEl);
     // wpis w historii dla karty, jeśli gospodarz go chce (plansza na telefonie: index.ts, B-077/B-080; fokus: main.ts)

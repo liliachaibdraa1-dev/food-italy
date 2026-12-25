@@ -1,0 +1,14 @@
+{
+  "region": "06",
+  "verifiedAt": "2026-12-24",
+  "markets": [
+    {"id":"mercato-comunale-coperto-trieste","name":"Mercato Comunale Coperto","town":"Trieste","kind":"covered","coords":[13.7787,45.649],"source":"https://www.openstreetmap.org/way/609823392"},
+    {"id":"mercato-ortofrutticolo-coperto-trieste","name":"Mercato ortofrutticolo coperto","town":"Trieste","kind":"covered","coords":[13.7558,45.6454],"source":"https://www.openstreetmap.org/way/849433438"},
+    {"id":"mercato-coldiretti-trieste","name":"Mercato Coldiretti","town":"Trieste","kind":"farmers","coords":[13.7736,45.6541],"source":"https://www.openstreetmap.org/node/3826346859"},
+    {"id":"mercato-coldiretti-monfalcone","name":"Mercato Coldiretti","town":"Monfalcone","kind":"farmers","coords":[13.5351,45.8084],"source":"https://www.openstreetmap.org/node/3826339458"},
+    {"id":"mercato-coperto-monfalcone","name":"Mercato Coperto","town":"Monfalcone","kind":"covered","coords":[13.5314,45.8104],"source":"https://www.openstreetmap.org/way/36716650"}
+  ],
+  "towns": {
+    "Trieste": {"at":[13.7768,45.6495],"markets":[{"id":"mercato-comunale-coperto-trieste","km":0},{"id":"mercato-ortofrutticolo-coperto-trieste","km":2},{"id":"mercato-coldiretti-trieste","km":1},{"id":"mercato-coldiretti-monfalcone","km":26},{"id":"mercato-coperto-monfalcone","km":26}]}
+  }
+}

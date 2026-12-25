@@ -1,0 +1,24 @@
+{
+  "region": "07",
+  "verifiedAt": "2026-12-24",
+  "markets": [
+    {"id":"mercato-orientale-genova","name":"Mercato Orientale","town":"Genova","kind":"covered","coords":[8.942,44.4058],"source":"https://www.openstreetmap.org/way/694990028"},
+    {"id":"mercato-comunale-genova","name":"Mercato Comunale","town":"Genova","kind":"covered","coords":[8.9253,44.4142],"source":"https://www.openstreetmap.org/way/23514963"},
+    {"id":"mercato-comunale-di-terralba-genova","name":"Mercato Comunale di Terralba","town":"Genova","kind":"covered","coords":[8.9601,44.407],"source":"https://www.openstreetmap.org/way/15512357"},
+    {"id":"mercato-comunale-enrico-toti-genova","name":"Mercato comunale Enrico Toti","town":"Genova","kind":"covered","coords":[8.9486,44.4233],"source":"https://www.openstreetmap.org/way/23550540"},
+    {"id":"mercato-del-carmine-genova","name":"Mercato del Carmine","town":"Genova","kind":"street","coords":[8.9297,44.4149],"source":"https://www.openstreetmap.org/way/23515010"},
+    {"id":"weekly-market-camogli","name":"Weekly market","town":"Camogli","kind":"street","day":"Wednesday","coords":[9.155,44.349],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21183413_Mercato+Settimanale+Di+Camogli.html"},
+    {"id":"weekly-market-santa-margherita-ligure","name":"Weekly market","town":"Santa Margherita Ligure","kind":"street","day":"Friday","coords":[9.212,44.334],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21183425_Mercato+Settimanale+Di+Santa+Margherita+Ligure.html"},
+    {"id":"mercato-del-pesce-santa-margherita-ligure","name":"Mercato del Pesce","town":"Santa Margherita Ligure","kind":"fish","coords":[9.2129,44.3314],"source":"https://www.openstreetmap.org/way/204698425"},
+    {"id":"weekly-market-rapallo","name":"Weekly market","town":"Rapallo","kind":"street","day":"Thursday","coords":[9.229,44.35],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21181135_Mercato+Settimanale+Di+Rapallo.html"},
+    {"id":"mercato-liberty-genova","name":"Mercato Liberty","town":"Genova","kind":"street","coords":[8.8471,44.4233],"source":"https://www.openstreetmap.org/way/110183240"},
+    {"id":"mercato-comunale-genova-2","name":"Mercato Comunale","town":"Genova","kind":"covered","coords":[8.8958,44.4099],"source":"https://www.openstreetmap.org/way/83062943"},
+    {"id":"mercato-comunale-di-certosa-genova","name":"Mercato comunale di Certosa","town":"Genova","kind":"covered","coords":[8.8919,44.4293],"source":"https://www.openstreetmap.org/way/139747646"},
+    {"id":"weekly-market-arenzano","name":"Weekly market","town":"Arenzano","kind":"street","day":"Friday","coords":[8.683,44.404],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21183411_Mercato+Settimanale+Di+Arenzano.html"}
+  ],
+  "towns": {
+    "Genova": {"at":[8.9463,44.4056],"markets":[{"id":"mercato-orientale-genova","km":0},{"id":"mercato-comunale-genova","km":2},{"id":"mercato-comunale-di-terralba-genova","km":1},{"id":"mercato-comunale-enrico-toti-genova","km":2},{"id":"mercato-del-carmine-genova","km":2}]},
+    "Recco": {"at":[9.14,44.36],"markets":[{"id":"weekly-market-camogli","km":2},{"id":"weekly-market-santa-margherita-ligure","km":6},{"id":"mercato-del-pesce-santa-margherita-ligure","km":7},{"id":"weekly-market-rapallo","km":7},{"id":"mercato-orientale-genova","km":17}]},
+    "Pra’": {"at":[8.79,44.42],"markets":[{"id":"mercato-liberty-genova","km":5},{"id":"mercato-orientale-genova","km":12},{"id":"mercato-comunale-genova-2","km":8},{"id":"mercato-comunale-di-certosa-genova","km":8},{"id":"weekly-market-arenzano","km":9}]}
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "region": "13",
+  "verifiedAt": "2026-12-24",
+  "markets": [
+    {"id":"piazza-duomo-market-l-aquila","name":"Piazza Duomo market","town":"L’Aquila","kind":"street","day":"Monday to Saturday","coords":[13.3985,42.3487],"source":"https://lifeinabruzzo.com/markets-in-laquila-province/"},
+    {"id":"mercato-contadino-l-aquila","name":"Mercato Contadino L’Aquila","town":"L'Aquila","kind":"farmers","coords":[13.3817,42.3532],"source":"https://www.openstreetmap.org/way/549007426"},
+    {"id":"mercato-di-piazza-d-armi-l-aquila","name":"Mercato di Piazza d’Armi","town":"L'Aquila","kind":"street","coords":[13.3815,42.36],"source":"https://www.openstreetmap.org/relation/8711391"},
+    {"id":"mercato-coperto-comunale-penne","name":"Mercato Coperto Comunale","town":"Penne","kind":"covered","coords":[13.9242,42.4556],"source":"https://www.openstreetmap.org/way/866894495"},
+    {"id":"mercato-settimanale-di-atri","name":"Mercato Settimanale di Atri","town":"Atri","kind":"street","coords":[13.9755,42.58],"source":"https://www.openstreetmap.org/node/9816849515"},
+    {"id":"mercato-rionale-sabato-montesilvano","name":"Mercato Rionale Sabato","town":"Montesilvano","kind":"street","coords":[14.1472,42.5124],"source":"https://www.openstreetmap.org/node/1450636792"},
+    {"id":"mercato-coperto-portanuova-pescara","name":"Mercato Coperto Portanuova","town":"Pescara","kind":"covered","coords":[14.2113,42.4602],"source":"https://www.openstreetmap.org/way/132048475"},
+    {"id":"mercato-michele-muzii-pescara","name":"Mercato Michele Muzii","town":"Pescara","kind":"street","coords":[14.2062,42.4727],"source":"https://www.openstreetmap.org/node/6644322414"},
+    {"id":"mercato-rionale-stadio-pescara","name":"Mercato rionale - Stadio","town":"Pescara","kind":"street","coords":[14.2273,42.4548],"source":"https://www.openstreetmap.org/node/14200614530"},
+    {"id":"mercato-coperto-terra-amica-francavilla-al-mare","name":"Mercato coperto Terra Amica","town":"Francavilla al Mare","kind":"farmers","coords":[14.294,42.4172],"source":"https://www.openstreetmap.org/way/941853964"},
+    {"id":"weekly-market-vasto","name":"Weekly market","town":"Vasto","kind":"street","day":"Saturday","coords":[14.708,42.112],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21186160_Mercato+Settimanale+Di+Vasto.html"},
+    {"id":"mercato-di-santa-chiara-vasto","name":"Mercato di Santa Chiara","town":"Vasto","kind":"street","coords":[14.7088,42.11],"source":"https://www.openstreetmap.org/way/202181100"},
+    {"id":"mercato-coperto-san-salvo","name":"Mercato Coperto","town":"San Salvo","kind":"covered","coords":[14.7323,42.0457],"source":"https://www.openstreetmap.org/way/864198756"},
+    {"id":"mercato-coperto-lanciano","name":"Mercato coperto","town":"Lanciano","kind":"covered","coords":[14.3895,42.233],"source":"https://www.openstreetmap.org/way/235104772"},
+    {"id":"piazza-garibaldi-market-sulmona","name":"Piazza Garibaldi market","town":"Sulmona","kind":"street","day":"Wednesday and Saturday","coords":[13.9275,42.0455],"source":"https://www.italia.it/en/abruzzo/l-aquila/piazza-garibaldi"},
+    {"id":"mercato-settimanale-di-scafa","name":"Mercato Settimanale di Scafa","town":"Scafa","kind":"street","coords":[14.0041,42.2675],"source":"https://www.openstreetmap.org/node/8099903280"},
+    {"id":"mercato-settimanale-di-scafa-2","name":"Mercato Settimanale di Scafa","town":"Scafa","kind":"street","coords":[14.0052,42.2663],"source":"https://www.openstreetmap.org/node/8099903281"},
+    {"id":"mercato-scoperto-chieti","name":"Mercato scoperto","town":"Chieti","kind":"covered","coords":[14.166,42.3441],"source":"https://www.openstreetmap.org/node/1514196681"}
+  ],
+  "towns": {
+    "L'Aquila": {"at":[13.3995,42.3498],"markets":[{"id":"piazza-duomo-market-l-aquila","km":0},{"id":"mercato-contadino-l-aquila","km":2},{"id":"mercato-di-piazza-d-armi-l-aquila","km":2},{"id":"mercato-coperto-comunale-penne","km":45}]},
+    "Campotosto": {"at":[13.37,42.56],"markets":[{"id":"piazza-duomo-market-l-aquila","km":24},{"id":"mercato-contadino-l-aquila","km":23},{"id":"mercato-di-piazza-d-armi-l-aquila","km":22},{"id":"mercato-coperto-comunale-penne","km":47},{"id":"mercato-settimanale-di-atri","km":50}]},
+    "Teramo": {"at":[13.704,42.659],"markets":[{"id":"mercato-settimanale-di-atri","km":24},{"id":"mercato-coperto-comunale-penne","km":29},{"id":"piazza-duomo-market-l-aquila","km":43},{"id":"mercato-contadino-l-aquila","km":43},{"id":"mercato-rionale-sabato-montesilvano","km":40}]},
+    "Campo Imperatore": {"at":[13.558,42.444],"markets":[{"id":"piazza-duomo-market-l-aquila","km":17},{"id":"mercato-contadino-l-aquila","km":18},{"id":"mercato-di-piazza-d-armi-l-aquila","km":17},{"id":"mercato-coperto-comunale-penne","km":30},{"id":"mercato-settimanale-di-atri","km":37}]},
+    "Pescara": {"at":[14.21,42.46],"markets":[{"id":"mercato-coperto-portanuova-pescara","km":0},{"id":"mercato-michele-muzii-pescara","km":1},{"id":"mercato-rionale-stadio-pescara","km":2},{"id":"mercato-coperto-terra-amica-francavilla-al-mare","km":8},{"id":"mercato-rionale-sabato-montesilvano","km":8}]},
+    "Vasto": {"at":[14.708,42.111],"markets":[{"id":"weekly-market-vasto","km":0},{"id":"mercato-di-santa-chiara-vasto","km":0},{"id":"mercato-coperto-san-salvo","km":8},{"id":"mercato-coperto-lanciano","km":30},{"id":"mercato-coperto-terra-amica-francavilla-al-mare","km":48}]},
+    "Navelli": {"at":[13.729,42.239],"markets":[{"id":"piazza-garibaldi-market-sulmona","km":27},{"id":"piazza-duomo-market-l-aquila","km":30},{"id":"mercato-settimanale-di-scafa","km":23},{"id":"mercato-coperto-comunale-penne","km":29},{"id":"mercato-contadino-l-aquila","km":31}]},
+    "Sulmona": {"at":[13.926,42.048],"markets":[{"id":"piazza-garibaldi-market-sulmona","km":0},{"id":"mercato-settimanale-di-scafa-2","km":25},{"id":"mercato-scoperto-chieti","km":38},{"id":"mercato-coperto-lanciano","km":43},{"id":"mercato-coperto-comunale-penne","km":45}]}
+  }
+}

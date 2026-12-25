@@ -115,6 +115,13 @@ Places to eat are a separate collection in `data/places/NN-name.json` (one file 
 
 The "Open in Maps" link is a Google Maps search by name and address, so we store nothing from Google.
 
+## Town booklets: markets and live Google ratings
+
+Clicking a town opens a booklet with a page each for ingredients, dishes, restaurants and markets (`townPages` in `src/panel.ts`), then the place itself.
+
+- `data/markets/NN-name.json`: up to five markets per town, its own first, then the nearest, with the distance as the crow flies. Every entry has a source; `day` is filled in only when a source gives it. Many come from [OpenStreetMap](https://www.openstreetmap.org/copyright) (© contributors, ODbL).
+- Live Google ratings use Google's own list (`gmp-place-search`, Places UI Kit) in `src/google-places.ts`. Google does not allow its ratings to be stored in the site, and its European terms forbid showing plain Places API content next to a map; the UI Kit is exempt. The list cannot be sorted by rating, so it asks for places rated 4.5 or more, then 4 or more when there are none. It needs a key: `VITE_GOOGLE_MAPS_KEY=…` in `.env.local` (not in git). A free [Maps Demo Key](https://developers.google.com/maps/documentation/javascript/demo-key) is enough for trying it on this computer, not for a published site; that needs a billed key, restricted to the site's address, to the Maps JavaScript API and to the Places UI Kit API, with a daily quota, because the key ends up in the built page. Without a key, or when Google does not answer, the hand-picked lists are shown.
+
 ## Affiliate links and donations
 
 Two settings in `src/monetize.ts` (the `MONETIZE` object), both empty by default. An empty entry means the matching element is not on the page, and the page looks as it does without the feature.

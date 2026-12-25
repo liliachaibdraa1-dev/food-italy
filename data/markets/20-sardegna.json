@@ -1,0 +1,37 @@
+{
+  "region": "20",
+  "verifiedAt": "2026-12-24",
+  "markets": [
+    {"id":"mercato-di-san-benedetto-cagliari","name":"Mercato di San Benedetto","town":"Cagliari","kind":"street","coords":[9.1222,39.2259],"source":"https://www.openstreetmap.org/node/12993894564"},
+    {"id":"mercato-civico-santa-chiara-cagliari","name":"Mercato Civico Santa Chiara","town":"Cagliari","kind":"covered","coords":[9.1141,39.2184],"source":"https://www.openstreetmap.org/way/159352416"},
+    {"id":"mercato-ittico-cagliari","name":"Mercato Ittico","town":"Cagliari","kind":"fish","coords":[9.1002,39.2149],"source":"https://www.openstreetmap.org/way/277184086"},
+    {"id":"mercato-comunale-sant-elia-cagliari","name":"Mercato comunale Sant’Elia","town":"Cagliari","kind":"covered","coords":[9.1386,39.1999],"source":"https://www.openstreetmap.org/node/1996881209"},
+    {"id":"mercato-rionale-di-via-quirra-cagliari","name":"Mercato Rionale di Via Quirra","town":"Cagliari","kind":"street","coords":[9.1072,39.2387],"source":"https://www.openstreetmap.org/way/277184087"},
+    {"id":"weekly-market-cabras","name":"Weekly market","town":"Cabras","kind":"street","day":"Thursday","coords":[8.531,39.93],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21185012_Mercato+Settimanale+Di+Cabras.html"},
+    {"id":"weekly-market-oristano","name":"Weekly market","town":"Oristano","kind":"street","day":"Tuesday and Friday","coords":[8.591,39.904],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21181161_Mercato+Settimanale+Di+Oristano.html"},
+    {"id":"mercato-civico-oristano","name":"Mercato civico","town":"Oristano","kind":"covered","coords":[8.5958,39.897],"source":"https://www.openstreetmap.org/way/279200076"},
+    {"id":"mercato-civico-di-simaxis","name":"Mercato civico di Simaxis","town":"Simaxis","kind":"covered","coords":[8.689,39.9306],"source":"https://www.openstreetmap.org/way/317151405"},
+    {"id":"mercato-civico-arborea","name":"Mercato civico","town":"Arborea","kind":"covered","coords":[8.5827,39.7732],"source":"https://www.openstreetmap.org/way/277485786"},
+    {"id":"weekly-market-nuoro","name":"Weekly market","town":"Nuoro","kind":"street","day":"Friday","coords":[9.33,40.32],"source":"https://www.eventiesagre.it/Mercatini_Vari/21182663_Mercati+Settimanali+A+Nuoro.html"},
+    {"id":"weekly-market-orosei","name":"Weekly market","town":"Orosei","kind":"street","day":"Tuesday","coords":[9.692,40.38],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21185050_Mercato+Settimanale+Di+Orosei.html"},
+    {"id":"mercato-comunale-bortigali","name":"Mercato Comunale","town":"Bortigali","kind":"covered","coords":[8.8364,40.283],"source":"https://www.openstreetmap.org/node/2058610719"},
+    {"id":"mercato-rionale-la-caletta-siniscola","name":"Mercato rionale La Caletta","town":"Siniscola","kind":"street","coords":[9.7473,40.6057],"source":"https://www.openstreetmap.org/node/7680791970"},
+    {"id":"mercatino-settimanale-meana-sardo","name":"Mercatino settimanale","town":"Meana Sardo","kind":"street","coords":[9.073,39.9465],"source":"https://www.openstreetmap.org/node/13287732915"},
+    {"id":"mercato-ambulante-s-maria-macomer","name":"Mercato Ambulante S. Maria","town":"Macomer","kind":"street","coords":[8.7765,40.2625],"source":"https://www.openstreetmap.org/way/152567298"},
+    {"id":"piazza-mercato-mogorella","name":"Piazza Mercato","town":"Mogorella","kind":"street","coords":[8.8574,39.8632],"source":"https://www.openstreetmap.org/way/1450334031"},
+    {"id":"mercato-settimanale-isili","name":"Mercato Settimanale","town":"Isili","kind":"street","coords":[9.109,39.7435],"source":"https://www.openstreetmap.org/node/11391619604"},
+    {"id":"piazza-del-mercato-giovedi-sedini","name":"Piazza del mercato (Giovedì)","town":"Sedini","kind":"street","coords":[8.8147,40.8519],"source":"https://www.openstreetmap.org/node/2134001957"},
+    {"id":"weekly-market-arzachena","name":"Weekly market","town":"Arzachena","kind":"street","day":"Wednesday","coords":[9.388,41.079],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21185088_Mercato+Settimanale+Di+Arzachena.html"},
+    {"id":"weekly-market-olbia","name":"Weekly market","town":"Olbia","kind":"street","day":"Friday","coords":[9.497,40.923],"source":"https://www.eventiesagre.it/Mercatini_Vari/21182665_Mercati+Settimanali+A+Olbia+E+Tempio+Pausania.html"},
+    {"id":"mercato-settimanale-arzachena","name":"Mercato settimanale","town":"Arzachena","kind":"street","coords":[9.3839,41.0774],"source":"https://www.openstreetmap.org/node/12215660284"},
+    {"id":"mercato-settimanale-santa-teresa-gallura","name":"Mercato settimanale","town":"Santa Teresa Gallura","kind":"street","coords":[9.1894,41.2384],"source":"https://www.openstreetmap.org/node/2854757721"}
+  ],
+  "towns": {
+    "Cagliari": {"at":[9.1217,39.2238],"markets":[{"id":"mercato-di-san-benedetto-cagliari","km":0},{"id":"mercato-civico-santa-chiara-cagliari","km":1},{"id":"mercato-ittico-cagliari","km":2},{"id":"mercato-comunale-sant-elia-cagliari","km":3},{"id":"mercato-rionale-di-via-quirra-cagliari","km":2}]},
+    "Cabras": {"at":[8.53,39.93],"markets":[{"id":"weekly-market-cabras","km":0},{"id":"weekly-market-oristano","km":6},{"id":"mercato-civico-oristano","km":7},{"id":"mercato-civico-di-simaxis","km":14},{"id":"mercato-civico-arborea","km":18}]},
+    "Barbagia": {"at":[9.33,40.32],"markets":[{"id":"weekly-market-nuoro","km":0},{"id":"weekly-market-orosei","km":31},{"id":"mercato-comunale-bortigali","km":42},{"id":"mercato-rionale-la-caletta-siniscola","km":48},{"id":"mercatino-settimanale-meana-sardo","km":47}]},
+    "Gavoi": {"at":[9.19,40.16],"markets":[{"id":"weekly-market-nuoro","km":21},{"id":"mercatino-settimanale-meana-sardo","km":26},{"id":"mercato-comunale-bortigali","km":33},{"id":"mercato-ambulante-s-maria-macomer","km":37},{"id":"piazza-mercato-mogorella","km":43}]},
+    "Ogliastra": {"at":[9.66,39.93],"markets":[{"id":"weekly-market-orosei","km":50},{"id":"mercatino-settimanale-meana-sardo","km":50},{"id":"mercato-settimanale-isili","km":51},{"id":"weekly-market-nuoro","km":52},{"id":"piazza-mercato-mogorella","km":69}]},
+    "Gallura": {"at":[9.1,40.9],"markets":[{"id":"piazza-del-mercato-giovedi-sedini","km":25},{"id":"weekly-market-arzachena","km":31},{"id":"weekly-market-olbia","km":33},{"id":"mercato-settimanale-arzachena","km":31},{"id":"mercato-settimanale-santa-teresa-gallura","km":38}]}
+  }
+}

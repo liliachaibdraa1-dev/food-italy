@@ -4,3 +4,4 @@ dist
 .DS_Store
 exports
 public/data/site-index.json
+.env.local

@@ -1,0 +1,37 @@
+{
+  "region": "08",
+  "verifiedAt": "2026-12-24",
+  "markets": [
+    {"id":"mercato-delle-erbe-bologna","name":"Mercato delle Erbe","town":"Bologna","kind":"covered","coords":[11.3383,44.4961],"source":"https://www.openstreetmap.org/way/148839618"},
+    {"id":"mercato-ritrovato-bologna","name":"Mercato Ritrovato","town":"Bologna","kind":"farmers","coords":[11.3349,44.5022],"source":"https://www.openstreetmap.org/node/10979127603"},
+    {"id":"mercato-di-mezzo-bologna","name":"Mercato di Mezzo","town":"Bologna","kind":"street","coords":[11.3449,44.4934],"source":"https://www.openstreetmap.org/way/149034518"},
+    {"id":"mercato-contadino-campiaperti-bologna","name":"Mercato Contadino CampiAperti","town":"Bologna","kind":"farmers","coords":[11.3612,44.5004],"source":"https://www.openstreetmap.org/way/386244757"},
+    {"id":"mercato-contadino-campi-aperti-via-piave-bologna","name":"Mercato Contadino Campi Aperti Via Piave","town":"Bologna","kind":"farmers","coords":[11.3154,44.5001],"source":"https://www.openstreetmap.org/way/1249423550"},
+    {"id":"mercato-coperto-albinelli-modena","name":"Mercato Coperto Albinelli","town":"Modena","kind":"covered","coords":[10.9255,44.6448],"source":"https://www.openstreetmap.org/way/167305595"},
+    {"id":"il-mercato-campagna-amica-modena","name":"Il Mercato Campagna Amica","town":"Modena","kind":"farmers","coords":[10.9248,44.6478],"source":"https://www.openstreetmap.org/node/13955342202"},
+    {"id":"mercato-del-contadino-reggio-emilia","name":"Mercato del contadino","town":"Reggio Emilia","kind":"farmers","coords":[10.6312,44.6949],"source":"https://www.openstreetmap.org/node/5488835839"},
+    {"id":"mercato-1-maggio-modena","name":"Mercato 1 Maggio","town":"Modena","kind":"street","coords":[10.9187,44.6518],"source":"https://www.openstreetmap.org/way/447776663"},
+    {"id":"mercato-settimanale-fiorano-modenese","name":"Mercato settimanale","town":"Fiorano Modenese","kind":"street","coords":[10.8174,44.5405],"source":"https://www.openstreetmap.org/node/5113253035"},
+    {"id":"mercato-centrale-coperto-san-francesco-rimini","name":"Mercato Centrale Coperto San Francesco","town":"Rimini","kind":"covered","coords":[12.5715,44.0597],"source":"https://www.openstreetmap.org/way/223837058"},
+    {"id":"mercato-campagna-amica-di-rimini","name":"Mercato Campagna Amica di Rimini","town":"Rimini","kind":"farmers","coords":[12.5616,44.065],"source":"https://www.openstreetmap.org/node/13979786859"},
+    {"id":"mercato-coperto-cattolica","name":"Mercato Coperto","town":"Cattolica","kind":"covered","coords":[12.7428,43.9639],"source":"https://www.openstreetmap.org/node/3955147966"},
+    {"id":"mercato-ittico-cesenatico","name":"Mercato Ittico Cesenatico","town":"Cesenatico","kind":"fish","coords":[12.3976,44.2037],"source":"https://www.openstreetmap.org/node/4367014404"},
+    {"id":"mercatino-dei-pescatori-cervia","name":"Mercatino dei pescatori","town":"Cervia","kind":"fish","coords":[12.3538,44.2656],"source":"https://www.openstreetmap.org/way/1168583271"},
+    {"id":"mercatiamo-parma","name":"MercaTiAmo","town":"Parma","kind":"farmers","coords":[10.33,44.8],"source":"https://www.fondazioneslowfood.com/it/regioni-mercati/emilia-romagna-it/"},
+    {"id":"piazza-ghiaia-parma","name":"Piazza Ghiaia","town":"Parma","kind":"street","coords":[10.3249,44.803],"source":"https://www.openstreetmap.org/way/26326362"},
+    {"id":"lubiana-street-market-wednesday-morning-parma","name":"Lubiana Street Market, Wednesday morning","town":"Parma","kind":"street","coords":[10.3531,44.7915],"source":"https://www.openstreetmap.org/node/2367728118"},
+    {"id":"mercato-coperto-piacenza","name":"Mercato Coperto","town":"Piacenza","kind":"covered","coords":[9.6938,45.0558],"source":"https://www.openstreetmap.org/way/100013460"},
+    {"id":"weekly-market-langhirano","name":"Weekly market","town":"Langhirano","kind":"street","day":"Monday","coords":[10.266,44.614],"source":"https://www.eventiesagre.it/Mercatini_Filiera+Corta/21181394_Mercato+Settimanale+Di+Langhirano.html"},
+    {"id":"farmers-market-ferrara","name":"Farmers’ market","town":"Ferrara","kind":"farmers","coords":[11.619,44.836],"source":"https://www.ferraraterraeacqua.it/en/ferrara/events/events-and-initiatives/street-and-exhibition-markets/the-farmer2019s-market-2013colours-and-flavours-of-ferrara"},
+    {"id":"mercato-dell-acquedotto-ferrara","name":"Mercato dell’Acquedotto","town":"Ferrara","kind":"street","coords":[11.6083,44.8375],"source":"https://www.openstreetmap.org/way/1284606419"}
+  ],
+  "towns": {
+    "Bologna": {"at":[11.3426,44.4949],"markets":[{"id":"mercato-delle-erbe-bologna","km":0},{"id":"mercato-ritrovato-bologna","km":1},{"id":"mercato-di-mezzo-bologna","km":0},{"id":"mercato-contadino-campiaperti-bologna","km":2},{"id":"mercato-contadino-campi-aperti-via-piave-bologna","km":2}]},
+    "Between Modena and Reggio": {"at":[10.78,44.65],"markets":[{"id":"mercato-coperto-albinelli-modena","km":12},{"id":"il-mercato-campagna-amica-modena","km":11},{"id":"mercato-del-contadino-reggio-emilia","km":13},{"id":"mercato-1-maggio-modena","km":11},{"id":"mercato-settimanale-fiorano-modenese","km":13}]},
+    "Acetaia": {"at":[10.93,44.6],"markets":[{"id":"mercato-coperto-albinelli-modena","km":5},{"id":"il-mercato-campagna-amica-modena","km":5},{"id":"mercato-1-maggio-modena","km":6},{"id":"mercato-settimanale-fiorano-modenese","km":11},{"id":"mercato-delle-erbe-bologna","km":34}]},
+    "Rimini": {"at":[12.57,44.06],"markets":[{"id":"mercato-centrale-coperto-san-francesco-rimini","km":0},{"id":"mercato-campagna-amica-di-rimini","km":1},{"id":"mercato-coperto-cattolica","km":17},{"id":"mercato-ittico-cesenatico","km":21},{"id":"mercatino-dei-pescatori-cervia","km":29}]},
+    "Zibello": {"at":[10.13,45.02],"markets":[{"id":"mercatiamo-parma","km":29},{"id":"piazza-ghiaia-parma","km":29},{"id":"lubiana-street-market-wednesday-morning-parma","km":31},{"id":"mercato-coperto-piacenza","km":35},{"id":"weekly-market-langhirano","km":46}]},
+    "Langhirano": {"at":[10.27,44.68],"markets":[{"id":"weekly-market-langhirano","km":7},{"id":"mercatiamo-parma","km":14},{"id":"piazza-ghiaia-parma","km":14},{"id":"lubiana-street-market-wednesday-morning-parma","km":14},{"id":"mercato-del-contadino-reggio-emilia","km":29}]},
+    "Ferrara": {"at":[11.62,44.84],"markets":[{"id":"farmers-market-ferrara","km":0},{"id":"mercato-dell-acquedotto-ferrara","km":1},{"id":"mercato-delle-erbe-bologna","km":44},{"id":"mercato-ritrovato-bologna","km":44},{"id":"mercato-di-mezzo-bologna","km":44}]}
+  }
+}
