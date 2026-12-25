@@ -1,0 +1,228 @@
+{
+  "region": "03",
+  "town": "Milano",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "trattoria-milanese",
+      "dish": "risotto-alla-milanese",
+      "label": "Risotto alla milanese",
+      "places": [
+        {
+          "name": "Trattoria del Nuovo Macello",
+          "address": "Via Cesare Lombroso 20",
+          "tier": "snail",
+          "why": "The weekly L’Espresso called this probably the best in Milan: vialone nano rice cooked al dente in saffron water, without broth.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://lespresso.it/c/idee/2023/4/24/dove-si-mangia-il-miglior-risotto-alla-milanese/3483"
+          ]
+        },
+        {
+          "name": "Trattoria Masuelli San Marco",
+          "address": "Viale Umbria 80",
+          "tier": "snail",
+          "why": "Made with saffron threads, in rooms that have hardly changed since 1921. Scatti di Gusto calls it record-breaking.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://www.scattidigusto.it/dove-mangiare-il-risotto-alla-milanese-a-milano"
+          ]
+        },
+        {
+          "name": "Ratanà",
+          "address": "Via Gaetano de Castillia 28",
+          "tier": "press",
+          "why": "The marrow comes on the side, with a gremolata of rosemary, lemon, parsley and anchovy.",
+          "sources": [
+            "https://lespresso.it/c/idee/2023/4/24/dove-si-mangia-il-miglior-risotto-alla-milanese/3483",
+            "https://www.scattidigusto.it/dove-mangiare-il-risotto-alla-milanese-a-milano"
+          ]
+        },
+        {
+          "name": "Trattoria da Abele Temperanza",
+          "address": "Via Temperanza 5",
+          "tier": "press",
+          "why": "A risotto house since 1979: the yellow one is made to order and served loose, all’onda.",
+          "sources": [
+            "https://www.scattidigusto.it/dove-mangiare-il-risotto-alla-milanese-a-milano"
+          ]
+        },
+        {
+          "name": "Locanda del Menarost",
+          "address": "Via Compagnoni 24",
+          "tier": "press",
+          "why": "A flawless classic at a gentle price, with the city’s mark for traditional Ambrosian cooking.",
+          "sources": [
+            "https://www.scattidigusto.it/dove-mangiare-il-risotto-alla-milanese-a-milano"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "trattoria-milanese",
+      "dish": "ossobuco",
+      "label": "Ossobuco",
+      "places": [
+        {
+          "name": "Trattoria Masuelli San Marco",
+          "address": "Viale Umbria 80",
+          "tier": "snail",
+          "why": "Tender meat over saffron risotto with a bite, in a trattoria from 1921.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://flawless.life/it/italia/milano/dove-mangiare-il-miglior-ossobuco-a-milano",
+            "https://www.linkiesta.it/2019/11/milano-ristoranti-risotto-ossobuco/"
+          ]
+        },
+        {
+          "name": "Al Matarel",
+          "address": "Via Laura Solera Mantegazza 5",
+          "tier": "press",
+          "why": "Cooked for more than three hours and served with a loose, creamy risotto.",
+          "sources": [
+            "https://flawless.life/it/italia/milano/dove-mangiare-il-miglior-ossobuco-a-milano",
+            "https://www.scattidigusto.it/dove-mangiare-il-risotto-alla-milanese-a-milano"
+          ]
+        },
+        {
+          "name": "Antica Trattoria della Pesa",
+          "address": "Viale Pasubio 10",
+          "tier": "press",
+          "why": "Open since 1880. Its ossobuco with yellow risotto and rich sauce is a Milan classic.",
+          "sources": [
+            "https://flawless.life/it/italia/milano/dove-mangiare-il-miglior-ossobuco-a-milano",
+            "https://www.linkiesta.it/2019/11/milano-ristoranti-risotto-ossobuco/"
+          ]
+        },
+        {
+          "name": "Premiata Trattoria Arlati",
+          "address": "Via Alberto Nota 47",
+          "tier": "press",
+          "why": "Slow-cooked and tender, in a family trattoria open since 1936.",
+          "sources": [
+            "https://flawless.life/it/italia/milano/dove-mangiare-il-miglior-ossobuco-a-milano",
+            "https://www.scattidigusto.it/dove-mangiare-il-risotto-alla-milanese-a-milano"
+          ]
+        },
+        {
+          "name": "Trattoria Milanese",
+          "address": "Via Santa Marta 11",
+          "tier": "press",
+          "why": "Meat that melts and a creamy risotto, under the old beams of a 1933 dining room.",
+          "sources": [
+            "https://flawless.life/it/italia/milano/dove-mangiare-il-miglior-ossobuco-a-milano"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "trattoria-milanese",
+      "dish": "cotoletta-alla-milanese",
+      "label": "Cotoletta alla milanese",
+      "places": [
+        {
+          "name": "Osteria Brunello",
+          "address": "Corso Garibaldi 117",
+          "tier": "prize",
+          "why": "Gambero Rosso named its cutlet the best in its 2015 guide. It was still among the picks in 2026.",
+          "sources": [
+            "https://www.linkiesta.it/2020/09/costolette-migliore-cotoletta-milanese-dove-mangiare-ristoranti-milano/",
+            "https://travel.thewom.it/italia/lombardia/milano/dove-mangiare-la-cotoletta-alla-milanese-a-milano.html"
+          ]
+        },
+        {
+          "name": "Trattoria del Nuovo Macello",
+          "address": "Via Cesare Lombroso 20",
+          "tier": "snail",
+          "why": "Tall, on the bone and pink inside, from meat aged forty days. It is not always available, so ask when you book.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://www.linkiesta.it/2020/09/costolette-migliore-cotoletta-milanese-dove-mangiare-ristoranti-milano/",
+            "https://travel.thewom.it/italia/lombardia/milano/dove-mangiare-la-cotoletta-alla-milanese-a-milano.html"
+          ]
+        },
+        {
+          "name": "Trattoria Masuelli San Marco",
+          "address": "Viale Umbria 80",
+          "tier": "snail",
+          "why": "On the bone, crisp and light, fried in clarified butter.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://www.linkiesta.it/2020/09/costolette-migliore-cotoletta-milanese-dove-mangiare-ristoranti-milano/"
+          ]
+        },
+        {
+          "name": "Testina",
+          "address": "Via Abbadesse 19",
+          "tier": "guides",
+          "why": "One of the best-known cutlets in the city, in a modern trattoria listed by Gambero Rosso and Il Golosario.",
+          "sources": [
+            "https://travel.thewom.it/italia/lombardia/milano/dove-mangiare-la-cotoletta-alla-milanese-a-milano.html"
+          ]
+        },
+        {
+          "name": "Antica Trattoria della Pesa",
+          "address": "Viale Pasubio 10",
+          "tier": "press",
+          "why": "Won Dissapore’s side-by-side test of four Milan cutlets in 2018: on the bone, no tricks.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/la-cotoletta-alla-milanese-piu-buona-di-milano/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "panettone",
+      "dish": "panettone",
+      "label": "Panettone",
+      "places": [
+        {
+          "name": "Four Seasons Milano",
+          "address": "Via Gesù 6/8",
+          "tier": "press",
+          "why": "The best-placed Milan maker in Scatti di Gusto’s 2025 national ranking: eleventh, with 7.6 out of 10.",
+          "sources": [
+            "https://www.scattidigusto.it/migliori-panettoni-artigianali-2025-classifica"
+          ]
+        },
+        {
+          "name": "Davide Longoni",
+          "address": "Several bakeries in the city",
+          "tier": "press",
+          "why": "Thirteenth in the same national ranking, praised for its clean technique. About ten shops in Milan.",
+          "sources": [
+            "https://www.scattidigusto.it/migliori-panettoni-artigianali-2025-classifica",
+            "https://www.ilgiorno.it/milano/cronaca/sua-maesta-panettone-spazio-arte-fornai-quartiere-ecco-dove-trovarli-u9r2jf7i"
+          ]
+        },
+        {
+          "name": "Le Polveri",
+          "address": "Via Vespri Siciliani 16",
+          "tier": "press",
+          "why": "Normandy butter, candied citron and orange, raisins and organic apple.",
+          "sources": [
+            "https://www.ilgiorno.it/milano/cronaca/sua-maesta-panettone-spazio-arte-fornai-quartiere-ecco-dove-trovarli-u9r2jf7i"
+          ]
+        },
+        {
+          "name": "Pavé",
+          "address": "Via Casati",
+          "tier": "press",
+          "why": "A neighbourhood bakery with a classic version and a bolder one with apricot, lemon and tonka bean.",
+          "sources": [
+            "https://www.ilgiorno.it/milano/cronaca/sua-maesta-panettone-spazio-arte-fornai-quartiere-ecco-dove-trovarli-u9r2jf7i"
+          ]
+        },
+        {
+          "name": "Signor Lievito",
+          "address": "Via Maestri Campionesi 26",
+          "tier": "press",
+          "why": "Stone-milled flour, oranges, candied fruit and currants, from a small local oven.",
+          "sources": [
+            "https://www.ilgiorno.it/milano/cronaca/sua-maesta-panettone-spazio-arte-fornai-quartiere-ecco-dove-trovarli-u9r2jf7i"
+          ]
+        }
+      ]
+    }
+  ]
+}

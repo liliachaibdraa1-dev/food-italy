@@ -1,0 +1,273 @@
+{
+  "region": "15",
+  "town": "Napoli",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "pizzeria",
+      "dish": "pizza-napoletana",
+      "label": "Pizza napoletana",
+      "note": "In the order of 50 Top Pizza Italia 2026.",
+      "places": [
+        {
+          "name": "Palazzo Petrucci Pizzeria",
+          "address": "Naples",
+          "tier": "prize",
+          "why": "Third in Italy in 2026, and first in Naples. Pizza maker Davide Ruotolo also won Performance of the Year.",
+          "sources": [
+            "https://www.scattidigusto.it/50-top-pizza-2026-classifica-italia"
+          ]
+        },
+        {
+          "name": "50 Kalò",
+          "address": "Naples",
+          "tier": "prize",
+          "why": "Fifth in Italy. Ciro Salvo’s pizzeria held first place in Naples until this year.",
+          "sources": [
+            "https://www.scattidigusto.it/50-top-pizza-2026-classifica-italia"
+          ]
+        },
+        {
+          "name": "La Notizia",
+          "address": "Naples",
+          "tier": "prize",
+          "why": "Twelfth in Italy in the 2026 ranking, third among the city’s pizzerias.",
+          "sources": [
+            "https://www.scattidigusto.it/50-top-pizza-2026-classifica-italia"
+          ]
+        },
+        {
+          "name": "Bro’",
+          "address": "Naples",
+          "tier": "prize",
+          "why": "Twenty-third in Italy in the 2026 ranking.",
+          "sources": [
+            "https://www.scattidigusto.it/50-top-pizza-2026-classifica-italia"
+          ]
+        },
+        {
+          "name": "Salvo",
+          "address": "Naples",
+          "tier": "prize",
+          "why": "Twenty-fourth in Italy, with a special prize for its use of olive oil.",
+          "sources": [
+            "https://www.scattidigusto.it/50-top-pizza-2026-classifica-italia"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "pizzeria",
+      "dish": "pizza-fritta",
+      "label": "Pizza fritta",
+      "places": [
+        {
+          "name": "La Masardona",
+          "address": "Via Giulio Cesare Capaccio 27",
+          "tier": "press",
+          "why": "Frying since 1945. Two discs of dough are sealed together, so there is room for more filling.",
+          "sources": [
+            "https://www.napolike.it/migliori-pizze-fritte-napoli",
+            "https://www.napolike.it/le-migliori-pizze-fritte-di-napoli"
+          ]
+        },
+        {
+          "name": "Zia Esterina Sorbillo",
+          "address": "Piazza Trieste e Trento 53",
+          "tier": "press",
+          "why": "Named after the aunt who fried pizza in the street in the 1930s.",
+          "sources": [
+            "https://www.napolike.it/migliori-pizze-fritte-napoli",
+            "https://www.napolike.it/le-migliori-pizze-fritte-di-napoli"
+          ]
+        },
+        {
+          "name": "Starita a Materdei",
+          "address": "Via Materdei 27/28",
+          "tier": "press",
+          "why": "The pizzeria from the film L’oro di Napoli, also known for its fried pizza cone.",
+          "sources": [
+            "https://www.napolike.it/migliori-pizze-fritte-napoli"
+          ]
+        },
+        {
+          "name": "Di Matteo",
+          "address": "Via dei Tribunali 94",
+          "tier": "press",
+          "why": "A fry shop from 1939. Bill Clinton is said to have stopped here.",
+          "sources": [
+            "https://www.napolike.it/migliori-pizze-fritte-napoli"
+          ]
+        },
+        {
+          "name": "Concettina ai Tre Santi",
+          "address": "Via Arena della Sanità 7 bis",
+          "tier": "press",
+          "why": "Open since 1951 in the Sanità quarter. Its fried pizza holds ragù and ricotta.",
+          "sources": [
+            "https://www.napolike.it/migliori-pizze-fritte-napoli",
+            "https://www.napolike.it/le-migliori-pizze-fritte-di-napoli"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "gambrinus",
+      "dish": "sfogliatella",
+      "label": "Sfogliatella",
+      "places": [
+        {
+          "name": "Carraturo",
+          "address": "Near Porta Capuana",
+          "tier": "press",
+          "why": "First in Dissapore’s tasting. Small and crisp, with a well-balanced filling, after 180 years of practice.",
+          "sources": [
+            "https://www.dissapore.com/locali/sfogliatelle-a-napoli-guida-alle-migliori/",
+            "https://www.napolike.it/dolci-tipici-napoletani-pasticcerie"
+          ]
+        },
+        {
+          "name": "Di Costanzo",
+          "address": "Near Piazza Cavour",
+          "tier": "press",
+          "why": "Third in the tasting: thin layers, creamy semolina and ricotta, candied orange.",
+          "sources": [
+            "https://www.dissapore.com/locali/sfogliatelle-a-napoli-guida-alle-migliori/"
+          ]
+        },
+        {
+          "name": "Danny Bar",
+          "address": "Near Capodichino airport",
+          "tier": "press",
+          "why": "Fourth, and famous for its extra-large ones. Handy before a flight.",
+          "sources": [
+            "https://www.dissapore.com/locali/sfogliatelle-a-napoli-guida-alle-migliori/"
+          ]
+        },
+        {
+          "name": "Capparelli",
+          "address": "Via dei Tribunali",
+          "tier": "press",
+          "why": "Fifth, with almost perfect pastry and a sweeter filling.",
+          "sources": [
+            "https://www.dissapore.com/locali/sfogliatelle-a-napoli-guida-alle-migliori/"
+          ]
+        },
+        {
+          "name": "Sfogliatella Mary",
+          "address": "Galleria Umberto I",
+          "tier": "press",
+          "why": "Sixth. A tiny kiosk under the glass roof, always baking, with a generous filling.",
+          "sources": [
+            "https://www.dissapore.com/locali/sfogliatelle-a-napoli-guida-alle-migliori/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "gambrinus",
+      "dish": "baba",
+      "label": "Babà",
+      "places": [
+        {
+          "name": "Al Capriccio",
+          "address": "Via Carbonara",
+          "tier": "press",
+          "why": "First in Dissapore’s ranking: a big, spongy, generously soaked babà at a tiny price.",
+          "sources": [
+            "https://www.dissapore.com/locali/baba-di-napoli-migliori/"
+          ]
+        },
+        {
+          "name": "Capparelli",
+          "address": "Via dei Tribunali, corner of Piazza San Gaetano",
+          "tier": "press",
+          "why": "Second: even, golden and sold in many sizes, to eat as you walk.",
+          "sources": [
+            "https://www.dissapore.com/locali/baba-di-napoli-migliori/"
+          ]
+        },
+        {
+          "name": "Mazz",
+          "address": "Via dei Tribunali",
+          "tier": "press",
+          "why": "Third: filled in many ways, but the plain one is close to perfect.",
+          "sources": [
+            "https://www.dissapore.com/locali/baba-di-napoli-migliori/"
+          ]
+        },
+        {
+          "name": "Mignone",
+          "address": "Piazza Cavour 145",
+          "tier": "press",
+          "why": "Sixth in the ranking for its silky dough. Many Neapolitans call it the best.",
+          "sources": [
+            "https://www.dissapore.com/locali/baba-di-napoli-migliori/",
+            "https://www.napolike.it/dolci-tipici-napoletani-pasticcerie"
+          ]
+        },
+        {
+          "name": "Scaturchio",
+          "address": "Piazza San Domenico Maggiore 19",
+          "tier": "press",
+          "why": "A historic pastry shop from the early 1900s, often named for the city’s best classic babà.",
+          "sources": [
+            "https://www.napolike.it/dolci-tipici-napoletani-pasticcerie"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "sea",
+      "dish": "spaghetti-alle-vongole",
+      "label": "Spaghetti alle vongole",
+      "places": [
+        {
+          "name": "Da Dora",
+          "address": "Via Ferdinando Palasciano 30",
+          "tier": "press",
+          "why": "A family seafood restaurant in Chiaia: local clams, garlic, oil and a touch of white wine.",
+          "sources": [
+            "https://www.eatingeurope.com/blog/spaghetti-alle-vongole-naples-italy/"
+          ]
+        },
+        {
+          "name": "Antica Osteria Pisano",
+          "address": "Piazza Crocelle ai Mannesi 1",
+          "tier": "press",
+          "why": "A purist version at a gentle price, in the old centre.",
+          "sources": [
+            "https://www.eatingeurope.com/blog/spaghetti-alle-vongole-naples-italy/"
+          ]
+        },
+        {
+          "name": "Trattoria del Golfo",
+          "address": "Via Santa Brigida 56",
+          "tier": "press",
+          "why": "A seafood trattoria where the clams have been on the menu for years.",
+          "sources": [
+            "https://www.scattidigusto.it/ristoranti/migliori-trattorie-napoli/"
+          ]
+        },
+        {
+          "name": "Pescheria Azzurra",
+          "address": "Pignasecca market",
+          "tier": "press",
+          "why": "A fishmonger with a few tables. The fish goes from the counter to the pan.",
+          "sources": [
+            "https://italysegreta.com/it/napoli-a-tavola-migliori-ristoranti-di-napoli/"
+          ]
+        },
+        {
+          "name": "La Cantina dei Mille",
+          "address": "Piazza Garibaldi 126",
+          "tier": "press",
+          "why": "By the station: plenty of garlic, and bread to mop the plate.",
+          "sources": [
+            "https://www.eatingeurope.com/blog/spaghetti-alle-vongole-naples-italy/"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,469 @@
+{
+  "region": "12",
+  "town": "Roma",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "trattoria",
+      "dish": "carbonara",
+      "label": "Carbonara",
+      "places": [
+        {
+          "name": "Baccano",
+          "address": "Near the Trevi Fountain",
+          "tier": "prize",
+          "why": "Gambero Rosso named its carbonara the best of 2024, according to Italy Segreta.",
+          "sources": [
+            "https://italysegreta.com/it/10-places-in-rome-for-carbonara-you-wont-forget/"
+          ]
+        },
+        {
+          "name": "SantoPalato",
+          "address": "Piazza Tarquinia 4a/b",
+          "tier": "snail",
+          "why": "Chef Sarah Cicolini’s creamy, savoury version has been voted the best in Rome more than once.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://italysegreta.com/it/10-places-in-rome-for-carbonara-you-wont-forget/"
+          ]
+        },
+        {
+          "name": "Pipero",
+          "address": "Corso Vittorio Emanuele II 250",
+          "tier": "guides",
+          "why": "The elegant one: a refined carbonara in a restaurant with a Michelin star.",
+          "sources": [
+            "https://italysegreta.com/it/10-places-in-rome-for-carbonara-you-wont-forget/"
+          ]
+        },
+        {
+          "name": "Roscioli Salumeria con Cucina",
+          "address": "Via dei Giubbonari 21",
+          "tier": "press",
+          "why": "Thick spaghetti, prized Parisi eggs, long-aged cheese and Sarawak pepper.",
+          "sources": [
+            "https://travel.thewom.it/italia/lazio/roma/migliore-carbonara-di-roma.html"
+          ]
+        },
+        {
+          "name": "Da Enzo al 29",
+          "address": "Via dei Vascellari 29",
+          "tier": "press",
+          "why": "One of the best in Trastevere. No bookings, so expect to queue.",
+          "sources": [
+            "https://italysegreta.com/it/10-places-in-rome-for-carbonara-you-wont-forget/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "trattoria",
+      "dish": "amatriciana",
+      "label": "Amatriciana",
+      "places": [
+        {
+          "name": "Trecca",
+          "address": "Via Alessandro Severo 220",
+          "tier": "snail",
+          "why": "Number one in Scatti di Gusto’s ranking: bucatini, tomatoes crushed by hand and a little onion.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://www.scattidigusto.it/ristoranti/migliori-amatriciane-ristoranti-roma/"
+          ]
+        },
+        {
+          "name": "Da Cesare al Casaletto",
+          "address": "Via del Casaletto 45",
+          "tier": "snail",
+          "why": "Second in the same ranking, for a faithful traditional recipe.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://www.scattidigusto.it/ristoranti/migliori-amatriciane-ristoranti-roma/"
+          ]
+        },
+        {
+          "name": "SantoPalato",
+          "address": "Piazza Tarquinia 4a/b",
+          "tier": "snail",
+          "why": "Third in the ranking, with rigatoni. As careful as its famous carbonara.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://www.scattidigusto.it/ristoranti/migliori-amatriciane-ristoranti-roma/"
+          ]
+        },
+        {
+          "name": "Armando al Pantheon",
+          "address": "Salita de’ Crescenzi 31",
+          "tier": "snail",
+          "why": "Fifth in the ranking: rigatoni and very good guanciale, in a family restaurant since 1961.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://www.scattidigusto.it/ristoranti/migliori-amatriciane-ristoranti-roma/"
+          ]
+        },
+        {
+          "name": "Roscioli Salumeria con Cucina",
+          "address": "Via dei Giubbonari 21",
+          "tier": "press",
+          "why": "Fourth in the ranking: a modern take with sweet tomatoes from Campania.",
+          "sources": [
+            "https://www.scattidigusto.it/ristoranti/migliori-amatriciane-ristoranti-roma/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "trattoria",
+      "dish": "pasta-alla-gricia",
+      "label": "Gricia",
+      "note": "Our sources describe four places in detail, not five.",
+      "places": [
+        {
+          "name": "Da Cesare al Casaletto",
+          "address": "Via del Casaletto 45",
+          "tier": "snail",
+          "why": "The first name on The Wom’s 2026 list: simple, careful and worth the tram ride.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://travel.thewom.it/italia/lazio/roma/dove-mangiare-la-gricia-a-roma.html"
+          ]
+        },
+        {
+          "name": "Piatto Romano",
+          "address": "Via G. B. Bodoni 62",
+          "tier": "guides",
+          "why": "Rigatoni alla gricia in Testaccio, listed by Gambero Rosso and Slow Food.",
+          "sources": [
+            "https://travel.thewom.it/italia/lazio/roma/dove-mangiare-la-gricia-a-roma.html"
+          ]
+        },
+        {
+          "name": "Ditirambo",
+          "address": "Piazza della Cancelleria 74",
+          "tier": "press",
+          "why": "Gricia with artichokes, steps from Campo de’ Fiori.",
+          "sources": [
+            "https://travel.thewom.it/italia/lazio/roma/dove-mangiare-la-gricia-a-roma.html"
+          ]
+        },
+        {
+          "name": "Etienne",
+          "address": "Via Scirè 16",
+          "tier": "press",
+          "why": "A creative version: little pasta buttons filled with gricia, on a tasting menu.",
+          "sources": [
+            "https://travel.thewom.it/italia/lazio/roma/dove-mangiare-la-gricia-a-roma.html"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "campo",
+      "dish": "cacio-e-pepe",
+      "label": "Cacio e pepe",
+      "places": [
+        {
+          "name": "Da Cesare al Casaletto",
+          "address": "Via del Casaletto 45",
+          "tier": "snail",
+          "why": "Thick handmade tonnarelli, creamy and very peppery. The Wom calls it superlative.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://travel.thewom.it/italia/lazio/roma/migliore-cacio-e-pepe-roma.html"
+          ]
+        },
+        {
+          "name": "Felice a Testaccio",
+          "address": "Via Mastro Giorgio 29",
+          "tier": "press",
+          "why": "An institution since 1936. The waiter tosses the pasta at your table until it turns to cream.",
+          "sources": [
+            "https://travel.thewom.it/italia/lazio/roma/migliore-cacio-e-pepe-roma.html"
+          ]
+        },
+        {
+          "name": "Roscioli Salumeria con Cucina",
+          "address": "Via dei Giubbonari 21",
+          "tier": "press",
+          "why": "Egg pasta made in the house, a blend of aged pecorino and two mixes of pepper.",
+          "sources": [
+            "https://travel.thewom.it/italia/lazio/roma/migliore-cacio-e-pepe-roma.html"
+          ]
+        },
+        {
+          "name": "Da Enzo al 29",
+          "address": "Via dei Vascellari 29",
+          "tier": "press",
+          "why": "Tonnarelli with pepper from three origins and ten-month pecorino.",
+          "sources": [
+            "https://travel.thewom.it/italia/lazio/roma/migliore-cacio-e-pepe-roma.html"
+          ]
+        },
+        {
+          "name": "Flavio al Velavevodetto",
+          "address": "Via di Monte Testaccio 97",
+          "tier": "press",
+          "why": "Mixed off the heat, with Pecorino Romano, pepper and a drop of oil.",
+          "sources": [
+            "https://travel.thewom.it/italia/lazio/roma/migliore-cacio-e-pepe-roma.html"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "suppli",
+      "dish": "suppli",
+      "label": "Supplì",
+      "note": "Four places here, not five: we left out shops we could not confirm.",
+      "places": [
+        {
+          "name": "Pizzarium",
+          "address": "Via della Meloria 43",
+          "tier": "press",
+          "why": "Gabriele Bonci’s famous shop near the Vatican Museums, praised for a very good classic supplì.",
+          "sources": [
+            "https://www.scattidigusto.it/dove-mangiare-i-suppli-a-roma"
+          ]
+        },
+        {
+          "name": "I Supplì",
+          "address": "Via di San Francesco a Ripa 137",
+          "tier": "press",
+          "why": "A tiny Trastevere shop, full of Romans. Closed on Sundays.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/miglior-street-food-roma/"
+          ]
+        },
+        {
+          "name": "La Gatta Mangiona",
+          "address": "Via Federico Ozanam 30",
+          "tier": "press",
+          "why": "A crisp golden shell and a generous filling, before one of the city’s good pizzas.",
+          "sources": [
+            "https://www.scattidigusto.it/dove-mangiare-i-suppli-a-roma"
+          ]
+        },
+        {
+          "name": "La Casa del Supplì",
+          "address": "Piazza Re di Roma 20",
+          "tier": "press",
+          "why": "Properly stringy mozzarella. Wait for a hot batch: that makes all the difference.",
+          "sources": [
+            "https://www.scattidigusto.it/dove-mangiare-i-suppli-a-roma"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "ghetto",
+      "dish": "carciofi-alla-giudia",
+      "label": "Carciofi alla giudia",
+      "note": "Roman artichokes are at their best from late winter to spring.",
+      "places": [
+        {
+          "name": "Giggetto al Portico d’Ottavia",
+          "address": "Via del Portico d’Ottavia 21/a",
+          "tier": "press",
+          "why": "Open since 1923. In season it fries more than three hundred artichokes a day.",
+          "sources": [
+            "https://www.scattidigusto.it/carciofi-alla-romana-giudia-differenze-ricette-ristoranti"
+          ]
+        },
+        {
+          "name": "Sora Margherita",
+          "address": "Piazza delle Cinque Scole 30",
+          "tier": "press",
+          "why": "A 1920s wine shop with a darker, old-style fried artichoke. Book days ahead. Closed on Sundays.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/carciofi-alla-giudia-roma/"
+          ]
+        },
+        {
+          "name": "Nonna Betta",
+          "address": "Via del Portico d’Ottavia",
+          "tier": "press",
+          "why": "Kosher-style Jewish-Roman cooking, filmed by Anthony Bourdain in 2010.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/carciofi-alla-giudia-roma/",
+            "https://www.scattidigusto.it/carciofi-alla-romana-giudia-differenze-ricette-ristoranti"
+          ]
+        },
+        {
+          "name": "Piperno",
+          "address": "In the Ghetto, off the main street",
+          "tier": "press",
+          "why": "A quiet, elegant restaurant founded in 1860.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/carciofi-alla-giudia-roma/"
+          ]
+        },
+        {
+          "name": "Ba’Ghetto",
+          "address": "In the Ghetto",
+          "tier": "press",
+          "why": "Strictly kosher, with crisp artichokes. Closed for Shabbat.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/carciofi-alla-giudia-roma/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "pasticceria",
+      "dish": "maritozzo",
+      "label": "Maritozzo",
+      "places": [
+        {
+          "name": "Roscioli Caffè",
+          "address": "Piazza Benedetto Cairoli 16",
+          "tier": "press",
+          "why": "Top score, 8.5 out of 10, in Scatti di Gusto’s tasting. The cream goes in when you order.",
+          "sources": [
+            "https://www.scattidigusto.it/2022/03/01/maritozzo-panna-roma-migliori-7"
+          ]
+        },
+        {
+          "name": "Regoli",
+          "address": "Via dello Statuto 60",
+          "tier": "press",
+          "why": "The one Romans compare all others to, since 1916. Scored 8.",
+          "sources": [
+            "https://www.scattidigusto.it/2022/03/01/maritozzo-panna-roma-migliori-7"
+          ]
+        },
+        {
+          "name": "Panificio Bonci",
+          "address": "Via Trionfale 34",
+          "tier": "press",
+          "why": "Flavourful dough from a real bread oven and plenty of cream. Scored 7.5.",
+          "sources": [
+            "https://www.scattidigusto.it/2022/03/01/maritozzo-panna-roma-migliori-7"
+          ]
+        },
+        {
+          "name": "Il Maritozzo Rosso",
+          "address": "Vicolo del Cedro 26",
+          "tier": "press",
+          "why": "More than thirty savoury versions, plus a sweet one with tiramisù-style cream. Scored 7.5.",
+          "sources": [
+            "https://www.scattidigusto.it/2022/03/01/maritozzo-panna-roma-migliori-7"
+          ]
+        },
+        {
+          "name": "Biscottificio Innocenti",
+          "address": "Via della Luce 21",
+          "tier": "press",
+          "why": "A beloved old biscuit shop with one of the biggest buns in the city. Scored 7.",
+          "sources": [
+            "https://www.scattidigusto.it/2022/03/01/maritozzo-panna-roma-migliori-7"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "testaccio",
+      "dish": "coda-alla-vaccinara",
+      "label": "Coda alla vaccinara",
+      "places": [
+        {
+          "name": "Agustarello a Testaccio",
+          "address": "Via Giovanni Branca 100",
+          "tier": "press",
+          "why": "Open since 1957. The oxtail, with a touch of cocoa, is the dish it is known for.",
+          "sources": [
+            "https://www.scattidigusto.it/roma-32-trattorie-migliori"
+          ]
+        },
+        {
+          "name": "Flavio al Velavevodetto",
+          "address": "Via di Monte Testaccio 97",
+          "tier": "press",
+          "why": "Dug into the hill of Roman pottery, with oxtail among the meat dishes to order.",
+          "sources": [
+            "https://www.scattidigusto.it/roma-32-trattorie-migliori"
+          ]
+        },
+        {
+          "name": "Lo Scopettaro",
+          "address": "Lungotevere Testaccio 7",
+          "tier": "press",
+          "why": "Old slaughterhouse recipes at a fair price, right in Testaccio.",
+          "sources": [
+            "https://www.scattidigusto.it/roma-32-trattorie-migliori"
+          ]
+        },
+        {
+          "name": "Vecchia Roma",
+          "address": "Via Ferruccio 12",
+          "tier": "press",
+          "why": "A rustic spot near Piazza Vittorio with very good oxtail. Book ahead.",
+          "sources": [
+            "https://travel.thewom.it/italia/lazio/roma/mangiare-a-roma-le-migliori-trattorie-dove-mangiare-a-roma-consigliate-da-chi-le-ha-provate.html"
+          ]
+        },
+        {
+          "name": "Checco er Carettiere",
+          "address": "Via Benedetta 10",
+          "tier": "press",
+          "why": "A Trastevere family trattoria since 1935.",
+          "sources": [
+            "https://travel.thewom.it/italia/lazio/roma/dove-mangiare-i-carciofi-a-roma.html"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "testaccio",
+      "dish": "abbacchio",
+      "label": "Abbacchio",
+      "places": [
+        {
+          "name": "Armando al Pantheon",
+          "address": "Salita de’ Crescenzi 31",
+          "tier": "snail",
+          "why": "Lamb chops a scottadito, so hot they burn your fingers, among its signature dishes.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://www.scattidigusto.it/roma-32-trattorie-migliori"
+          ]
+        },
+        {
+          "name": "Felice a Testaccio",
+          "address": "Via Mastro Giorgio 29",
+          "tier": "guides",
+          "why": "Roasted in the oven. Listed by Gambero Rosso and Il Golosario.",
+          "sources": [
+            "https://travel.thewom.it/italia/lazio/roma/trattorie-economiche-a-roma.html"
+          ]
+        },
+        {
+          "name": "L’Avvolgibile",
+          "address": "Circonvallazione Appia 56",
+          "tier": "press",
+          "why": "Oven-roasted lamb at neighbourhood prices.",
+          "sources": [
+            "https://www.scattidigusto.it/roma-32-trattorie-migliori"
+          ]
+        },
+        {
+          "name": "Il Duca",
+          "address": "Vicolo del Cinque 56",
+          "tier": "press",
+          "why": "Grilled chops a scottadito in the lanes of Trastevere.",
+          "sources": [
+            "https://www.scattidigusto.it/roma-32-trattorie-migliori"
+          ]
+        },
+        {
+          "name": "Da Enzo al 29",
+          "address": "Via dei Vascellari 29",
+          "tier": "press",
+          "why": "Lamb next to oxtail, in a very small and very busy dining room.",
+          "sources": [
+            "https://www.romeing.it/it/le-migliori-osterie-trattorie-a-roma/"
+          ]
+        }
+      ]
+    }
+  ]
+}

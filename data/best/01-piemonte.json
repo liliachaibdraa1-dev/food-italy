@@ -1,0 +1,376 @@
+{
+  "region": "01",
+  "town": "Torino",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "cioccolateria",
+      "dish": "gianduiotto",
+      "label": "Gianduiotti",
+      "places": [
+        {
+          "name": "Guido Castagna",
+          "address": "Via Maria Vittoria 27/C",
+          "tier": "prize",
+          "why": "His Giuinott, a gianduiotto with 68% hazelnuts and no milk, won gold at the 2023 International Chocolate Awards world final with 94.4 points, the best filled chocolate there.",
+          "sources": [
+            "https://enter.chocolateawards.com/ca/competitions/world-final-competitions/world-final-2023-winners/",
+            "https://www.guidatorino.com/le-migliori-cioccolaterie-di-torino-le-storiche-e-le-nuove-da-non-perdere/"
+          ]
+        },
+        {
+          "name": "Guido Gobino",
+          "address": "Via Lagrange 1",
+          "tier": "press",
+          "why": "Food site Dissapore put his five-gram Tourinot first among the sweets of Turin. It is made with PGI hazelnuts from Piedmont.",
+          "sources": [
+            "https://www.dissapore.com/mangiare-fuori/pasticcerie-i-10-dolci-piu-buoni-di-torino",
+            "https://www.dissapore.com/spesa/cioccolato-italiano-migliori-praline-tavolette-creme-spalmabili/"
+          ]
+        },
+        {
+          "name": "A. Giordano",
+          "address": "Piazza Carlo Felice 69",
+          "tier": "press",
+          "why": "The gianduiotti are still cut by hand with a flat spatula, the old way, instead of being pressed out by a machine.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/gianduiotto-torino/"
+          ]
+        },
+        {
+          "name": "Peyrano",
+          "address": "Corso Moncalieri 47",
+          "tier": "press",
+          "why": "A chocolate maker since 1915. The classic style: a firm shell and a creamy middle.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/gianduiotto-torino/",
+            "https://www.guidatorino.com/le-migliori-cioccolaterie-di-torino-le-storiche-e-le-nuove-da-non-perdere/"
+          ]
+        },
+        {
+          "name": "Baratti & Milano",
+          "address": "Piazza Castello 27",
+          "tier": "press",
+          "why": "A café from 1858 where you can taste one gianduiotto at the counter before buying a box.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/gianduiotto-torino/",
+            "https://www.guidatorino.com/le-migliori-cioccolaterie-di-torino-le-storiche-e-le-nuove-da-non-perdere/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "vermouth",
+      "label": "Vermouth",
+      "places": [
+        {
+          "name": "Caffè Mulassano",
+          "address": "Piazza Castello 15",
+          "tier": "press",
+          "why": "Vermouth poured from the tap in a small Art Nouveau café, on the square where the drink was born. Two guides to Turin’s aperitivo name it.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/miglior-aperitivo-torino-guida-vermouth/",
+            "https://www.nationalgeographic.com/travel/article/italys-aperitivo-capital-turin-vermouth-torino"
+          ]
+        },
+        {
+          "name": "Affini",
+          "address": "Via Nizza 43",
+          "tier": "press",
+          "why": "The place for tasting: the bartenders pick craft vermouths from small producers for you.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/miglior-aperitivo-torino-guida-vermouth/"
+          ]
+        },
+        {
+          "name": "Il Vermuttino",
+          "address": "Via Franco Bonelli 16/c",
+          "tier": "press",
+          "why": "A bar built around vermouth, with the local Cocchi and Antica Torino, neat or in cocktails.",
+          "sources": [
+            "https://flawless.life/it/italia/torino/il-vermuttino"
+          ]
+        },
+        {
+          "name": "Tre Galli",
+          "address": "Via Sant’Agostino",
+          "tier": "press",
+          "why": "A wine bar with more than twenty vermouths to choose from.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/miglior-aperitivo-torino-guida-vermouth/"
+          ]
+        },
+        {
+          "name": "Caffè San Carlo",
+          "address": "Piazza San Carlo 156",
+          "tier": "press",
+          "why": "Vermouth in one of the grandest café rooms in the city, with staff who know it well.",
+          "sources": [
+            "https://www.nationalgeographic.com/travel/article/italys-aperitivo-capital-turin-vermouth-torino",
+            "https://www.linkiesta.it/2022/01/caffe-storici-torino-dove-bere-caffe/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "piola",
+      "dish": "vitello-tonnato",
+      "label": "Vitello tonnato",
+      "places": [
+        {
+          "name": "Scannabue",
+          "address": "Largo Saluzzo 25/h",
+          "tier": "snail",
+          "why": "The veal is baked for about 45 minutes at a low heat and the sauce is made with the kitchen’s own mayonnaise. Slow Food gives the house its top mark.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://www.linkiesta.it/2021/05/dove-mangiare-vitello-tonnato-torino-posti-migliori/"
+          ]
+        },
+        {
+          "name": "Antiche Sere",
+          "address": "Via Cenischia 9",
+          "tier": "snail",
+          "why": "A plain neighbourhood osteria away from the tourists, faithful to the Piedmontese classics, with Slow Food’s top mark.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://guide.michelin.com/us/en/piemonte/torino/restaurant/antiche-sere"
+          ]
+        },
+        {
+          "name": "L’Acino",
+          "address": "Via San Domenico 2/a",
+          "tier": "guides",
+          "why": "Generous, classic cooking in a small family-run room. Michelin’s good-value list and Slow Food both include it. Book ahead.",
+          "sources": [
+            "https://travel.thewom.it/italia/piemonte/torino/vitello-tonnato-torino.html"
+          ]
+        },
+        {
+          "name": "Fratelli Bruzzone",
+          "address": "Via Maria Vittoria 34/a",
+          "tier": "guides",
+          "why": "A central osteria with local produce and natural wines, listed by Michelin, Gambero Rosso and Slow Food.",
+          "sources": [
+            "https://travel.thewom.it/italia/piemonte/torino/vitello-tonnato-torino.html"
+          ]
+        },
+        {
+          "name": "Le Vitel Étonné",
+          "address": "Via San Francesco da Paola 4",
+          "tier": "press",
+          "why": "Named after the dish and known for it for some twenty years: thin, pink slices, on a plate or in focaccia.",
+          "sources": [
+            "https://www.linkiesta.it/2021/05/dove-mangiare-vitello-tonnato-torino-posti-migliori/",
+            "https://turismotorino.org/en/visit/where-to-eat/le-vitel-etonne"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "piola",
+      "dish": "agnolotti-del-plin",
+      "label": "Agnolotti",
+      "places": [
+        {
+          "name": "Consorzio",
+          "address": "Via Monte di Pietà 23",
+          "tier": "snail",
+          "why": "Go for the agnolotti gobbi, a larger, meat-filled cousin of the plin. Slow Food gives the house its top mark.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://guide.michelin.com/us/en/piemonte/torino/restaurant/consorzio"
+          ]
+        },
+        {
+          "name": "Antiche Sere",
+          "address": "Via Cenischia 9",
+          "tier": "snail",
+          "why": "Agnolotti are always among the regional dishes here, in simple old rooms with Slow Food’s top mark.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://guide.michelin.com/us/en/piemonte/torino/restaurant/antiche-sere"
+          ]
+        },
+        {
+          "name": "L’Acino",
+          "address": "Via San Domenico 2/a",
+          "tier": "guides",
+          "why": "Agnolotti del plin next to tajarin with ragù, in a small room listed by Michelin and Slow Food.",
+          "sources": [
+            "https://travel.thewom.it/italia/piemonte/torino/vitello-tonnato-torino.html"
+          ]
+        },
+        {
+          "name": "Fratelli Bruzzone",
+          "address": "Via Maria Vittoria 34/a",
+          "tier": "guides",
+          "why": "Fresh pasta made with local produce, listed by Michelin, Gambero Rosso and Slow Food.",
+          "sources": [
+            "https://travel.thewom.it/italia/piemonte/torino/vitello-tonnato-torino.html"
+          ]
+        },
+        {
+          "name": "Monferrato",
+          "address": "Via Monferrato 6",
+          "tier": "press",
+          "why": "Open since 1820, with agnolotti del plin as the main pasta on the menu and a historic terrace.",
+          "sources": [
+            "https://travel.thewom.it/italia/piemonte/torino/dove-mangiare-gli-agnolotti-del-plin.html"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "piola",
+      "dish": "bonet",
+      "label": "Bonet",
+      "places": [
+        {
+          "name": "Antiche Sere",
+          "address": "Via Cenischia 9",
+          "tier": "snail",
+          "why": "Bonet closes a menu of Piedmontese classics, in an osteria with Slow Food’s top mark.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://www.viamichelin.com/maps/restaurants/poi/turin-10139-17c0898e"
+          ]
+        },
+        {
+          "name": "Scannabue",
+          "address": "Largo Saluzzo 25/h",
+          "tier": "snail",
+          "why": "A Turin food writer pictured its bonet in a 2026 guide to eating well for little. Slow Food gives the house its top mark.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://www.scattidigusto.it/dove-mangiare-di-gusto-a-torino-spendendo-poco-piole-e-bistrot"
+          ]
+        },
+        {
+          "name": "L’Acino",
+          "address": "Via San Domenico 2/a",
+          "tier": "guides",
+          "why": "ViaMichelin says not to miss the bonet, nor the hazelnut cake with zabaglione.",
+          "sources": [
+            "https://www.viamichelin.com/maps/restaurants/poi/torino-10123-bfed9664",
+            "https://travel.thewom.it/italia/piemonte/torino/vitello-tonnato-torino.html"
+          ]
+        },
+        {
+          "name": "Fratelli Bruzzone",
+          "address": "Via Maria Vittoria 34/a",
+          "tier": "guides",
+          "why": "Bonet is among the dishes worth staying for after the fresh pasta. Michelin, Gambero Rosso and Slow Food list the house.",
+          "sources": [
+            "https://travel.thewom.it/italia/piemonte/torino/vitello-tonnato-torino.html"
+          ]
+        },
+        {
+          "name": "Cianci Piola",
+          "address": "Largo IV Marzo 9/b",
+          "tier": "press",
+          "why": "A real piola: short menu, bonet for dessert, about 25 euros a head.",
+          "sources": [
+            "https://www.scattidigusto.it/dove-mangiare-di-gusto-a-torino-spendendo-poco-piole-e-bistrot"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "piola",
+      "dish": "peperone-di-carmagnola",
+      "label": "Carmagnola peppers",
+      "note": "In season from late summer to autumn. No guide ranks the peppers in Turin, so these are restaurants with the dish in their tourist office listing. We found four, not five.",
+      "places": [
+        {
+          "name": "Fanfaluch",
+          "address": "Piazza Vittorio Veneto 8",
+          "tier": "menu",
+          "why": "Lists Carmagnola peppers by name and also serves peppers with bagna cauda. Seasonal kitchen.",
+          "sources": [
+            "https://turismotorino.org/en/visit/where-to-eat/fanfaluch-bistrot-and-enoteca"
+          ]
+        },
+        {
+          "name": "Solferino",
+          "address": "Piazza Solferino 3/B",
+          "tier": "menu",
+          "why": "Carmagnola peppers and peppers with bagna cauda, on a menu of more than forty seasonal, local dishes.",
+          "sources": [
+            "https://turismotorino.org/en/visit/where-to-eat/ristorante-solferino-1"
+          ]
+        },
+        {
+          "name": "La Piola",
+          "address": "Corso Vinzaglio 3",
+          "tier": "menu",
+          "why": "Carmagnola peppers and peppers with bagna cauda, with about 250 wines in the cellar.",
+          "sources": [
+            "https://turismotorino.org/en/visit/where-to-eat/ristorante-la-piola"
+          ]
+        },
+        {
+          "name": "Carlo e Camillo",
+          "address": "Via Carlo Alberto 35",
+          "tier": "menu",
+          "why": "Peppers with bagna cauda, in regional cooking with a lighter, modern hand.",
+          "sources": [
+            "https://turismotorino.org/en/visit/where-to-eat/bistrot-carlo-e-camillo"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "grissini",
+      "dish": "grissini-torinesi",
+      "label": "Grissini",
+      "places": [
+        {
+          "name": "Perino Vesco",
+          "address": "Via Cavour 10",
+          "tier": "press",
+          "why": "The address for grissini stretched by hand, next to sourdough bread and hazelnut cake.",
+          "sources": [
+            "https://www.arte.it/art-guide/torino/in-city/shop/perino-vesco-5720"
+          ]
+        },
+        {
+          "name": "Ficini",
+          "address": "Via Berthollet 30",
+          "tier": "press",
+          "why": "Makes both Turin kinds, stretched by hand and rolled (rubatà), also with onion, sesame or poppy seeds.",
+          "sources": [
+            "https://www.gamberorosso.it/ristoranti/scheda-negozio/ficini"
+          ]
+        },
+        {
+          "name": "Panificio Meli",
+          "address": "Corso Casale 32",
+          "tier": "press",
+          "why": "More than ten kinds, from classic oil grissini to plain flour and water, or with walnuts, olives or rosemary.",
+          "sources": [
+            "https://www.dissapore.com/spesa/panetterie-a-torino-le-12-migliori/"
+          ]
+        },
+        {
+          "name": "Aldo’s Bakery",
+          "address": "Largo Saluzzo 36",
+          "tier": "press",
+          "why": "Four or five kinds of grissini, in a bakery that Dissapore counts among the twelve best in Turin.",
+          "sources": [
+            "https://www.dissapore.com/spesa/panetterie-a-torino-le-12-migliori/"
+          ]
+        },
+        {
+          "name": "Arrivabene",
+          "address": "Corso Francia 393",
+          "tier": "press",
+          "why": "For something different: grissini with chocolate, from another of Dissapore’s twelve best bakeries.",
+          "sources": [
+            "https://www.dissapore.com/spesa/panetterie-a-torino-le-12-migliori/"
+          ]
+        }
+      ]
+    }
+  ]
+}

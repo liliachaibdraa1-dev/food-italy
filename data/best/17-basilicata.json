@@ -1,0 +1,105 @@
+{
+  "region": "17",
+  "town": "Matera",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "forno",
+      "dish": "pane-di-matera",
+      "label": "Pane di Matera",
+      "note": "Four bakeries we could confirm, not five.",
+      "places": [
+        {
+          "name": "Pane e Pace",
+          "address": "Via Cererie 49/e",
+          "tier": "prize",
+          "why": "The Perrone family holds Gambero Rosso’s top bread award, the Tre Pani.",
+          "sources": [
+            "https://initalia.virgilio.it/forno-matera-miglior-pane-basilicata-italia-33938",
+            "https://www.pianetapane.it/il-miglior-pane-ditalia-si-fa-a-matera-prestigioso-riconoscimento-alla-famiglia-perrone/"
+          ]
+        },
+        {
+          "name": "Antica Ricetta Nonna Sesella",
+          "address": "Via Stigliani 72",
+          "tier": "guides",
+          "why": "Rated Due Pani, the next level down, in the same bread guide.",
+          "sources": [
+            "https://initalia.virgilio.it/forno-matera-miglior-pane-basilicata-italia-33938"
+          ]
+        },
+        {
+          "name": "Cifarelli",
+          "address": "Via Istria 17",
+          "tier": "press",
+          "why": "One family since 1947, baking around four hundred loaves of protected Matera bread a day.",
+          "sources": [
+            "https://www.dolcecharm.com/it/destinazioni-italia/basilicata/matera/panificio-cifarelli-matera/"
+          ]
+        },
+        {
+          "name": "Il Forno di Gennaro",
+          "address": "Via Nazionale 52",
+          "tier": "press",
+          "why": "Bakes the protected loaf, and focaccia and taralli to go with it.",
+          "sources": [
+            "https://www.dolcecharm.com/it/destinazioni-italia/basilicata/matera/panificio-cifarelli-matera/",
+            "https://www.gamberorosso.it/attualita/dove-mangiare-pizza-pane-matera/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "crapiata",
+      "dish": "crapiata",
+      "label": "Crapiata",
+      "places": [
+        {
+          "name": "La Fedda Rossa",
+          "address": "Via del Corso 90/94",
+          "tier": "press",
+          "why": "Served in a little terracotta pot, with local pulses and grilled Matera bread. Book.",
+          "sources": [
+            "https://2night.it/7e34fc-/la-crapiata-un-inno-alla-tradizione-materana-ecco-dove-gustarla.html"
+          ]
+        },
+        {
+          "name": "L’Antica Credenza",
+          "address": "Via San Francesco d’Assisi 11",
+          "tier": "press",
+          "why": "Comes inside a hollowed loaf of Matera bread, under crunchy cruschi peppers.",
+          "sources": [
+            "https://2night.it/aae4b5-/zuppe-autunno-matera-la-crapiata-minestra-della-tradizione.html"
+          ]
+        },
+        {
+          "name": "Taverna La Focagna",
+          "address": "Via Domenico Ridola 4",
+          "tier": "press",
+          "why": "The plain, honest version: soup, grilled bread, olive oil and the house red.",
+          "sources": [
+            "https://2night.it/7e34fc-/la-crapiata-un-inno-alla-tradizione-materana-ecco-dove-gustarla.html"
+          ]
+        },
+        {
+          "name": "Trattoria del Caveoso",
+          "address": "Via Bruno Buozzi 21",
+          "tier": "press",
+          "why": "In the Sassi, with crapiata next to broad beans and chicory.",
+          "sources": [
+            "https://www.travel365.it/matera-cosa-mangiare.htm"
+          ]
+        },
+        {
+          "name": "Morgan",
+          "address": "Via Bruno Buozzi 2",
+          "tier": "press",
+          "why": "A more refined idea, in a bread basket, with grass peas and pancetta.",
+          "sources": [
+            "https://2night.it/7e34fc-/la-crapiata-un-inno-alla-tradizione-materana-ecco-dove-gustarla.html"
+          ]
+        }
+      ]
+    }
+  ]
+}

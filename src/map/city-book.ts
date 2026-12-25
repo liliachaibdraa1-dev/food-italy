@@ -18,6 +18,7 @@ import { fold, popUp } from '../explainers/capitals/regions/flat/card';
 import type { FlatRegion } from '../explainers/capitals/regions/flat/region';
 import { unfilter } from '../explainers/capitals/regions/flat/unfilter';
 import { still } from '../motion-off';
+import { BEST_RULE, bestHtml, hasBest } from '../best';
 import { fillGoogle } from '../google-places';
 import { dishRowsHtml, pageHead, pageTabs, townPages, refreshMarkDots, refreshMarks, renderPanel, stillVig } from '../panel';
 import { onProgressChange } from '../progress';
@@ -67,10 +68,10 @@ export function openCityBook(R: FlatRegion, tags: (TagInfo | null)[], shown?: (o
   const own = [...new Set(places.flatMap((p) => p.ds))];
   const chapters = townPages(R.code, city, own, cards), tabs = [...chapters.map((c) => c.tab), 'Places'], last = FIRST + n - 1;
   const pageName = (i: number) => (i < TOC ? chapters[i + 1]?.tab : i === TOC ? `Places in ${city}` : places[i - FIRST]?.name) ?? '';
-  const contents = () => `${pageHead(4, `Places in ${city}`)}<div class="cb-toc">${places.map((p, i) => `<section class="cb-line"><button type="button" class="cb-thumb" data-page="${i + FIRST}" tabindex="-1" aria-hidden="true">${thumb(i)}</button>
-    <div><h3><button type="button" class="cb-name" data-page="${i + FIRST}">${esc(p.name)} <span aria-hidden="true">→</span></button></h3><small>${esc(p.ds.length ? p.ds.map((d) => d.name.it).join(' · ') : p.about)}</small></div></section>`).join('')}</div>`;
+  const contents = () => `${pageHead(4, `Places in ${city}`)}${hasBest(R.code) ? `<p class="best-note">${BEST_RULE}</p>` : ''}<div class="cb-toc">${places.map((p, i) => `<section class="cb-line"><button type="button" class="cb-thumb" data-page="${i + FIRST}" tabindex="-1" aria-hidden="true">${thumb(i)}</button>
+    <div><h3><button type="button" class="cb-name" data-page="${i + FIRST}">${esc(p.name)} <span aria-hidden="true">→</span></button></h3><small>${esc(p.ds.length ? p.ds.map((d) => d.name.it).join(' · ') : p.about)}</small></div>${bestHtml(R.code, p.t.id, !i)}</section>`).join('')}</div>`;
   const story = ({ t, name, ds }: Place) => `<button type="button" class="cb-up" data-page="${TOC}">↑ All places in ${esc(city)}</button><h2 class="fm-cut" aria-label="${esc(name)}">${cutTitle(name)}</h2>
-    ${isPhone() ? cards(ds) : ''}<p>${esc(t.text)}</p>${(t.more ?? []).map(([k, v]) => `<div class="fm-scrap"><b>${esc(k)}</b> ${esc(v)}</div>`).join('')}
+    ${isPhone() ? cards(ds) : ''}<p>${esc(t.text)}</p>${bestHtml(R.code, t.id, true)}${(t.more ?? []).map(([k, v]) => `<div class="fm-scrap"><b>${esc(k)}</b> ${esc(v)}</div>`).join('')}
     ${t.src?.length ? `<p class="fm-card-src">Sources: ${t.src.map(([l, h]) => `<a href="${esc(h)}" target="_blank" rel="noopener">${esc(l)}</a>`).join(', ')}</p>` : ''}`;
   // komputer: pod sceną nazwa miasta albo dania miejsca; telefon: górna strona to sama scena, reszta na dolnej
   const left = (i: number) => `<div class="fm-card-scene">${scene(i < FIRST ? (i < 0 || i === TOC ? -1 : i % n) : i - FIRST)}</div>${isPhone() ? '' : `<div class="fm-card-text">${i < FIRST ? cityHead : cards(places[i - FIRST].ds)}</div>`}`;

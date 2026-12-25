@@ -1,0 +1,103 @@
+{
+  "region": "06",
+  "town": "Trieste",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "osteria",
+      "label": "Jota",
+      "places": [
+        {
+          "name": "Antica Trattoria Suban",
+          "address": "Via Emilio Comici 2",
+          "tier": "snail",
+          "why": "A Trieste institution for more than 150 years, with jota made the traditional way.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://viaggichemangi.com/food-and-wine/piatti-tipici/piatti-tipici-trieste-dove-mangiare/"
+          ]
+        },
+        {
+          "name": "Buffet da Pepi",
+          "address": "Via della Cassa di Risparmio 3",
+          "tier": "guides",
+          "why": "The famous boiled-pork buffet, in Gambero Rosso’s guide to the best. Jota is on the menu.",
+          "sources": [
+            "https://www.gamberorosso.it/attualita/migliori-buffet-trieste-rebechin/"
+          ]
+        },
+        {
+          "name": "Vecio Buffet Marascutti",
+          "address": "Via Cesare Battisti 2/b",
+          "tier": "press",
+          "why": "Open since 1914, and jota is the dish it is celebrated for.",
+          "sources": [
+            "https://blog.italotreno.com/italia-da-mangiare/cosa-mangiare-a-trieste/"
+          ]
+        },
+        {
+          "name": "Buffet da Roby",
+          "address": "Via di Torrebianca 32",
+          "tier": "press",
+          "why": "Where the Trieste chef Matteo Metullio goes to eat his jota.",
+          "sources": [
+            "https://www.scattidigusto.it/locali/trieste-indirizzi-caffe-cibo-dolci-metullio/"
+          ]
+        },
+        {
+          "name": "Desideri & Auguri",
+          "address": "Via Ruggero Timeus 9",
+          "tier": "press",
+          "why": "A modern take on jota, the speciality of the house.",
+          "sources": [
+            "https://www.travel365.it/trieste-dove-mangiare.htm"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "pasticceria",
+      "label": "Presnitz and putizza",
+      "note": "Four pastry shops we could confirm, not five.",
+      "places": [
+        {
+          "name": "La Bomboniera",
+          "address": "Via Trenta Ottobre 3",
+          "tier": "press",
+          "why": "A pastry shop from 1836. Its putizza is still baked in a wood-fired oven.",
+          "sources": [
+            "https://viaggichemangi.com/food-and-wine/piatti-tipici/piatti-tipici-trieste-dove-mangiare/",
+            "https://www.discover-trieste.it/discover/the-city-of-coffee/historical-cafes/pasticceria-la-bomboniera"
+          ]
+        },
+        {
+          "name": "Maritani",
+          "address": "Piazza Nicolò Tommaseo 3",
+          "tier": "press",
+          "why": "Presnitz made with care, from the traditional recipe.",
+          "sources": [
+            "https://viaggichemangi.com/food-and-wine/piatti-tipici/piatti-tipici-trieste-dove-mangiare/"
+          ]
+        },
+        {
+          "name": "Pirona",
+          "address": "Largo della Barriera Vecchia 12",
+          "tier": "menu",
+          "why": "Founded in 1900. The tourist office lists both presnitz and putizza here.",
+          "sources": [
+            "https://www.discover-trieste.it/discover/the-city-of-coffee/historical-cafes/pasticceria-caffe-pirona"
+          ]
+        },
+        {
+          "name": "Giorgi",
+          "address": "Via Carducci 14",
+          "tier": "menu",
+          "why": "Bakes presnitz and putizza to the certified recipe, says the shop. Closed on Sundays.",
+          "sources": [
+            "https://www.pasticceriegiorgi.it/dolci"
+          ]
+        }
+      ]
+    }
+  ]
+}

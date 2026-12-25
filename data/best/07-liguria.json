@@ -1,0 +1,306 @@
+{
+  "region": "07",
+  "town": "Genova",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "focacceria",
+      "dish": "focaccia-genovese",
+      "label": "Focaccia genovese",
+      "places": [
+        {
+          "name": "Antico Forno della Casana",
+          "address": "Vico della Casana 17r",
+          "tier": "press",
+          "why": "The textbook texture: very soft below, crisp on top. Go before mid-morning.",
+          "sources": [
+            "https://www.dissapore.com/locali/le-migliori-focacce-di-genova/",
+            "https://doeatbetterexperience.com/it/blog/migliore-farinata-genova/"
+          ]
+        },
+        {
+          "name": "Panificio Mario",
+          "address": "Via San Vincenzo 74r",
+          "tier": "press",
+          "why": "Baking for eighty years and refilling the shelves all day, so you often get it hot.",
+          "sources": [
+            "https://italysegreta.com/it/le-10-migliori-panetterie-per-la-focaccia-a-genova/",
+            "https://www.mentelocale.it/genova/13137-migliore-focaccia-genova-11-panifici-scelti-gambero-rosso.htm"
+          ]
+        },
+        {
+          "name": "Antico Forno Patrone",
+          "address": "Via di Ravecca 72r",
+          "tier": "press",
+          "why": "An oven from 1920, with a good balance of crisp, soft and moist.",
+          "sources": [
+            "https://italysegreta.com/it/le-10-migliori-panetterie-per-la-focaccia-a-genova/",
+            "https://www.mentelocale.it/genova/13137-migliore-focaccia-genova-11-panifici-scelti-gambero-rosso.htm"
+          ]
+        },
+        {
+          "name": "Claretta",
+          "address": "Via della Posta Vecchia 12r",
+          "tier": "press",
+          "why": "Taller and drier, with sea salt on top. Opening hours are irregular.",
+          "sources": [
+            "https://www.dissapore.com/locali/le-migliori-focacce-di-genova/"
+          ]
+        },
+        {
+          "name": "Panificio Santa Rita",
+          "address": "Via Colombo 40",
+          "tier": "press",
+          "why": "Thin and pale, with just the right amount of oil.",
+          "sources": [
+            "https://www.dissapore.com/locali/le-migliori-focacce-di-genova/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "sciamadda",
+      "dish": "farinata",
+      "label": "Farinata",
+      "places": [
+        {
+          "name": "Sa Pesta",
+          "address": "Via dei Giustiniani 16r",
+          "tier": "press",
+          "why": "Going since 1889. Cut to order, with crisp, almost burnt edges and a creamy middle.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/migliore-farinata-genova/",
+            "https://www.dissapore.com/grande-notizia/10-trattorie-di-genova-senza-rivali"
+          ]
+        },
+        {
+          "name": "Antica Sciamadda",
+          "address": "Via San Giorgio 14r",
+          "tier": "press",
+          "why": "One of the oldest fry shops, near the port, with a wood oven and a lightly oiled, crisp farinata.",
+          "sources": [
+            "https://gazzettadelgusto.it/dove-mangiare/11-sciamadde-genovesi-da-provare/?print=pdf"
+          ]
+        },
+        {
+          "name": "Trattoria Sciamadda",
+          "address": "Via Ravecca 19r",
+          "tier": "press",
+          "why": "Perhaps the oldest sciamadda still open. Takeaway only.",
+          "sources": [
+            "https://gazzettadelgusto.it/dove-mangiare/11-sciamadde-genovesi-da-provare/?print=pdf"
+          ]
+        },
+        {
+          "name": "Antica Friggitoria Carega",
+          "address": "Via di Sottoripa 113r",
+          "tier": "press",
+          "why": "Trays come out of the oven one after another, and the queue moves with them.",
+          "sources": [
+            "https://www.dissapore.com/grande-notizia/10-trattorie-di-genova-senza-rivali"
+          ]
+        },
+        {
+          "name": "Vexima",
+          "address": "Via Cerusa 1r, Voltri",
+          "tier": "press",
+          "why": "A temple of farinata at the western end of the city, with many toppings. Book ahead.",
+          "sources": [
+            "https://gazzettadelgusto.it/dove-mangiare/11-sciamadde-genovesi-da-provare/?print=pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "sciamadda",
+      "dish": "torta-pasqualina",
+      "label": "Torta pasqualina",
+      "note": "We found three places praised for it, not five.",
+      "places": [
+        {
+          "name": "Sa Pesta",
+          "address": "Via dei Giustiniani 16r",
+          "tier": "press",
+          "why": "Its savoury pies are counted among the best in Genoa, the pasqualina first of all.",
+          "sources": [
+            "https://www.mentelocale.it/genova/1927-trattorie-genova-dove-mangiare-centro-storico-ravioli-pesto-frittura.htm"
+          ]
+        },
+        {
+          "name": "Le Delizie dell’Amico",
+          "address": "Via Canneto il Lungo 31r",
+          "tier": "press",
+          "why": "Savoury pies baked every day by the same owner for more than ten years.",
+          "sources": [
+            "https://gazzettadelgusto.it/dove-mangiare/11-sciamadde-genovesi-da-provare/?print=pdf"
+          ]
+        },
+        {
+          "name": "Il Genovese al Mare",
+          "address": "Piazza Nettuno 1r, Boccadasse",
+          "tier": "press",
+          "why": "A family takeaway on the seafront: buy a slice and eat it by the waves.",
+          "sources": [
+            "https://gazzettadelgusto.it/dove-mangiare/11-sciamadde-genovesi-da-provare/?print=pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "trattoria",
+      "dish": "pesto-genovese",
+      "label": "Pesto alla genovese",
+      "places": [
+        {
+          "name": "Il Genovese",
+          "address": "Via Galata 35r",
+          "tier": "guides",
+          "why": "Roberto Panizza makes the pesto in a marble mortar. Listed by Slow Food and Il Golosario.",
+          "sources": [
+            "https://travel.thewom.it/italia/liguria/genova/dove-mangiare-trofie-al-pesto-a-genova.html"
+          ]
+        },
+        {
+          "name": "Trattoria Rosmarino",
+          "address": "Salita del Fondaco 30",
+          "tier": "guides",
+          "why": "Trofie with pesto at a fair price, in a trattoria listed by Michelin, Gambero Rosso and Slow Food.",
+          "sources": [
+            "https://travel.thewom.it/italia/liguria/genova/dove-mangiare-trofie-al-pesto-a-genova.html"
+          ]
+        },
+        {
+          "name": "Cavour 21",
+          "address": "Piazza Cavour 21",
+          "tier": "press",
+          "why": "Mandilli, silk-thin sheets of pasta, or trofie with pesto are the house speciality.",
+          "sources": [
+            "https://www.mentelocale.it/genova/1927-trattorie-genova-dove-mangiare-centro-storico-ravioli-pesto-frittura.htm"
+          ]
+        },
+        {
+          "name": "Antica Osteria di Vico Palla",
+          "address": "Vico Palla 15r",
+          "tier": "press",
+          "why": "Mandilli with pesto, in an osteria near the old port that goes back to the 1500s.",
+          "sources": [
+            "https://www.mentelocale.it/genova/1927-trattorie-genova-dove-mangiare-centro-storico-ravioli-pesto-frittura.htm"
+          ]
+        },
+        {
+          "name": "I Tre Merli",
+          "address": "Corso Magenta 3/5r",
+          "tier": "press",
+          "why": "Trofie with pesto, in one of Dissapore’s ten favourite trattorias.",
+          "sources": [
+            "https://www.dissapore.com/grande-notizia/10-trattorie-di-genova-senza-rivali"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "trattoria",
+      "dish": "pansoti",
+      "label": "Pansoti",
+      "places": [
+        {
+          "name": "Il Genovese",
+          "address": "Via Galata 35r",
+          "tier": "guides",
+          "why": "Pansoti in walnut sauce, next to the mortar-made pesto.",
+          "sources": [
+            "https://travel.thewom.it/italia/liguria/genova/dove-mangiare-trofie-al-pesto-a-genova.html"
+          ]
+        },
+        {
+          "name": "Trattoria Rosmarino",
+          "address": "Salita del Fondaco 30",
+          "tier": "guides",
+          "why": "Filled with prebuggiun, the Ligurian mix of wild herbs.",
+          "sources": [
+            "https://travel.thewom.it/italia/liguria/genova/dove-mangiare-trofie-al-pesto-a-genova.html"
+          ]
+        },
+        {
+          "name": "Ostaja da u Santu",
+          "address": "Via al Santuario delle Grazie 33, Voltri",
+          "tier": "press",
+          "why": "First of Dissapore’s ten best trattorias in Genoa. Home cooking on the hillside.",
+          "sources": [
+            "https://www.dissapore.com/grande-notizia/10-trattorie-di-genova-senza-rivali"
+          ]
+        },
+        {
+          "name": "Trattoria Ugo",
+          "address": "Via dei Giustiniani 86r",
+          "tier": "press",
+          "why": "Second on the same list, open since 1969 in the old lanes.",
+          "sources": [
+            "https://www.dissapore.com/grande-notizia/10-trattorie-di-genova-senza-rivali"
+          ]
+        },
+        {
+          "name": "Sa Pesta",
+          "address": "Via dei Giustiniani 16r",
+          "tier": "press",
+          "why": "Made in the house by a family that has cooked Genoese food for three generations.",
+          "sources": [
+            "https://www.dissapore.com/grande-notizia/10-trattorie-di-genova-senza-rivali"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "pasticceria",
+      "dish": "pandolce-genovese",
+      "label": "Pandolce",
+      "places": [
+        {
+          "name": "Villa di Profumo",
+          "address": "Via del Portello 2r",
+          "tier": "press",
+          "why": "A pastry shop from 1827. Dissapore calls its pandolce the best in the city.",
+          "sources": [
+            "https://www.dissapore.com/locali/le-10-migliori-pasticcerie-di-genova/"
+          ]
+        },
+        {
+          "name": "Tagliafico",
+          "address": "Via Galata 31r",
+          "tier": "press",
+          "why": "The recipe has been kept since 1890 and the loaves are still shaped by hand.",
+          "sources": [
+            "https://www.mentelocale.it/genova/43572-pandolce-genovese-alto-o-basso-i-5-luoghi-imperdibili-dove-gustare-i-pi-golosi.htm"
+          ]
+        },
+        {
+          "name": "Giuse",
+          "address": "Via San Lorenzo 32r",
+          "tier": "press",
+          "why": "The tall kind, golden outside and soft inside, steps from the cathedral.",
+          "sources": [
+            "https://www.mentelocale.it/genova/43572-pandolce-genovese-alto-o-basso-i-5-luoghi-imperdibili-dove-gustare-i-pi-golosi.htm"
+          ]
+        },
+        {
+          "name": "Pasticceria di Sambuco",
+          "address": "Lungomare di Pegli 117r",
+          "tier": "press",
+          "why": "The low kind, very fragrant, with candied orange. A workshop from the 1950s.",
+          "sources": [
+            "https://www.mentelocale.it/genova/43572-pandolce-genovese-alto-o-basso-i-5-luoghi-imperdibili-dove-gustare-i-pi-golosi.htm"
+          ]
+        },
+        {
+          "name": "Medaglia",
+          "address": "Via Antonio Cantore 70r, Sampierdarena",
+          "tier": "press",
+          "why": "Low pandolce with candied orange, citron and pine nuts, from pastry makers since 1951.",
+          "sources": [
+            "https://www.mentelocale.it/genova/43572-pandolce-genovese-alto-o-basso-i-5-luoghi-imperdibili-dove-gustare-i-pi-golosi.htm"
+          ]
+        }
+      ]
+    }
+  ]
+}

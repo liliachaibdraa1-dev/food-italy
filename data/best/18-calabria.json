@@ -1,0 +1,62 @@
+{
+  "region": "18",
+  "town": "Catanzaro",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "osteria",
+      "dish": "morzello",
+      "label": "Morzello",
+      "note": "Served mostly from the morning to mid-afternoon. We found no confirmed address in town for soppressata or pitta ’mpigliata.",
+      "places": [
+        {
+          "name": "Trattoria 2T Talarico",
+          "address": "Via Alessandro Turco",
+          "tier": "press",
+          "why": "The old-style putica that both our sources name. You can also have it on a plate.",
+          "sources": [
+            "https://www.agendaonline.it/dove-mangiare-il-morzello-a-catanzaro-lo-street-food-dai-sapori-forti/",
+            "https://esperienzeviaggio.it/cosa-mangiare-a-catanzaro-piatti-tipici-e-ristoranti-da-provare/"
+          ]
+        },
+        {
+          "name": "Morzelleria de’ Barracchi",
+          "address": "Via Mario Greco",
+          "tier": "press",
+          "why": "A shop devoted to morzello, also to take away.",
+          "sources": [
+            "https://www.agendaonline.it/dove-mangiare-il-morzello-a-catanzaro-lo-street-food-dai-sapori-forti/",
+            "https://esperienzeviaggio.it/cosa-mangiare-a-catanzaro-piatti-tipici-e-ristoranti-da-provare/"
+          ]
+        },
+        {
+          "name": "Da Santo",
+          "address": "Discesa Poerio",
+          "tier": "press",
+          "why": "One of the places that keep to the classic recipe.",
+          "sources": [
+            "https://www.agendaonline.it/dove-mangiare-il-morzello-a-catanzaro-lo-street-food-dai-sapori-forti/"
+          ]
+        },
+        {
+          "name": "L’Antica Bottega",
+          "address": "Via Jano",
+          "tier": "press",
+          "why": "Named by local writers for the classic recipe.",
+          "sources": [
+            "https://www.agendaonline.it/dove-mangiare-il-morzello-a-catanzaro-lo-street-food-dai-sapori-forti/"
+          ]
+        },
+        {
+          "name": "La Vecchia Posta",
+          "address": "Viale degli Angioini",
+          "tier": "press",
+          "why": "A simple place, true to the classic recipe.",
+          "sources": [
+            "https://www.agendaonline.it/dove-mangiare-il-morzello-a-catanzaro-lo-street-food-dai-sapori-forti/"
+          ]
+        }
+      ]
+    }
+  ]
+}

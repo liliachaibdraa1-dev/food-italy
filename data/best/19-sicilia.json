@@ -1,0 +1,409 @@
+{
+  "region": "19",
+  "town": "Palermo",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "friggitoria",
+      "dish": "arancine",
+      "label": "Arancine",
+      "places": [
+        {
+          "name": "Oscar 1965",
+          "address": "Via Mariano Migliaccio 39",
+          "tier": "press",
+          "why": "First in Scatti di Gusto’s top ten. The one with butter is the star.",
+          "sources": [
+            "https://www.scattidigusto.it/le-10-migliori-arancine-di-palermo",
+            "https://www.travel365.it/street-food-palermo-cosa-mangiare-dove-andare.htm"
+          ]
+        },
+        {
+          "name": "Bar Vabres",
+          "address": "Via Michele Cipolla 97/99",
+          "tier": "press",
+          "why": "Second: small but very well filled, with an excellent coffee afterwards.",
+          "sources": [
+            "https://www.scattidigusto.it/le-10-migliori-arancine-di-palermo",
+            "https://italysegreta.com/it/palermo-a-tavola-i-migliori-ristoranti-di-palermo/"
+          ]
+        },
+        {
+          "name": "Bar Touring",
+          "address": "Via Lincoln 15",
+          "tier": "press",
+          "why": "Third, and enormous: around four hundred grams each.",
+          "sources": [
+            "https://www.scattidigusto.it/le-10-migliori-arancine-di-palermo"
+          ]
+        },
+        {
+          "name": "Sampolo 246",
+          "address": "Via Sampolo 246",
+          "tier": "press",
+          "why": "Fourth, for its more refined fillings, like smoked provola and ham.",
+          "sources": [
+            "https://www.scattidigusto.it/le-10-migliori-arancine-di-palermo"
+          ]
+        },
+        {
+          "name": "Friggitoria da Davide",
+          "address": "Viale della Croce Rossa 199",
+          "tier": "press",
+          "why": "Fifth, praised above all for the one with meat ragù.",
+          "sources": [
+            "https://www.scattidigusto.it/le-10-migliori-arancine-di-palermo",
+            "https://www.travel365.it/street-food-palermo-cosa-mangiare-dove-andare.htm"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "friggitoria",
+      "dish": "panelle",
+      "label": "Pane e panelle",
+      "places": [
+        {
+          "name": "Francu u Vastiddaru",
+          "address": "Via Vittorio Emanuele 102",
+          "tier": "press",
+          "why": "The name that comes up most often for a chickpea-fritter sandwich.",
+          "sources": [
+            "https://www.dissapore.com/cibo-di-strada/street-food-palermo-cosa-e-dove-mangiare/",
+            "https://www.travel365.it/street-food-palermo-cosa-mangiare-dove-andare.htm"
+          ]
+        },
+        {
+          "name": "Chiluzzo",
+          "address": "Piazza della Kalsa 11",
+          "tier": "press",
+          "why": "A legendary kiosk. Ask for panelle and potato crocchè together.",
+          "sources": [
+            "https://www.dissapore.com/cibo-di-strada/street-food-palermo-cosa-e-dove-mangiare/",
+            "https://italysegreta.com/it/palermo-a-tavola-i-migliori-ristoranti-di-palermo/"
+          ]
+        },
+        {
+          "name": "Testagrossa",
+          "address": "Corso Calatafimi 91",
+          "tier": "press",
+          "why": "Generous portions, near the Norman Palace.",
+          "sources": [
+            "https://www.dissapore.com/cibo-di-strada/street-food-palermo-cosa-e-dove-mangiare/"
+          ]
+        },
+        {
+          "name": "Antica Friggitoria",
+          "address": "Via Palmeri 4",
+          "tier": "press",
+          "why": "A historic stall, among the best for panelle and crocchè.",
+          "sources": [
+            "https://www.travel365.it/street-food-palermo-cosa-mangiare-dove-andare.htm"
+          ]
+        },
+        {
+          "name": "Friggitoria da Davide",
+          "address": "Viale della Croce Rossa 199",
+          "tier": "press",
+          "why": "A wide choice of fried food, with vegan options.",
+          "sources": [
+            "https://www.travel365.it/street-food-palermo-cosa-mangiare-dove-andare.htm"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "friggitoria",
+      "dish": "sfincione",
+      "label": "Sfincione",
+      "places": [
+        {
+          "name": "Panificio Graziano",
+          "address": "Via del Granatiere 11",
+          "tier": "press",
+          "why": "Baking it since 1957. Italy Segreta says to take the biggest piece.",
+          "sources": [
+            "https://www.dissapore.com/cibo-di-strada/street-food-palermo-cosa-e-dove-mangiare/",
+            "https://italysegreta.com/it/palermo-a-tavola-i-migliori-ristoranti-di-palermo/"
+          ]
+        },
+        {
+          "name": "Forno Storico",
+          "address": "Ballarò market",
+          "tier": "press",
+          "why": "Pietro Marino’s classic version, praised by Scatti di Gusto.",
+          "sources": [
+            "https://www.scattidigusto.it/palermo-migliori-ristoranti-dove-mangiare"
+          ]
+        },
+        {
+          "name": "Antica Focacceria San Francesco",
+          "address": "Via Alessandro Paternostro 58",
+          "tier": "press",
+          "why": "To eat sitting down, in a place that goes back to 1834.",
+          "sources": [
+            "https://www.travel365.it/street-food-palermo-cosa-mangiare-dove-andare.htm",
+            "https://travel.thewom.it/italia/sicilia/palermo/cucina-di-strada-a-palermo.html"
+          ]
+        },
+        {
+          "name": "Taverna Azzurra",
+          "address": "Discesa dei Maccheronai 15",
+          "tier": "press",
+          "why": "A historic Vucciria tavern where sfincione is the speciality.",
+          "sources": [
+            "https://www.travel365.it/street-food-palermo-cosa-mangiare-dove-andare.htm"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "meusa",
+      "dish": "pani-ca-meusa",
+      "label": "Pani ca’ meusa",
+      "places": [
+        {
+          "name": "Porta Carbone",
+          "address": "Via Cala 62",
+          "tier": "press",
+          "why": "Facing the harbour. Order it maritatu, with cheese.",
+          "sources": [
+            "https://italysegreta.com/it/palermo-a-tavola-i-migliori-ristoranti-di-palermo/",
+            "https://www.dissapore.com/cibo-di-strada/street-food-palermo-cosa-e-dove-mangiare/"
+          ]
+        },
+        {
+          "name": "Nino u Ballerino",
+          "address": "Corso Camillo Finocchiaro Aprile 76",
+          "tier": "press",
+          "why": "One of the two most famous spleen-sandwich makers in the city.",
+          "sources": [
+            "https://www.travel365.it/street-food-palermo-cosa-mangiare-dove-andare.htm"
+          ]
+        },
+        {
+          "name": "Rocky Basile",
+          "address": "Via Vittorio Emanuele, corner of Via Pannieri",
+          "tier": "press",
+          "why": "A stall at the entrance to the Vucciria. Travel365 calls it the best in town.",
+          "sources": [
+            "https://www.travel365.it/street-food-palermo-cosa-mangiare-dove-andare.htm"
+          ]
+        },
+        {
+          "name": "Antica Focacceria San Francesco",
+          "address": "Via Alessandro Paternostro 58",
+          "tier": "press",
+          "why": "The historic one, open since 1834.",
+          "sources": [
+            "https://travel.thewom.it/italia/sicilia/palermo/cucina-di-strada-a-palermo.html"
+          ]
+        },
+        {
+          "name": "Francu u Vastiddaru",
+          "address": "Via Vittorio Emanuele 102",
+          "tier": "press",
+          "why": "Scatti di Gusto’s street-food trophy, for around three euros.",
+          "sources": [
+            "https://www.scattidigusto.it/5-migliori-trattorie-palermo"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "pasticceria",
+      "dish": "cannolo",
+      "label": "Cannolo",
+      "places": [
+        {
+          "name": "Pasticceria Costa",
+          "address": "Via Maqueda 174",
+          "tier": "press",
+          "why": "Joint winner of Dissapore’s tasting in 2017, and still praised in 2024. Filled to order.",
+          "sources": [
+            "https://www.dissapore.com/locali/palermo-cannoli-siciliani-migliori/",
+            "https://www.scattidigusto.it/pasticcerie-a-palermo-cannoli-e-cassate-migliori"
+          ]
+        },
+        {
+          "name": "Pasticceria Josè",
+          "address": "Via Messina Marine 267",
+          "tier": "press",
+          "why": "The other winner: large, with a biscuit-like shell and plenty of candied fruit.",
+          "sources": [
+            "https://www.dissapore.com/locali/palermo-cannoli-siciliani-migliori/",
+            "https://www.travel365.it/street-food-palermo-cosa-mangiare-dove-andare.htm"
+          ]
+        },
+        {
+          "name": "Cappello",
+          "address": "Via Colonna Rotta 68",
+          "tier": "press",
+          "why": "A crumbly shell filled when you ask. Scored 8 out of 10 in the test.",
+          "sources": [
+            "https://www.scattidigusto.it/pasticcerie-a-palermo-cannoli-e-cassate-migliori",
+            "https://www.dissapore.com/locali/palermo-cannoli-siciliani-migliori/"
+          ]
+        },
+        {
+          "name": "Antico Caffè Spinnato",
+          "address": "Via Principe di Belmonte 107",
+          "tier": "press",
+          "why": "A very good cannolo in a café that goes back to 1860.",
+          "sources": [
+            "https://www.scattidigusto.it/pasticcerie-a-palermo-cannoli-e-cassate-migliori"
+          ]
+        },
+        {
+          "name": "Oscar 1965",
+          "address": "Via Mariano Migliaccio 39",
+          "tier": "press",
+          "why": "Very good, from the same shop as the winning arancina.",
+          "sources": [
+            "https://www.scattidigusto.it/pasticcerie-a-palermo-cannoli-e-cassate-migliori",
+            "https://www.dissapore.com/locali/palermo-cannoli-siciliani-migliori/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "pasticceria",
+      "dish": "cassata",
+      "label": "Cassata",
+      "places": [
+        {
+          "name": "Oscar 1965",
+          "address": "Via Mariano Migliaccio 39",
+          "tier": "press",
+          "why": "Plain to look at and outstanding to eat. Take one away.",
+          "sources": [
+            "https://www.scattidigusto.it/pasticcerie-a-palermo-cannoli-e-cassate-migliori"
+          ]
+        },
+        {
+          "name": "Sciampagna",
+          "address": "Via Riccardo Wagner 8c",
+          "tier": "press",
+          "why": "Single portions that keep the ricotta moist and full of flavour.",
+          "sources": [
+            "https://www.scattidigusto.it/pasticcerie-a-palermo-cannoli-e-cassate-migliori"
+          ]
+        },
+        {
+          "name": "Pasticceria Costa",
+          "address": "Via Maqueda 174",
+          "tier": "press",
+          "why": "Sold by the slice, with very creamy ricotta.",
+          "sources": [
+            "https://www.scattidigusto.it/pasticcerie-a-palermo-cannoli-e-cassate-migliori"
+          ]
+        },
+        {
+          "name": "Cappello",
+          "address": "Via Colonna Rotta 68",
+          "tier": "press",
+          "why": "As renowned as its cannoli.",
+          "sources": [
+            "https://www.scattidigusto.it/pasticcerie-a-palermo-cannoli-e-cassate-migliori"
+          ]
+        },
+        {
+          "name": "I Segreti del Chiostro",
+          "address": "Piazza Bellini",
+          "tier": "press",
+          "why": "In a former convent, from recipes the nuns left behind.",
+          "sources": [
+            "https://www.travel365.it/street-food-palermo-cosa-mangiare-dove-andare.htm"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "cala",
+      "dish": "pasta-con-le-sarde",
+      "label": "Pasta con le sarde",
+      "places": [
+        {
+          "name": "Buatta",
+          "address": "Via Vittorio Emanuele 176",
+          "tier": "guides",
+          "why": "A Michelin Bib Gourmand. Scatti di Gusto says this is the dish to order.",
+          "sources": [
+            "https://www.scattidigusto.it/5-migliori-trattorie-palermo"
+          ]
+        },
+        {
+          "name": "Osteria Nonna Dora",
+          "address": "Piazza Colonna 7",
+          "tier": "press",
+          "why": "A generous plate at a remarkable price.",
+          "sources": [
+            "https://www.scattidigusto.it/palermo-migliori-ristoranti-dove-mangiare"
+          ]
+        },
+        {
+          "name": "Da Ciccio",
+          "address": "Vicolo Fonderia 3/5",
+          "tier": "press",
+          "why": "Homemade pasta, fresh sardines, wild fennel, raisins and pine nuts, near the old port.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/pasta-con-le-sarde-palermo/"
+          ]
+        },
+        {
+          "name": "Altri Tempi",
+          "address": "Via Sammartino 65",
+          "tier": "press",
+          "why": "A traditional trattoria near the theatres, with pasta chi sardi among its specialities.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/pasta-con-le-sarde-palermo/"
+          ]
+        },
+        {
+          "name": "Alla Vucciria",
+          "address": "Via Argenteria 45",
+          "tier": "press",
+          "why": "On the menu next to sardine meatballs, in the heart of the market.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/pasta-con-le-sarde-palermo/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "ballaro",
+      "dish": "caponata",
+      "label": "Caponata",
+      "note": "We found three places in the city named for it.",
+      "places": [
+        {
+          "name": "Osteria Mangia e Bevi",
+          "address": "Largo Cavalieri di Malta 18",
+          "tier": "press",
+          "why": "A stone-walled osteria with aubergine caponata on its rustic menu.",
+          "sources": [
+            "https://www.travel365.it/street-food-palermo-cosa-mangiare-dove-andare.htm"
+          ]
+        },
+        {
+          "name": "Osteria Nonna Dora",
+          "address": "Piazza Colonna 7",
+          "tier": "press",
+          "why": "Caponata among other Sicilian classics, at low prices.",
+          "sources": [
+            "https://www.scattidigusto.it/palermo-migliori-ristoranti-dove-mangiare"
+          ]
+        },
+        {
+          "name": "Maqueda Bistrot",
+          "address": "Via Maqueda 253",
+          "tier": "press",
+          "why": "A good-value table for the classics, on the main walking street.",
+          "sources": [
+            "https://www.scattidigusto.it/palermo-migliori-ristoranti-dove-mangiare"
+          ]
+        }
+      ]
+    }
+  ]
+}

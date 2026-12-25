@@ -1,0 +1,268 @@
+{
+  "region": "05",
+  "town": "Venezia",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "rialto",
+      "dish": "moeche",
+      "label": "Moeche",
+      "note": "Soft-shell crabs are in season for a few weeks in spring and autumn. Phone before you go.",
+      "places": [
+        {
+          "name": "Cantina Do Spade",
+          "address": "San Polo 859",
+          "tier": "press",
+          "why": "Fried whenever the crabs are moulting, in a wine bar that goes back to the 1400s.",
+          "sources": [
+            "https://www.scattidigusto.it/moeche-andar-per-i-migliori-bacari-di-venezia-assaggiando-granchi/"
+          ]
+        },
+        {
+          "name": "Bacaro Trattoria da Fiore",
+          "address": "Calle de le Botteghe, San Marco 3461",
+          "tier": "press",
+          "why": "Fried and served with white polenta, as tradition asks.",
+          "sources": [
+            "https://www.scattidigusto.it/moeche-andar-per-i-migliori-bacari-di-venezia-assaggiando-granchi/"
+          ]
+        },
+        {
+          "name": "Al Covo",
+          "address": "Castello",
+          "tier": "press",
+          "why": "A kitchen built on local, seasonal lagoon produce. Moeche appear when the season allows.",
+          "sources": [
+            "https://italysegreta.com/it/venezia-a-tavola-i-migliori-ristoranti-di-venezia/"
+          ]
+        },
+        {
+          "name": "Da Ignazio",
+          "address": "Calle dei Saoneri, San Polo 2749",
+          "tier": "press",
+          "why": "A trattoria open for more than seventy years, with moeche as the dish to try in season.",
+          "sources": [
+            "https://www.scattidigusto.it/26-trattorie-venezia-mangi-bene-spendi-poco/"
+          ]
+        },
+        {
+          "name": "Bacareto da Lele",
+          "address": "Campo dei Tolentini, Santa Croce 183",
+          "tier": "press",
+          "why": "Fried moeche with seasonal vegetables and polenta, at a much-loved counter. Closed on Sundays.",
+          "sources": [
+            "https://www.scattidigusto.it/moeche-andar-per-i-migliori-bacari-di-venezia-assaggiando-granchi/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "bacaro",
+      "dish": "sarde-in-saor",
+      "label": "Sarde in saor",
+      "places": [
+        {
+          "name": "All’Arco",
+          "address": "Calle Arco, by the Rialto market",
+          "tier": "press",
+          "why": "A market-side bar praised for its fish, with sarde in saor among the marinated bites.",
+          "sources": [
+            "https://www.linkiesta.it/2024/07/cicchetti-dove-mangiare-venezia/"
+          ]
+        },
+        {
+          "name": "Osteria da Codroma",
+          "address": "Fondamenta Briati 2540, Dorsoduro",
+          "tier": "press",
+          "why": "Open for over a century, a local favourite for lagoon fish away from the crowds.",
+          "sources": [
+            "https://www.scattidigusto.it/26-trattorie-venezia-mangi-bene-spendi-poco/"
+          ]
+        },
+        {
+          "name": "Alla Vedova",
+          "address": "Cannaregio 3912, Ca’ d’Oro",
+          "tier": "press",
+          "why": "Served with white polenta. Stay for the famous hot meatballs too.",
+          "sources": [
+            "https://www.scattidigusto.it/bacari-migliori-venezia"
+          ]
+        },
+        {
+          "name": "Osteria al Portego",
+          "address": "Castello 6015, San Lio",
+          "tier": "press",
+          "why": "A mostly fish counter that students and locals love. The sarde in saor are the thing to try.",
+          "sources": [
+            "https://www.scattidigusto.it/bacari-migliori-venezia"
+          ]
+        },
+        {
+          "name": "Il Diavolo e l’Acquasanta",
+          "address": "Calle della Madonna 561/B, San Polo",
+          "tier": "press",
+          "why": "Steps from the Rialto market and always full of Venetians.",
+          "sources": [
+            "https://www.scattidigusto.it/bacari-migliori-venezia"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "bacaro",
+      "label": "Cicchetti",
+      "places": [
+        {
+          "name": "Cantine del Vino già Schiavi",
+          "address": "Fondamenta Nani 992, Dorsoduro",
+          "tier": "press",
+          "why": "A legendary bacaro with about sixty kinds of cicchetti a day, eaten by the canal.",
+          "sources": [
+            "https://www.travel365.it/venezia-cosa-mangiare.htm"
+          ]
+        },
+        {
+          "name": "Cantina Do Mori",
+          "address": "Calle Do Mori 429, San Polo",
+          "tier": "press",
+          "why": "Dates itself to 1462. Known for its francobolli, tiny stamp-sized sandwiches.",
+          "sources": [
+            "https://www.travel365.it/venezia-cosa-mangiare.htm",
+            "https://www.scattidigusto.it/bacari-migliori-venezia"
+          ]
+        },
+        {
+          "name": "All’Arco",
+          "address": "Calle Arco, by the Rialto market",
+          "tier": "press",
+          "why": "Crostini and fried seafood made with what the fish market sells that morning.",
+          "sources": [
+            "https://www.linkiesta.it/2024/07/cicchetti-dove-mangiare-venezia/"
+          ]
+        },
+        {
+          "name": "Alla Vedova",
+          "address": "Cannaregio 3912, Ca’ d’Oro",
+          "tier": "press",
+          "why": "Scatti di Gusto calls its little meatballs the best in Venice. Eat them standing at the bar.",
+          "sources": [
+            "https://www.scattidigusto.it/26-trattorie-venezia-mangi-bene-spendi-poco/"
+          ]
+        },
+        {
+          "name": "Bacareto da Lele",
+          "address": "Campo dei Tolentini, Santa Croce 183",
+          "tier": "press",
+          "why": "An institution since 1968: small filled rolls for little more than a euro.",
+          "sources": [
+            "https://www.travel365.it/venezia-cosa-mangiare.htm"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "trattoria",
+      "dish": "bigoli-in-salsa",
+      "label": "Bigoli in salsa",
+      "places": [
+        {
+          "name": "Osteria da Codroma",
+          "address": "Fondamenta Briati 2540, Dorsoduro",
+          "tier": "press",
+          "why": "The dish to order here: onion and anchovy melted into the sauce, in a century-old osteria.",
+          "sources": [
+            "https://www.scattidigusto.it/26-trattorie-venezia-mangi-bene-spendi-poco/"
+          ]
+        },
+        {
+          "name": "Alla Vedova",
+          "address": "Cannaregio 3912, Ca’ d’Oro",
+          "tier": "press",
+          "why": "Italy Segreta says to start the meal with the bigoli, after the meatballs.",
+          "sources": [
+            "https://italysegreta.com/it/venezia-a-tavola-i-migliori-ristoranti-di-venezia/"
+          ]
+        },
+        {
+          "name": "Altanella",
+          "address": "Calle de le Erbe 268, Giudecca",
+          "tier": "press",
+          "why": "A historic trattoria with tables over a Giudecca canal and a short Venetian menu.",
+          "sources": [
+            "https://www.scattidigusto.it/26-trattorie-venezia-mangi-bene-spendi-poco/"
+          ]
+        },
+        {
+          "name": "Very Good Bigoleria",
+          "address": "Fondamenta Cannaregio 961",
+          "tier": "press",
+          "why": "A small shop that does bigoli and little else. Anchovy sauce is the speciality.",
+          "sources": [
+            "https://www.travel365.it/venezia-cosa-mangiare.htm"
+          ]
+        },
+        {
+          "name": "Osteria al Cicheto",
+          "address": "Calle della Misericordia 367/A, Cannaregio",
+          "tier": "press",
+          "why": "A simple, honest menu near the station, with bigoli in salsa always on it.",
+          "sources": [
+            "https://www.scattidigusto.it/26-trattorie-venezia-mangi-bene-spendi-poco/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "trattoria",
+      "dish": "fegato-alla-veneziana",
+      "label": "Fegato alla veneziana",
+      "places": [
+        {
+          "name": "Ai Promessi Sposi",
+          "address": "Calle de l’Oca 4367, Cannaregio",
+          "tier": "press",
+          "why": "Run by people who used to work at Alla Vedova. The liver is one of the specialities.",
+          "sources": [
+            "https://www.scattidigusto.it/26-trattorie-venezia-mangi-bene-spendi-poco/"
+          ]
+        },
+        {
+          "name": "Osteria al Cicheto",
+          "address": "Calle della Misericordia 367/A, Cannaregio",
+          "tier": "press",
+          "why": "A twist on the classic, with figs next to the liver and onions.",
+          "sources": [
+            "https://www.travel365.it/venezia-cosa-mangiare.htm"
+          ]
+        },
+        {
+          "name": "Osteria al Cantinon",
+          "address": "Cannaregio 2152",
+          "tier": "press",
+          "why": "Served with polenta in a small, intimate room. Book ahead.",
+          "sources": [
+            "https://www.scattidigusto.it/26-trattorie-venezia-mangi-bene-spendi-poco/"
+          ]
+        },
+        {
+          "name": "Ai Cugnai dal 1911",
+          "address": "Piscina del Forner 857, Dorsoduro",
+          "tier": "press",
+          "why": "A short, classic Venetian menu in a trattoria that carries its birth year in the name.",
+          "sources": [
+            "https://www.scattidigusto.it/26-trattorie-venezia-mangi-bene-spendi-poco/"
+          ]
+        },
+        {
+          "name": "Vittoria da Aldo",
+          "address": "Campo San Geremia 313, Cannaregio",
+          "tier": "press",
+          "why": "A family-style trattoria opened in 1962 that sticks to traditional dishes.",
+          "sources": [
+            "https://www.scattidigusto.it/26-trattorie-venezia-mangi-bene-spendi-poco/"
+          ]
+        }
+      ]
+    }
+  ]
+}

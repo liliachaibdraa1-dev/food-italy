@@ -121,6 +121,21 @@ export const MarketsFileSchema = z.object({
 });
 export type MarketsFile = z.infer<typeof MarketsFileSchema>;
 
+/* ---------- Najlepsze adresy na produkt (data/best/NN-region.json) ---------- */
+/** Od najmocniejszego wyróżnienia: nagroda za ten produkt, Chiocciola Slow Food, kilka przewodników, prasa, sama karta dań. */
+export const TIERS = ['prize', 'snail', 'guides', 'press', 'menu'] as const;
+export const BestFileSchema = z.object({
+  region: z.string().regex(/^\d{2}$/),
+  town: z.string(),
+  verifiedAt: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  lists: z.array(z.object({
+    /** Miejsce z planszy stolicy (id tagu) i danie z bazy; bez `dish`, gdy produktu w bazie nie ma (np. wermut). */
+    spot: z.string(), dish: z.string().optional(), label: z.string(), note: z.string().optional(),
+    places: z.array(z.object({ name: z.string(), address: z.string(), tier: z.enum(TIERS), why: z.string().min(20), sources: z.array(z.string().url()).min(1) })).min(1).max(5),
+  })),
+});
+export type BestFile = z.infer<typeof BestFileSchema>;
+
 /* ---------- Warstwa Places: okolice i miejsca z postów kanału (docs/PLAN-MIEJSCA.md) ---------- */
 /** Tekst po angielsku (strona) i po polsku (slajdy na kanał). Puste `pl` walidator tylko ostrzega. */
 const EnPl = z.object({ en: z.string().min(1), pl: z.string() });

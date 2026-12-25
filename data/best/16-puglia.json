@@ -1,0 +1,187 @@
+{
+  "region": "16",
+  "town": "Bari",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "orecchiette",
+      "dish": "orecchiette-cime-di-rapa",
+      "label": "Orecchiette with cime di rapa",
+      "note": "Best from November to March, when the greens are in season.",
+      "places": [
+        {
+          "name": "Antò",
+          "address": "Strada Palazzo di Città 14",
+          "tier": "guides",
+          "why": "A family trattoria near the Basilica of San Nicola, in Gambero Rosso’s guide to the old town.",
+          "sources": [
+            "https://www.gamberorosso.it/ristoranti/dove-mangiare-bari-vecchia-migliori-ristoranti/",
+            "https://www.voloscontato.it/mangiare-e-bere/orecchiette-con-le-cime-di-rapa-dove-mangiarle-a-bari.php"
+          ]
+        },
+        {
+          "name": "Osteria Le Arpie",
+          "address": "Vico Arco del Carmine 2",
+          "tier": "press",
+          "why": "Pasta made in the house, in a lane of the old town. Several guides name it.",
+          "sources": [
+            "https://www.panorama.it/attualita/7-ristoranti-non-perdere-bari",
+            "https://www.voloscontato.it/mangiare-e-bere/orecchiette-con-le-cime-di-rapa-dove-mangiarle-a-bari.php"
+          ]
+        },
+        {
+          "name": "Osteria Villari",
+          "address": "Via Pasquale Villari 54",
+          "tier": "press",
+          "why": "A modern osteria where this is the speciality of the house.",
+          "sources": [
+            "https://www.travel365.it/bari-dove-mangiare.htm"
+          ]
+        },
+        {
+          "name": "La Cantina dello Zio",
+          "address": "Strada Palazzo di Città 51",
+          "tier": "press",
+          "why": "An old-town address named for the classic version.",
+          "sources": [
+            "https://www.voloscontato.it/mangiare-e-bere/orecchiette-con-le-cime-di-rapa-dove-mangiarle-a-bari.php"
+          ]
+        },
+        {
+          "name": "Al Sorso Preferito",
+          "address": "Via Vito Nicola De Nicolò 26",
+          "tier": "press",
+          "why": "The one to choose if you are in the elegant Murat district.",
+          "sources": [
+            "https://www.voloscontato.it/mangiare-e-bere/orecchiette-con-le-cime-di-rapa-dove-mangiarle-a-bari.php"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "panificio",
+      "dish": "focaccia-barese",
+      "label": "Focaccia barese",
+      "places": [
+        {
+          "name": "Antico Panificio Fiore",
+          "address": "Strada Palazzo di Città 38",
+          "tier": "press",
+          "why": "An oven inside a former church. The tomatoes go on with all their juice.",
+          "sources": [
+            "https://www.scattidigusto.it/focaccia-barese-i-12-migliori-panifici-di-bari-per-mangiare-il-piatto-cult",
+            "https://doeatbetterexperience.com/it/blog/focaccia-barese-bari-guida/"
+          ]
+        },
+        {
+          "name": "Panificio Santa Rita",
+          "address": "Via Bianchi Dottula 8",
+          "tier": "press",
+          "why": "Lots of tomato and crisp edges. The queue tells you where it is.",
+          "sources": [
+            "https://www.scattidigusto.it/focaccia-barese-i-12-migliori-panifici-di-bari-per-mangiare-il-piatto-cult",
+            "https://doeatbetterexperience.com/it/blog/focaccia-barese-bari-guida/"
+          ]
+        },
+        {
+          "name": "Panificio Violante",
+          "address": "Via Addis Abeba 12",
+          "tier": "press",
+          "why": "Tall and soft, raised with natural yeast and baked in a rare rotating oven.",
+          "sources": [
+            "https://www.scattidigusto.it/focaccia-barese-i-12-migliori-panifici-di-bari-per-mangiare-il-piatto-cult"
+          ]
+        },
+        {
+          "name": "La Pupetta",
+          "address": "Via Benedetto Cairoli 25",
+          "tier": "press",
+          "why": "Thin and crisp, with olives and oregano. Locals say “da Elisa”.",
+          "sources": [
+            "https://www.scattidigusto.it/focaccia-barese-i-12-migliori-panifici-di-bari-per-mangiare-il-piatto-cult"
+          ]
+        },
+        {
+          "name": "Magda",
+          "address": "Via Prospero Petroni 32",
+          "tier": "press",
+          "why": "Hot at almost any hour, much loved by students. There is a gluten-free one too.",
+          "sources": [
+            "https://www.scattidigusto.it/focaccia-barese-i-12-migliori-panifici-di-bari-per-mangiare-il-piatto-cult"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "friggitoria",
+      "dish": "panzerotti",
+      "label": "Panzerotti",
+      "note": "Four places our sources describe, not five.",
+      "places": [
+        {
+          "name": "Tipica",
+          "address": "Strada Santa Caterina 25",
+          "tier": "press",
+          "why": "Panzerotti the way grandmothers make them.",
+          "sources": [
+            "https://www.travel365.it/bari-dove-mangiare.htm"
+          ]
+        },
+        {
+          "name": "Di Cosimo Mauro",
+          "address": "Largo Albicocca 19",
+          "tier": "press",
+          "why": "A giant one, quick and self-service, in the old town.",
+          "sources": [
+            "https://www.travel365.it/bari-dove-mangiare.htm"
+          ]
+        },
+        {
+          "name": "Ghiotto",
+          "address": "Viale Papa Pio XII 43",
+          "tier": "press",
+          "why": "Home-style Bari cooking, with panzerotti next to the spicy spaghetti all’assassina.",
+          "sources": [
+            "https://www.travel365.it/bari-dove-mangiare.htm"
+          ]
+        },
+        {
+          "name": "El Focacciaro",
+          "address": "Via Cognetti 43",
+          "tier": "press",
+          "why": "Near the seafront. Come for the panzerotti, stay for the potato-dough focaccia.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/focaccia-barese-bari-guida/",
+            "https://www.scattidigusto.it/focaccia-barese-i-12-migliori-panifici-di-bari-per-mangiare-il-piatto-cult"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "trattoria",
+      "dish": "riso-patate-e-cozze",
+      "label": "Riso, patate e cozze",
+      "note": "Two places we could confirm.",
+      "places": [
+        {
+          "name": "Antò",
+          "address": "Strada Palazzo di Città 14",
+          "tier": "guides",
+          "why": "Its signature: the tiella, baked and served in the clay dish.",
+          "sources": [
+            "https://www.gamberorosso.it/ristoranti/dove-mangiare-bari-vecchia-migliori-ristoranti/"
+          ]
+        },
+        {
+          "name": "Osteria Le Arpie",
+          "address": "Vico Arco del Carmine 2",
+          "tier": "press",
+          "why": "Homestyle rice, potatoes and mussels, among the staples of the menu.",
+          "sources": [
+            "https://www.panorama.it/attualita/7-ristoranti-non-perdere-bari"
+          ]
+        }
+      ]
+    }
+  ]
+}

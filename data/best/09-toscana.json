@@ -1,0 +1,296 @@
+{
+  "region": "09",
+  "town": "Firenze",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "lampredotto",
+      "dish": "lampredotto",
+      "label": "Lampredotto",
+      "places": [
+        {
+          "name": "Tripperia Pollini",
+          "address": "Via dei Macci 126",
+          "tier": "press",
+          "why": "The Sant’Ambrogio kiosk that several guides agree on. Expect a queue at lunch.",
+          "sources": [
+            "https://flawless.life/it/italia/firenze/il-miglior-lampredotto-di-firenze",
+            "https://www.firenzemadeintuscany.com/it/best-of/trippa-lampredotto-dove-mangiare-migliori-firenze/"
+          ]
+        },
+        {
+          "name": "Il Trippaio del Porcellino",
+          "address": "Piazza del Mercato Nuovo",
+          "tier": "press",
+          "why": "A stall more than a hundred years old, next to the bronze boar, with wine by the glass.",
+          "sources": [
+            "https://flawless.life/it/italia/firenze/il-miglior-lampredotto-di-firenze"
+          ]
+        },
+        {
+          "name": "Aurelio, I’ Re del Lampredotto",
+          "address": "Piazza Bernardo Tanucci",
+          "tier": "press",
+          "why": "Far from the tourists, with long local queues and food served on earthenware plates.",
+          "sources": [
+            "https://flawless.life/it/italia/firenze/il-miglior-lampredotto-di-firenze"
+          ]
+        },
+        {
+          "name": "Lupen e Margo",
+          "address": "Via dell’Ariento",
+          "tier": "press",
+          "why": "Beatrice’s stall by the San Lorenzo market, for the sandwich and for boiled meats.",
+          "sources": [
+            "https://flawless.life/it/italia/firenze/il-miglior-lampredotto-di-firenze"
+          ]
+        },
+        {
+          "name": "Il Magazzino",
+          "address": "Piazza della Passera 2",
+          "tier": "press",
+          "why": "To eat sitting down: lampredotto turned into meatballs, ravioli and even sushi.",
+          "sources": [
+            "https://flawless.life/it/italia/firenze/il-miglior-lampredotto-di-firenze"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "trattoria",
+      "dish": "bistecca-fiorentina",
+      "label": "Bistecca alla fiorentina",
+      "places": [
+        {
+          "name": "Da Burde",
+          "address": "Via Pistoiese 154",
+          "tier": "guides",
+          "why": "Beef from local farms. Listed by Michelin, Slow Food, Gambero Rosso and 50 Top Italy.",
+          "sources": [
+            "https://travel.thewom.it/italia/toscana/firenze/trattorie-economiche-a-firenze.html"
+          ]
+        },
+        {
+          "name": "Trattoria Sostanza",
+          "address": "Via del Porcellana 25r",
+          "tier": "press",
+          "why": "A tiny old dining room, and a steak beaten, then cooked with the bone split so the heat gets in.",
+          "sources": [
+            "https://www.firenzemadeintuscany.com/it/articolo/le-15-migliori-bistecche-alla-fiorentina-di-firenze/"
+          ]
+        },
+        {
+          "name": "Regina Bistecca",
+          "address": "Via Ricasoli 14r",
+          "tier": "press",
+          "why": "Grilled over charcoal on the bone and brought on wooden boards with knives from Scarperia.",
+          "sources": [
+            "https://www.firenzemadeintuscany.com/it/articolo/le-15-migliori-bistecche-alla-fiorentina-di-firenze/"
+          ]
+        },
+        {
+          "name": "Buca Lapi",
+          "address": "Via del Trebbio 1r",
+          "tier": "press",
+          "why": "Aged twenty to thirty days and cut three fingers high.",
+          "sources": [
+            "https://www.firenzemadeintuscany.com/it/articolo/le-15-migliori-bistecche-alla-fiorentina-di-firenze/"
+          ]
+        },
+        {
+          "name": "Coco Lezzone",
+          "address": "Via del Parioncino 26r",
+          "tier": "press",
+          "why": "Cooked on an old wood-fired stove and dressed with oil, the old way.",
+          "sources": [
+            "https://www.firenzemadeintuscany.com/it/articolo/le-15-migliori-bistecche-alla-fiorentina-di-firenze/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "trattoria",
+      "dish": "ribollita",
+      "label": "Ribollita",
+      "places": [
+        {
+          "name": "Da Burde",
+          "address": "Via Pistoiese 154",
+          "tier": "guides",
+          "why": "A family trattoria that keeps the peasant soups on the menu, with a Michelin Bib Gourmand.",
+          "sources": [
+            "https://travel.thewom.it/italia/toscana/firenze/trattorie-economiche-a-firenze.html"
+          ]
+        },
+        {
+          "name": "Trattoria Mario",
+          "address": "Via Rosina 2r",
+          "tier": "press",
+          "why": "Unusually fragrant, at shared tables next to the central market.",
+          "sources": [
+            "https://www.scattidigusto.it/20-migliori-trattorie-firenze-mangi-bene-spendi-poco"
+          ]
+        },
+        {
+          "name": "Del Fagioli",
+          "address": "Corso dei Tintori 47r",
+          "tier": "press",
+          "why": "Italy Segreta’s advice in Santa Croce: order the ribollita.",
+          "sources": [
+            "https://italysegreta.com/it/firenze-a-tavola-i-migliori-ristoranti-di-firenze/"
+          ]
+        },
+        {
+          "name": "Buca dell’Orafo",
+          "address": "Via dei Girolami 28r",
+          "tier": "press",
+          "why": "A cellar twenty steps from Ponte Vecchio, with ribollita among the dishes to choose.",
+          "sources": [
+            "https://italysegreta.com/it/firenze-a-tavola-i-migliori-ristoranti-di-firenze/"
+          ]
+        },
+        {
+          "name": "Coco Lezzone",
+          "address": "Via del Parioncino 26r",
+          "tier": "press",
+          "why": "Part of the traditional menu, along with cantucci to finish.",
+          "sources": [
+            "https://www.scattidigusto.it/20-migliori-trattorie-firenze-mangi-bene-spendi-poco"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "buchetta",
+      "label": "Wine windows still pouring",
+      "note": "Opening times change with the season. Knock, or ring the bell, if the shutter is closed.",
+      "places": [
+        {
+          "name": "Babae",
+          "address": "Via Santo Spirito 21r",
+          "tier": "press",
+          "why": "The first in Florence to reopen its window, in 2019. Ring the bell for a glass.",
+          "sources": [
+            "https://www.eatingeurope.com/blog/wine-window-florence/",
+            "https://devourtours.com/blog/the-wine-windows-of-florence/"
+          ]
+        },
+        {
+          "name": "Cantina dei Pucci",
+          "address": "Via de’ Pucci 4",
+          "tier": "press",
+          "why": "Wine by the glass near the cathedral. The queue is long at aperitivo time.",
+          "sources": [
+            "https://www.eatingeurope.com/blog/wine-window-florence/"
+          ]
+        },
+        {
+          "name": "Osteria Belle Donne",
+          "address": "Via delle Belle Donne 16r",
+          "tier": "press",
+          "why": "A working window for wine and spritz on a quiet lane near Santa Maria Novella.",
+          "sources": [
+            "https://www.eatingeurope.com/blog/wine-window-florence/"
+          ]
+        },
+        {
+          "name": "DiVin Boccone",
+          "address": "Via delle Caldaie 20",
+          "tier": "press",
+          "why": "A delicatessen near Santo Spirito that hands out glasses and bottles. Closed on Sundays.",
+          "sources": [
+            "https://www.eatingeurope.com/blog/wine-window-florence/"
+          ]
+        },
+        {
+          "name": "Fishmood",
+          "address": "Piazza dei Peruzzi 5r",
+          "tier": "press",
+          "why": "A fish restaurant that passes sandwiches and wine through its window.",
+          "sources": [
+            "https://devourtours.com/blog/the-wine-windows-of-florence/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "forno",
+      "dish": "castagnaccio",
+      "label": "Castagnaccio",
+      "note": "A chestnut-flour cake for autumn and winter.",
+      "places": [
+        {
+          "name": "Forno Becagli",
+          "address": "Borgo Ognissanti 92/r",
+          "tier": "press",
+          "why": "Made for the chestnut season, with pine nuts and rosemary.",
+          "sources": [
+            "https://www.firenzemadeintuscany.com/it/articolo/castagne-e-marroni-in-toscana-e-a-firenze/"
+          ]
+        },
+        {
+          "name": "Pasticceria Buonamici",
+          "address": "Via dell’Orto, San Frediano",
+          "tier": "press",
+          "why": "A family pastry shop that keeps castagnaccio among its seasonal sweets.",
+          "sources": [
+            "https://www.firenzemadeintuscany.com/it/articolo/castagne-e-marroni-in-toscana-e-a-firenze/"
+          ]
+        },
+        {
+          "name": "Forno Pintucci",
+          "address": "Piazzale di Porta Romana 7/r",
+          "tier": "press",
+          "why": "Part of its autumn baking, next to chestnut breads.",
+          "sources": [
+            "https://www.firenzemadeintuscany.com/it/articolo/castagne-e-marroni-in-toscana-e-a-firenze/"
+          ]
+        },
+        {
+          "name": "Antico Forno Giglio",
+          "address": "Via Vincenzo Gioberti 151/r",
+          "tier": "press",
+          "why": "A neighbourhood oven named for its traditional version.",
+          "sources": [
+            "https://www.firenzemadeintuscany.com/it/articolo/castagne-e-marroni-in-toscana-e-a-firenze/"
+          ]
+        },
+        {
+          "name": "Cantinetta Antinori",
+          "address": "Piazza degli Antinori 3",
+          "tier": "press",
+          "why": "At the table, with ricotta and Vin Santo, when it is on the seasonal menu.",
+          "sources": [
+            "https://www.firenzemadeintuscany.com/it/articolo/castagne-e-marroni-in-toscana-e-a-firenze/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "forno",
+      "dish": "cantucci",
+      "label": "Cantucci",
+      "note": "We found two places in the city that our sources praise for them.",
+      "places": [
+        {
+          "name": "Pasticceria Buonamici",
+          "address": "Via dell’Orto, San Frediano",
+          "tier": "press",
+          "why": "Rolled by hand from an old family recipe. There is also one with dark chocolate and pistachio.",
+          "sources": [
+            "https://www.afar.com/places/pasticceria-buonamici-firenze"
+          ]
+        },
+        {
+          "name": "Il Cantuccio di San Lorenzo",
+          "address": "Via Faenza 23r",
+          "tier": "press",
+          "why": "Choose the classic almond ones and dip them in Vin Santo. Closed on Sundays.",
+          "sources": [
+            "https://www.eatingeurope.com/blog/florence-desserts"
+          ]
+        }
+      ]
+    }
+  ]
+}

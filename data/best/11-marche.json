@@ -1,0 +1,60 @@
+{
+  "region": "11",
+  "town": "Ancona",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "osteria",
+      "label": "Stoccafisso all’anconitana",
+      "note": "The city has its own academy for this dish. We followed its visits.",
+      "places": [
+        {
+          "name": "Trattoria Da Nordio",
+          "address": "Ancona",
+          "tier": "guides",
+          "why": "One of Gambero Rosso’s seven addresses for this dish.",
+          "sources": [
+            "https://www.gamberorosso.it/ristoranti/stoccafisso-anconetana-ancona/"
+          ]
+        },
+        {
+          "name": "Trattoria 13 Cannelle",
+          "address": "Ancona",
+          "tier": "guides",
+          "why": "One of Gambero Rosso’s seven addresses, for a kitchen that follows the old recipe.",
+          "sources": [
+            "https://www.gamberorosso.it/ristoranti/stoccafisso-anconetana-ancona/"
+          ]
+        },
+        {
+          "name": "La Moretta dal 1897",
+          "address": "Piazza del Plebiscito 52",
+          "tier": "press",
+          "why": "Stockfish since 1897. The academy held a dinner here in March 2026.",
+          "sources": [
+            "https://www.accademiadellostoccafisso.com/serata-conviviale-alla-trattoria-la-moretta-ancona/",
+            "https://wanderlog.com/place/details/3093770/ristorante-trattoria-la-moretta-dal-1897"
+          ]
+        },
+        {
+          "name": "Ristorante Gino",
+          "address": "Piazza Rosselli 26",
+          "tier": "press",
+          "why": "The academy published the recipe of its cook, Umberto Polverini.",
+          "sources": [
+            "https://www.accademiadellostoccafisso.com/la-ricetta-di-umberto-polverini-ristorante-gino/"
+          ]
+        },
+        {
+          "name": "La Botte",
+          "address": "Quartiere delle Grazie",
+          "tier": "press",
+          "why": "The academy visited in November 2026 and called the stoccafisso the best dish of the evening.",
+          "sources": [
+            "https://www.accademiadellostoccafisso.com/laccademia-nel-territorio-di-ancona/"
+          ]
+        }
+      ]
+    }
+  ]
+}

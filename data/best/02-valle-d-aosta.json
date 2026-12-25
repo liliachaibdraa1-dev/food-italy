@@ -1,0 +1,112 @@
+{
+  "region": "02",
+  "town": "Aosta",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "trattoria",
+      "label": "Carbonade",
+      "note": "Three places we could confirm for this dish.",
+      "places": [
+        {
+          "name": "Osteria dell’Oca",
+          "address": "Via Edouard Aubert 15",
+          "tier": "guides",
+          "why": "In Gambero Rosso’s guide for carbonade with polenta, and a view of the old centre.",
+          "sources": [
+            "https://www.gamberorosso.it/ristoranti/fonduta-valdostana-aosta/",
+            "https://moveo.telepass.com/cosa-mangiare-ad-aosta/",
+            "https://www.voloscontato.it/ristoranti/aosta-dove-mangiare-bene-spendendo-poco.php"
+          ]
+        },
+        {
+          "name": "Le Bar à Vin",
+          "address": "Via Porta Praetoria 55",
+          "tier": "guides",
+          "why": "A mountain trattoria that Gambero Rosso names for the valley’s classics, carbonade included.",
+          "sources": [
+            "https://www.gamberorosso.it/ristoranti/fonduta-valdostana-aosta/"
+          ]
+        },
+        {
+          "name": "Bataclan",
+          "address": "Near Piazza Narbonne",
+          "tier": "press",
+          "why": "A local food guide calls its carbonade superior.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/cosa-mangiare-valle-d-aosta/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "trattoria",
+      "label": "Fonduta",
+      "places": [
+        {
+          "name": "Le Bar à Vin",
+          "address": "Via Porta Praetoria 55",
+          "tier": "guides",
+          "why": "Made with fontina, in Gambero Rosso’s guide to fonduta in Aosta.",
+          "sources": [
+            "https://www.gamberorosso.it/ristoranti/fonduta-valdostana-aosta/"
+          ]
+        },
+        {
+          "name": "Osteria dell’Oca",
+          "address": "Via Edouard Aubert 15",
+          "tier": "guides",
+          "why": "Served with toasted bread, in the same guide.",
+          "sources": [
+            "https://www.gamberorosso.it/ristoranti/fonduta-valdostana-aosta/",
+            "https://moveo.telepass.com/cosa-mangiare-ad-aosta/"
+          ]
+        },
+        {
+          "name": "Osteria da Nando",
+          "address": "Old town",
+          "tier": "press",
+          "why": "The local reference. Book days ahead. Closed on Mondays.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/fonduta-valdostana-aosta/"
+          ]
+        },
+        {
+          "name": "Bataclan",
+          "address": "Via dei Bastioni 6",
+          "tier": "press",
+          "why": "In terracotta pots, in a chalet-style room at the edge of the centre.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/fonduta-valdostana-aosta/"
+          ]
+        },
+        {
+          "name": "Trattoria Aldente",
+          "address": "Via Tourneuve",
+          "tier": "press",
+          "why": "On its own or over potato gnocchi made in the house. Closed on Mondays.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/fonduta-valdostana-aosta/",
+            "https://doeatbetterexperience.com/it/blog/cosa-mangiare-valle-d-aosta/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "forno",
+      "label": "Tegole",
+      "note": "One maker we could confirm in the city.",
+      "places": [
+        {
+          "name": "Tegoleria Artigianale Valdostana",
+          "address": "Via Viseran 10",
+          "tier": "menu",
+          "why": "A workshop that specialises in these thin hazelnut biscuits, listed by the Chamber of Commerce.",
+          "sources": [
+            "https://www.ao.camcom.it/en/madeinvda/ricerca-imprese/tegoleria-artigianale-valdostana-snc"
+          ]
+        }
+      ]
+    }
+  ]
+}

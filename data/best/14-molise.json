@@ -1,0 +1,81 @@
+{
+  "region": "14",
+  "town": "Campobasso",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "trattoria",
+      "dish": "cavatelli",
+      "label": "Cavatelli and fresh pasta",
+      "note": "Four places here, not five: a small city with few written guides.",
+      "places": [
+        {
+          "name": "La Grotta da Concetta",
+          "address": "Via Larino 7",
+          "tier": "snail",
+          "why": "Pasta made in the house, and pizza e minestra. In 50 Top Italy too. Closed on Saturdays and Sundays.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://www.50topitaly.it/it/referenza/trattoria-la-grotta-da-concetta-5",
+            "https://www.paesidelgusto.it/dove-mangiare-a-campobasso-tipica-cucina-molisana/"
+          ]
+        },
+        {
+          "name": "Monticelli Saperi e Sapori",
+          "address": "Via Sant’Antonio Abate 33",
+          "tier": "press",
+          "why": "Cavatelli with mushrooms and courgettes, or with asparagus and sausage.",
+          "sources": [
+            "https://www.puntarellarossa.it/2018/04/22/i-migliori-ristoranti-di-campobasso-dove-mangiare-in-molise-da-miseria-e-nobilta-a-monticelli-saperi-e-sapori/"
+          ]
+        },
+        {
+          "name": "Trattoria da Nonna Maria",
+          "address": "Campobasso",
+          "tier": "press",
+          "why": "Named by a food guide for cavatelli with ragù. Check the address before you go.",
+          "sources": [
+            "https://www.ricettegourmet.com/enogastronomia-italiana/dove-mangiare-a/dove-mangiare-a-campobasso/"
+          ]
+        },
+        {
+          "name": "Trattoria De Santis",
+          "address": "Campobasso",
+          "tier": "menu",
+          "why": "Cavatelli among the old regional dishes on its menu.",
+          "sources": [
+            "https://www.paginegialle.it/trattoriadesantiscampobasso"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "sagra",
+      "dish": "torcinelli",
+      "label": "Torcinelli",
+      "note": "Two places we could confirm. We found no confirmed shop for fiadone.",
+      "places": [
+        {
+          "name": "La Grotta da Concetta",
+          "address": "Via Larino 7",
+          "tier": "snail",
+          "why": "Among the meat dishes of the city’s best-known trattoria.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://www.paesidelgusto.it/dove-mangiare-a-campobasso-tipica-cucina-molisana/"
+          ]
+        },
+        {
+          "name": "Aciniello",
+          "address": "Via Torino 4",
+          "tier": "press",
+          "why": "Praised for them by food writers, with other old Molise dishes. Closed on Sundays.",
+          "sources": [
+            "https://www.puntarellarossa.it/2018/04/22/i-migliori-ristoranti-di-campobasso-dove-mangiare-in-molise-da-miseria-e-nobilta-a-monticelli-saperi-e-sapori/",
+            "https://www.paesidelgusto.it/dove-mangiare-a-campobasso-tipica-cucina-molisana/"
+          ]
+        }
+      ]
+    }
+  ]
+}

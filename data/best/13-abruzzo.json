@@ -1,0 +1,87 @@
+{
+  "region": "13",
+  "town": "L’Aquila",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "trattoria",
+      "dish": "spaghetti-alla-chitarra",
+      "label": "Spaghetti alla chitarra",
+      "note": "Three places we could confirm, all from Gambero Rosso’s list for this dish.",
+      "places": [
+        {
+          "name": "Antica Trattoria dei Gemelli",
+          "address": "Via Rosso Guelfaglione 27",
+          "tier": "guides",
+          "why": "Open since 1970. The sauce follows the season, from trout to a ragù of three meats.",
+          "sources": [
+            "https://www.gamberorosso.it/notizie/notizie-ristoranti/pasta-chitarra-laquila/"
+          ]
+        },
+        {
+          "name": "Osteria Corridore",
+          "address": "Via Colleverde 15",
+          "tier": "guides",
+          "why": "Cooking since 1964, with a lamb ragù on the chitarra. Closed on Mondays.",
+          "sources": [
+            "https://www.gamberorosso.it/notizie/notizie-ristoranti/pasta-chitarra-laquila/",
+            "https://www.osteriacorridore.it/",
+            "https://www.ricettegourmet.com/enogastronomia-italiana/dove-mangiare-a/dove-mangiare-a-laquila/"
+          ]
+        },
+        {
+          "name": "Osteria da Giorgione",
+          "address": "Via del Guastatore 2/b",
+          "tier": "guides",
+          "why": "A menu that changes often. One version has mushrooms, parsley and black truffle.",
+          "sources": [
+            "https://www.gamberorosso.it/notizie/notizie-ristoranti/pasta-chitarra-laquila/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "trattoria",
+      "dish": "pallotte-cacio-e-ova",
+      "label": "Pallotte cacio e ova",
+      "note": "One address we could confirm in the city.",
+      "places": [
+        {
+          "name": "Osteria Corridore",
+          "address": "Via Colleverde 15",
+          "tier": "menu",
+          "why": "The cheese and egg balls are among the house dishes shown by the osteria itself.",
+          "sources": [
+            "https://www.osteriacorridore.it/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "tratturo",
+      "label": "Arrosticini",
+      "note": "Two places we could confirm.",
+      "places": [
+        {
+          "name": "Arrosticini Divini",
+          "address": "Via Castello 13/15",
+          "tier": "press",
+          "why": "A specialist in Abruzzo sheep skewers, near the castle park. Book ahead.",
+          "sources": [
+            "https://www.voloscontato.it/ristoranti/laquila-dove-mangiare-bene-spendendo-poco.php",
+            "https://moveo.telepass.com/cosa-mangiare-a-l-aquila/"
+          ]
+        },
+        {
+          "name": "Da Lincosta",
+          "address": "Via Antonelli 6",
+          "tier": "press",
+          "why": "A trattoria named for its arrosticini and its home-style Abruzzo cooking.",
+          "sources": [
+            "https://www.ricettegourmet.com/enogastronomia-italiana/dove-mangiare-a/dove-mangiare-a-laquila/"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "region": "04",
+  "town": "Trento",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "trattoria",
+      "label": "Strangolapreti",
+      "places": [
+        {
+          "name": "Antica Trattoria Due Mori",
+          "address": "Via San Marco 11",
+          "tier": "press",
+          "why": "A house speciality, in one of the oldest restaurants in the city.",
+          "sources": [
+            "https://www.travel365.it/trento-cosa-mangiare.htm"
+          ]
+        },
+        {
+          "name": "Osteria Il Cappello",
+          "address": "Piazzetta Bruno Lunelli 5",
+          "tier": "menu",
+          "why": "On the Trentino tourist office’s own list of where to eat them.",
+          "sources": [
+            "https://www.visittrentino.info/it/gusto/gusto-rurale/dove-mangiare-gli-strangolapreti"
+          ]
+        },
+        {
+          "name": "Alla Grotta",
+          "address": "Vicolo San Marco 6",
+          "tier": "menu",
+          "why": "Two ways on the menu: butter and sage, or on melted Puzzone di Moena cheese.",
+          "sources": [
+            "https://allagrottatrento.com/"
+          ]
+        },
+        {
+          "name": "Cantinota",
+          "address": "Via San Marco 22/24",
+          "tier": "menu",
+          "why": "Traditional Trentino cooking, with strangolapreti on the menu. Closed on Thursdays.",
+          "sources": [
+            "https://cantinotatrento.it/il-menu/"
+          ]
+        },
+        {
+          "name": "Al Duomo",
+          "address": "Via Giuseppe Verdi 77",
+          "tier": "menu",
+          "why": "On the corner of the cathedral square, and served all year round.",
+          "sources": [
+            "https://ristorantealduomo.com/en/the-restaurant/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "pasticceria",
+      "label": "Zelten",
+      "note": "A Christmas cake: look for it from late November. Two shops we could confirm.",
+      "places": [
+        {
+          "name": "Casa del Cioccolato",
+          "address": "Via Belenzani 21",
+          "tier": "guides",
+          "why": "Named by Gambero Rosso for local sweets, zelten first among them.",
+          "sources": [
+            "https://www.gamberorosso.it/?p=94782"
+          ]
+        },
+        {
+          "name": "Panificio Sosi",
+          "address": "Via Belenzani 25",
+          "tier": "menu",
+          "why": "A bakery on this street since the 1930s, with zelten among its traditional cakes.",
+          "sources": [
+            "https://www.visittrento.it/en/services/sosi-bakery-via-belenzani-25"
+          ]
+        }
+      ]
+    }
+  ]
+}

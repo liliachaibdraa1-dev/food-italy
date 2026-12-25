@@ -24,7 +24,7 @@ import { BORDER_OF } from '../src/explainers/borders/members';
 import { LENSES } from '../src/explainers/borders/data';
 import { CAPITAL_IDS, CAPITAL_OF, CAPITAL_OF_REGION } from '../src/explainers/capitals/members';
 import { CITIES } from '../src/explainers/capitals/cities';
-import { MarketsFileSchema } from '../src/schema';
+import { BestFileSchema, MarketsFileSchema, TIERS } from '../src/schema';
 import { dishPlaces } from '../src/dish-places';
 import { THREADS } from '../src/threads-data';
 import { PROVINCE_NAMES } from '../src/province-names';
@@ -382,6 +382,21 @@ if (existsSync(placesDir)) for (const file of readdirSync(placesDir).filter((f) 
     urls.push(...p.sources, ...(p.website ? [p.website] : []));
   }
 }
+// Najlepsze adresy (data/best/*.json): schemat, dania z bazy, kolejność zgodna z wyróżnieniami, bez powtórzeń na liście.
+const bestDir = join(root, 'data', 'best');
+for (const file of readdirSync(bestDir).filter((f) => f.endsWith('.json')).sort()) {
+  const parsed = BestFileSchema.safeParse(JSON.parse(readFileSync(join(bestDir, file), 'utf8')));
+  if (!parsed.success) { for (const i of parsed.error.issues) errors.push(`best/${file}: ${i.path.join('.')} — ${i.message}`); continue; }
+  if (!file.startsWith(parsed.data.region + '-')) errors.push(`best/${file}: nazwa pliku powinna zaczynać się od "${parsed.data.region}-"`);
+  for (const l of parsed.data.lists) {
+    if (l.dish && !ids.has(l.dish)) errors.push(`best/${file}/${l.label}: danie "${l.dish}" nie istnieje w bazie`);
+    if (new Set(l.places.map((p) => p.name)).size !== l.places.length) errors.push(`best/${file}/${l.label}: powtórzony lokal`);
+    const t = l.places.map((p) => TIERS.indexOf(p.tier));
+    if (t.some((x, i) => i && x < t[i - 1])) errors.push(`best/${file}/${l.label}: kolejność niezgodna z wyróżnieniami`);
+    urls.push(...l.places.flatMap((p) => p.sources));
+  }
+}
+
 // Targi (data/markets/*.json): schemat, unikalne id w pliku, miejscowości wskazują istniejące targi.
 const marketsDir = join(root, 'data', 'markets');
 let marketCount = 0;

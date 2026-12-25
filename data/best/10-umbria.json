@@ -1,0 +1,104 @@
+{
+  "region": "10",
+  "town": "Perugia",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "testo",
+      "dish": "torta-al-testo",
+      "label": "Torta al testo",
+      "places": [
+        {
+          "name": "Testone",
+          "address": "Piazza Matteotti 24",
+          "tier": "press",
+          "why": "A specialist: the flatbread is cooked and filled to order, with a long list of fillings.",
+          "sources": [
+            "https://www.travel365.it/perugia-dove-mangiare.htm",
+            "https://www.panorama.it/attualita/7-migliori-ristoranti-piu-3-perugia"
+          ]
+        },
+        {
+          "name": "Cukuc",
+          "address": "Via Ariodante Barteri 2/c",
+          "tier": "press",
+          "why": "Another specialist, with a classic or wholemeal base. Closed on Tuesdays.",
+          "sources": [
+            "https://www.travel365.it/perugia-dove-mangiare.htm"
+          ]
+        },
+        {
+          "name": "Dal Mi’ Cocco",
+          "address": "Corso Garibaldi 12",
+          "tier": "press",
+          "why": "A rustic, good-value trattoria, named for its torta al testo and its strangozzi.",
+          "sources": [
+            "https://moveo.telepass.com/cosa-mangiare-a-perugia/",
+            "https://www.travel365.it/perugia-dove-mangiare.htm"
+          ]
+        },
+        {
+          "name": "Al Mangiar Bene",
+          "address": "Via della Luna 21",
+          "tier": "press",
+          "why": "Seasonal, organic cooking in a lane off the main street, with torta al testo among the specialities.",
+          "sources": [
+            "https://www.travel365.it/perugia-dove-mangiare.htm"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "porchetta",
+      "dish": "porchetta-umbra",
+      "label": "Porchetta",
+      "note": "Two addresses that our sources name in the city.",
+      "places": [
+        {
+          "name": "Antica Salumeria Granieri",
+          "address": "Kiosk in Piazza Matteotti",
+          "tier": "press",
+          "why": "Four generations of roasting over wood. Locals count it among the best.",
+          "sources": [
+            "https://www.travel365.it/perugia-dove-mangiare.htm"
+          ]
+        },
+        {
+          "name": "Osteria a Priori",
+          "address": "Via dei Priori 39",
+          "tier": "press",
+          "why": "At the table, served with panzanella, according to Panorama. The menu may have changed since.",
+          "sources": [
+            "https://www.panorama.it/attualita/7-migliori-ristoranti-piu-3-perugia"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "forno",
+      "dish": "torcolo-di-san-costanzo",
+      "label": "Torcolo di San Costanzo",
+      "note": "Baked for the patron saint’s day, 29 January. Two bakeries have won prizes for it.",
+      "places": [
+        {
+          "name": "Antica Perugia",
+          "address": "Via Eugubina, Monteluce",
+          "tier": "prize",
+          "why": "Won the Italian Academy of Cuisine’s blind tasting of four city bakeries.",
+          "sources": [
+            "https://www.marilenabadolato.it/accademia-italiana-della-cucina-delegazione-di-perugia-i-20-anni-del-disciplinare-di-produzione-del-torcolo-di-san-costanzo/"
+          ]
+        },
+        {
+          "name": "Faffa dal 1851",
+          "address": "Via Gramsci 9/11, Ponte Valleceppi",
+          "tier": "prize",
+          "why": "Won the City of Perugia’s prize for the best torcolo in 2000, says the bakery.",
+          "sources": [
+            "https://www.faffailfornaio.it/it/prodotti-tipici/il-torcolo-di-s-costanzo/"
+          ]
+        }
+      ]
+    }
+  ]
+}

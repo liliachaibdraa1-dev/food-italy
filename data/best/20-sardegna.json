@@ -1,0 +1,105 @@
+{
+  "region": "20",
+  "town": "Cagliari",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "mercato",
+      "dish": "fregola-con-arselle",
+      "label": "Fregola with clams",
+      "places": [
+        {
+          "name": "Antica Hostaria",
+          "address": "Historic centre",
+          "tier": "guides",
+          "why": "An inn from 1852. Gambero Rosso puts its fregola with clams among the best dishes.",
+          "sources": [
+            "https://www.gamberorosso.it/ristoranti/dove-mangiare-fregula-cagliari-gambero-rosso/"
+          ]
+        },
+        {
+          "name": "Trattoria Lillicu",
+          "address": "Via Sardegna 78",
+          "tier": "press",
+          "why": "The old Marina trattoria. Phone to book. Closed on Sundays.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/ristoranti-quartiere-marina-cagliari/",
+            "https://doeatbetterexperience.com/it/blog/cosa-mangiare-cagliari-guida-cucina-sarda/"
+          ]
+        },
+        {
+          "name": "Sa Domu Sarda",
+          "address": "Via Sassari 51",
+          "tier": "press",
+          "why": "A small room for Sardinian dishes, with fregola as the speciality. Closed on Sundays.",
+          "sources": [
+            "https://www.travel365.it/cagliari-dove-mangiare.htm",
+            "https://doeatbetterexperience.com/it/blog/ristoranti-quartiere-marina-cagliari/"
+          ]
+        },
+        {
+          "name": "Flora",
+          "address": "Via Sassari 45",
+          "tier": "press",
+          "why": "A hotel restaurant that makes this dish its speciality.",
+          "sources": [
+            "https://www.travel365.it/cagliari-dove-mangiare.htm"
+          ]
+        },
+        {
+          "name": "Da Cesare",
+          "address": "Via Charles Darwin 2",
+          "tier": "press",
+          "why": "The traditional version, with mostly local ingredients.",
+          "sources": [
+            "https://www.panorama.it/attualita/cagliari-7-migliori-ristoranti-piu-3"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "trattoria",
+      "dish": "malloreddus",
+      "label": "Malloreddus",
+      "note": "Two places we could confirm.",
+      "places": [
+        {
+          "name": "Sa Domu Sarda",
+          "address": "Via Sassari 51",
+          "tier": "press",
+          "why": "Alla campidanese, with sausage ragù. Book three days ahead for dinner.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/ristoranti-quartiere-marina-cagliari/"
+          ]
+        },
+        {
+          "name": "Trattoria Lillicu",
+          "address": "Via Sardegna 78",
+          "tier": "press",
+          "why": "The dish to add after the seafood, says one local guide.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/cosa-mangiare-cagliari-guida-cucina-sarda/"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "pasticceria",
+      "dish": "pardulas",
+      "label": "Pardulas",
+      "note": "Only one address that our sources name for them.",
+      "places": [
+        {
+          "name": "Pasticceria Piemontese",
+          "address": "Via Cocco Ortu 39",
+          "tier": "press",
+          "why": "Named for its pardulas, little ricotta and saffron tarts, by a Cagliari food guide.",
+          "sources": [
+            "https://doeatbetterexperience.com/it/blog/cosa-mangiare-cagliari-guida-cucina-sarda/",
+            "https://www.dissapore.com/locali/le-migliori-pasticcerie-di-cagliari-e-oristano-nel-2026/"
+          ]
+        }
+      ]
+    }
+  ]
+}

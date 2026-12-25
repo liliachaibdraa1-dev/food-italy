@@ -1,0 +1,285 @@
+{
+  "region": "08",
+  "town": "Bologna",
+  "verifiedAt": "2026-12-25",
+  "lists": [
+    {
+      "spot": "trattoria",
+      "dish": "tortellini",
+      "label": "Tortellini in brodo",
+      "places": [
+        {
+          "name": "Trattoria di Via Serra",
+          "address": "Via Luigi Serra 9/b",
+          "tier": "snail",
+          "why": "Also a Michelin Bib Gourmand. Its tortellini in broth are counted among the best in the city.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://travel.thewom.it/italia/emilia-romagna/bologna/dove-mangiare-i-tortellini-a-bologna.html",
+            "https://italysegreta.com/it/i-9-migliori-posti-a-bologna-per-i-tortellini-in-brodo/"
+          ]
+        },
+        {
+          "name": "Trattoria Da Me",
+          "address": "Via San Felice 50/a",
+          "tier": "guides",
+          "why": "Pasta made every day in the workshop next door. Listed by Gambero Rosso and Michelin.",
+          "sources": [
+            "https://travel.thewom.it/italia/emilia-romagna/bologna/dove-mangiare-i-tortellini-a-bologna.html",
+            "https://www.tastebologna.net/blog/best-tortellini-bologna"
+          ]
+        },
+        {
+          "name": "Osteria Bottega",
+          "address": "Via Santa Caterina 51",
+          "tier": "press",
+          "why": "The benchmark for tortellini in capon broth, says Taste Bologna.",
+          "sources": [
+            "https://www.tastebologna.net/blog/best-tortellini-bologna",
+            "https://www.scattidigusto.it/dove-mangiare-i-tortellini-in-brodo-a-bologna"
+          ]
+        },
+        {
+          "name": "Trattoria Anna Maria",
+          "address": "Via delle Belle Arti 17",
+          "tier": "press",
+          "why": "Since 1985: mortadella and Parmigiano in the filling, capon broth, and pasta rolled by hand nearby.",
+          "sources": [
+            "https://www.scattidigusto.it/dove-mangiare-i-tortellini-in-brodo-a-bologna"
+          ]
+        },
+        {
+          "name": "Ristorante Biagi",
+          "address": "Via Saragozza 65",
+          "tier": "press",
+          "why": "A family name since the 1930s. Tiny tortellini in capon and beef broth.",
+          "sources": [
+            "https://www.scattidigusto.it/dove-mangiare-i-tortellini-in-brodo-a-bologna"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "sfoglina",
+      "dish": "tortellini",
+      "label": "Fresh tortellini to take home",
+      "places": [
+        {
+          "name": "Le Sfogline",
+          "address": "Via Belvedere",
+          "tier": "press",
+          "why": "You can watch the women fold them by hand. Taste Bologna’s choice for tortellini to cook at home.",
+          "sources": [
+            "https://www.tastebologna.net/blog/best-tortellini-bologna"
+          ]
+        },
+        {
+          "name": "Tamburini",
+          "address": "Via Caprarie 1",
+          "tier": "press",
+          "why": "A grand old food shop from around 1860, with handmade tortellini in the window.",
+          "sources": [
+            "https://www.tastebologna.net/blog/best-tortellini-bologna",
+            "https://www.bolognawelcome.com/it/blog/salsamentari-bologna"
+          ]
+        },
+        {
+          "name": "Trattoria Da Me",
+          "address": "Via San Felice 52/a",
+          "tier": "press",
+          "why": "The trattoria sells its own fresh pasta from a little window next door.",
+          "sources": [
+            "https://italysegreta.com/it/i-9-migliori-posti-a-bologna-per-i-tortellini-in-brodo/",
+            "https://www.tastebologna.net/blog/best-tortellini-bologna"
+          ]
+        },
+        {
+          "name": "Bruno e Franco",
+          "address": "Via Oberdan 16",
+          "tier": "press",
+          "why": "A tiny delicatessen that also teaches how to roll the dough.",
+          "sources": [
+            "https://www.tastebologna.net/blog/best-tortellini-bologna",
+            "https://www.scattidigusto.it/mortadella-migliore-bologna-5-indirizzi"
+          ]
+        },
+        {
+          "name": "Atti",
+          "address": "In the Quadrilatero market streets",
+          "tier": "press",
+          "why": "Fresh pasta makers since 1880 and still artisanal.",
+          "sources": [
+            "https://www.tastebologna.net/blog/best-tortellini-bologna"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "trattoria",
+      "dish": "tagliatelle-al-ragu",
+      "label": "Tagliatelle al ragù",
+      "places": [
+        {
+          "name": "Trattoria di Via Serra",
+          "address": "Via Luigi Serra 9/b",
+          "tier": "snail",
+          "why": "Perhaps the best ragù in the city. Tables open on the first of the month and go within hours.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://doeatbetterexperience.com/it/blog/tagliatelle-al-ragu-bologna-dove-mangiare/"
+          ]
+        },
+        {
+          "name": "Trattoria Da Me",
+          "address": "Via San Felice 50/a",
+          "tier": "press",
+          "why": "First on Taste Bologna’s 2026 list for a classic ragù, with the carrot left visible.",
+          "sources": [
+            "https://www.tastebologna.net/blog/best-tagliatelle-bologna",
+            "https://doeatbetterexperience.com/it/blog/tagliatelle-al-ragu-bologna-dove-mangiare/"
+          ]
+        },
+        {
+          "name": "Osteria Bottega",
+          "address": "Via Santa Caterina 51",
+          "tier": "press",
+          "why": "The signature dish of the house, and a favourite of local chefs.",
+          "sources": [
+            "https://www.dissapore.com/trattorie/bologna-tagliatelle-ragu-migliori/",
+            "https://doeatbetterexperience.com/it/blog/tagliatelle-al-ragu-bologna-dove-mangiare/"
+          ]
+        },
+        {
+          "name": "Trattoria Anna Maria",
+          "address": "Via delle Belle Arti 17",
+          "tier": "press",
+          "why": "Very thin sheets, made each day with about a hundred eggs, and a ragù with carrot and lardo.",
+          "sources": [
+            "https://www.dissapore.com/trattorie/bologna-tagliatelle-ragu-migliori/",
+            "https://doeatbetterexperience.com/it/blog/tagliatelle-al-ragu-bologna-dove-mangiare/"
+          ]
+        },
+        {
+          "name": "Grassilli",
+          "address": "Via del Luzzo 3",
+          "tier": "press",
+          "why": "Rough, hand-rolled tagliatelle that hold an aromatic, slightly spicy ragù. Few tables, so book.",
+          "sources": [
+            "https://www.tastebologna.net/blog/best-tagliatelle-bologna"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "trattoria",
+      "dish": "lasagne-alla-bolognese",
+      "label": "Lasagne alla bolognese",
+      "places": [
+        {
+          "name": "Trattoria di Via Serra",
+          "address": "Via Luigi Serra 9/b",
+          "tier": "snail",
+          "why": "Worth trying again and again for a table, says Taste Bologna.",
+          "sources": [
+            "https://www.dissapore.com/ristoranti/le-migliori-osterie-ditalia-del-2027-secondo-slow-food-regione-per-regione/",
+            "https://www.tastebologna.net/blog/lasagna-bolognese",
+            "https://travel.thewom.it/italia/emilia-romagna/bologna/dove-mangiare-i-tortellini-a-bologna.html"
+          ]
+        },
+        {
+          "name": "Al Cambio",
+          "address": "Via Stalingrado 150",
+          "tier": "guides",
+          "why": "Taste Bologna’s number one for lasagne, listed by Michelin, Gambero Rosso and Slow Food. Closed on Sundays.",
+          "sources": [
+            "https://www.tastebologna.net/blog/best-pasta-bologna",
+            "https://www.tastebologna.net/blog/lasagna-bolognese",
+            "https://travel.thewom.it/italia/emilia-romagna/bologna/dove-mangiare-i-tortellini-a-bologna.html"
+          ]
+        },
+        {
+          "name": "Trattoria Da Me",
+          "address": "Via San Felice 50/a",
+          "tier": "guides",
+          "why": "Made only on Sundays, with very thin green sheets and a dense ragù.",
+          "sources": [
+            "https://www.tastebologna.net/blog/lasagna-bolognese",
+            "https://travel.thewom.it/italia/emilia-romagna/bologna/dove-mangiare-i-tortellini-a-bologna.html"
+          ]
+        },
+        {
+          "name": "Vicolo Colombina",
+          "address": "Via Colombina 5b",
+          "tier": "press",
+          "why": "In an alley by Piazza Maggiore, with lasagne as famous as its ragù.",
+          "sources": [
+            "https://www.tastebologna.net/blog/best-tagliatelle-bologna"
+          ]
+        },
+        {
+          "name": "Trattoria Anna Maria",
+          "address": "Via delle Belle Arti 17",
+          "tier": "press",
+          "why": "Baked with pasta from the trattoria’s own hand-rolling workshop.",
+          "sources": [
+            "https://www.scattidigusto.it/dove-mangiare-i-tortellini-in-brodo-a-bologna"
+          ]
+        }
+      ]
+    },
+    {
+      "spot": "salumeria",
+      "dish": "mortadella-bologna",
+      "label": "Mortadella",
+      "places": [
+        {
+          "name": "Artigian Quality",
+          "address": "Via Santo Stefano 88",
+          "tier": "guides",
+          "why": "A Slow Food Presidio: small-batch mortadella made only from fresh meat. Sold at the Scapin butcher’s.",
+          "sources": [
+            "https://www.vice.com/it/article/mortadella-migliore-di-bologna/",
+            "https://www.scattidigusto.it/mortadella-migliore-bologna-5-indirizzi"
+          ]
+        },
+        {
+          "name": "Salumeria Simoni",
+          "address": "Via Drapperie 5/2a",
+          "tier": "press",
+          "why": "Hand-tied in natural casing. Taste it in slices thin as silk at the bar around the corner.",
+          "sources": [
+            "https://www.scattidigusto.it/mortadella-migliore-bologna-5-indirizzi"
+          ]
+        },
+        {
+          "name": "Tamburini",
+          "address": "Via Caprarie 1",
+          "tier": "press",
+          "why": "Made to the owner’s recipe, in a shop open since around 1860.",
+          "sources": [
+            "https://www.scattidigusto.it/mortadella-migliore-bologna-5-indirizzi",
+            "https://www.bolognawelcome.com/it/blog/salsamentari-bologna"
+          ]
+        },
+        {
+          "name": "Bruno e Franco",
+          "address": "Via Oberdan 16",
+          "tier": "press",
+          "why": "A small delicatessen with its own choice of mortadella and fresh pasta.",
+          "sources": [
+            "https://www.scattidigusto.it/mortadella-migliore-bologna-5-indirizzi"
+          ]
+        },
+        {
+          "name": "Mortadelleria Pigro",
+          "address": "Via de’ Pignattari 1b",
+          "tier": "press",
+          "why": "The place for a mortadella sandwich and a glass of sparkling wine, by Piazza Maggiore.",
+          "sources": [
+            "https://www.scattidigusto.it/mortadella-migliore-bologna-5-indirizzi"
+          ]
+        }
+      ]
+    }
+  ]
+}
