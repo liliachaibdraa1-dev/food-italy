@@ -24,7 +24,7 @@ import { cityName, regionName, regionSlug } from './strings';
 import { shareHtml, wireShare } from './share';
 import { dishStamp, hasIllustration } from './stamp';
 import { markOf, tally, toggleMark, wanted, type Mark } from './progress';
-import { passportHref, stampCount } from './passport/toast';
+import { gustoHref, gustoName } from './gusto/profile';
 import { places, placesFor, mapsHref, placeRegions } from './places';
 import { gygHref, donateHref, affiliateOn } from './monetize';
 import { areaById, spotById, spotMapsHref, KIND_LABEL, type AreaEntry } from './areas';
@@ -101,19 +101,20 @@ function sourceLabel(url: string) {
 const MARK_GLYPH: Record<Mark, string> = { tried: '✓', want: '☆' };
 const MARK_TEXT: Record<Mark, string> = { tried: 'Tried', want: 'Want to try' };
 const markDot = (d: DishEntry) => { const m = markOf(d.id); return m ? `<span class="mark-dot mark-${m}" title="${MARK_TEXT[m]}" aria-label="${MARK_TEXT[m]}">${MARK_GLYPH[m]}</span>` : ''; };
-/** Link do paszportu z pieczątkami (src/passport); `from`: kod regionu albo id dania, na którego stronie otworzyć. */
-const passportLink = (from?: string, text = 'Passport') => `<a class="ql pp-link" href="${passportHref(from)}"><span aria-hidden="true">✦</span> ${text} <b data-pp-count>${stampCount()}</b></a>`;
+/** Link do testu smaku (src/gusto); po teście z nazwą profilu. */
+const gustoLink = (text = 'Your taste') => `<a class="ql pp-link" href="${gustoHref()}"><span aria-hidden="true">◆</span> ${text} <b data-gusto>${esc(gustoName())}</b></a>`;
 function progressHtml(list: DishEntry[], what: string, from?: string) {
   const t = tally(list), pct = t.total ? Math.round((t.tried / t.total) * 100) : 0;
   const mine = t.want ? ` <span class="muted">· ${t.want} on your list</span>` : '';
-  // panel regionu (B-179, B-225): jedna linia; pasek i licznik paszportu (0/20 jest też w nagłówku) tam odpadają
-  if (from) return `<p class="progress-line"><b>${t.tried}</b> of ${t.total} tried${mine} · <a data-route href="${passportHref(from)}"><span aria-hidden="true">✦</span> Stamps in your passport</a></p>`;
+  // panel regionu (B-179, B-225): jedna linia; pasek i link do testu smaku tam odpadają
+  if (from) return `<p class="progress-line"><b>${t.tried}</b> of ${t.total} tried${mine}</p>`;
+  const done = list.filter((d) => markOf(d.id) === 'tried');
   const line = `<p><b>${t.tried}</b> of ${t.total} ${what} tried${mine}</p>`;
   return `<div class="progress-box">
     ${line}
     <div class="progress-bar" role="progressbar" aria-label="Dishes tried" aria-valuemin="0" aria-valuemax="${t.total}" aria-valuenow="${t.tried}"><span style="width:${pct}%"></span></div>
-    ${passportLink(from, 'Open your passport')}
-  </div>`;
+    ${gustoLink('Find your taste')}
+  </div>${done.length ? `<details class="want-list"><summary>Dishes you have tried <b>${done.length}</b></summary>${dishRowsHtml(done)}</details>` : ''}`;
 }
 const regionTally = (d: DishEntry) => { const t = tally(dishesByRegion(d.region)); return `${t.tried} of ${t.total} tried`; };
 function markRowHtml(d: DishEntry) {
@@ -122,7 +123,7 @@ function markRowHtml(d: DishEntry) {
     <button type="button" class="mark-btn mark-tried" data-mark="tried" aria-pressed="${m === 'tried'}"><span aria-hidden="true">✓</span> Tried it</button>
     <button type="button" class="mark-btn mark-want" data-mark="want" aria-pressed="${m === 'want'}"><span aria-hidden="true">☆</span> Want to try</button>
     ${shareHtml(`dish/${d.id}/`, d.name.it)}
-    <span class="mark-note"><a class="mark-region" data-route href="${passportHref(d.region)}" title="Open ${esc(regionName(d.region))} in your passport">${esc(regionName(d.region))}</a> · <span data-tally>${regionTally(d)}</span></span>
+    <span class="mark-note"><a class="mark-region" data-route href="#region/${d.region}" title="Open ${esc(regionName(d.region))}">${esc(regionName(d.region))}</a> · <span data-tally>${regionTally(d)}</span></span>
   </div>`;
 }
 /** Odświeża znaczki ✓ / ☆ przy daniach na listach (dishRowsHtml) bez przerysowania, np. w panelu stolicy, gdy danie
@@ -461,7 +462,7 @@ export function dishRowsHtml(items: DishEntry[]) {
 }
 
 /** Skróty: plansze (explainers/menu.ts), „This month in Italy” i dania według sceny 8-bit. Prawdziwe linki (można je
- *  skopiować i wysłać). `compact` (nagłówek na desktopie): „Explore ▾” i paszport, nic więcej (docs/PLAN-UX.md, krok 3).
+ *  skopiować i wysłać). `compact` (nagłówek na desktopie): „Explore ▾” i test smaku, nic więcej (docs/PLAN-UX.md, krok 3).
  *  Bez niego (panel startowy na telefonie): przycisk na planszę i menu na scenę. */
 export function shortcutsHtml() {
   // wizytówka sceny na górze, potem pozostałe dania tej sceny
@@ -480,7 +481,7 @@ export function shortcutsHtml() {
       ${xs.length ? `<p class="xm-head">Boards and diagrams</p>${xs.map((m) => `<a class="ql-item xm-item" href="${esc(m.href)}" title="${esc(m.sub)}"><span class="xm-glyph" aria-hidden="true">${m.glyph}</span><span class="xm-text">${esc(m.title)}<small>${esc(m.sub)}</small></span></a>`).join('')}` : ''}
       ${menus.length && !DOLCE ? `<details class="xm-scenes"><summary>Dishes by 8-bit scene <small>${n}</small></summary>
         <div class="xm-scene-grid">${menus.map((m) => `<div class="ql-group"><p class="ql-head">${esc(sceneName(m.id))}</p>${m.list.map((d, i) => item(d, i === 0)).join('')}</div>`).join('')}</div></details>` : ''}
-    </div></details>${passportLink()}`;
+    </div></details>${gustoLink()}`;
 }
 
 /** Wejście do planera wyjazdu (#plan, B-083, docs/PLAN-PLANER.md): w panelu startowym i w karcie regionu z lokalami.
@@ -502,7 +503,8 @@ const starterHtml = () => `<section class="starters"><h3>Start with a dish</h3><
 export const BORDERS_CREDIT = `Borders © <a href="https://www.istat.it/" target="_blank" rel="noopener">ISTAT</a>, CC-BY, via
   <a href="https://github.com/openpolis/geojson-italy" target="_blank" rel="noopener">openpolis/geojson-italy</a>.`;
 
-const credits = () => `${supportHtml()}<p class="panel-credits"><a href="${import.meta.env.BASE_URL}dishes/">All dishes, region by region</a>.
+const credits = () => `${supportHtml()}<p class="panel-credits">Original project by <a href="https://github.com/Sy-mik/food-italy" target="_blank" rel="noopener">Sy-mik</a>. Art direction and changes: Lilia Chaib Draa.
+  <a href="${import.meta.env.BASE_URL}dishes/">All dishes, region by region</a>.
   ${BORDERS_CREDIT}
   Town names © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors, ODbL.
   Dish notes are our own summaries of the sources listed on each card.${affiliateOn() ? `

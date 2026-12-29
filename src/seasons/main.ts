@@ -6,6 +6,9 @@ import '../style.css';
 import '../theme-dolcevita.css';
 import '../explainers/explainer.css';
 import './seasons-page.css';
+import './dolce.css';
+import { DOLCE } from '../theme';
+import { dolcePanel } from '../dolce-dishes';
 import { dishes, regionsMeta } from '../data';
 import { KINDS, PRODUCE, SAGRE, type Produce } from '../explainers/seasons/data';
 import { regionName } from '../strings';
@@ -21,7 +24,7 @@ import { nutritionOf, nutritionHtml, badgeRow, shownBadges, energyBar, fatBar, f
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const MSHORT = MONTHS.map((m) => m.slice(0, 3));
-const SAGRA_RED = '#b8321f', FEAST_RED = '#6e2a22', CHEESE_GOLD = '#a8742a';
+const SAGRA_RED = DOLCE ? '#a85440' : '#b8321f', FEAST_RED = DOLCE ? '#6b1a22' : '#6e2a22', CHEESE_GOLD = DOLCE ? '#b4893c' : '#a8742a';
 const BASE = import.meta.env.BASE_URL;
 
 const main = document.getElementById('sp-main')!;
@@ -42,6 +45,8 @@ const productHref = (id: string, dish?: string) => `#product/${encodeURIComponen
 /** Ostatni widok miesiąca: dokąd wraca „←” z karty produktu. */
 let lastMonth = '';
 
+/** Motyw „Dolce Vita”: danie jako mały obraz w złotej ramie, jak na stronie głównej. */
+const dishPic = (id: string) => { const u = DOLCE ? dolcePanel(id) : undefined; return u ? `<a class="sp-pic" href="${dishHref(id)}" tabindex="-1" aria-hidden="true"><img src="${u}" alt="" loading="lazy"></a>` : ''; };
 const disc = (glyph: string, hex: string) =>
   `<svg class="sp-disc" viewBox="-10 -10 20 20" aria-hidden="true"><circle r="9.5" fill="${hex}"/>${GLYPH[glyph] ?? ''}</svg>`;
 const yearbar = (p: Produce, m: number) =>
@@ -109,7 +114,7 @@ function renderMonth(m: number, region?: string) {
   const elsewhere = v.elsewhere.length ? `<details class="sp-else"${v.produce.length < 3 ? ' open' : ''}><summary>Elsewhere in Italy <small>${v.elsewhere.length}</small></summary>
     <ul class="sp-list">${v.elsewhere.map((r) => produceRow(r, m)).join('')}</ul></details>` : '';
   // klik w danie otwiera produkt, z którego danie wynika, na tej samej stronie; mapa dań pod osobnym linkiem
-  const cook = v.cook.length ? `<ul class="sp-cook">${v.cook.map((c) => `<li><a href="${productHref(c.via[0].id, c.dish)}">${esc(dishName(c.dish))}</a>
+  const cook = v.cook.length ? `<ul class="sp-cook">${v.cook.map((c) => `<li>${dishPic(c.dish)}<a href="${productHref(c.via[0].id, c.dish)}">${esc(dishName(c.dish))}</a>
     <small>${esc(regionName(byDish.get(c.dish)!.region))} · with ${c.via.map((p) => `<a class="sp-plink" href="${productHref(p.id, c.dish)}">${esc(p.name)}</a>`).join(', ')}
     · <a class="sp-map" href="${dishHref(c.dish)}">on the map ↗</a></small></li>`).join('')}</ul>`
     : `<p class="sp-empty">No dishes on the map linked to ${esc(where === 'Italy' ? 'this month' : where + ' this month')} yet.</p>`;
@@ -130,15 +135,15 @@ function renderMonth(m: number, region?: string) {
     </header>
     <div class="sp-filter"><label for="sp-region">Region</label><select id="sp-region">${options}</select>
       ${isNow ? '' : `<a class="sp-today" href="#month/${now.getMonth() + 1}${q}">Back to ${MONTHS[now.getMonth()]}</a>`}</div>
-    <div class="sp-grid">
+    <div class="sp-grid sp-monthgrid">
       <section class="sp-card sp-produce"><h3>In season <small>${v.produce.length}</small></h3>${produceList}${elsewhere}</section>
       <div class="sp-col">
-        <section class="sp-card"><h3>Cook this month <small>${v.cook.length}</small></h3>${cook}</section>
+        <section class="sp-card sp-cookcard"><h3>Cook this month <small>${v.cook.length}</small></h3>${cook}</section>
         <section class="sp-card sp-drinkcard" id="sp-drink" hidden></section>
         <section class="sp-card sp-cheese"><h3>Cheese <small>${v.cheese.length}</small></h3>${cheese}
           <p class="sp-src">When a cheese is made or opened, not when to eat it: most cheeses age for months first.</p></section>
-        <section class="sp-card"><h3>${esc(sagreHead)}</h3>${sagre}</section>
-        <section class="sp-card"><h3>Feast days</h3>${feasts}</section>
+        <section class="sp-card sp-feasts"><h3>Feast days</h3>${feasts}</section>
+        <section class="sp-card sp-sagre"><h3>${esc(sagreHead)}</h3>${sagre}</section>
       </div>
     </div>
     <p class="sp-foot">Seasons are typical ranges and shift with the weather and the altitude. Each product links its sources in the

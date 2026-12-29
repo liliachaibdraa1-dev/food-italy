@@ -9,6 +9,7 @@ import type { FeatureCollection, Geometry } from 'geojson';
 import type { MountExplainer } from '../index';
 import { closeTo } from '../close-to';
 import { dishes } from '../../data';
+import { DOLCE } from '../../theme';
 import { KINDS, PRODUCE, SAGRE, FEASTS, type KindKey, type Produce, type Sagra, type Feast } from './data';
 import { GLYPH } from './glyphs';
 import { SEASON_OF } from './members';
@@ -19,8 +20,8 @@ type LayerKey = 'produce' | 'sagre' | 'feasts';
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const MSHORT = MONTHS.map((m) => m.slice(0, 3));
-const INK = '#2a1c12';
-const SAGRA_RED = '#b8321f', FEAST_RED = '#6e2a22';
+const INK = DOLCE ? '#2b1712' : '#2a1c12';
+const SAGRA_RED = DOLCE ? '#a85440' : '#b8321f', FEAST_RED = DOLCE ? '#6b1a22' : '#6e2a22';
 const MAP_W = 520, MAP_H = 600;
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]!);

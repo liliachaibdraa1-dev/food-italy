@@ -94,7 +94,8 @@ function groupedHtml(items: DrinkEntry[]) {
 }
 
 const responsibly = `<p class="enjoy-responsibly">Enjoy responsibly. This page describes drinks; it does not sell or recommend alcohol.</p>`;
-const credits = `<p class="panel-credits">Borders © <a href="https://www.istat.it/" target="_blank" rel="noopener">ISTAT</a>, CC-BY, via
+const credits = `<p class="panel-credits">Original project by <a href="https://github.com/Sy-mik/food-italy" target="_blank" rel="noopener">Sy-mik</a>. Art direction and changes: Lilia Chaib Draa.
+  Borders © <a href="https://www.istat.it/" target="_blank" rel="noopener">ISTAT</a>, CC-BY, via
   <a href="https://github.com/openpolis/geojson-italy" target="_blank" rel="noopener">openpolis/geojson-italy</a>.
   Designations from the official MASAF list and the EU register eAmbrosia; notes are our own summaries of the sources on each card.</p>`;
 

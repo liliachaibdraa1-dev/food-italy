@@ -19,7 +19,7 @@ import { renderList, type GroupBy } from './listview';
 import { onProgressChange } from './progress';
 import { closeExplainer, openExplainer } from './explainers';
 import { watchMotion } from './motion-off';
-import { initPassportToast, stampCount } from './passport/toast';
+import { gustoName, onGustoChange, savedCode } from './gusto/profile';
 import { onVisitedChange } from './visited';
 import { refreshThreadBoxes } from './threads';
 import { EXPLAINER_META, isExplainerId, type ExplainerId } from './explainers/ids';
@@ -224,7 +224,7 @@ const gOrigin = viewport.insert('g', '.capitals').attr('class', 'origin-pin');
 const layers = createMapLayers(svg, viewport.insert('g', '.capitals').attr('class', 'map-layer'), {
   projection: (p) => projection(p), path, regions: () => regions,
   onSeasons: (t) => showExplainer('seasons', t),
-  onPassport: (code, t) => showExplainer('passport', t, code),
+  onTaste: (code) => goRegion(code, null),
   provinceCentroid: (acr) => { const p = provinces.find((x) => x.properties.prov_acr === acr); return p ? (path.centroid(p) as [number, number]) : null; },
   onDish: (id) => { const d = dishes.find((x) => x.id === id); if (d) openDish(d); },
   // okolica otwarta z linku jest na mapie także wtedy, gdy jest draftem bez flagi demo
@@ -1212,16 +1212,14 @@ function render() {
     .attr('d', path)
     .on('mousemove', (e, d) => {
       const code = d.properties.reg_istat_code, tip = layers.tip(code);
-      showTip(e, layers.layer !== 'passport' && opensBoard(code) ? `${tip} · open the city` : tip);
+      showTip(e, layers.layer !== 'taste' && opensBoard(code) ? `${tip} · open the city` : tip);
     })
     .on('mouseenter.demo', (_, d) => mapPlots?.hover(d.properties.reg_istat_code))
     .on('mouseenter.prefetch', (_, d) => prefetchSeamless(d.properties.reg_istat_code))
     .on('mouseleave', () => { clearTimeout(prefetchTimer); hideTip(); mapPlots?.hover(null); })
     .on('click', (e, d) => {
       e.stopPropagation();
-      // warstwa paszportu: region otwiera swoją stronę w paszporcie zamiast karty regionu
-      if (layers.layer === 'passport') showExplainer('passport', null, d.properties.reg_istat_code);
-      else goRegion(d.properties.reg_istat_code, null, e.detail > 1);
+      goRegion(d.properties.reg_istat_code, null, e.detail > 1);
     });
 
   gRegBorders.attr('d', path(regionBorders));
@@ -1771,7 +1769,7 @@ function route(hash = location.hash, boot = false, from?: string, typed = false)
     // #plan albo #plan/liguria:2,lazio:3: trasę czyta planer (src/planner/plan.ts)
     showPlanner(hash.startsWith('#') ? hash : `#${hash}`, boot);
   } else if (kind === 'map') {
-    // #map/this-month, #map/passport: warstwa w adresie, żeby dało się nią dzielić; mapa zamiast listy
+    // #map/this-month, #map/taste: warstwa w adresie, żeby dało się nią dzielić; mapa zamiast listy
     if (id === 'thread') { if (isThread(extra)) setLayer('thread', false, extra); }
     else setLayer(isLayer(id) ? id : 'capitals', false);
     if (viewPrefs.view === 'list') setView('map', false);
@@ -1864,12 +1862,12 @@ function route(hash = location.hash, boot = false, from?: string, typed = false)
     // Adres wpisany ręcznie (wpis bez znacznika) działa jak dotąd: karta dania czeka pod objaśnieniem we własnym wpisie
     const own = boot || (!!history.state?.fmXp && location.hash === hash), fromBoard = own && !!history.state?.fmFromBoard;
     if (d) openDish(d); // karta dania czeka pod objaśnieniem
-    // paszport przyjmuje też kod regionu (#explainer/passport/12), granice smaku id zakładki (#explainer/borders/fat),
+    // granice smaku id zakładki (#explainer/borders/fat),
     // strange-pizzas: id pizzy (#explainer/strange-pizzas/diavola), capitals: id miasta (#explainer/capitals/milano),
     // areas: okolica i opcjonalnie miejsce (#explainer/areas/mondello-capo-gallo/capo-gallo), capitals tak samo: miasto
     // i miejsce na jego planszy (#explainer/capitals/palermo/eolie, adres z paska kart na telefonie)
     const key = (id === 'areas' || id === 'capitals') && extra ? (vs ? `${extra}/${vs}` : extra) : undefined;
-    showExplainer(id, document.activeElement as HTMLElement | null, key ?? d?.id ?? ((id === 'passport' || id === 'borders' || id === 'strange-pizzas' || id === 'capitals') && extra ? extra : undefined), own);
+    showExplainer(id, document.activeElement as HTMLElement | null, key ?? d?.id ?? ((id === 'borders' || id === 'strange-pizzas' || id === 'capitals') && extra ? extra : undefined), own);
     if (fromBoard) markFromBoard();
   }
 }
@@ -1965,7 +1963,11 @@ window.addEventListener('hashchange', (e) => {
   boardDish = null;
   loadRelief();
 });
-initPassportToast((href) => route(href));
+// wynik testu smaku (src/gusto): nazwa profilu przy linkach i kolory warstwy „Your taste”
+onGustoChange(() => {
+  document.querySelectorAll<HTMLElement>('[data-gusto]').forEach((n) => (n.textContent = gustoName()));
+  if (layers.layer === 'taste') layers.draw();
+});
 // nitki: danie otwarte w innej karcie przeglądarki przesuwa postęp bez przerysowania karty (scena 8-bit gra dalej)
 onVisitedChange(() => {
   refreshThreadBoxes((id) => { const d = dishes.find((x) => x.id === id); if (d) openDish(d); });
@@ -1975,7 +1977,6 @@ onVisitedChange(() => {
 // ---------- postęp: przerysowanie stolic i panelu po zmianie (także z innej karty przeglądarki) ----------
 onProgressChange(() => {
   drawCapitals();
-  if (layers.layer === 'passport') layers.draw();
   if (state.panel.kind === 'dish') { if (boardPanel) panelStale = true; const body = fcMod?.dishBody(); refreshMarks(body ?? panelEl); if (body) refreshMarkDots(panelEl); renderListView(); }
   // stolica w miejscu mapy ma panel obok dla siebie: setPanel zamknąłby ją razem z dużą kartą miejsca, w której właśnie
   // oznaczono danie (mapa Sardynii, capitals/regions/flat; 12 grudnia 2026). Odświeżamy tylko znaczki przy daniach,
@@ -2026,9 +2027,9 @@ function setLayer(l: Layer, writeHash = true, thread = '') {
   layers.set(l, thread);
   // na telefonie warstwa zmienia, co stoi przy stolicach (sama pieczątka albo herb i nazwa)
   if (isPhone() && regions.length) { layout(); drawCapitals(); rescale(); }
-  // „This month”: na mapie tylko piny miesiąca. Miasta (stolice, kropki, w stylu 'voxel' wioski) znikają całkiem,
+  // „This month” i „Your taste”: na mapie tylko piny miesiąca albo trzy numery regionów. Miasta (stolice, kropki, w stylu 'voxel' wioski) znikają całkiem,
   // także z kolejności tabulatora; inne warstwy zostawiają je przygaszone (style.css)
-  const pinsOnly = l === 'this-month';
+  const pinsOnly = l === 'this-month' || l === 'taste';
   gCapitals.style('display', () => (pinsOnly ? 'none' : null));
   viewport.selectAll<SVGGElement, unknown>('.map-plots, .map-blocks').style('display', () => (pinsOnly ? 'none' : null));
   updateLevel();
@@ -2048,7 +2049,9 @@ threadChip.onclick = () => setLayer('capitals');
 layerToggle.querySelector<HTMLButtonElement>('[data-layer="areas"]')!.hidden = !visibleAreas().length;
 layerToggle.addEventListener('click', (e) => {
   const b = (e.target as Element).closest<HTMLButtonElement>('[data-layer]');
-  if (b && isLayer(b.dataset.layer)) setLayer(b.dataset.layer);
+  // przed testem smaku warstwa nie ma czego pokazać: najpierw test
+  if (b?.dataset.layer === 'taste' && !savedCode()) showExplainer('gusto', b);
+  else if (b && isLayer(b.dataset.layer)) setLayer(b.dataset.layer);
 });
 
 // przełącznik jest i nad mapą, i w nagłówku listy (przerysowywanym), więc nasłuch na całym dokumencie
@@ -2082,7 +2085,6 @@ wireLinks(quicklinks, (h) => route(h));
 // dolny pasek na telefonie: Map i List obsługuje wspólny nasłuch [data-view], Explore otwiera to samo menu co w nagłówku
 const tabbar = document.getElementById('tabbar')!;
 wireLinks(tabbar, (h) => route(h));
-tabbar.querySelector<HTMLElement>('[data-pp-count]')!.textContent = stampCount();
 const exploreMenu = quicklinks.querySelector<HTMLDetailsElement>('details.xm-menu')!;
 const exploreTab = tabbar.querySelector<HTMLButtonElement>('[data-tab-explore]')!;
 exploreTab.onclick = () => { exploreMenu.open = !exploreMenu.open; };

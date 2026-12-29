@@ -15,7 +15,7 @@ import { cityName, regionName, regionSlug } from '../src/strings';
 import { ogImages, type OgImage } from './og-image';
 
 /** Publiczny adres strony (canonical i sitemap). Po przejściu na własną domenę zmień tutaj i w <link rel="canonical"> stron HTML. */
-const SITE = 'https://sy-mik.github.io/food-italy/';
+const SITE = 'https://liliachaibdraa1-dev.github.io/food-italy/';
 const BASE = process.env.BASE_PATH ?? '/';
 const root = join(import.meta.dirname, '..'), dist = join(root, 'dist');
 /** Ikonka karty przeglądarki, ta sama co w aplikacji; bez niej przeglądarka szuka /favicon.ico i dostaje 404. */

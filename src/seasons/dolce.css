@@ -1,0 +1,177 @@
+/* Strona Seasons w motywie „Dolce Vita”: te same rozdziały z rzymskim numerem i złotą linią, obrazy dań w złotych ramach
+   i pastelowe kafelki co na stronie głównej i w książeczkach miast (theme-dolcevita.css). Bez data-style nic tu nie działa. */
+
+/* ---------- miesiąc ---------- */
+:root[data-style='dolcevita'] .seasons-page .sp-main { background: var(--paper-light); }
+:root[data-style='dolcevita'] .seasons-page { & .sp-views a { font: 500 14px 'Jost', 'Futura', sans-serif; letter-spacing: 0.08em; } & .sp-views a[aria-current] { text-decoration: none; } }
+:root[data-style='dolcevita'] .sp-month {
+  max-width: 1120px; padding: 34px 32px 56px; counter-reset: chapter;
+
+  & .sp-head { margin-bottom: 18px; }
+  & .sp-kicker { font: 500 13px 'Jost', 'Futura', sans-serif; letter-spacing: 0.16em; text-transform: uppercase; }
+  & .sp-title { margin: 6px 0 0; font-size: 60px; line-height: 1.05; }
+  & .sp-title i { font-weight: 400; }
+  & .sp-note { margin-top: 10px; font: italic 400 18px/1.4 var(--font-display); color: var(--ink); }
+  & .sp-step { min-height: 44px; border: 1px solid var(--gold); background: none; font: italic 400 19px var(--font-display); color: var(--accent); }
+  & .sp-step:hover { background: var(--accent); border-color: var(--accent); color: var(--paper-light); }
+  & .sp-filter { margin-bottom: 34px; }
+  & .sp-filter label, & .sp-pick { font-weight: 500; }
+  & :is(.sp-filter, .sp-pick) select { min-height: 40px; border: 1px solid var(--gold); border-radius: 0; background-color: var(--paper-light); }
+
+  /* rozdziały zamiast pudełek */
+  & .sp-grid { gap: 40px 44px; }
+  & .sp-col { gap: 40px 44px; }
+  & .sp-card { padding: 0; border: 0; background: none; }
+  & .sp-card > h3 { display: flex; align-items: baseline; gap: 12px; margin: 0 0 18px; padding: 0 0 8px; border-bottom: 1px solid var(--gold); font: 400 27px/1.2 var(--font-display); color: var(--ink); }
+  & .sp-card > h3::before { counter-increment: chapter; content: counter(chapter, upper-roman); min-width: 24px; font: italic 400 27px/1 var(--font-display); color: var(--accent); }
+  & .sp-card > h3 small { margin-left: auto; font: 400 14px var(--font-ui); }
+  & .sp-card h4 { margin: 22px 0 12px; font: italic 400 18px/1.3 var(--font-display); text-transform: none; letter-spacing: 0; color: var(--accent); }
+  & .sp-card h4 small { margin-top: 2px; font: 400 13px/1.4 var(--font-ui); }
+
+  /* miesiąc: produkty i dania na całą szerokość, reszta w dwóch kolumnach */
+  & .sp-monthgrid, & .sp-monthgrid > .sp-col { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  & .sp-monthgrid > *, & :is(.sp-cookcard, .sp-sagre) { grid-column: 1 / -1; }
+  & .sp-monthgrid .sp-drinkcard { grid-row: 2 / span 2; }
+  & .sp-monthgrid .sp-col { grid-template-rows: auto auto 1fr auto; align-items: start; }
+  & .sp-monthgrid :is(.sp-produce, .sp-sagre) .sp-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 44px; }
+  & .sp-monthgrid :is(.sp-produce, .sp-sagre) .sp-row { padding: 16px 0; border-bottom: 1px solid var(--hair); }
+
+  /* wiersze: znak w złotej ramce */
+  & .sp-row { grid-template-columns: 46px 1fr; gap: 14px; }
+  & .sp-disc { width: 42px; height: 42px; margin: 2px; box-shadow: 0 0 0 1px #7c5620, 0 0 0 2.5px #c99a45; background: var(--paper); }
+  & .sp-disc > circle:first-child { r: 15px; }
+  & .sp-text { gap: 3px; }
+  & .sp-text b { font: 400 20px/1.2 var(--font-display); }
+  & .sp-text small { font-size: 13.5px; }
+  & .sp-it { font: italic 400 15px/1.3 var(--font-display); }
+  & .sp-plink { text-decoration: none; }
+  & :is(.sp-plink, .sp-cook a, .sp-dishes a, .sp-dname):hover { text-decoration: underline 1px; text-underline-offset: 3px; color: var(--accent); }
+  & .sp-dishes a { font: 600 13.5px/1.4 var(--font-ui); text-decoration: underline 1px var(--gold); text-underline-offset: 3px; }
+
+  /* etykiety: pastel jak kategorie, bez zaokrągleń */
+  & :is(.sp-badge, .nut-badge) { border: 0; border-radius: 0; padding: 1px 8px; font: 500 12px/19px var(--font-ui); text-transform: none; letter-spacing: 0; background: var(--sky); color: var(--ink); }
+  & :is(.sp-badge.pk, .nut-badge.hi) { background: var(--sage); color: var(--ink); }
+  & .sp-badge.last { background: var(--lemon); }
+  & .sp-badge.on { background: var(--accent); color: var(--paper-light); }
+  & .sp-badge.tag { background: none; box-shadow: inset 0 0 0 1px var(--gold); }
+
+  /* rok: cienki pasek liter ze złotą kreską na bieżącym miesiącu */
+  & .sp-year { gap: 0; max-width: 312px; margin: 5px 0; }
+  & .sp-year i { height: 20px; line-height: 20px; border-radius: 0; background: none; font-size: 11px; font-weight: 400; color: var(--ink-muted); border-bottom: 1px solid var(--hair); }
+  & .sp-year i.in { background: color-mix(in srgb, var(--c) 26%, var(--paper-light)); color: var(--ink); }
+  & .sp-year i.pk { background: color-mix(in srgb, var(--c) 88%, var(--ink)); color: #fffaf0; font-weight: 600; }
+  & .sp-year i.cur { outline: 1.5px solid var(--accent); outline-offset: 0; position: relative; }
+
+  /* dania: obrazy na pastelowych kafelkach */
+  & .sp-monthgrid .sp-cook { grid-template-columns: repeat(auto-fill, minmax(136px, 1fr)); gap: 14px; }
+  & .sp-monthgrid .sp-cook li { align-items: center; gap: 6px; padding: 16px 8px 14px; text-align: center; background: var(--peach); }
+  & .sp-monthgrid .sp-cook li:nth-child(4n+2) { background: var(--lemon); }
+  & .sp-monthgrid .sp-cook li:nth-child(4n+3) { background: var(--sage); }
+  & .sp-monthgrid .sp-cook li:nth-child(4n) { background: var(--sky); }
+  & .sp-pic { width: 92px; height: 92px; margin-bottom: 6px; line-height: 0; }
+  & .sp-pic img { width: 100%; height: 100%; object-fit: cover; box-shadow: 0 0 0 1px #7c5620, 0 0 0 4px #c99a45, 0 0 0 5px #7c5620; }
+  & .sp-cook a:not([class]) { font: 400 18px/1.2 var(--font-display); color: var(--ink); text-decoration: none; }
+  & .sp-cook small { font-size: 13px; line-height: 1.45; color: #57463a; }
+  & .sp-cook small .sp-map { display: inline-block; color: var(--accent); }
+  & .sp-cook li.on { border-left: 2px solid var(--gold); }
+
+  & .sp-drinks { gap: 12px; }
+  & .sp-drink { gap: 14px; }
+  & .sp-drink > a svg { filter: saturate(.7); }
+  & .sp-dname { font: 400 18px/1.25 var(--font-display); color: var(--ink); text-decoration: none; }
+  & .sp-drink small { font-size: 13px; }
+  & .sp-else { border-top: 0; margin-top: 26px; }
+  & .sp-else summary { font: italic 400 20px var(--font-display); color: var(--accent); }
+  & .sp-src { line-height: 1.5; }
+  & .sp-foot { margin-top: 44px; padding-top: 18px; border-top: 1px solid var(--gold); }
+
+  /* karta produktu i porównanie */
+  & .sp-phead { grid-template-columns: 84px 1fr; gap: 22px; margin: 14px 0 36px; }
+  & .sp-phead .sp-disc { width: 76px; height: 76px; margin: 5px; box-shadow: 0 0 0 1px #7c5620, 0 0 0 4px #c99a45, 0 0 0 5px #7c5620; }
+  & .sp-phead .sp-title { font-size: 48px; }
+  & .sp-phead .sp-it { font-size: 18px; }
+  & .sp-back { font: italic 400 18px var(--font-display); }
+  & .sp-compare { border-top-color: var(--gold); }
+  & .sp-chip { border: 1px solid var(--gold); background: none; }
+  & .sp-chip[aria-pressed='true'] { background: var(--accent); color: var(--paper-light); }
+  & > .sp-nut { margin-top: 40px; }
+}
+
+/* ---------- pełny kalendarz ---------- */
+:root[data-style='dolcevita'] .ss {
+  --ss-ink: var(--ink); --ss-muted: var(--ink-muted); --ss-paper: var(--paper-light); --ss-light: var(--paper-light); --ss-accent: var(--accent);
+  --ss-rule: var(--hair); --ss-ok: #4f6f5d; --ss-warn: #80603c; --ss-sea: var(--sea); --ss-sea-shadow: var(--sea-shadow);
+  padding: 34px 36px 56px;
+
+  & .ss-kicker { font: 500 13px 'Jost', 'Futura', sans-serif; letter-spacing: 0.16em; text-transform: uppercase; }
+  & .ss-head h1 { margin: 6px 0; font: 400 44px/1.1 var(--ss-serif); color: var(--accent); }
+  & .ss-months { gap: 0; margin: 22px 0 30px; border-block: 1px solid var(--gold); }
+  & .ss-mbtn { border: 0; border-left: 1px solid var(--hair); border-radius: 0; background: none; box-shadow: none; padding: 11px 2px 9px; transition: background .12s; }
+  & .ss-mbtn b { font: italic 400 19px/1.1 var(--ss-serif); }
+  & .ss-mbtn:hover { background: var(--lemon); }
+  & .ss-mbtn[aria-pressed='true'] { background: var(--accent); transform: none; box-shadow: none; }
+  & .ss-dots i { width: 6px; height: 6px; border: 0; }
+  & .ss-mbtn[aria-pressed='true'] .ss-dots i { box-shadow: 0 0 0 1px var(--paper-light); }
+  & .ss-today { top: -8px; border-radius: 0; background: var(--gold); color: var(--ink); }
+  & .ss-step { border: 0; background: none; box-shadow: none; border-radius: 0; color: var(--accent); }
+  & .ss-main { gap: 40px; }
+  & .ss-frame { border: 0; border-radius: 0; box-shadow: none; padding: 0; background: none; }
+  & .ss-boardhead { margin-bottom: 14px; }
+  & :is(.ss-boardhead h2, .ss-ribbon h2) { font: 400 27px/1.2 var(--ss-serif); }
+  & .ss-chip { border: 1px solid var(--gold); border-radius: 0; background: none; box-shadow: none; }
+  & .ss-chip:hover { background: var(--lemon); }
+  & .ss-play[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); }
+  & :is(.ss-sw, .ss-legend i, .ss-grp i) { border: 0; }
+  & .ss-map { border: 0; outline: 1px solid var(--gold); outline-offset: 5px; margin: 6px; width: calc(100% - 12px); }
+  & .ss-land-1 { fill: #dfb29a; } & .ss-land-2 { fill: #e9d295; } & .ss-land-3 { fill: #f3ead8; } & .ss-land-4 { fill: #c3c8a0; }
+  & .ss-rgn { stroke: #6b4a35; stroke-width: .7; }
+  & .ss-sealbl { fill: #fffaf0; opacity: 1; }
+  & .ss-disc { stroke: #f8e3a4; stroke-width: 1.3; }
+  & .ss-legend { margin-top: 14px; }
+  & .ss-tip { border: 1px solid var(--gold); border-radius: 0; box-shadow: 0 8px 24px rgb(70 48 24 / .16); }
+  & .ss-tip b { font-weight: 400; font-size: 16px; }
+
+  & .ss-bigmonth { font: 400 44px/1.05 var(--ss-serif); color: var(--accent); }
+  & .ss-panel h2 { font: 400 32px/1.15 var(--ss-serif); color: var(--accent); }
+  & .ss-panel h3 { margin-top: 26px; font: 400 22px/1.2 var(--ss-serif); border-bottom: 1px solid var(--gold); padding-bottom: 6px; }
+  & .ss-item { border-bottom: 1px solid var(--hair); border-radius: 0; padding: 10px 2px; }
+  & :is(.ss-item, .ss-rn, .ss-dishes button, .ss-linked button):hover, & .ss-rn.on { background: var(--lemon); }
+  & .ss-nm { font: 400 17px/1.25 var(--ss-serif); }
+  & .ss-badge { border: 0; border-radius: 0; font-weight: 500; line-height: 17px; padding: 0 6px; color: var(--ink); background: var(--sage); }
+  & .ss-badge.usual { background: var(--paper); }
+  & :is(.ss-badge.now, .ss-badge.skip) { background: var(--accent); color: var(--paper-light); }
+  & .ss-yearbar { gap: 0; }
+  & .ss-yearbar div { border: 0; border-bottom: 1px solid var(--hair); background: none; }
+  & .ss-yearbar div.in { background: var(--c); }
+  & .ss-yearbar div.peak { box-shadow: inset 0 -3px 0 var(--ink); }
+  & .ss-yearbar div.cur { outline-width: 1.5px; outline-offset: 0; }
+  & .ss-facts { border: 0; border-block: 1px solid var(--gold); border-radius: 0; background: none; padding: 12px 0; }
+  & :is(.ss-dishes button, .ss-linked button) { border: 1px solid var(--gold); border-radius: 0; background: none; box-shadow: none; }
+
+  & .ss-ribbon { margin-top: 48px; }
+  & .ss-mh { font: italic 400 15px var(--ss-serif) !important; border-bottom: 1px solid var(--gold); }
+  & .ss-mh.cur { background: var(--accent); }
+  & .ss-grp { font: 400 18px var(--ss-serif); padding-top: 14px; }
+  & .ss-rc { border-left: 1px solid rgb(217 198 156 / .5); }
+  & .ss-rc.cur { background: var(--paper); }
+  & .ss-rc span, & .ss-rc span:is(.s, .e) { border: 0; border-radius: 0; top: 6px; bottom: 6px; }
+  & .ss-honesty { border-top: 1px solid var(--gold); }
+}
+
+@media (max-width: 760px) {
+  :root[data-style='dolcevita'] .sp-month {
+    padding: 22px 16px 40px;
+    & .sp-title { font-size: 42px; }
+    & .sp-phead { grid-template-columns: 62px 1fr; gap: 16px; }
+    & .sp-phead .sp-disc { width: 54px; height: 54px; }
+    & .sp-phead .sp-title { font-size: 34px; }
+    & .sp-note { font-size: 16px; }
+    & .sp-monthgrid, & .sp-monthgrid > .sp-col, & .sp-monthgrid :is(.sp-produce, .sp-sagre) .sp-list { grid-template-columns: minmax(0, 1fr); }
+    & .sp-monthgrid .sp-drinkcard { grid-row: auto; }
+    & .sp-monthgrid .sp-col { grid-template-rows: none; }
+    & .sp-monthgrid .sp-cook { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  }
+}
+@media (max-width: 1020px) {
+  :root[data-style='dolcevita'] .ss { padding: 22px 16px 40px; & .ss-head h1 { font-size: 34px; } }
+}

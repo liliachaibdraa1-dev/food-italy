@@ -1,4 +1,4 @@
-// Warstwy (soczewki) mapy kraju: Capitals (domyślna, mapa jak dotąd) · This month · Your passport (docs/PLAN-UX.md, krok 6)
+// Warstwy (soczewki) mapy kraju: Capitals (domyślna, mapa jak dotąd) · This month · Your taste (src/gusto; docs/PLAN-UX.md, krok 6)
 // oraz Thread: numerki i linia jednej nitki, reszta przygaszona (PLAN-ROZWOJU.md §12). Thread nie ma przycisku w przełączniku,
 // włącza ją link „Show on the map” w ramce nitki (#map/thread/<id>).
 // Places (#map/areas, docs/PLAN-MIEJSCA.md): pinezki okolic i miejsc z postów kanału. Przycisk jest tylko wtedy, gdy jest co pokazać.
@@ -6,7 +6,7 @@
 import type { Selection } from 'd3-selection';
 import type { GeoPath } from 'd3-geo';
 import type { Feature, MultiPolygon, Polygon } from 'geojson';
-import { catVars, dishes, dishesByRegion, type DishEntry } from './data';
+import { catVars, dishes, type DishEntry } from './data';
 import { REGION_CAPITALS } from './region-capitals';
 import { THREADS } from './threads-data';
 import { isVisited } from './visited';
@@ -14,14 +14,14 @@ import { regionName } from './strings';
 import { KINDS } from './explainers/seasons/data';
 import { GLYPH } from './explainers/seasons/glyphs';
 import { seasonNow, today } from './explainers/seasons/now';
-import { canon, triedIn } from './passport/rules';
+import { savedRank } from './gusto/profile';
 import type { AreaEntry } from './areas';
 
-export type Layer = 'capitals' | 'this-month' | 'passport' | 'thread' | 'areas';
+export type Layer = 'capitals' | 'this-month' | 'taste' | 'thread' | 'areas';
 export const LAYERS: { id: Layer; label: string }[] = [
   { id: 'capitals', label: 'Dishes' },
   { id: 'this-month', label: 'This month' },
-  { id: 'passport', label: 'Your passport' },
+  { id: 'taste', label: 'Your taste' },
   { id: 'thread', label: 'Thread' },
   { id: 'areas', label: 'Places' },
 ];
@@ -31,7 +31,7 @@ export const isLayer = (v: unknown): v is Layer => LAYERS.some((l) => l.id === v
 
 type RegionGeo = Feature<Polygon | MultiPolygon, { reg_istat_code: string }>;
 type Pin = { key: string; x: number; y: number; glyph: string; hex: string; title: string };
-type Chip = { code: string; x: number; y: number; tried: number; total: number };
+type Chip = { code: string; x: number; y: number; place: number };
 type Step = { id: string; n: number; x: number; y: number; dx: number; dy: number; d: DishEntry };
 /** Pinezka warstwy Places: jedno miejsce albo grupa miejsc jednej okolicy, które na ekranie by na siebie nachodziły. */
 type SpotPin = {
@@ -60,7 +60,8 @@ export function createMapLayers(
     path: GeoPath;
     regions: () => RegionGeo[];
     onSeasons: (trigger: HTMLElement) => void;
-    onPassport: (code: string, trigger: HTMLElement) => void;
+    /** Warstwa „Your taste”: kliknięta etykieta jednego z trzech najbliższych regionów. */
+    onTaste: (code: string) => void;
     /** Środek prowincji (skrót, np. BO) w układzie mapy; null, dopóki prowincje się nie wczytały. */
     provinceCentroid: (acr: string) => [number, number] | null;
     onDish: (id: string) => void;
@@ -94,12 +95,12 @@ export function createMapLayers(
     return out;
   }
 
-  /** Etykieta tylko w regionach z pieczątką: 20 etykiet „0/10” zasłania małą mapę (telefon). Resztę mówi wypełnienie i dymek. */
+  /** Etykiety tylko na trzech regionach najbliższych profilowi; resztę mówi kolor i dymek. */
   function chips(): Chip[] {
-    return opts.regions().filter((r) => triedIn(r.properties.reg_istat_code).length > 0).map((r) => {
-      const code = r.properties.reg_istat_code;
-      const [x, y] = opts.path.centroid(r);
-      return { code, x, y, tried: triedIn(code).length, total: canon(dishesByRegion(code)).length };
+    const best = (savedRank() ?? []).slice(0, 3);
+    return opts.regions().filter((r) => best.includes(r.properties.reg_istat_code)).map((r) => {
+      const code = r.properties.reg_istat_code, [x, y] = opts.path.centroid(r);
+      return { code, x, y, place: best.indexOf(code) + 1 };
     });
   }
 
@@ -201,19 +202,19 @@ export function createMapLayers(
 
   function draw() {
     svg.classed('layer-areas', layer === 'areas');
-    svg.classed('layer-this-month', layer === 'this-month').classed('layer-passport', layer === 'passport').classed('layer-thread', layer === 'thread');
+    svg.classed('layer-this-month', layer === 'this-month').classed('layer-passport', layer === 'taste').classed('layer-thread', layer === 'thread');
     group.selectAll('*').remove();
     // nitka: regiony jej dań zostają w kolorze, reszta przygaszona (CSS: #map.layer-thread .region:not(.thread-on))
     const st = layer === 'thread' ? steps() : [];
     const onRegions = new Set(st.map((s) => s.d.region));
     svg.selectAll<SVGPathElement, RegionGeo>('path.region').classed('thread-on', (d) => onRegions.has(d.properties.reg_istat_code));
-    // regiony z co najmniej jednym spróbowanym daniem (CSS: nad spodem kraju mniej kryjące niż przygaszone, B-209)
-    svg.selectAll<SVGPathElement, RegionGeo>('path.region').classed('pp-on', (d) => layer === 'passport' && triedIn(d.properties.reg_istat_code).length > 0);
-    // wypełnienie regionów wg postępu (CSS: #map.layer-passport .region); poza warstwą zmienna nie działa
+    // „Your taste”: im bliżej profilu z testu, tym mocniejszy kolor (kolejność regionów z gusto/profile.ts)
+    const rank = layer === 'taste' ? savedRank() : null;
+    svg.selectAll<SVGPathElement, RegionGeo>('path.region').classed('pp-on', (d) => !!rank && rank.indexOf(d.properties.reg_istat_code) < 10);
+    // wypełnienie (CSS: #map.layer-passport .region, nazwa klasy została po paszporcie); poza warstwą zmienna nie działa
     svg.selectAll<SVGPathElement, RegionGeo>('path.region').style('--pp', (d) => {
-      if (layer !== 'passport') return null;
-      const total = canon(dishesByRegion(d.properties.reg_istat_code)).length;
-      return String(total ? triedIn(d.properties.reg_istat_code).length / total : 0);
+      if (!rank) return null;
+      return String((1 - rank.indexOf(d.properties.reg_istat_code) / (rank.length - 1)) ** 1.6);
     });
     if (layer === 'this-month') {
       const g = group.selectAll<SVGGElement, Pin>('g.layer-pin').data(pins(), (p) => p.key).join('g')
@@ -222,14 +223,13 @@ export function createMapLayers(
         .html((p) => `<title>${esc(p.title)}</title><circle r="11" fill="${p.hex}" stroke="var(--ink)" stroke-width="1.5"/><g transform="scale(1.1)">${GLYPH[p.glyph] ?? ''}</g>`);
       const open = function (this: SVGGElement, e: Event) { e.stopPropagation(); opts.onSeasons(this as unknown as HTMLElement); };
       g.on('click', open).on('keydown', function (e: KeyboardEvent) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open.call(this, e); } });
-    } else if (layer === 'passport') {
+    } else if (layer === 'taste') {
       const g = group.selectAll<SVGGElement, Chip>('g.layer-chip').data(chips(), (c) => c.code).join('g')
-        .attr('class', (c) => `layer-chip${c.tried ? ' stamped' : ''}`).attr('tabindex', 0).attr('role', 'button')
-        .attr('aria-label', (c) => `${regionName(c.code)}: ${c.tried} of ${c.total} tried. Open in your passport`)
-        .html((c) => `<title>${esc(regionName(c.code))} · ${c.tried} of ${c.total} tried</title><rect x="-21" y="-10" width="42" height="20" rx="3"/><text y="4.5">${c.tried ? '✦ ' : ''}${c.tried}/${c.total}</text>`);
-      const open = function (this: SVGGElement, e: Event, c: Chip) { e.stopPropagation(); opts.onPassport(c.code, this as unknown as HTMLElement); };
-      g.on('click', function (e, c) { open.call(this, e, c); })
-        .on('keydown', function (e: KeyboardEvent, c) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open.call(this, e, c); } });
+        .attr('class', (c) => `layer-chip${c.place === 1 ? ' stamped' : ''}`).attr('tabindex', 0).attr('role', 'button')
+        .attr('aria-label', (c) => `${regionName(c.code)}: number ${c.place} for your taste. Open the region`)
+        .html((c) => `<title>${esc(regionName(c.code))} · number ${c.place} for your taste</title><rect x="-17" y="-11" width="34" height="22"/><text y="4.5">◆ ${c.place}</text>`);
+      const open = (e: Event, c: Chip) => { e.stopPropagation(); opts.onTaste(c.code); };
+      g.on('click', open).on('keydown', (e: KeyboardEvent, c) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(e, c); } });
     } else if (layer === 'thread' && st.length) {
       group.append('path').attr('class', 'layer-thread-line').attr('d', `M${st.map((s) => `${s.x},${s.y}`).join('L')}`);
       const g = group.selectAll<SVGGElement, Step>('g.layer-step').data(st, (s) => s.id).join('g')
@@ -255,8 +255,8 @@ export function createMapLayers(
     get layer() { return layer; },
     /** Tekst dymka regionu w bieżącej warstwie. */
     tip(code: string) {
-      if (layer !== 'passport') return regionName(code);
-      return `${regionName(code)} · ${triedIn(code).length} of ${canon(dishesByRegion(code)).length} tried`;
+      const rank = layer === 'taste' ? savedRank() : null;
+      return rank ? `${regionName(code)} · number ${rank.indexOf(code) + 1} of ${rank.length} for your taste` : regionName(code);
     },
     get thread() { return threadId; },
     set(l: Layer, thread = '') { layer = l; threadId = l === 'thread' ? thread : ''; draw(); },

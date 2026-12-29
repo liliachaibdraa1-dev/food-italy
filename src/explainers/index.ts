@@ -30,7 +30,8 @@ export interface ExplainerContext {
 export type MountExplainer = (root: HTMLElement, close: () => void, ctx: ExplainerContext) => () => void;
 
 const LOADERS: Record<ExplainerId, () => Promise<{ mount: MountExplainer }>> = {
-  passport: () => import('../passport'),
+  gusto: () => import('../gusto'),
+  passport: () => import('../gusto'),
   'parmigiano-reggiano': () => import('./parmigiano'),
   'roman-pasta': () => import('./roman-pasta'),
   families: () => import('./families'),

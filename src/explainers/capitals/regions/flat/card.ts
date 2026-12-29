@@ -12,7 +12,7 @@ import { cardDish as urlDish } from '../../../../card-dish';
 import { DISH_CARD } from '../../../../demo-flags';
 import { markOf, onProgressChange, toggleMark, type Mark } from '../../../../progress';
 import { canon, triedIn } from '../../../../passport/rules';
-import { passportHref } from '../../../../passport/toast';
+import { gustoHref } from '../../../../gusto/profile';
 import { regionName } from '../../../../strings';
 import { cutTitle } from '../../../../cut-title';
 import { REGION_CAPITALS } from '../../../../region-capitals';
@@ -33,31 +33,20 @@ const byDish = (id: string) => dishes.find((d) => d.id === id);
 interface Spit { el: SVGGElement; cx: number; cy: number; a: number; per: number; ph: number; sa: HTMLElement | null; sb: HTMLElement | null }
 type Go = (tag: number) => void;
 
-/* ---------- paszport w dużej karcie: „Tried it / Want to try” przy daniu i pieczątka regionu ----------
-   Ten sam magazyn co panel dania i paszport (src/progress.ts): oznaczenie tutaj liczy się wszędzie. Pieczątka to ta
-   sama pieczątka wjazdowa co w paszporcie (passport/pixelart.ts); pojawia się po pierwszym spróbowanym daniu regionu.
-   Rozmowa 11–12 grudnia 2026, punkt 6 listy ulepszeń karty. */
+/* ---------- postęp w dużej karcie: „Tried it / Want to try” przy daniu i link do testu smaku ----------
+   Ten sam magazyn co panel dania (src/progress.ts): oznaczenie tutaj liczy się wszędzie. */
 function markRow(d: DishEntry) {
   const m = markOf(d.id);
   return `<div class="mark-row fm-mark" role="group" aria-label="${esc(d.name.it)}: your list" data-dish="${esc(d.id)}">
     <button type="button" class="mark-btn mark-tried" data-mark="tried" aria-pressed="${m === 'tried'}"><span aria-hidden="true">✓</span> Tried it</button>
     <button type="button" class="mark-btn mark-want" data-mark="want" aria-pressed="${m === 'want'}"><span aria-hidden="true">☆</span> Want to try</button></div>`;
 }
-const passHtml = (code: string) => `<div class="fm-pp" data-region="${esc(code)}" data-on="0"><span class="fm-pp-stamp"></span>
-  <p class="fm-pp-t"></p><a class="fm-pp-a" href="${passportHref(code)}">Open your passport</a></div>`;
-/** Pieczątka regionu dopiero po pierwszym spróbowanym daniu (KARTA-PAPIER.md, zasada 7); przedtem jedna linijka.
- *  `thud`: nowa pieczątka spada na kartę (bez ruchu przy ograniczonym ruchu). */
-function passFill(box: HTMLElement, thud: boolean) {
+const passHtml = (code: string) => `<div class="fm-pp" data-region="${esc(code)}" data-on="0"><p class="fm-pp-t"></p><a class="fm-pp-a" href="${gustoHref()}">Find your Italian taste</a></div>`;
+/** Ile dań regionu już spróbowano (wspólny postęp z panelem dania). */
+function passFill(box: HTMLElement) {
   const code = box.dataset.region!, all = canon(dishesByRegion(code)), tried = triedIn(code).length, name = esc(regionName(code));
-  const slot = box.querySelector<HTMLElement>('.fm-pp-stamp')!, was = box.dataset.on === '1', on = tried > 0;
-  box.dataset.on = on ? '1' : '0';
-  box.querySelector('.fm-pp-t')!.innerHTML = !on ? `Tried it? You get the <b>${name}</b> stamp in your passport.`
-    : `<b>${name}</b> in your passport<br><span class="fm-pp-n">${tried === all.length ? `All ${all.length} dishes tried: region complete.` : `${tried} of ${all.length} dishes tried.`}</span>`;
-  slot.classList.remove('fm-pp-thud');
-  if (!on) { slot.replaceChildren(); slot.removeAttribute('role'); slot.removeAttribute('aria-label'); return; }
-  slot.innerHTML = `<b>${name}</b><i>${tried} / ${all.length}</i>`;
-  slot.setAttribute('role', 'img'); slot.setAttribute('aria-label', `${regionName(code)} stamp, ${tried} of ${all.length}`);
-  if (thud && !was) { void slot.offsetWidth; slot.classList.add('fm-pp-thud'); }
+  box.dataset.on = tried ? '1' : '0';
+  box.querySelector('.fm-pp-t')!.innerHTML = tried ? `<b>${name}</b><br><span class="fm-pp-n">${tried} of ${all.length} dishes tried.</span>` : `Mark what you try in <b>${name}</b>, and find the dishes that suit you.`;
 }
 
 /** Krawędź kartki: wielokąt o skoku 20 px i odchyleniu do 5 px (clip-path z px, więc liczony na rozmiar kartki). */
@@ -171,7 +160,7 @@ export interface CardHost {
   /** zamknięcie przez użytkownika (przycisk, Escape, przesunięcie w dół, danie z karty, paszport): true, gdy gospodarz
    *  zdejmuje swój wpis w historii i sam wywoła `then` po jego zdjęciu; false: karta woła `then` od razu */
   userClose?(then?: () => void): boolean;
-  /** karta ma wpis w historii (link „Open your passport” czeka wtedy na jego zdjęcie, jak dania) */
+  /** karta ma wpis w historii (link „Find your Italian taste” czeka wtedy na jego zdjęcie, jak dania) */
   hasEntry?(): boolean;
 }
 export interface FlatCard {
@@ -387,8 +376,8 @@ export function createFlatCard(R: FlatRegion, TAGS: (TagInfo | null)[], host: Ca
     wireDishes(cardEl);
     wireShare(cardEl);
     cardEl.querySelectorAll<HTMLButtonElement>('.fm-mark [data-mark]').forEach((b) => (b.onclick = () => toggleMark(b.closest<HTMLElement>('.fm-mark')!.dataset.dish!, b.dataset.mark as Mark)));
-    cardEl.querySelectorAll<HTMLElement>('.fm-pp').forEach((b) => passFill(b, false));
-    // „Open your passport” na telefonie: najpierw zdjęcie wpisu karty z historii, potem przejście (jak dania, wireDishes)
+    cardEl.querySelectorAll<HTMLElement>('.fm-pp').forEach((b) => passFill(b));
+    // „Find your Italian taste” na telefonie: najpierw zdjęcie wpisu karty z historii, potem przejście (jak dania, wireDishes)
     cardEl.querySelectorAll<HTMLAnchorElement>('.fm-pp-a').forEach((a) => a.addEventListener('click', (e) => {
       if (!host.hasEntry?.() || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
       e.preventDefault();
@@ -549,7 +538,7 @@ export function createFlatCard(R: FlatRegion, TAGS: (TagInfo | null)[], host: Ca
       const list = g.querySelector('.dish-list');
       if (list) { list.outerHTML = dishRowsHtml([d]); wireDishes(g); }
     });
-    cardEl.querySelectorAll<HTMLElement>('.fm-pp').forEach((b) => passFill(b, true));
+    cardEl.querySelectorAll<HTMLElement>('.fm-pp').forEach((b) => passFill(b));
     if (sheet) refreshPanelMarks(sheet);
   }
   const offProgress = onProgressChange(refreshMarks);
