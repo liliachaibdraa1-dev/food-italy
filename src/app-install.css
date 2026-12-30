@@ -1,0 +1,9 @@
+/* „Install the app" bar, above the bottom tab bar on phones (src/app-install.ts) */
+.app-install { position: fixed; left: 10px; right: 10px; bottom: calc(var(--tabbar-h, env(safe-area-inset-bottom)) + 10px); z-index: 65; display: flex; align-items: center; gap: 12px;
+  padding: 10px 8px 10px 12px; box-sizing: border-box; background: #1f3a2e; color: #fbf4e4; border: 1px solid #c9973f; box-shadow: 0 4px 14px #2a1c1240; font: 400 14px/1.35 var(--font-ui, sans-serif); }
+.app-install img { width: 40px; height: 40px; flex: none; }
+.app-install p { flex: 1; min-width: 0; margin: 0; }
+.app-install button { min-width: 44px; min-height: 44px; flex: none; border: 0; background: none; color: inherit; font: 600 14px var(--font-ui, sans-serif); cursor: pointer; }
+.app-install .app-install-go { padding: 0 14px; background: #fbf4e4; color: #1f3a2e; }
+.app-install button:focus-visible { outline: 2px solid #c9973f; outline-offset: 2px; }
+@media (min-width: 801px), print { .app-install { display: none; } }

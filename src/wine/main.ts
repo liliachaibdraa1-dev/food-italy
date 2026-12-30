@@ -26,6 +26,7 @@ import { boards } from './explainers/menu';
 import { isGroupBy, renderList, type GroupBy } from './listview';
 import { initSearch } from './search';
 import { createDrinkLayers, isLayer, isRoute, LAYERS, type Layer } from './layers';
+import '../app-install';
 
 /** Powyżej tej skali widać prowincje i pieczątki napojów (jak PROVINCE_K na stronie dań). */
 const PROVINCE_K = 2.2;

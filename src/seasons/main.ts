@@ -21,6 +21,7 @@ import type { CheeseSeason } from './schema';
 import { MICRO_LABEL, MICRO_UNIT } from './claims';
 import { MICRO_KEYS, type Nutrition } from './schema';
 import { nutritionOf, nutritionHtml, badgeRow, shownBadges, energyBar, fatBar, fatSplit, ENERGY_NOTE, FAT_NOTE, fmt, saltG, MACROS, CREA_CITE } from './nutrition-html';
+import '../app-install';
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const MSHORT = MONTHS.map((m) => m.slice(0, 3));
